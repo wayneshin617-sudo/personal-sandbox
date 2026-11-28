@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-28T23:32:55+00:00",
+  "updatedAt": "2026-11-28T23:33:56+00:00",
   "posts": [
     {
       "id": 95749,
@@ -681952,6 +681952,26 @@
       "comments": null,
       "firstSeenAt": "2026-11-28T23:32:55+00:00",
       "isSeed": false
+    },
+    {
+      "id": 130509,
+      "source": "dc",
+      "externalId": "cmt-11054560",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋ - dc App",
+      "excerpt": "나는솔로 나왔던 사람이랑 일적으로 1년에 2번정도 만나는 사이인데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721537&page=1#cmt_11054560",
+      "postedLabel": "11.29 08:33:38",
+      "postedAt": "2026-11-29T08:33:38+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-28T23:33:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -682136,7 +682156,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T08:30:38+09:00"
+      "slowAt": "2026-11-29T08:33:38+09:00"
     },
     "dc": {
       "doneIds": [
