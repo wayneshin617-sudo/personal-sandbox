@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-28T23:50:57+00:00",
+  "updatedAt": "2026-11-28T23:53:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -682361,6 +682361,65 @@
       "comments": null,
       "firstSeenAt": "2026-11-28T23:50:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 130530,
+      "source": "dc",
+      "externalId": "cmt-11054559",
+      "title": "영수모자 개웃기네 ㅋㅋㅋ",
+      "excerpt": "13난초보이 결혼식에 여출들 아무도 안갔나바",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "112.171",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721510&page=1#cmt_11054559",
+      "postedLabel": "11.29 08:32:54",
+      "postedAt": "2026-11-29T08:32:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-28T23:53:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 130531,
+      "source": "dc",
+      "externalId": "6721552",
+      "title": "내가 34기 초반에 영수 쎄하다고 그랬는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721552&page=1",
+      "postedLabel": "08:51",
+      "postedAt": "2026-11-29T08:51:42+09:00",
+      "views": 21,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-11-28T23:53:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 130532,
+      "source": "dc",
+      "externalId": "cmt-11054577",
+      "title": "왜 괜찮던데",
+      "excerpt": "내가 34기 초반에 영수 쎄하다고 그랬는데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721552&page=1#cmt_11054577",
+      "postedLabel": "11.29 08:52:11",
+      "postedAt": "2026-11-29T08:52:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-28T23:53:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -682545,7 +682604,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T08:49:28+09:00"
+      "slowAt": "2026-11-29T08:52:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -704983,7 +705042,8 @@
         "6721541",
         "6721543",
         "6721546",
-        "6721549"
+        "6721549",
+        "6721552"
       ]
     },
     "blind": {
