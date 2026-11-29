@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T08:34:43+00:00",
+  "updatedAt": "2026-11-29T08:36:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -697676,6 +697676,46 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T08:34:43+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131313,
+      "source": "dc",
+      "externalId": "cmt-11055218",
+      "title": "인연은 많이꼬이는데 니가 잘골라야됨",
+      "excerpt": "남자복 없는 사주임?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721926&page=1#cmt_11055218",
+      "postedLabel": "11.29 16:39:10",
+      "postedAt": "2026-11-29T16:39:10+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T08:36:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131314,
+      "source": "dc",
+      "externalId": "cmt-11055221",
+      "title": "아.... 전남친 사주 올렸는데 궁함어때요?.. - dc App",
+      "excerpt": "남자복 없는 사주임?",
+      "author": "나갤러",
+      "company": "",
+      "ip": "124.56",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721926&page=1#cmt_11055221",
+      "postedLabel": "11.29 16:39:27",
+      "postedAt": "2026-11-29T16:39:27+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T08:36:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -720452,6 +720492,7 @@
         "6721916",
         "6721918",
         "6721925",
+        "6721926",
         "6721929",
         "6721932",
         "6721934",
