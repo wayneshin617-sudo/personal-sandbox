@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T04:05:44+00:00",
+  "updatedAt": "2026-11-29T04:06:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -689019,6 +689019,46 @@
       "firstSeenAt": "2026-11-29T04:05:44+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 130870,
+      "source": "dc",
+      "externalId": "cmt-11054800",
+      "title": "실제로 보면 안클듯 영호 옆에서 작던데",
+      "excerpt": "현숙이는 얼굴이 크더라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "39.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721671&page=1#cmt_11054800",
+      "postedLabel": "11.29 12:15:28",
+      "postedAt": "2026-11-29T12:15:28+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T04:06:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 130871,
+      "source": "dc",
+      "externalId": "cmt-11054804",
+      "title": "영호도 얼굴 존나크니깐",
+      "excerpt": "현숙이는 얼굴이 크더라",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721671&page=1#cmt_11054804",
+      "postedLabel": "11.29 12:25:04",
+      "postedAt": "2026-11-29T12:25:04+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T04:06:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -711697,6 +711737,7 @@
         "6721659",
         "6721667",
         "6721670",
+        "6721671",
         "6721674",
         "6721685",
         "6721694",
