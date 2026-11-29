@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T03:23:42+00:00",
+  "updatedAt": "2026-11-29T03:24:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -687786,6 +687786,45 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T03:23:42+00:00",
       "isSeed": false
+    },
+    {
+      "id": 130807,
+      "source": "dc",
+      "externalId": "cmt-11054803",
+      "title": "요즘도 대학병원 간호사들은 그럼",
+      "excerpt": "나 간호사인데 옛날 간호사들읕 다 대기업이랑 결혼했더라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "125.190",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721694&page=1#cmt_11054803",
+      "postedLabel": "11.29 12:23:30",
+      "postedAt": "2026-11-29T12:23:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T03:24:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 130808,
+      "source": "dc",
+      "externalId": "6721696",
+      "title": "어제, 오늘 남초 커뮤 카리나가 대 통합한 이유.gif",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "59.14",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721696&page=1",
+      "postedLabel": "12:23",
+      "postedAt": "2026-11-29T12:23:36+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T03:24:42+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -687970,7 +688009,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T12:21:25+09:00"
+      "slowAt": "2026-11-29T12:24:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -710461,7 +710500,8 @@
         "6721667",
         "6721670",
         "6721674",
-        "6721685"
+        "6721685",
+        "6721694"
       ]
     },
     "blind": {
