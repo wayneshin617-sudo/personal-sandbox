@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T10:04:31+00:00",
+  "updatedAt": "2026-11-29T10:05:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -700191,6 +700191,44 @@
       "firstSeenAt": "2026-11-29T10:04:31+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 131442,
+      "source": "dc",
+      "externalId": "6722062",
+      "title": "이쁘긴 뒤지게 이쁘네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722062&page=1",
+      "postedLabel": "19:04",
+      "postedAt": "2026-11-29T19:04:29+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T10:05:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 131443,
+      "source": "dc",
+      "externalId": "6722063",
+      "title": "고딩 옥순이도 참 예쁘구나",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722063&page=1",
+      "postedLabel": "19:04",
+      "postedAt": "2026-11-29T19:04:32+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T10:05:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -722984,6 +723022,7 @@
         "6721947",
         "6721950",
         "6721951",
+        "6721952",
         "6721958",
         "6721961",
         "6721963",
@@ -723000,6 +723039,7 @@
         "6721984",
         "6721989",
         "6721998",
+        "6722000",
         "6722005",
         "6722009",
         "6722011",
@@ -723013,7 +723053,8 @@
         "6722047",
         "6722048",
         "6722051",
-        "6722053"
+        "6722053",
+        "6722058"
       ]
     },
     "blind": {
