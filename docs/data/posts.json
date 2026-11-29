@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T10:42:33+00:00",
+  "updatedAt": "2026-11-29T10:43:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -702068,6 +702068,45 @@
       "firstSeenAt": "2026-11-29T10:42:33+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 131538,
+      "source": "dc",
+      "externalId": "6722115",
+      "title": "난 아직도 기억하는게 순자님",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.106",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722115&page=1",
+      "postedLabel": "19:42",
+      "postedAt": "2026-11-29T19:42:41+09:00",
+      "views": 10,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T10:43:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 131539,
+      "source": "blind",
+      "externalId": "cmt-463184439",
+      "title": "매칭-애프터-썸-사귐-프로포즈-결혼 다 별개의 영역임...",
+      "excerpt": "로테이션 소개팅 나가면",
+      "author": "j*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%A1%9C%ED%85%8C%EC%9D%B4%EC%85%98-%EC%86%8C%EA%B0%9C%ED%8C%85-%EB%82%98%EA%B0%80%EB%A9%B4-0wvygu4a#463184439",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-29T19:43:33+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T10:43:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -702252,7 +702291,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T19:40:01+09:00"
+      "slowAt": "2026-11-29T19:43:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -724894,6 +724933,7 @@
         "6722033",
         "6722034",
         "6722036",
+        "6722038",
         "6722040",
         "6722042",
         "6722045",
@@ -724916,7 +724956,8 @@
         "6722102",
         "6722104",
         "6722108",
-        "6722109"
+        "6722109",
+        "6722112"
       ]
     },
     "blind": {
