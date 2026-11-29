@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T15:29:49+00:00",
+  "updatedAt": "2026-11-29T15:30:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -712689,6 +712689,45 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T15:29:49+00:00",
       "isSeed": false
+    },
+    {
+      "id": 132078,
+      "source": "dc",
+      "externalId": "cmt-11056362",
+      "title": "ㄹㅇ",
+      "excerpt": "흙수저 전문대년이 뭐 되는양 좆같이 나대네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722305&page=1#cmt_11056362",
+      "postedLabel": "11.29 23:43:48",
+      "postedAt": "2026-11-29T23:43:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T15:30:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 132079,
+      "source": "dc",
+      "externalId": "6722334",
+      "title": "회계사 영수 옛날 얼굴이 더 나은 거 같아",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722334&page=1",
+      "postedLabel": "00:30",
+      "postedAt": "2026-11-30T00:30:21+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T15:30:49+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -712873,7 +712912,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T00:27:33+09:00"
+      "slowAt": "2026-11-30T00:30:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -735631,6 +735670,7 @@
         "6722298",
         "6722301",
         "6722303",
+        "6722305",
         "6722307",
         "6722308",
         "6722309",
