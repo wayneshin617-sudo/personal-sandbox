@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T13:09:04+00:00",
+  "updatedAt": "2026-11-29T13:10:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -707920,6 +707920,45 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T13:09:04+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131836,
+      "source": "dc",
+      "externalId": "cmt-11055916",
+      "title": "모르겟냐 정숙이 너무 사람이 허접하니까 다들 밥으로 알아 영호 영숙 광수 다",
+      "excerpt": "믿기 힘들겠지만 광수는 정숙이 정말 자기 좋아하는 줄 앎",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722260&page=1#cmt_11055916",
+      "postedLabel": "11.29 22:09:39",
+      "postedAt": "2026-11-29T22:09:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T13:10:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131837,
+      "source": "dc",
+      "externalId": "6722262",
+      "title": "위경련",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722262&page=1",
+      "postedLabel": "22:09",
+      "postedAt": "2026-11-29T22:09:40+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T13:10:03+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -730827,7 +730866,8 @@
         "6722239",
         "6722247",
         "6722253",
-        "6722254"
+        "6722254",
+        "6722260"
       ]
     },
     "blind": {
