@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T16:14:49+00:00",
+  "updatedAt": "2026-11-29T16:15:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -713768,6 +713768,25 @@
       "firstSeenAt": "2026-11-29T16:14:49+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 132133,
+      "source": "dc",
+      "externalId": "6722365",
+      "title": "시부모님이 조용히 넘어가주면 좋을 것 같지?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.255",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722365&page=1",
+      "postedLabel": "01:15",
+      "postedAt": "2026-11-30T01:15:02+09:00",
+      "views": 2,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-11-29T16:15:50+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -713952,7 +713971,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T01:12:33+09:00"
+      "slowAt": "2026-11-30T01:15:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -736736,7 +736755,8 @@
         "6722353",
         "6722356",
         "6722358",
-        "6722362"
+        "6722362",
+        "6722365"
       ]
     },
     "blind": {
