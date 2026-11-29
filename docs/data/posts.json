@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T06:48:31+00:00",
+  "updatedAt": "2026-11-29T06:49:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -694210,6 +694210,45 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T06:48:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131136,
+      "source": "dc",
+      "externalId": "cmt-11055102",
+      "title": "니 에뮈 창뇨!",
+      "excerpt": "근데 외모는 한국 여자가 최고긴한듯",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721874&page=1#cmt_11055102",
+      "postedLabel": "11.29 15:48:31",
+      "postedAt": "2026-11-29T15:48:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T06:49:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131137,
+      "source": "dc",
+      "externalId": "6721875",
+      "title": "순자 북토크 1년안에 다시 안하면",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721875&page=1",
+      "postedLabel": "15:48",
+      "postedAt": "2026-11-29T15:48:40+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T06:49:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -716953,7 +716992,8 @@
         "6721850",
         "6721858",
         "6721863",
-        "6721864"
+        "6721864",
+        "6721874"
       ]
     },
     "blind": {
