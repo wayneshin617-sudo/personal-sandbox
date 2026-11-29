@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T08:36:43+00:00",
+  "updatedAt": "2026-11-29T08:37:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -697716,6 +697716,25 @@
       "firstSeenAt": "2026-11-29T08:36:43+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 131315,
+      "source": "dc",
+      "externalId": "6721977",
+      "title": "이런데 순자가 나솔갤에서만 욕먹는단다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721977&page=1",
+      "postedLabel": "17:36",
+      "postedAt": "2026-11-29T17:36:37+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T08:37:43+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -697900,7 +697919,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T17:34:26+09:00"
+      "slowAt": "2026-11-29T17:37:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -720493,6 +720512,7 @@
         "6721918",
         "6721925",
         "6721926",
+        "6721928",
         "6721929",
         "6721932",
         "6721934",
