@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T10:20:08+00:00",
+  "updatedAt": "2026-11-29T10:21:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -700951,6 +700951,46 @@
       "firstSeenAt": "2026-11-29T10:20:08+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 131481,
+      "source": "dc",
+      "externalId": "cmt-11055514",
+      "title": "ㄴㄴ 오히려 아주 약함",
+      "excerpt": "34영숙 호감이면 개추",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.187",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722015&page=2#cmt_11055514",
+      "postedLabel": "11.29 18:44:27",
+      "postedAt": "2026-11-29T18:44:27+09:00",
+      "views": null,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T10:21:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131482,
+      "source": "dc",
+      "externalId": "cmt-11055524",
+      "title": "니가 에겐인건 잘 알겠고",
+      "excerpt": "34영숙 호감이면 개추",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "125.133",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722015&page=2#cmt_11055524",
+      "postedLabel": "11.29 18:53:15",
+      "postedAt": "2026-11-29T18:53:15+09:00",
+      "views": null,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T10:21:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -701135,7 +701175,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T19:18:30+09:00"
+      "slowAt": "2026-11-29T19:21:05+09:00"
     },
     "dc": {
       "doneIds": [
@@ -723782,7 +723822,8 @@
         "6722063",
         "6722065",
         "6722066",
-        "6722070"
+        "6722070",
+        "6722080"
       ]
     },
     "blind": {
