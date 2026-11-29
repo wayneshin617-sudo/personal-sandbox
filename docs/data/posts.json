@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T07:51:42+00:00",
+  "updatedAt": "2026-11-29T07:52:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -696456,6 +696456,26 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T07:51:42+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131251,
+      "source": "dc",
+      "externalId": "cmt-11055231",
+      "title": "20년뒤에와라",
+      "excerpt": "31 망령좀 사라졌나 갤왔더니",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721942&page=1#cmt_11055231",
+      "postedLabel": "11.29 16:51:32",
+      "postedAt": "2026-11-29T16:51:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T07:52:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -696640,7 +696660,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T16:49:26+09:00"
+      "slowAt": "2026-11-29T16:52:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -719228,7 +719248,8 @@
         "6721925",
         "6721929",
         "6721932",
-        "6721934"
+        "6721934",
+        "6721942"
       ]
     },
     "blind": {
