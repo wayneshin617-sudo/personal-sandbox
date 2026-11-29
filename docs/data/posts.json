@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T00:54:14+00:00",
+  "updatedAt": "2026-11-29T00:58:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -683238,6 +683238,26 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T00:54:14+00:00",
       "isSeed": false
+    },
+    {
+      "id": 130575,
+      "source": "dc",
+      "externalId": "cmt-11054617",
+      "title": "영수 영철 상철 183이라고 주장하고 다니는 것 같은데, 영호와 3차이 밖에 안난다고?? 상철 182에 영수 영철은 180 안됨",
+      "excerpt": "34 영호 전신샷과 타출들 샷",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "121.173",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721577&page=1#cmt_11054617",
+      "postedLabel": "11.29 09:57:26",
+      "postedAt": "2026-11-29T09:57:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T00:58:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -683422,7 +683442,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T09:54:58+09:00"
+      "slowAt": "2026-11-29T09:57:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -705870,7 +705890,8 @@
         "6721554",
         "6721563",
         "6721569",
-        "6721570"
+        "6721570",
+        "6721577"
       ]
     },
     "blind": {
