@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T05:33:43+00:00",
+  "updatedAt": "2026-11-29T05:34:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -691711,6 +691711,64 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T05:33:43+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131008,
+      "source": "dc",
+      "externalId": "cmt-11054937",
+      "title": "ㄹㅇ 간사한 새끼임.. 동물 애호고 뭐고 ㅈㄴ 가식적인 새끼임 - dc App",
+      "excerpt": "폭렬이가 자기 모순에 빠진 이유",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "61.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721741&page=2#cmt_11054937",
+      "postedLabel": "11.29 13:54:17",
+      "postedAt": "2026-11-29T13:54:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T05:34:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131009,
+      "source": "dc",
+      "externalId": "6721809",
+      "title": "남자가 전문대 고졸출신이라고 거른다는 여자 무조건 걸러라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "183.107",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721809&page=1",
+      "postedLabel": "14:33",
+      "postedAt": "2026-11-29T14:33:34+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T05:34:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 131010,
+      "source": "dc",
+      "externalId": "6721810",
+      "title": "짭숙이 욕하지마라 짭숙이 이백 아니었으면 피해자 존나 많았음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721810&page=1",
+      "postedLabel": "14:34",
+      "postedAt": "2026-11-29T14:34:13+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T05:34:42+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -691895,7 +691953,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T14:31:26+09:00"
+      "slowAt": "2026-11-29T14:34:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -714419,6 +714477,7 @@
         "6721733",
         "6721734",
         "6721735",
+        "6721741",
         "6721752",
         "6721754",
         "6721764",
