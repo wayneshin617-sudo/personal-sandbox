@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T23:00:50+00:00",
+  "updatedAt": "2026-11-29T23:01:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -716958,6 +716958,44 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T23:00:50+00:00",
       "isSeed": false
+    },
+    {
+      "id": 132295,
+      "source": "dc",
+      "externalId": "6722424",
+      "title": "10초만 공개하고 삭제함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "103.216",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722424&page=1",
+      "postedLabel": "08:00",
+      "postedAt": "2026-11-30T08:00:46+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T23:01:49+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132296,
+      "source": "dc",
+      "externalId": "6722425",
+      "title": "가발이라고 안하면 절대 모르지 않나",
+      "excerpt": "",
+      "author": "미스미스터",
+      "company": "",
+      "ip": "218.146",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722425&page=1",
+      "postedLabel": "08:01",
+      "postedAt": "2026-11-30T08:01:19+09:00",
+      "views": 1,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T23:01:49+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -717142,7 +717180,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T07:58:33+09:00"
+      "slowAt": "2026-11-30T08:01:32+09:00"
     },
     "dc": {
       "doneIds": [
