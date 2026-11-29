@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T13:53:39+00:00",
+  "updatedAt": "2026-11-29T13:54:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -709217,6 +709217,45 @@
       "comments": 1,
       "firstSeenAt": "2026-11-29T13:53:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131902,
+      "source": "qoo",
+      "externalId": "cmt-4421581930",
+      "title": "이거 개공감 이런거 위주로 편집하는거 너무 별로야 대화해서 잘맞는거 보고 싶은데 맨날 순위만 얘기해 개답답 노잼",
+      "excerpt": "박지선 교수님 나는솔로 애청자래ㅋㅋㅋㅋㅋ",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4420910581#4421581930",
+      "postedLabel": "",
+      "postedAt": "2026-11-29T21:53:50+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T13:54:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131903,
+      "source": "dc",
+      "externalId": "6722290",
+      "title": "이 씹같은나라는 왜 담배값 안올림?ㅡㅡ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722290&page=1",
+      "postedLabel": "22:53",
+      "postedAt": "2026-11-29T22:53:26+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T13:54:37+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -709401,7 +709440,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T22:51:21+09:00"
+      "slowAt": "2026-11-29T22:54:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -732128,6 +732167,7 @@
         "6722235",
         "6722237",
         "6722239",
+        "6722243",
         "6722247",
         "6722253",
         "6722254",
