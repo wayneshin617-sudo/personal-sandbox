@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T06:42:31+00:00",
+  "updatedAt": "2026-11-29T06:44:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -693960,6 +693960,64 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T06:42:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131123,
+      "source": "dc",
+      "externalId": "cmt-11055089",
+      "title": "짭숙이 안지려고 하지 절대 약한 모습을 안보이려고 함",
+      "excerpt": "이 드립도 짭숙이었으면 유쾌하게 받을듯",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721863&page=1#cmt_11055089",
+      "postedLabel": "11.29 15:43:34",
+      "postedAt": "2026-11-29T15:43:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T06:44:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131124,
+      "source": "dc",
+      "externalId": "6721864",
+      "title": "난 전체샷에서 영호 광수만 보이는데 광수 언급은",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.160",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721864&page=1",
+      "postedLabel": "15:43",
+      "postedAt": "2026-11-29T15:43:51+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T06:44:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 131125,
+      "source": "dc",
+      "externalId": "6721865",
+      "title": "현슥이 영호 좋아하는거보다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721865&page=1",
+      "postedLabel": "15:44",
+      "postedAt": "2026-11-29T15:44:01+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T06:44:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -694144,7 +694202,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T15:41:13+09:00"
+      "slowAt": "2026-11-29T15:44:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -716701,7 +716759,8 @@
         "6721839",
         "6721847",
         "6721850",
-        "6721858"
+        "6721858",
+        "6721863"
       ]
     },
     "blind": {
