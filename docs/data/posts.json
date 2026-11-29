@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T12:38:03+00:00",
+  "updatedAt": "2026-11-29T12:39:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -706483,6 +706483,44 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T12:38:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131763,
+      "source": "dc",
+      "externalId": "6722230",
+      "title": "진짜 극심한 통증이면 누워서 꼼짝도 못하는거 아님??",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.222",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722230&page=1",
+      "postedLabel": "21:38",
+      "postedAt": "2026-11-29T21:38:04+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T12:39:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 131764,
+      "source": "dc",
+      "externalId": "6722231",
+      "title": "이 유튜브 영상은 너희들이 감당하기 어려울 것이다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "190.2",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722231&page=1",
+      "postedLabel": "21:38",
+      "postedAt": "2026-11-29T21:38:15+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T12:39:03+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -706594,7 +706632,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-29T21:35:47+09:00"
+      "slowAt": "2026-11-29T21:38:46+09:00"
     },
     "ig": {
       "doneIds": [
@@ -729367,6 +729405,7 @@
         "6722173",
         "6722174",
         "6722177",
+        "6722179",
         "6722184",
         "6722191",
         "6722193",
