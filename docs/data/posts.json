@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T12:22:04+00:00",
+  "updatedAt": "2026-11-29T12:23:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -705910,6 +705910,66 @@
       "comments": 0,
       "firstSeenAt": "2026-11-29T12:22:04+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131734,
+      "source": "dc",
+      "externalId": "cmt-11055723",
+      "title": "저런 테토력이 안 나옴",
+      "excerpt": "한국에선 왜 이런 테토남이 안먹히냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722159&page=2#cmt_11055723",
+      "postedLabel": "11.29 20:28:50",
+      "postedAt": "2026-11-29T20:28:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T12:23:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131735,
+      "source": "dc",
+      "externalId": "cmt-11055734",
+      "title": "잘생기면 많겠지",
+      "excerpt": "한국에선 왜 이런 테토남이 안먹히냐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "59.14",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722159&page=2#cmt_11055734",
+      "postedLabel": "11.29 20:34:25",
+      "postedAt": "2026-11-29T20:34:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T12:23:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131736,
+      "source": "blind",
+      "externalId": "cmt-463198378",
+      "title": "그냥 승무원을 만나게해주는 이벤트가 더..",
+      "excerpt": "투표글 항공사에서 나는솔로 이벤트 한다면 투표",
+      "author": "l********",
+      "company": "Google Korea",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%95%AD%EA%B3%B5%EC%82%AC%EC%97%90%EC%84%9C-%EB%82%98%EB%8A%94%EC%86%94%EB%A1%9C-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%ED%95%9C%EB%8B%A4%EB%A9%B4-xm2qp8ti#463198378",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-29T21:22:46+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T12:23:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -706094,7 +706154,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T21:19:46+09:00"
+      "slowAt": "2026-11-29T21:22:46+09:00"
     },
     "dc": {
       "doneIds": [
@@ -728786,6 +728846,7 @@
         "6722152",
         "6722157",
         "6722158",
+        "6722159",
         "6722161",
         "6722166",
         "6722173",
@@ -737124,6 +737185,7 @@
         "/kr/post/%ED%95%AB%EA%B8%80%EB%B3%B4%EB%8B%88-%ED%95%9C%EA%B5%AD%EC%97%AC%EC%9E%90-%EC%9D%BC%EB%B3%B8%EC%97%AC%EC%9E%90%EC%97%90%EA%B2%8C-%EA%B4%80%EC%8B%AC-%EB%A7%8E%EC%9D%80%EB%8D%B0-7qxkj1xq",
         "/kr/post/%ED%95%AB%EA%B8%80-%EB%8C%93%EA%B8%80%EC%97%90-%EC%BD%A9%EB%82%98%EB%AC%BC%EA%B5%AD%EC%9D%B4-%EC%89%BD%EB%8B%A4-%EC%96%B4%EB%A0%B5%EB%8B%A4-%EC%9D%B4%EB%9F%AC%EB%8A%94%EB%8D%B0-%EC%BD%A9%EB%82%98%EB%AC%BC%EA%B5%AD%EC%9D%80-%EA%B7%B8%EB%83%A5-%EC%9D%B4%EA%B1%B0-%EB%91%90%EA%B0%80%EC%A7%80%EB%A7%8C-%EA%B8%B0%EC%96%B5%ED%95%B4%EB%9D%BC-cf1s4kwo",
         "/kr/post/%ED%95%AB%EC%8B%9C-%EB%B3%B4%EB%8A%94%EA%B1%B0%EA%B0%99%EC%9D%8C-uvp1xlbn",
+        "/kr/post/%ED%95%AD%EA%B3%B5%EC%82%AC%EC%97%90%EC%84%9C-%EB%82%98%EB%8A%94%EC%86%94%EB%A1%9C-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%ED%95%9C%EB%8B%A4%EB%A9%B4-xm2qp8ti",
         "/kr/post/%ED%95%AD%EA%B3%B5%EC%82%AC-%EC%9D%BC%EB%B0%98%EC%A7%81%EC%82%AC%EB%AC%B4%EC%A7%81-yuxskut0",
         "/kr/post/%ED%95%B4%EA%B7%B8%EB%A6%AC%EB%93%9C%EC%96%B4%EC%A4%80-%EC%A0%95%EC%88%99%EA%B3%BC-%EA%B4%91%EC%88%98-%EC%BB%A4%ED%94%8C%EC%9D%80-3mwjko71",
         "/kr/post/%ED%95%B4%EA%B7%B8%EB%A6%AC%EB%93%9C-dcqksxz7",
