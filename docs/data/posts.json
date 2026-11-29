@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T00:28:16+00:00",
+  "updatedAt": "2026-11-29T00:30:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -682926,6 +682926,45 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T00:28:16+00:00",
       "isSeed": false
+    },
+    {
+      "id": 130559,
+      "source": "dc",
+      "externalId": "6721572",
+      "title": "내일 순자 북토크 같이 가실 분!!",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "186.247",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721572&page=1",
+      "postedLabel": "09:29",
+      "postedAt": "2026-11-29T09:29:40+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T00:30:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 130560,
+      "source": "dc",
+      "externalId": "cmt-11054601",
+      "title": "진중한 성격 같음",
+      "excerpt": "영식은 뒷담 안하고 사람 너무 괜찮다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721570&page=1#cmt_11054601",
+      "postedLabel": "11.29 09:29:52",
+      "postedAt": "2026-11-29T09:29:52+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T00:30:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -705553,7 +705592,8 @@
         "6721552",
         "6721554",
         "6721563",
-        "6721569"
+        "6721569",
+        "6721570"
       ]
     },
     "blind": {
