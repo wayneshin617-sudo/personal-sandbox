@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T01:15:53+00:00",
+  "updatedAt": "2026-11-29T01:16:54+00:00",
   "posts": [
     {
       "id": 95749,
@@ -683555,6 +683555,25 @@
       "firstSeenAt": "2026-11-29T01:15:53+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 130591,
+      "source": "dc",
+      "externalId": "6721587",
+      "title": "김연아는 익명으로 기부 100억넘게 했을듯",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.88",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721587&page=1",
+      "postedLabel": "10:16",
+      "postedAt": "2026-11-29T10:16:10+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T01:16:54+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -683739,7 +683758,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T10:13:08+09:00"
+      "slowAt": "2026-11-29T10:16:36+09:00"
     },
     "dc": {
       "doneIds": [
@@ -706187,6 +706206,7 @@
         "6721554",
         "6721555",
         "6721563",
+        "6721564",
         "6721569",
         "6721570",
         "6721577",
