@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T03:26:43+00:00",
+  "updatedAt": "2026-11-29T03:27:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -687882,6 +687882,65 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T03:26:43+00:00",
       "isSeed": false
+    },
+    {
+      "id": 130812,
+      "source": "dc",
+      "externalId": "6721701",
+      "title": "폭렬이 모순인 점ㅋㅋ 다른 동기 유튜브에서는 짭숙이 언급하면서",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721701&page=1",
+      "postedLabel": "12:26",
+      "postedAt": "2026-11-29T12:26:28+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T03:27:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 130813,
+      "source": "dc",
+      "externalId": "cmt-11054806",
+      "title": "신입환영횤ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "쥐우성 진짜 존나 한심하게 사네ㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "125.190",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721699&page=1#cmt_11054806",
+      "postedLabel": "11.29 12:26:37",
+      "postedAt": "2026-11-29T12:26:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T03:27:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 130814,
+      "source": "dc",
+      "externalId": "cmt-11054807",
+      "title": "애 낳고 싶어서 우는 사람인데, 더 급한일이 어딨냐 - dc App",
+      "excerpt": "쥐우성 진짜 존나 한심하게 사네ㅋㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721699&page=1#cmt_11054807",
+      "postedLabel": "11.29 12:27:06",
+      "postedAt": "2026-11-29T12:27:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T03:27:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -688066,7 +688125,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T12:24:25+09:00"
+      "slowAt": "2026-11-29T12:27:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -710558,7 +710617,8 @@
         "6721670",
         "6721674",
         "6721685",
-        "6721694"
+        "6721694",
+        "6721699"
       ]
     },
     "blind": {
