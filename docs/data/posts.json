@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T23:34:51+00:00",
+  "updatedAt": "2026-11-29T23:36:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -717345,6 +717345,26 @@
       "firstSeenAt": "2026-11-29T23:34:51+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 132315,
+      "source": "dc",
+      "externalId": "cmt-11057201",
+      "title": "10초 지났어! 빨리 악성링크 삭제해!!",
+      "excerpt": "10초만 공개하고 삭제함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722441&page=1#cmt_11057201",
+      "postedLabel": "11.30 08:36:21",
+      "postedAt": "2026-11-30T08:36:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T23:36:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -740350,7 +740370,8 @@
         "6722422",
         "6722431",
         "6722435",
-        "6722436"
+        "6722436",
+        "6722441"
       ]
     },
     "blind": {
