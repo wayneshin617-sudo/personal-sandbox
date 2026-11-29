@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T17:25:46+00:00",
+  "updatedAt": "2026-11-29T17:26:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -714892,6 +714892,45 @@
       "firstSeenAt": "2026-11-29T17:25:46+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 132190,
+      "source": "dc",
+      "externalId": "6722385",
+      "title": "잘들놀아라 거지같은것들아 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722385&page=1",
+      "postedLabel": "02:26",
+      "postedAt": "2026-11-30T02:26:14+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T17:26:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132191,
+      "source": "blind",
+      "externalId": "cmt-463237416",
+      "title": "정숙이 상식적이라 다행이야..",
+      "excerpt": "34광수는 진짜 대체 뭐지..?",
+      "author": "워*** 작성자",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B4%91%EC%88%98%EB%8A%94-%EC%A7%84%EC%A7%9C-%EB%8C%80%EC%B2%B4-%EB%AD%90%EC%A7%80-qzrgt6el#463237416",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-30T02:26:29+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T17:26:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -715076,7 +715115,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T02:23:29+09:00"
+      "slowAt": "2026-11-30T02:26:29+09:00"
     },
     "dc": {
       "doneIds": [
@@ -737871,7 +737910,8 @@
         "6722375",
         "6722378",
         "6722379",
-        "6722380"
+        "6722380",
+        "6722383"
       ]
     },
     "blind": {
