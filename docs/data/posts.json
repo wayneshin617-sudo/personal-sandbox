@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T09:52:32+00:00",
+  "updatedAt": "2026-11-29T09:53:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -699700,6 +699700,85 @@
       "firstSeenAt": "2026-11-29T09:52:32+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 131417,
+      "source": "dc",
+      "externalId": "6722049",
+      "title": "“날 집착하게 만들어줘”",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722049&page=1",
+      "postedLabel": "18:52",
+      "postedAt": "2026-11-29T18:52:43+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T09:53:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 131418,
+      "source": "dc",
+      "externalId": "cmt-11055522",
+      "title": "에? 이게 절반이라공?? 다음주가 5일 째잖아???",
+      "excerpt": "근데 34기 17화 가능함?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.114",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722045&page=1#cmt_11055522",
+      "postedLabel": "11.29 18:52:55",
+      "postedAt": "2026-11-29T18:52:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T09:53:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131419,
+      "source": "blind",
+      "externalId": "cmt-463178478",
+      "title": "자작극. 관심도 없는데 셀프 끌올중",
+      "excerpt": "와 심하네...",
+      "author": "i********",
+      "company": "GS리테일",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%99%80-%EC%8B%AC%ED%95%98%EB%84%A4-u2lvin5j#463178478",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-29T18:53:13+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T09:53:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131420,
+      "source": "blind",
+      "externalId": "cmt-463178490",
+      "title": "순자가 뭐가 아쉬워서 영수를 만남?",
+      "excerpt": "순자랑 영수 외적으론 참 잘어울리는데",
+      "author": "j******",
+      "company": "치과의사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%88%9C%EC%9E%90%EB%9E%91-%EC%98%81%EC%88%98-%EC%99%B8%EC%A0%81%EC%9C%BC%EB%A1%A0-%EC%B0%B8-%EC%9E%98%EC%96%B4%EC%9A%B8%EB%A6%AC%EB%8A%94%EB%8D%B0-wccxkudi#463178490",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-29T18:53:14+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T09:53:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -722516,7 +722595,8 @@
         "6722018",
         "6722036",
         "6722040",
-        "6722042"
+        "6722042",
+        "6722045"
       ]
     },
     "blind": {
