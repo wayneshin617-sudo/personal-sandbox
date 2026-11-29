@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T09:22:31+00:00",
+  "updatedAt": "2026-11-29T09:23:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -698707,6 +698707,26 @@
       "firstSeenAt": "2026-11-29T09:22:31+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 131366,
+      "source": "dc",
+      "externalId": "cmt-11055492",
+      "title": "커뮤좀 하시는듯함",
+      "excerpt": "34영숙 호감이면 개추",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722015&page=1#cmt_11055492",
+      "postedLabel": "11.29 18:22:54",
+      "postedAt": "2026-11-29T18:22:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T09:23:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -721513,7 +721533,8 @@
         "6722005",
         "6722009",
         "6722011",
-        "6722014"
+        "6722014",
+        "6722015"
       ]
     },
     "blind": {
