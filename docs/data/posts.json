@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T03:32:42+00:00",
+  "updatedAt": "2026-11-29T03:33:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -688057,6 +688057,26 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T03:32:42+00:00",
       "isSeed": false
+    },
+    {
+      "id": 130821,
+      "source": "dc",
+      "externalId": "cmt-11054820",
+      "title": "30대도 아직 이쁘면 퐁퐁노려볼만하지. 단지 20대에 결혼했으면 훨씬좋은조건에 결혼할텐데 그러지않았으니 바보인거지",
+      "excerpt": "여자가 서른 넘어서 시집가려고 노력하는거 이해안됨",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.117",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721704&page=1#cmt_11054820",
+      "postedLabel": "11.29 12:33:20",
+      "postedAt": "2026-11-29T12:33:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T03:33:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -688241,7 +688261,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T12:30:25+09:00"
+      "slowAt": "2026-11-29T12:33:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -710736,7 +710756,8 @@
         "6721685",
         "6721694",
         "6721699",
-        "6721701"
+        "6721701",
+        "6721704"
       ]
     },
     "blind": {
