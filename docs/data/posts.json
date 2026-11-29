@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T13:10:03+00:00",
+  "updatedAt": "2026-11-29T13:12:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -707959,6 +707959,26 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T13:10:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131838,
+      "source": "dc",
+      "externalId": "cmt-11055924",
+      "title": "근데 너 말대로라면 전세 월세 값 폭등하면 집값도 계속 오를텐데?",
+      "excerpt": "집값 이제 못오른다니까?ㅋㅋ장난아니라?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722261&page=1#cmt_11055924",
+      "postedLabel": "11.29 22:11:40",
+      "postedAt": "2026-11-29T22:11:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T13:12:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -708070,7 +708090,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-29T22:08:47+09:00"
+      "slowAt": "2026-11-29T22:11:46+09:00"
     },
     "ig": {
       "doneIds": [
@@ -730867,7 +730887,8 @@
         "6722247",
         "6722253",
         "6722254",
-        "6722260"
+        "6722260",
+        "6722261"
       ]
     },
     "blind": {
