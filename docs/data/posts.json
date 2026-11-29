@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T05:19:42+00:00",
+  "updatedAt": "2026-11-29T05:20:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -691225,6 +691225,45 @@
       "firstSeenAt": "2026-11-29T05:19:42+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 130983,
+      "source": "dc",
+      "externalId": "6721793",
+      "title": "짭숙이 벌금 200만원 내고 범죄자 됐노",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721793&page=1",
+      "postedLabel": "14:19",
+      "postedAt": "2026-11-29T14:19:29+09:00",
+      "views": 18,
+      "recommends": 3,
+      "comments": 1,
+      "firstSeenAt": "2026-11-29T05:20:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 130984,
+      "source": "dc",
+      "externalId": "cmt-11054969",
+      "title": "짭숙아 명복공원이 널 기다린다ㅋㅋㅋ",
+      "excerpt": "짭숙이 벌금 200만원 내고 범죄자 됐노",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721793&page=1#cmt_11054969",
+      "postedLabel": "11.29 14:20:12",
+      "postedAt": "2026-11-29T14:20:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T05:20:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -691336,7 +691375,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-29T14:17:26+09:00"
+      "slowAt": "2026-11-29T14:20:26+09:00"
     },
     "ig": {
       "doneIds": [
@@ -713939,7 +713978,8 @@
         "6721768",
         "6721775",
         "6721779",
-        "6721791"
+        "6721791",
+        "6721793"
       ]
     },
     "blind": {
