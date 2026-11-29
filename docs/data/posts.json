@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T02:02:14+00:00",
+  "updatedAt": "2026-11-29T02:03:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -684733,6 +684733,65 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T02:02:14+00:00",
       "isSeed": false
+    },
+    {
+      "id": 130651,
+      "source": "dc",
+      "externalId": "cmt-11054662",
+      "title": "현실은 저런 남자는 거의 기혼자란거임 고독사 절대다수가 기혼남이다 ㅋㅋㅋㅋㅋ",
+      "excerpt": "한님한녀들이 계속 물어봐야되는 질문이 뭐냐면",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "212.102",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721581&page=1#cmt_11054662",
+      "postedLabel": "11.29 10:27:37",
+      "postedAt": "2026-11-29T10:27:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T02:03:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 130652,
+      "source": "dc",
+      "externalId": "cmt-11054707",
+      "title": "교보 라플레이 이 어플 깔고 첫날에 14000원 적립함 광산 들어가면 적립할 게 산더미라 그 뒤로도 꾸준히 하루에 몇천 원씩은 적립하고 있고 포인트 교환하면 액수 제한없이 바로 1초만에 완료됨 추천.코드 입력하면 가입하자마자 2500원 받고 시작함 추천.코드 202611153144",
+      "excerpt": "돈 없다고 굶지 말고 이걸로 뭐라도 사먹어",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "147.182",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721612&page=1#cmt_11054707",
+      "postedLabel": "11.29 11:02:04",
+      "postedAt": "2026-11-29T11:02:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T02:03:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 130653,
+      "source": "dc",
+      "externalId": "6721613",
+      "title": "와 이번 정숙,영자가 얼마나 와꾸구린지 체감되려면",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.117",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721613&page=1",
+      "postedLabel": "11:02",
+      "postedAt": "2026-11-29T11:02:16+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T02:03:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -684917,7 +684976,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T10:59:57+09:00"
+      "slowAt": "2026-11-29T11:02:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -707379,7 +707438,8 @@
         "6721596",
         "6721598",
         "6721605",
-        "6721607"
+        "6721607",
+        "6721612"
       ]
     },
     "blind": {
