@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T01:32:27+00:00",
+  "updatedAt": "2026-11-29T01:33:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -684005,6 +684005,45 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T01:32:27+00:00",
       "isSeed": false
+    },
+    {
+      "id": 130614,
+      "source": "dc",
+      "externalId": "cmt-11054671",
+      "title": "쏘쏘 재미는 없음",
+      "excerpt": "34기볼만한가여",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721596&page=1#cmt_11054671",
+      "postedLabel": "11.29 10:32:29",
+      "postedAt": "2026-11-29T10:32:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T01:33:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 130615,
+      "source": "dc",
+      "externalId": "6721597",
+      "title": "영호랑 데이트하면 5번 안짝으로 끝날꺼 같은데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721597&page=1",
+      "postedLabel": "10:32",
+      "postedAt": "2026-11-29T10:32:38+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T01:33:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -684116,7 +684155,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-29T10:30:57+09:00"
+      "slowAt": "2026-11-29T10:33:29+09:00"
     },
     "ig": {
       "doneIds": [
@@ -706645,7 +706684,8 @@
         "6721578",
         "6721581",
         "6721587",
-        "6721594"
+        "6721594",
+        "6721596"
       ]
     },
     "blind": {
