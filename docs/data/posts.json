@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T09:13:12+00:00",
+  "updatedAt": "2026-11-29T09:15:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -698511,6 +698511,26 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T09:13:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131356,
+      "source": "dc",
+      "externalId": "cmt-11055478",
+      "title": "팔이피플할때는 잘만 비우던데?",
+      "excerpt": "안경점은 연중무휴니까 안간거 아님? 사장이 자리비울수는",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722011&page=1#cmt_11055478",
+      "postedLabel": "11.29 18:14:44",
+      "postedAt": "2026-11-29T18:14:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T09:15:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -698695,7 +698715,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T18:11:49+09:00"
+      "slowAt": "2026-11-29T18:15:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -721314,7 +721334,8 @@
         "6721989",
         "6721998",
         "6722005",
-        "6722009"
+        "6722009",
+        "6722011"
       ]
     },
     "blind": {
