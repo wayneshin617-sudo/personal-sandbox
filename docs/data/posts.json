@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T12:31:03+00:00",
+  "updatedAt": "2026-11-29T12:32:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -706247,6 +706247,64 @@
       "firstSeenAt": "2026-11-29T12:31:03+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 131751,
+      "source": "blind",
+      "externalId": "cmt-463196588",
+      "title": "아퍼?",
+      "excerpt": "마곡",
+      "author": "l*********",
+      "company": "삼성전자",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%A7%88%EA%B3%A1-7pqdwyuw#463196588",
+      "postedLabel": "22분",
+      "postedAt": "2026-11-29T21:09:46+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T12:32:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131752,
+      "source": "dc",
+      "externalId": "6722225",
+      "title": "솔직히 현숙이보다 나은게 없오..",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722225&page=1",
+      "postedLabel": "21:31",
+      "postedAt": "2026-11-29T21:31:13+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T12:32:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 131753,
+      "source": "dc",
+      "externalId": "6722226",
+      "title": "이 유튜브 영상은 너희들이 감당하기 어려울 것이다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "190.2",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722226&page=1",
+      "postedLabel": "21:31",
+      "postedAt": "2026-11-29T21:31:45+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T12:32:04+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -706431,7 +706489,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T21:28:46+09:00"
+      "slowAt": "2026-11-29T21:31:46+09:00"
     },
     "dc": {
       "doneIds": [
