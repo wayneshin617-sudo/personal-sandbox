@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T03:08:00+00:00",
+  "updatedAt": "2026-11-29T03:09:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -687226,6 +687226,64 @@
       "firstSeenAt": "2026-11-29T03:08:00+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 130778,
+      "source": "dc",
+      "externalId": "cmt-11054774",
+      "title": "전라디언 좆좌빨",
+      "excerpt": "김연아는 자산가인데 상향혼이 왜 필요하냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721516&page=3#cmt_11054774",
+      "postedLabel": "11.29 11:53:52",
+      "postedAt": "2026-11-29T11:53:52+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T03:09:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 130779,
+      "source": "dc",
+      "externalId": "6721674",
+      "title": "영호는 이미 순자 문신 얘기 듣고 맘접음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721674&page=1",
+      "postedLabel": "12:08",
+      "postedAt": "2026-11-29T12:08:04+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T03:09:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 130780,
+      "source": "dc",
+      "externalId": "6721675",
+      "title": "고독사가 낫다 노괴들 길고양이 밥뿌리고 다님",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.239",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721675&page=1",
+      "postedLabel": "12:08",
+      "postedAt": "2026-11-29T12:08:23+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T03:09:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -687410,7 +687468,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T12:05:17+09:00"
+      "slowAt": "2026-11-29T12:08:42+09:00"
     },
     "dc": {
       "doneIds": [
@@ -709896,7 +709954,8 @@
         "6721652",
         "6721657",
         "6721659",
-        "6721667"
+        "6721667",
+        "6721670"
       ]
     },
     "blind": {
