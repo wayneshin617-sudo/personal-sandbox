@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T05:49:19+00:00",
+  "updatedAt": "2026-11-29T05:50:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -692336,6 +692336,45 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T05:49:19+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131040,
+      "source": "dc",
+      "externalId": "cmt-11054942",
+      "title": "둘다 ㅋ",
+      "excerpt": "골프 10번 치는 ㅅㄲ보단 폭렬이지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721752&page=2#cmt_11054942",
+      "postedLabel": "11.29 13:57:41",
+      "postedAt": "2026-11-29T13:57:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T05:50:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131041,
+      "source": "dc",
+      "externalId": "6721826",
+      "title": "순자가 노린게 책 좋아하는 사람이 아니라 그냥 순천지들이잖아",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721826&page=1",
+      "postedLabel": "14:49",
+      "postedAt": "2026-11-29T14:49:52+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T05:50:19+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -692520,7 +692559,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T14:46:38+09:00"
+      "slowAt": "2026-11-29T14:50:02+09:00"
     },
     "dc": {
       "doneIds": [
