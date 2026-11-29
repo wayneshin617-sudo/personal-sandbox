@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T14:21:38+00:00",
+  "updatedAt": "2026-11-29T14:26:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -710266,6 +710266,65 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T14:21:38+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131955,
+      "source": "dc",
+      "externalId": "cmt-11056005",
+      "title": "또 왔네 제대로 뛰더만",
+      "excerpt": "취미는 러닝이고 발레 4년차에 책을 좋아함",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "125.249",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722270&page=1#cmt_11056005",
+      "postedLabel": "11.29 22:40:28",
+      "postedAt": "2026-11-29T22:40:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T14:26:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131956,
+      "source": "dc",
+      "externalId": "cmt-11056255",
+      "title": "다리길이가 난쟁이수준이네",
+      "excerpt": "취미는 러닝이고 발레 4년차에 책을 좋아함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722270&page=1#cmt_11056255",
+      "postedLabel": "11.29 23:22:26",
+      "postedAt": "2026-11-29T23:22:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T14:26:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131957,
+      "source": "dc",
+      "externalId": "6722302",
+      "title": "34영숙이랑 결혼해서 아침 밥을 받아 먹는다면",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722302&page=1",
+      "postedLabel": "23:25",
+      "postedAt": "2026-11-29T23:25:31+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T14:26:39+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -710377,7 +710436,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-29T23:23:20+09:00"
+      "slowAt": "2026-11-29T23:26:20+09:00"
     },
     "ig": {
       "doneIds": [
@@ -733199,7 +733258,8 @@
         "6722294",
         "6722295",
         "6722297",
-        "6722298"
+        "6722298",
+        "6722301"
       ]
     },
     "blind": {
