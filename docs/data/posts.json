@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T04:16:31+00:00",
+  "updatedAt": "2026-11-29T04:18:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -689176,6 +689176,64 @@
       "firstSeenAt": "2026-11-29T04:16:31+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 130878,
+      "source": "dc",
+      "externalId": "cmt-11054805",
+      "title": "나쏠전체기수 모임임 - dc App",
+      "excerpt": "돌싱 모임은 돌싱만 모이는거냐?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721687&page=1#cmt_11054805",
+      "postedLabel": "11.29 12:25:42",
+      "postedAt": "2026-11-29T12:25:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T04:18:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 130879,
+      "source": "dc",
+      "externalId": "6721736",
+      "title": "상철이 혼자살지 왜 결혼하려눈거야 했는데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721736&page=1",
+      "postedLabel": "13:17",
+      "postedAt": "2026-11-29T13:17:29+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T04:18:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 130880,
+      "source": "dc",
+      "externalId": "6721737",
+      "title": "이 유튜브 영상은 너희들이 감당하기 어려울 것이다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "134.82",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721737&page=1",
+      "postedLabel": "13:17",
+      "postedAt": "2026-11-29T13:17:46+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T04:18:39+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -689287,7 +689345,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-29T13:15:08+09:00"
+      "slowAt": "2026-11-29T13:18:22+09:00"
     },
     "ig": {
       "doneIds": [
@@ -711857,6 +711915,7 @@
         "6721671",
         "6721674",
         "6721685",
+        "6721687",
         "6721694",
         "6721699",
         "6721701",
