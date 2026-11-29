@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T06:20:30+00:00",
+  "updatedAt": "2026-11-29T06:21:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -693134,6 +693134,46 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T06:20:30+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131081,
+      "source": "dc",
+      "externalId": "cmt-11054866",
+      "title": "멋있다 - dc App",
+      "excerpt": "누가 영호에게 끌려 다니래?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "182.227",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721691&page=3#cmt_11054866",
+      "postedLabel": "11.29 13:00:00",
+      "postedAt": "2026-11-29T13:00:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T06:21:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131082,
+      "source": "blind",
+      "externalId": "cmt-463149875",
+      "title": "ㄹㅇㅋㅋ 예전엔 말랐다카는데 딱보니 음주로 찐 살같음ㅋㅋ",
+      "excerpt": "광수 단순 말실수라하기엔,,",
+      "author": "4****** 작성자",
+      "company": "비공개",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B4%91%EC%88%98-%EB%8B%A8%EC%88%9C-%EB%A7%90%EC%8B%A4%EC%88%98%EB%9D%BC%ED%95%98%EA%B8%B0%EC%97%94-lry5lbqa#463149875",
+      "postedLabel": "49분",
+      "postedAt": "2026-11-29T14:32:13+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T06:21:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -693245,7 +693285,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-29T15:18:13+09:00"
+      "slowAt": "2026-11-29T15:21:13+09:00"
     },
     "ig": {
       "doneIds": [
@@ -715819,6 +715859,7 @@
         "6721685",
         "6721687",
         "6721688",
+        "6721691",
         "6721693",
         "6721694",
         "6721697",
@@ -716365,6 +716406,7 @@
         "/kr/post/%EA%B4%91%EC%88%98-%EB%88%88-%ED%92%80%EB%A0%A4%EC%84%9C-%EC%A0%80%EB%9F%AC%EA%B3%A0-%EC%9E%88%EC%9C%BC%EB%8B%88%EA%B9%8C-dad3gjbl",
         "/kr/post/%EA%B4%91%EC%88%98-%EB%8B%A4%EB%A6%AC%EB%8A%94-%EB%82%A0%EC%94%AC%ED%95%98%EB%8D%98%EB%8D%B0-hqz7cfhe",
         "/kr/post/%EA%B4%91%EC%88%98-%EB%8B%A4%EB%A6%AC-%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B-%ED%95%99%EB%8B%A4%EB%A6%AC-%EB%90%98%EC%96%B4%EC%84%9C-%EB%86%80%EB%9E%90%EB%84%A4-%E3%85%8B%E3%85%8B-djukxkuo",
+        "/kr/post/%EA%B4%91%EC%88%98-%EB%8B%A8%EC%88%9C-%EB%A7%90%EC%8B%A4%EC%88%98%EB%9D%BC%ED%95%98%EA%B8%B0%EC%97%94-lry5lbqa",
         "/kr/post/%EA%B4%91%EC%88%98-%EB%8F%8C%EC%8B%B1-%EA%B1%B0%EB%A6%AC%EB%8A%94%EA%B1%B0-%EA%B0%9C%ED%82%B9%EB%B0%9B%EB%84%A4-%EA%B4%9C%ED%9E%88-%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B-kbgx8uui",
         "/kr/post/%EA%B4%91%EC%88%98-%EB%8F%99%EC%84%B1%EC%95%A0%EC%9E%90%EA%B0%99%EB%8B%A4%EA%B3%A0-pxotgl5p",
         "/kr/post/%EA%B4%91%EC%88%98-%EB%A7%90%EC%9D%B4%EC%95%BC-x68xzxbz",
