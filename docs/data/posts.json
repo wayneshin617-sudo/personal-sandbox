@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T03:01:15+00:00",
+  "updatedAt": "2026-11-29T03:02:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -686971,6 +686971,45 @@
       "comments": 0,
       "firstSeenAt": "2026-11-29T03:01:15+00:00",
       "isSeed": false
+    },
+    {
+      "id": 130765,
+      "source": "dc",
+      "externalId": "cmt-11054786",
+      "title": "수컷으로서의 가치가 없다는 뜻",
+      "excerpt": "50대에 양육비 때문에 고독사할정도면 돈이 얼마나 없는거임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.32",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721659&page=1#cmt_11054786",
+      "postedLabel": "11.29 12:01:07",
+      "postedAt": "2026-11-29T12:01:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T03:02:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 130766,
+      "source": "dc",
+      "externalId": "6721667",
+      "title": "여기 정보력 개미친듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721667&page=1",
+      "postedLabel": "12:01",
+      "postedAt": "2026-11-29T12:01:51+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T03:02:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -687155,7 +687194,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T11:58:36+09:00"
+      "slowAt": "2026-11-29T12:01:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -709636,7 +709675,8 @@
         "6721649",
         "6721651",
         "6721652",
-        "6721657"
+        "6721657",
+        "6721659"
       ]
     },
     "blind": {
@@ -717428,6 +717468,7 @@
         "/kr/post/%EC%A0%9C%EC%9E%91%EC%A7%84-%EC%86%8D%EB%82%B4-%EB%B3%B4%EC%9D%B8%EB%8B%A4-%EB%B3%B4%EC%97%AC%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B-26vvpyjd",
         "/kr/post/%EC%A0%9C%EC%9E%91%EC%A7%84-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%88%98%EC%8B%AD%EA%B0%9C-%EC%84%A4%EC%B9%98%EB%90%9C-%EA%B3%B3%EC%97%90%EC%84%9C-%ED%95%98%EB%82%98%EB%8D%94-%EC%84%A4%EC%B9%98%ED%96%88%EB%8B%A4%EA%B3%A0-%EB%AA%B0%EC%B9%B4-%EB%B2%94%EC%A3%84%EB%A1%9C-%EB%AA%A8%EB%83%90-%E3%85%8B%E3%85%8B%E3%85%8B-nhilv0oy",
         "/kr/post/%EC%A0%A4-%EC%8B%AB%EC%9D%80-%EC%B6%9C%EC%97%B0%EC%9E%90-%ED%95%9C%EB%AA%85-%EA%BC%BD%EC%9E%90%EB%A9%B4-be1f64of",
+        "/kr/post/%EC%A1%B0%EA%B1%B4%EB%A7%8C-%EB%B3%B4%EA%B3%A0-%EA%B2%B0%ED%98%BC%ED%95%98%EB%8A%94-%EC%8B%9C%EB%8C%80%EB%8A%94-%EC%A7%80%EB%82%9C%EA%B1%B4%EA%B0%80-riwmoivp",
         "/kr/post/%EC%A1%B0%EA%B8%88-%EA%B3%BC%ED%95%9C%EA%B2%8C-%EC%95%84%EB%8B%88%EB%9D%BC-wxkxiap7",
         "/kr/post/%EC%A1%B0%EA%B8%89%ED%95%9C%EA%B1%B0-%EC%98%81%EC%B2%A0-%EB%B3%B8%EC%9D%B8%EB%B9%BC%EA%B3%A4-%EB%8B%A4-%EC%95%8C%EB%93%AF-%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B-yvrchm25",
         "/kr/post/%EC%A1%B0%EC%83%81%EC%9D%98-%EC%97%85%EB%B3%B4%EB%8B%A4-ngjvvie5",
