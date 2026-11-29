@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T12:25:04+00:00",
+  "updatedAt": "2026-11-29T12:26:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -705989,6 +705989,45 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T12:25:04+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131738,
+      "source": "dc",
+      "externalId": "6722222",
+      "title": "이 유튜브 영상은 너희들이 감당하기 어려울 것이다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "45.14",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722222&page=1",
+      "postedLabel": "21:25",
+      "postedAt": "2026-11-29T21:25:14+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T12:26:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 131739,
+      "source": "blind",
+      "externalId": "cmt-463198831",
+      "title": "근무가 아닌 승무원도 플레이어나 특별참가자로 참여할 수는 있겠지만 수요대비 공급이 실현불가능해서 사업아이템으로 가능성 없음",
+      "excerpt": "투표글 항공사에서 나는솔로 이벤트 한다면 투표",
+      "author": "l********* 작성자",
+      "company": "서울특별시",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%95%AD%EA%B3%B5%EC%82%AC%EC%97%90%EC%84%9C-%EB%82%98%EB%8A%94%EC%86%94%EB%A1%9C-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%ED%95%9C%EB%8B%A4%EB%A9%B4-xm2qp8ti#463198831",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-29T21:25:46+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T12:26:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -706173,7 +706212,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T21:22:46+09:00"
+      "slowAt": "2026-11-29T21:25:46+09:00"
     },
     "dc": {
       "doneIds": [
