@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T10:25:07+00:00",
+  "updatedAt": "2026-11-29T10:26:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -701285,6 +701285,45 @@
       "firstSeenAt": "2026-11-29T10:25:07+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 131498,
+      "source": "dc",
+      "externalId": "6722092",
+      "title": "결혼식갔는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "14.41",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722092&page=1",
+      "postedLabel": "19:25",
+      "postedAt": "2026-11-29T19:25:35+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T10:26:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 131499,
+      "source": "blind",
+      "externalId": "cmt-463182202",
+      "title": "누군가도 닐 보면서 그렇게 생각할수도",
+      "excerpt": "영자가 너무 싫습니다",
+      "author": "|*********",
+      "company": "부산교통공사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%9E%90%EA%B0%80-%EB%84%88%EB%AC%B4-%EC%8B%AB%EC%8A%B5%EB%8B%88%EB%8B%A4-e8d3xmc2#463182202",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-29T19:25:50+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T10:26:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -701396,7 +701435,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-29T19:22:20+09:00"
+      "slowAt": "2026-11-29T19:25:50+09:00"
     },
     "ig": {
       "doneIds": [
@@ -724120,7 +724159,8 @@
         "6722070",
         "6722080",
         "6722082",
-        "6722088"
+        "6722088",
+        "6722091"
       ]
     },
     "blind": {
