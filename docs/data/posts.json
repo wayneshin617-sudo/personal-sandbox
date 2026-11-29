@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T11:56:35+00:00",
+  "updatedAt": "2026-11-29T11:57:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -705320,6 +705320,45 @@
       "firstSeenAt": "2026-11-29T11:56:35+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 131704,
+      "source": "dc",
+      "externalId": "6722202",
+      "title": "영숙이 얼굴에 2000만원 써봤자",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722202&page=1",
+      "postedLabel": "20:57",
+      "postedAt": "2026-11-29T20:57:08+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T11:57:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 131705,
+      "source": "dc",
+      "externalId": "cmt-11055767",
+      "title": "문학소녀님 바르고 고운말 사용하세요 ㅋㅋㅋ",
+      "excerpt": "돼지두루치기 미친년",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722199&page=1#cmt_11055767",
+      "postedLabel": "11.29 20:57:19",
+      "postedAt": "2026-11-29T20:57:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T11:57:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -705431,7 +705470,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-29T20:54:06+09:00"
+      "slowAt": "2026-11-29T20:57:28+09:00"
     },
     "ig": {
       "doneIds": [
@@ -728199,7 +728238,8 @@
         "6722184",
         "6722191",
         "6722193",
-        "6722198"
+        "6722198",
+        "6722199"
       ]
     },
     "blind": {
