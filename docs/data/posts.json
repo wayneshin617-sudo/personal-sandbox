@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T11:32:35+00:00",
+  "updatedAt": "2026-11-29T11:33:35+00:00",
   "posts": [
     {
       "id": 95749,
@@ -704444,6 +704444,45 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T11:32:35+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131659,
+      "source": "dc",
+      "externalId": "6722171",
+      "title": "미방분 봤는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722171&page=1",
+      "postedLabel": "20:32",
+      "postedAt": "2026-11-29T20:32:32+09:00",
+      "views": 19,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T11:33:35+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 131660,
+      "source": "dc",
+      "externalId": "cmt-11055727",
+      "title": "얘들도 짝 찾으러 나온것도 잇지만 청춘을 즐기러 나왔을텐데 영호한테 시간 날리는게 불쌍하다 다른 남출한테 가서 공주 대접 받고 놀지",
+      "excerpt": "영호를 원망 할 수 만 없는게 여출들이 오죽 하면",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722166&page=1#cmt_11055727",
+      "postedLabel": "11.29 20:32:37",
+      "postedAt": "2026-11-29T20:32:37+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T11:33:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -727296,6 +727335,7 @@
         "6722094",
         "6722095",
         "6722097",
+        "6722101",
         "6722102",
         "6722104",
         "6722108",
@@ -727312,7 +727352,8 @@
         "6722145",
         "6722152",
         "6722157",
-        "6722161"
+        "6722161",
+        "6722166"
       ]
     },
     "blind": {
