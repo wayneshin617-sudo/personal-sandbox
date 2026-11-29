@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T09:23:31+00:00",
+  "updatedAt": "2026-11-29T09:24:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -698727,6 +698727,64 @@
       "firstSeenAt": "2026-11-29T09:23:31+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 131367,
+      "source": "dc",
+      "externalId": "6722016",
+      "title": "이 유튜브 영상은 너희들이 감당하기 어려울 것이다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "149.102",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722016&page=1",
+      "postedLabel": "18:23",
+      "postedAt": "2026-11-29T18:23:16+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T09:24:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 131368,
+      "source": "dc",
+      "externalId": "6722017",
+      "title": "더글로리도 울고갈 악마",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722017&page=1",
+      "postedLabel": "18:23",
+      "postedAt": "2026-11-29T18:23:19+09:00",
+      "views": 9,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T09:24:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 131369,
+      "source": "dc",
+      "externalId": "cmt-11055494",
+      "title": "고우시다",
+      "excerpt": "34영숙 호감이면 개추",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.213",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722015&page=1#cmt_11055494",
+      "postedLabel": "11.29 18:23:30",
+      "postedAt": "2026-11-29T18:23:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T09:24:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -698911,7 +698969,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T18:21:14+09:00"
+      "slowAt": "2026-11-29T18:24:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -721498,6 +721556,7 @@
         "6721897",
         "6721899",
         "6721900",
+        "6721906",
         "6721910",
         "6721911",
         "6721913",
