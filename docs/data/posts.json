@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T06:58:31+00:00",
+  "updatedAt": "2026-11-29T06:59:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -694662,6 +694662,25 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T06:58:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131159,
+      "source": "dc",
+      "externalId": "6721884",
+      "title": "아니 씨발 나솔보고있는데 한의사눈나",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.37",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721884&page=1",
+      "postedLabel": "15:58",
+      "postedAt": "2026-11-29T15:58:27+09:00",
+      "views": 15,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-11-29T06:59:31+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -694846,7 +694865,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T15:56:13+09:00"
+      "slowAt": "2026-11-29T15:59:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -717412,7 +717431,8 @@
         "6721874",
         "6721875",
         "6721878",
-        "6721879"
+        "6721879",
+        "6721884"
       ]
     },
     "blind": {
