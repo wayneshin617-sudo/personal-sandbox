@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T06:31:32+00:00",
+  "updatedAt": "2026-11-29T06:33:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -693567,6 +693567,26 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T06:31:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131103,
+      "source": "dc",
+      "externalId": "cmt-11054997",
+      "title": "목소리는 외모아님",
+      "excerpt": "'외모 = 얼굴'인 줄 아는 모지리들이 많네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.117",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721808&page=1#cmt_11054997",
+      "postedLabel": "11.29 14:44:51",
+      "postedAt": "2026-11-29T14:44:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T06:33:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -693678,7 +693698,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-29T15:30:14+09:00"
+      "slowAt": "2026-11-29T15:33:14+09:00"
     },
     "ig": {
       "doneIds": [
@@ -716295,6 +716315,7 @@
         "6721793",
         "6721798",
         "6721803",
+        "6721808",
         "6721818",
         "6721822",
         "6721824",
