@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T07:35:55+00:00",
+  "updatedAt": "2026-11-29T07:36:56+00:00",
   "posts": [
     {
       "id": 95749,
@@ -696067,6 +696067,44 @@
       "comments": null,
       "firstSeenAt": "2026-11-29T07:35:55+00:00",
       "isSeed": false
+    },
+    {
+      "id": 131231,
+      "source": "dc",
+      "externalId": "6721926",
+      "title": "남자복 없는 사주임?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "124.56",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721926&page=1",
+      "postedLabel": "16:36",
+      "postedAt": "2026-11-29T16:36:00+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T07:36:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 131232,
+      "source": "dc",
+      "externalId": "6721927",
+      "title": "남자복 없는 사주임?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "124.56",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721927&page=1",
+      "postedLabel": "16:36",
+      "postedAt": "2026-11-29T16:36:36+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T07:36:56+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -696251,7 +696289,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T16:33:25+09:00"
+      "slowAt": "2026-11-29T16:36:38+09:00"
     },
     "dc": {
       "doneIds": [
@@ -718835,7 +718873,8 @@
         "6721910",
         "6721913",
         "6721916",
-        "6721918"
+        "6721918",
+        "6721925"
       ]
     },
     "blind": {
