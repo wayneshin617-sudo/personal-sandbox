@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T06:24:30+00:00",
+  "updatedAt": "2026-11-29T06:25:30+00:00",
   "posts": [
     {
       "id": 95749,
@@ -693393,6 +693393,45 @@
       "firstSeenAt": "2026-11-29T06:24:30+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 131094,
+      "source": "dc",
+      "externalId": "cmt-11055052",
+      "title": "백화점 방화는 바로 잡혀 기사도 다내고",
+      "excerpt": "순자 북토크 못한 이유가 악플러+방화범 때문인거임? 20명을",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721798&page=1#cmt_11055052",
+      "postedLabel": "11.29 15:14:38",
+      "postedAt": "2026-11-29T15:14:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T06:25:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 131095,
+      "source": "dc",
+      "externalId": "6721850",
+      "title": "나만 영철영자 개설레냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.80",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721850&page=1",
+      "postedLabel": "15:24",
+      "postedAt": "2026-11-29T15:24:21+09:00",
+      "views": 13,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T06:25:30+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -716119,6 +716158,7 @@
         "6721791",
         "6721792",
         "6721793",
+        "6721798",
         "6721803",
         "6721818",
         "6721822",
