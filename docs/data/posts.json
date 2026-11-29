@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T02:04:14+00:00",
+  "updatedAt": "2026-11-29T02:07:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -684812,6 +684812,104 @@
       "firstSeenAt": "2026-11-29T02:04:14+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 130655,
+      "source": "dc",
+      "externalId": "6721616",
+      "title": "34기는 영철이 히로인 같은데...",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.130",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721616&page=1",
+      "postedLabel": "11:06",
+      "postedAt": "2026-11-29T11:06:27+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": 2,
+      "firstSeenAt": "2026-11-29T02:07:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 130656,
+      "source": "dc",
+      "externalId": "6721617",
+      "title": "경수는 애 둘낳고싶어하던데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.33",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721617&page=1",
+      "postedLabel": "11:06",
+      "postedAt": "2026-11-29T11:06:36+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T02:07:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 130657,
+      "source": "dc",
+      "externalId": "cmt-11054718",
+      "title": "그래도 영철이 있어서 살았지 이거 다 방송아니냐??",
+      "excerpt": "34기는 영철이 히로인 같은데...",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721616&page=1#cmt_11054718",
+      "postedLabel": "11.29 11:06:54",
+      "postedAt": "2026-11-29T11:06:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T02:07:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 130658,
+      "source": "blind",
+      "externalId": "cmt-463129491",
+      "title": "축구로치면 하부에선 메시놀이하다 1부에선 1인분못하는 선수같음..",
+      "excerpt": "이번 기수 영철이 전형적인 20대 여자들이 좋아하는 스타일 아닌가",
+      "author": "돈*",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9D%B4%EB%B2%88-%EA%B8%B0%EC%88%98-%EC%98%81%EC%B2%A0%EC%9D%B4-%EC%A0%84%ED%98%95%EC%A0%81%EC%9D%B8-20%EB%8C%80-%EC%97%AC%EC%9E%90%EB%93%A4%EC%9D%B4-%EC%A2%8B%EC%95%84%ED%95%98%EB%8A%94-%EC%8A%A4%ED%83%80%EC%9D%BC-%EC%95%84%EB%8B%8C%EA%B0%80-sdy7nxkc#463129491",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-29T11:06:57+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T02:07:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 130659,
+      "source": "dc",
+      "externalId": "cmt-11054719",
+      "title": "영숙도노잼임",
+      "excerpt": "34기는 영철이 히로인 같은데...",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "211.33",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721616&page=1#cmt_11054719",
+      "postedLabel": "11.29 11:06:58",
+      "postedAt": "2026-11-29T11:06:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T02:07:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -684923,7 +685021,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-29T11:03:57+09:00"
+      "slowAt": "2026-11-29T11:06:57+09:00"
     },
     "ig": {
       "doneIds": [
@@ -707459,7 +707557,8 @@
         "6721598",
         "6721605",
         "6721607",
-        "6721612"
+        "6721612",
+        "6721616"
       ]
     },
     "blind": {
