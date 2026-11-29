@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T02:52:08+00:00",
+  "updatedAt": "2026-11-29T02:53:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -686201,6 +686201,64 @@
       "firstSeenAt": "2026-11-29T02:52:08+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 130726,
+      "source": "dc",
+      "externalId": "cmt-11054770",
+      "title": "저제목에 근거할 어떤 영상도없으니까 이상한거 붙여놨네",
+      "excerpt": "처음부터 단단했다는 순경",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "121.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721652&page=1#cmt_11054770",
+      "postedLabel": "11.29 11:52:24",
+      "postedAt": "2026-11-29T11:52:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T02:53:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 130727,
+      "source": "dc",
+      "externalId": "6721656",
+      "title": "결혼하고 안하고 팔자 참 ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721656&page=1",
+      "postedLabel": "11:52",
+      "postedAt": "2026-11-29T11:52:52+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T02:53:18+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 130728,
+      "source": "dc",
+      "externalId": "6721657",
+      "title": "솔직히 여자모쏠<난 이게 더 역겨움",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721657&page=1",
+      "postedLabel": "11:52",
+      "postedAt": "2026-11-29T11:52:56+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T02:53:18+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -686312,7 +686370,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-29T11:49:39+09:00"
+      "slowAt": "2026-11-29T11:53:00+09:00"
     },
     "ig": {
       "doneIds": [
@@ -708862,7 +708920,8 @@
         "6721639",
         "6721645",
         "6721649",
-        "6721651"
+        "6721651",
+        "6721652"
       ]
     },
     "blind": {
