@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T08:42:43+00:00",
+  "updatedAt": "2026-11-29T08:44:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -697833,6 +697833,45 @@
       "firstSeenAt": "2026-11-29T08:42:43+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 131321,
+      "source": "dc",
+      "externalId": "6721983",
+      "title": "현재 나솔 본기수만 400명 넘었음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721983&page=1",
+      "postedLabel": "17:43",
+      "postedAt": "2026-11-29T17:43:47+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T08:44:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 131322,
+      "source": "blind",
+      "externalId": "cmt-463170836",
+      "title": "김모미 현실판같음",
+      "excerpt": "영자 외모가 그렇게",
+      "author": "어****",
+      "company": "AK플라자",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%9E%90-%EC%99%B8%EB%AA%A8%EA%B0%80-%EA%B7%B8%EB%A0%87%EA%B2%8C-0mtish3k#463170836",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-29T17:44:26+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T08:44:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -697944,7 +697983,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-29T17:41:26+09:00"
+      "slowAt": "2026-11-29T17:44:26+09:00"
     },
     "ig": {
       "doneIds": [
@@ -720626,7 +720665,8 @@
         "6721966",
         "6721967",
         "6721974",
-        "6721977"
+        "6721977",
+        "6721980"
       ]
     },
     "blind": {
