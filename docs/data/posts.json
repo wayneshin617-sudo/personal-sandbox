@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T02:07:15+00:00",
+  "updatedAt": "2026-11-29T02:08:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -684908,6 +684908,45 @@
       "recommends": 0,
       "comments": null,
       "firstSeenAt": "2026-11-29T02:07:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 130660,
+      "source": "dc",
+      "externalId": "6721618",
+      "title": "나솔모임 새로 만든거냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6721618&page=1",
+      "postedLabel": "11:07",
+      "postedAt": "2026-11-29T11:07:35+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T02:08:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 130661,
+      "source": "blind",
+      "externalId": "cmt-463129584",
+      "title": "20살 21살 헌포 감성",
+      "excerpt": "이번 기수 영철이 전형적인 20대 여자들이 좋아하는 스타일 아닌가",
+      "author": "k****",
+      "company": "아주뉴스코퍼레이션",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9D%B4%EB%B2%88-%EA%B8%B0%EC%88%98-%EC%98%81%EC%B2%A0%EC%9D%B4-%EC%A0%84%ED%98%95%EC%A0%81%EC%9D%B8-20%EB%8C%80-%EC%97%AC%EC%9E%90%EB%93%A4%EC%9D%B4-%EC%A2%8B%EC%95%84%ED%95%98%EB%8A%94-%EC%8A%A4%ED%83%80%EC%9D%BC-%EC%95%84%EB%8B%8C%EA%B0%80-sdy7nxkc#463129584",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-29T11:07:57+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T02:08:15+00:00",
       "isSeed": false,
       "kind": "reply"
     }
