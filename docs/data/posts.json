@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-29T11:52:10+00:00",
+  "updatedAt": "2026-11-29T11:53:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -705242,6 +705242,25 @@
       "firstSeenAt": "2026-11-29T11:52:10+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 131700,
+      "source": "dc",
+      "externalId": "6722197",
+      "title": "상황탓할거면 나솔 왜나옴?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722197&page=1",
+      "postedLabel": "20:52",
+      "postedAt": "2026-11-29T20:52:53+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-29T11:53:13+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -705426,7 +705445,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-29T20:49:34+09:00"
+      "slowAt": "2026-11-29T20:52:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -728104,6 +728123,7 @@
         "6722116",
         "6722117",
         "6722122",
+        "6722124",
         "6722126",
         "6722130",
         "6722131",
