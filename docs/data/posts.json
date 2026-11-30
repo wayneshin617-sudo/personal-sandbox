@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T06:30:36+00:00",
+  "updatedAt": "2026-11-30T06:31:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -732629,6 +732629,65 @@
       "firstSeenAt": "2026-11-30T06:30:36+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 133097,
+      "source": "dc",
+      "externalId": "cmt-11057752",
+      "title": "옛날이 더했는데? - dc App",
+      "excerpt": "요즘 왜 전처 죽이는 사건이 많은줄 아냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722763&page=3#cmt_11057752",
+      "postedLabel": "11.30 13:33:36",
+      "postedAt": "2026-11-30T13:33:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T06:31:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133098,
+      "source": "dc",
+      "externalId": "cmt-11057762",
+      "title": "좋은글 ㄳㄳ",
+      "excerpt": "요즘 왜 전처 죽이는 사건이 많은줄 아냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722763&page=3#cmt_11057762",
+      "postedLabel": "11.30 13:37:40",
+      "postedAt": "2026-11-30T13:37:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T06:31:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133099,
+      "source": "dc",
+      "externalId": "6722934",
+      "title": "아 이가 책을 주는게 아닌데 20만원이였음?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722934&page=1",
+      "postedLabel": "15:30",
+      "postedAt": "2026-11-30T15:30:31+09:00",
+      "views": 8,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T06:31:36+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -732813,7 +732872,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T15:28:19+09:00"
+      "slowAt": "2026-11-30T15:31:18+09:00"
     },
     "dc": {
       "doneIds": [
@@ -755759,6 +755818,7 @@
         "6722754",
         "6722756",
         "6722761",
+        "6722763",
         "6722764",
         "6722768",
         "6722771",
