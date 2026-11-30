@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T01:26:51+00:00",
+  "updatedAt": "2026-11-30T01:27:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -719842,6 +719842,46 @@
       "firstSeenAt": "2026-11-30T01:26:51+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 132443,
+      "source": "dc",
+      "externalId": "cmt-11057388",
+      "title": "순천지 셀프 디스ㅋㅋ",
+      "excerpt": "개념글 몇개 조작한다고 여론이 바뀌나",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722531&page=1#cmt_11057388",
+      "postedLabel": "11.30 10:27:12",
+      "postedAt": "2026-11-30T10:27:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T01:27:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 132444,
+      "source": "blind",
+      "externalId": "cmt-463259752",
+      "title": "글래머!",
+      "excerpt": "34기",
+      "author": "i********",
+      "company": "한국전력공사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-fae52rk1#463259752",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-30T10:27:33+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T01:27:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -720026,7 +720066,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T10:24:16+09:00"
+      "slowAt": "2026-11-30T10:27:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -742878,7 +742918,8 @@
         "6722520",
         "6722522",
         "6722523",
-        "6722525"
+        "6722525",
+        "6722531"
       ]
     },
     "blind": {
