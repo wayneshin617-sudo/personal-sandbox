@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T08:31:59+00:00",
+  "updatedAt": "2026-11-30T08:32:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -737236,6 +737236,64 @@
       "firstSeenAt": "2026-11-30T08:31:59+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 133333,
+      "source": "dc",
+      "externalId": "cmt-11058108",
+      "title": "고대여신이 누구 피했음?",
+      "excerpt": "현숙이 찐금수저였네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723004&page=2#cmt_11058108",
+      "postedLabel": "11.30 16:37:38",
+      "postedAt": "2026-11-30T16:37:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:32:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133334,
+      "source": "dc",
+      "externalId": "6723090",
+      "title": "순자경수는 의리도 없고 오직 돈이구나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723090&page=1",
+      "postedLabel": "17:31",
+      "postedAt": "2026-11-30T17:31:59+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:32:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 133335,
+      "source": "dc",
+      "externalId": "6723091",
+      "title": "순자 지인들 결혼식 사진 흑백으로만 올리는거",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723091&page=1",
+      "postedLabel": "17:32",
+      "postedAt": "2026-11-30T17:32:32+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:32:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -737347,7 +737405,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-30T17:29:41+09:00"
+      "slowAt": "2026-11-30T17:32:41+09:00"
     },
     "ig": {
       "doneIds": [
@@ -760462,6 +760520,7 @@
         "6723001",
         "6723002",
         "6723003",
+        "6723004",
         "6723008",
         "6723012",
         "6723013",
