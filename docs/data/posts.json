@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T22:08:32+00:00",
+  "updatedAt": "2026-11-30T22:15:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -763897,6 +763897,26 @@
       "firstSeenAt": "2026-11-30T22:08:32+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 134707,
+      "source": "dc",
+      "externalId": "cmt-11059219",
+      "title": "누군가에발에걸려넘어진것같은데 같은 말도 제작진이 시키고 그치 - dc App",
+      "excerpt": "이렇게 생각하면 모든게 아구가 맞지 않냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724098&page=1#cmt_11059219",
+      "postedLabel": "12.01 07:14:44",
+      "postedAt": "2026-12-01T07:14:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T22:15:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -764081,7 +764101,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T07:12:15+09:00"
+      "slowAt": "2026-12-01T07:15:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -787405,6 +787425,7 @@
         "6724043",
         "6724049",
         "6724050",
+        "6724051",
         "6724052",
         "6724054",
         "6724056",
