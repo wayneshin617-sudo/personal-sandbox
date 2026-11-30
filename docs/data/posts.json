@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T05:00:30+00:00",
+  "updatedAt": "2026-11-30T05:01:29+00:00",
   "posts": [
     {
       "id": 95749,
@@ -728825,6 +728825,64 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T05:00:30+00:00",
       "isSeed": false
+    },
+    {
+      "id": 132903,
+      "source": "dc",
+      "externalId": "6722828",
+      "title": "내가 영호라면 옥순 '경수잘생겼다' 발언보고.. 기분나쁘오 할듯.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "49.167",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722828&page=1",
+      "postedLabel": "14:00",
+      "postedAt": "2026-11-30T14:00:19+09:00",
+      "views": 13,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-11-30T05:01:29+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132904,
+      "source": "dc",
+      "externalId": "6722829",
+      "title": "경수는 마마보이도 아닌데 왜 여행도못가??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722829&page=1",
+      "postedLabel": "14:01",
+      "postedAt": "2026-11-30T14:01:00+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T05:01:29+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132905,
+      "source": "dc",
+      "externalId": "cmt-11057825",
+      "title": "아....ㅋㅋㅋㅋ옥순이가 진짜 맘에든건경수였지.......",
+      "excerpt": "내가 영호라면 옥순 '경수잘생겼다' 발언보고.. 기분나쁘오 할듯.",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722828&page=1#cmt_11057825",
+      "postedLabel": "11.30 14:01:06",
+      "postedAt": "2026-11-30T14:01:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T05:01:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -729009,7 +729067,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T13:58:11+09:00"
+      "slowAt": "2026-11-30T14:01:11+09:00"
     },
     "dc": {
       "doneIds": [
@@ -751936,6 +751994,7 @@
         "6722700",
         "6722705",
         "6722707",
+        "6722709",
         "6722711",
         "6722715",
         "6722719",
@@ -751958,7 +752017,8 @@
         "6722806",
         "6722811",
         "6722813",
-        "6722820"
+        "6722820",
+        "6722828"
       ]
     },
     "blind": {
