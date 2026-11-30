@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T00:00:36+00:00",
+  "updatedAt": "2026-11-30T00:01:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -717733,6 +717733,26 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T00:00:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 132335,
+      "source": "dc",
+      "externalId": "cmt-11057226",
+      "title": "북토크는 진짜 선넘긴했지 ㅋㅋ",
+      "excerpt": "자의식 과잉은 경순을 그 누구도 못 이김",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722462&page=1#cmt_11057226",
+      "postedLabel": "11.30 09:01:15",
+      "postedAt": "2026-11-30T09:01:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T00:01:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -717917,7 +717937,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T08:58:03+09:00"
+      "slowAt": "2026-11-30T09:01:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -740743,7 +740763,8 @@
         "6722441",
         "6722446",
         "6722447",
-        "6722454"
+        "6722454",
+        "6722462"
       ]
     },
     "blind": {
