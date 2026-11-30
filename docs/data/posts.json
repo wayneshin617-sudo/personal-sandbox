@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T08:39:00+00:00",
+  "updatedAt": "2026-11-30T08:40:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -737486,6 +737486,84 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T08:39:00+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133346,
+      "source": "dc",
+      "externalId": "cmt-11058128",
+      "title": "ㅋㅋㅋ",
+      "excerpt": "영호도 조현병 시작이네 돼지조현병이랑",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723011&page=2#cmt_11058128",
+      "postedLabel": "11.30 16:47:24",
+      "postedAt": "2026-11-30T16:47:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:40:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133347,
+      "source": "dc",
+      "externalId": "cmt-11058229",
+      "title": "이말 백퍼 할걸",
+      "excerpt": "“헤어지자고? 누구덕분에 팝업 성공했는지 기억했으면 좋겠고...”",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723101&page=1#cmt_11058229",
+      "postedLabel": "11.30 17:39:08",
+      "postedAt": "2026-11-30T17:39:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:40:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133348,
+      "source": "dc",
+      "externalId": "6723102",
+      "title": "팝업때 정가주고 산 애들 개 흑우네ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723102&page=1",
+      "postedLabel": "17:39",
+      "postedAt": "2026-11-30T17:39:10+09:00",
+      "views": 11,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:40:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 133349,
+      "source": "dc",
+      "externalId": "6723103",
+      "title": "경수 안경 중국에서 떼와서 10배 뻥튀기해서 파는거아냐 ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723103&page=1",
+      "postedLabel": "17:39",
+      "postedAt": "2026-11-30T17:39:37+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:40:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -760716,6 +760794,7 @@
         "6723004",
         "6723007",
         "6723008",
+        "6723011",
         "6723012",
         "6723013",
         "6723014",
@@ -760733,7 +760812,8 @@
         "6723076",
         "6723077",
         "6723088",
-        "6723093"
+        "6723093",
+        "6723101"
       ]
     },
     "blind": {
