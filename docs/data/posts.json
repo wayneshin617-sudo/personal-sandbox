@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T03:13:24+00:00",
+  "updatedAt": "2026-11-30T03:14:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -723837,6 +723837,102 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T03:13:24+00:00",
       "isSeed": false
+    },
+    {
+      "id": 132647,
+      "source": "dc",
+      "externalId": "6722640",
+      "title": "마마보이 음칭하네 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722640&page=1",
+      "postedLabel": "12:13",
+      "postedAt": "2026-11-30T12:13:07+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T03:14:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132648,
+      "source": "dc",
+      "externalId": "6722641",
+      "title": "결혼식에 경수도 따라다니냐?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722641&page=1",
+      "postedLabel": "12:13",
+      "postedAt": "2026-11-30T12:13:10+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T03:14:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132649,
+      "source": "dc",
+      "externalId": "6722642",
+      "title": "근데 폭렬이는 지가 뭔데 이래라 저래라임?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722642&page=1",
+      "postedLabel": "12:13",
+      "postedAt": "2026-11-30T12:13:29+09:00",
+      "views": 9,
+      "recommends": 3,
+      "comments": 1,
+      "firstSeenAt": "2026-11-30T03:14:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132650,
+      "source": "dc",
+      "externalId": "cmt-11057584",
+      "title": "그니까 - dc App",
+      "excerpt": "근데 폭렬이는 지가 뭔데 이래라 저래라임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722642&page=1#cmt_11057584",
+      "postedLabel": "11.30 12:14:01",
+      "postedAt": "2026-11-30T12:14:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T03:14:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 132651,
+      "source": "blind",
+      "externalId": "/kr/post/34%EA%B4%91%EC%88%98-%EB%8C%80%EC%B2%B4-%EC%96%BC%EB%A7%88%EB%82%98-%EB%8A%A5%EB%A0%A5%EC%9D%B4-%EC%A2%8B%EC%9D%80%EA%B1%B0%EB%83%90-46n6juq2",
+      "title": "34광수 대체 얼마나 능력이 좋은거냐",
+      "excerpt": "이정도 자신감이면 재력 장난아닐거같은데",
+      "author": "I*******",
+      "company": "중소기업기술정보진흥원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B4%91%EC%88%98-%EB%8C%80%EC%B2%B4-%EC%96%BC%EB%A7%88%EB%82%98-%EB%8A%A5%EB%A0%A5%EC%9D%B4-%EC%A2%8B%EC%9D%80%EA%B1%B0%EB%83%90-46n6juq2",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-30T12:14:23+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-11-30T03:14:41+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -724021,7 +724117,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T12:11:50+09:00"
+      "slowAt": "2026-11-30T12:14:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -746907,7 +747003,8 @@
         "6722612",
         "6722617",
         "6722622",
-        "6722632"
+        "6722632",
+        "6722642"
       ]
     },
     "blind": {
