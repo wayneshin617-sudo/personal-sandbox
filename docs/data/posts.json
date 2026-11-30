@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T02:24:49+00:00",
+  "updatedAt": "2026-11-30T02:25:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -721932,6 +721932,85 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T02:24:49+00:00",
       "isSeed": false
+    },
+    {
+      "id": 132550,
+      "source": "dc",
+      "externalId": "cmt-11057487",
+      "title": "광고 제품 좀 사줘라",
+      "excerpt": "옥천지들은 자꾸 엿들었단걸 강조하는데 팔로워 17만 얻은건",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "180.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722591&page=1#cmt_11057487",
+      "postedLabel": "11.30 11:24:32",
+      "postedAt": "2026-11-30T11:24:32+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T02:25:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 132551,
+      "source": "dc",
+      "externalId": "6722592",
+      "title": "진짜 악마를 보았다 수준 ㄷㄷㄷ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.244",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722592&page=1",
+      "postedLabel": "11:24",
+      "postedAt": "2026-11-30T11:24:54+09:00",
+      "views": 10,
+      "recommends": 5,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T02:25:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132552,
+      "source": "dc",
+      "externalId": "cmt-11057489",
+      "title": "난 순자 안좋아함 바로 밑에 글도 내가 적은글인데ㅋㅋ 내가 옥천지들처럼 찬양만하는 줄 아노?",
+      "excerpt": "옥천지들은 자꾸 엿들었단걸 강조하는데 팔로워 17만 얻은건",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722591&page=1#cmt_11057489",
+      "postedLabel": "11.30 11:25:10",
+      "postedAt": "2026-11-30T11:25:10+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T02:25:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 132553,
+      "source": "blind",
+      "externalId": "cmt-463265650",
+      "title": "어휴 안티들 대단해",
+      "excerpt": "34 현숙 보면 계속 이게 생각남.:",
+      "author": "i*********",
+      "company": "NC",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34-%ED%98%84%EC%88%99-%EB%B3%B4%EB%A9%B4-%EA%B3%84%EC%86%8D-%EC%9D%B4%EA%B2%8C-%EC%83%9D%EA%B0%81%EB%82%A8-bn8ksbr6#463265650",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-30T11:25:32+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T02:25:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -722116,7 +722195,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T11:22:31+09:00"
+      "slowAt": "2026-11-30T11:25:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -744985,7 +745064,8 @@
         "6722575",
         "6722581",
         "6722587",
-        "6722589"
+        "6722589",
+        "6722591"
       ]
     },
     "blind": {
