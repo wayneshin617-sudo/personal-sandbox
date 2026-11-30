@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T13:54:27+00:00",
+  "updatedAt": "2026-11-30T13:55:24+00:00",
   "posts": [
     {
       "id": 95749,
@@ -750541,6 +750541,83 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T13:54:27+00:00",
       "isSeed": false
+    },
+    {
+      "id": 134019,
+      "source": "dc",
+      "externalId": "cmt-11058685",
+      "title": "ㅋㅋㅋ",
+      "excerpt": "걍 갈매기 인형 두갈래로 찢어버리고싶노",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723580&page=1#cmt_11058685",
+      "postedLabel": "11.30 22:53:51",
+      "postedAt": "2026-11-30T22:53:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T13:55:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 134020,
+      "source": "qoo",
+      "externalId": "4422790544",
+      "title": "혈육이 스탭이 영숙한테 면세 뭐 사준다고 한거 아니냐고",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "onair",
+      "url": "https://theqoo.net/iamsolo/4422790544",
+      "postedLabel": "22:54",
+      "postedAt": "2026-11-30T22:54:00+09:00",
+      "views": 5,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T13:55:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134021,
+      "source": "dc",
+      "externalId": "6723599",
+      "title": "와 요리, 결혼 가능",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723599&page=1",
+      "postedLabel": "22:54",
+      "postedAt": "2026-11-30T22:54:47+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T13:55:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134022,
+      "source": "dc",
+      "externalId": "6723600",
+      "title": "영숙 아니었으면 진즉에 방송 파토남 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "122.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723600&page=1",
+      "postedLabel": "22:55",
+      "postedAt": "2026-11-30T22:55:03+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T13:55:24+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -750652,7 +750729,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-30T22:51:45+09:00"
+      "slowAt": "2026-11-30T22:55:09+09:00"
     },
     "ig": {
       "doneIds": [
@@ -789672,7 +789749,8 @@
         "4422707052",
         "4422777547",
         "4422783718",
-        "4422784542"
+        "4422784542",
+        "4422790544"
       ]
     },
     "keep": "v2",
