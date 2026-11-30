@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T07:57:59+00:00",
+  "updatedAt": "2026-11-30T07:58:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -735450,6 +735450,66 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T07:57:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133241,
+      "source": "dc",
+      "externalId": "cmt-11058076",
+      "title": "연프도 가짜야",
+      "excerpt": "내가 연프나 리얼리티 예능 좋아하는 이유",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722967&page=1#cmt_11058076",
+      "postedLabel": "11.30 16:15:10",
+      "postedAt": "2026-11-30T16:15:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T07:58:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133242,
+      "source": "dc",
+      "externalId": "cmt-11058079",
+      "title": "리얼리티 예능은 진짜 가짜고 작가가 왜 있겠니? 설정 다 짜주고 거기서 연기하는건데",
+      "excerpt": "내가 연프나 리얼리티 예능 좋아하는 이유",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722967&page=1#cmt_11058079",
+      "postedLabel": "11.30 16:16:17",
+      "postedAt": "2026-11-30T16:16:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T07:58:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133243,
+      "source": "dc",
+      "externalId": "cmt-11058086",
+      "title": "공감되는데 로맨스 드라마 절대로 절대로 안봄 진짜 개유치함 몰입도 안되고.. 참교육은 진짜 재밌께봄ㅋㅋㅋ 유치해도 차라리 이런쪽으로 유치한건 볼만하더라",
+      "excerpt": "내가 연프나 리얼리티 예능 좋아하는 이유",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "24.19",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722967&page=1#cmt_11058086",
+      "postedLabel": "11.30 16:19:03",
+      "postedAt": "2026-11-30T16:19:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T07:58:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -735634,7 +735694,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T16:55:17+09:00"
+      "slowAt": "2026-11-30T16:58:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -758660,6 +758720,7 @@
         "6722963",
         "6722964",
         "6722966",
+        "6722967",
         "6722971",
         "6722975",
         "6722988",
