@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T23:37:00+00:00",
+  "updatedAt": "2026-11-30T23:38:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -765302,6 +765302,64 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T23:37:00+00:00",
       "isSeed": false
+    },
+    {
+      "id": 134779,
+      "source": "dc",
+      "externalId": "6724148",
+      "title": "손 안이쁘긴 하다",
+      "excerpt": "",
+      "author": "Oo",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724148&page=1",
+      "postedLabel": "08:37",
+      "postedAt": "2026-12-01T08:37:28+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T23:38:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134780,
+      "source": "dc",
+      "externalId": "6724149",
+      "title": "밤새인생낭비해놓은거보니기쁘다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724149&page=1",
+      "postedLabel": "08:37",
+      "postedAt": "2026-12-01T08:37:38+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T23:38:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134781,
+      "source": "dc",
+      "externalId": "cmt-11059315",
+      "title": "니얼굴 순자",
+      "excerpt": "보정한 사진 보면 옥순이가 더 이쁘다 X",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724147&page=1#cmt_11059315",
+      "postedLabel": "12.01 08:37:39",
+      "postedAt": "2026-12-01T08:37:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T23:38:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -765413,7 +765471,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-01T08:34:44+09:00"
+      "slowAt": "2026-12-01T08:37:44+09:00"
     },
     "ig": {
       "doneIds": [
@@ -788844,7 +788902,8 @@
         "6724130",
         "6724134",
         "6724138",
-        "6724140"
+        "6724140",
+        "6724147"
       ]
     },
     "blind": {
