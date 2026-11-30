@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T14:38:11+00:00",
+  "updatedAt": "2026-11-30T14:39:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -755922,6 +755922,122 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T14:38:11+00:00",
       "isSeed": false
+    },
+    {
+      "id": 134299,
+      "source": "dc",
+      "externalId": "6723850",
+      "title": "아씹 댓글 개웃기노 ㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "122.43",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723850&page=1",
+      "postedLabel": "23:38",
+      "postedAt": "2026-11-30T23:38:03+09:00",
+      "views": 51,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T14:39:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134300,
+      "source": "dc",
+      "externalId": "6723851",
+      "title": "ㅈㄴ 만지작거리네 와시발",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.245",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723851&page=1",
+      "postedLabel": "23:38",
+      "postedAt": "2026-11-30T23:38:19+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T14:39:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134301,
+      "source": "dc",
+      "externalId": "cmt-11058790",
+      "title": "얼굴이 안작은거 다 아는데ㅋ",
+      "excerpt": "팩이 남지는 않는거 같은데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723847&page=1#cmt_11058790",
+      "postedLabel": "11.30 23:38:30",
+      "postedAt": "2026-11-30T23:38:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T14:39:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 134302,
+      "source": "dc",
+      "externalId": "6723852",
+      "title": "나 멋있어 해주면 돼 ㅇㅈㄹ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723852&page=1",
+      "postedLabel": "23:38",
+      "postedAt": "2026-11-30T23:38:44+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T14:39:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134303,
+      "source": "dc",
+      "externalId": "6723853",
+      "title": "나솔 애청자들 20만원 눈탱이 치려고 했으면 욕먹는거 감수해야지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723853&page=1",
+      "postedLabel": "23:38",
+      "postedAt": "2026-11-30T23:38:52+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T14:39:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134304,
+      "source": "dc",
+      "externalId": "cmt-11058793",
+      "title": "ㅅㅂ 상철이 인기있는거보면 여자들 진짜 대단하다. 하이닉스 명찰이 대단하네 - dc App",
+      "excerpt": "시발상철이가낫다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "1.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723846&page=1#cmt_11058793",
+      "postedLabel": "11.30 23:38:53",
+      "postedAt": "2026-11-30T23:38:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T14:39:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -756106,7 +756222,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T23:35:56+09:00"
+      "slowAt": "2026-11-30T23:38:55+09:00"
     },
     "dc": {
       "doneIds": [
@@ -779331,7 +779447,10 @@
         "6723827",
         "6723829",
         "6723838",
-        "6723842"
+        "6723842",
+        "6723846",
+        "6723847",
+        "6723848"
       ]
     },
     "blind": {
