@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T16:00:36+00:00",
+  "updatedAt": "2026-11-30T16:01:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -760363,6 +760363,44 @@
       "recommends": 0,
       "comments": null,
       "firstSeenAt": "2026-11-30T16:00:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134527,
+      "source": "dc",
+      "externalId": "6724017",
+      "title": "옥순은 백수야?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724017&page=1",
+      "postedLabel": "01:00",
+      "postedAt": "2026-12-01T01:00:56+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T16:01:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134528,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%99%80-%EC%9D%B4%EA%B1%B4-%EC%A2%80-4d1n3kqm",
+      "title": "와 이건 좀",
+      "excerpt": "심각한 거 아냐? 그나마 외모랑 직업으로 돌돌싱했던건데 이젠 외모마저 사라지면..",
+      "author": "p*******",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%99%80-%EC%9D%B4%EA%B1%B4-%EC%A2%80-4d1n3kqm",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-01T01:01:17+09:00",
+      "views": 20,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-11-30T16:01:36+00:00",
       "isSeed": false
     }
   ],
