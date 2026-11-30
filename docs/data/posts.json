@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T09:21:51+00:00",
+  "updatedAt": "2026-11-30T09:22:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -739449,6 +739449,26 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T09:21:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133447,
+      "source": "dc",
+      "externalId": "cmt-11058206",
+      "title": "링크좀",
+      "excerpt": "순자 또 실베감",
+      "author": "주당비휴틀딱",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723075&page=2#cmt_11058206",
+      "postedLabel": "11.30 17:23:05",
+      "postedAt": "2026-11-30T17:23:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T09:22:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -739633,7 +739653,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T18:19:05+09:00"
+      "slowAt": "2026-11-30T18:22:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -762698,6 +762718,7 @@
         "6723059",
         "6723064",
         "6723069",
+        "6723075",
         "6723076",
         "6723077",
         "6723088",
