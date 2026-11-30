@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T15:51:36+00:00",
+  "updatedAt": "2026-11-30T15:52:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -760247,6 +760247,26 @@
       "firstSeenAt": "2026-11-30T15:51:36+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 134521,
+      "source": "dc",
+      "externalId": "cmt-11058940",
+      "title": "사진 좀 바꿔봐 못나온게 몇개없어?",
+      "excerpt": "턱살 기괴하네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724012&page=1#cmt_11058940",
+      "postedLabel": "12.01 00:51:32",
+      "postedAt": "2026-12-01T00:51:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T15:52:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -783723,7 +783743,8 @@
         "6724004",
         "6724007",
         "6724008",
-        "6724010"
+        "6724010",
+        "6724012"
       ]
     },
     "blind": {
