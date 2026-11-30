@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T23:50:00+00:00",
+  "updatedAt": "2026-11-30T23:51:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -765729,6 +765729,45 @@
       "recommends": 1,
       "comments": null,
       "firstSeenAt": "2026-11-30T23:50:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 134801,
+      "source": "dc",
+      "externalId": "6724161",
+      "title": "소름돋는거 발견함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724161&page=1",
+      "postedLabel": "08:50",
+      "postedAt": "2026-12-01T08:50:13+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T23:51:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134802,
+      "source": "blind",
+      "externalId": "cmt-463392998",
+      "title": "맞오 나쁜 사람되기 싫은거",
+      "excerpt": "34기 영호 모든사람한테 친절한거",
+      "author": "힘내는 쿼카킁카🦫",
+      "company": "비공개",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EC%98%81%ED%98%B8-%EB%AA%A8%EB%93%A0%EC%82%AC%EB%9E%8C%ED%95%9C%ED%85%8C-%EC%B9%9C%EC%A0%88%ED%95%9C%EA%B1%B0-mnv1487q#463392998",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-01T08:50:44+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T23:51:01+00:00",
       "isSeed": false,
       "kind": "reply"
     }
