@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T08:09:59+00:00",
+  "updatedAt": "2026-11-30T08:10:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -736147,6 +736147,65 @@
       "firstSeenAt": "2026-11-30T08:09:59+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 133277,
+      "source": "dc",
+      "externalId": "cmt-11058072",
+      "title": "북디자이너가 작가 행세하는거 공수치온다",
+      "excerpt": "순자는 변호사의사앞에서 책읽는자랑하는거",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "180.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722986&page=2#cmt_11058072",
+      "postedLabel": "11.30 16:13:36",
+      "postedAt": "2026-11-30T16:13:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:10:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133278,
+      "source": "dc",
+      "externalId": "6723052",
+      "title": "순천지는 옥순정희영자가 팔이성공할까봐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723052&page=1",
+      "postedLabel": "17:10",
+      "postedAt": "2026-11-30T17:10:36+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:10:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 133279,
+      "source": "dc",
+      "externalId": "cmt-11058161",
+      "title": "술도 가능하다고 함 ㅋㅋㅋㅋ",
+      "excerpt": "경수가 영숙이한테 슈데안쓴다니까 위경련이 나았어요",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723047&page=1#cmt_11058161",
+      "postedLabel": "11.30 17:10:39",
+      "postedAt": "2026-11-30T17:10:39+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:10:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -736331,7 +736390,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T17:07:41+09:00"
+      "slowAt": "2026-11-30T17:10:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -759363,6 +759422,7 @@
         "6722975",
         "6722979",
         "6722983",
+        "6722986",
         "6722988",
         "6722991",
         "6722993",
