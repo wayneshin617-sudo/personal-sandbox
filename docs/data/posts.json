@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T15:11:45+00:00",
+  "updatedAt": "2026-11-30T15:12:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -758608,6 +758608,65 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T15:11:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 134437,
+      "source": "dc",
+      "externalId": "cmt-11058732",
+      "title": "나 남잔데 열받지만 저거 맞는말임",
+      "excerpt": "지금 난리난 결혼 전에 나를 대접할 남자 알아보는 팁ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "187.15",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723682&page=5#cmt_11058732",
+      "postedLabel": "11.30 23:15:11",
+      "postedAt": "2026-11-30T23:15:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T15:12:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 134438,
+      "source": "dc",
+      "externalId": "6723956",
+      "title": "본인은 말이쁘게 안하면서",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.157",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723956&page=1",
+      "postedLabel": "00:11",
+      "postedAt": "2026-12-01T00:11:43+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T15:12:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134439,
+      "source": "blind",
+      "externalId": "cmt-463365124",
+      "title": "ㄴㄴ둘다 자아비대해서 안됨",
+      "excerpt": "영숙줌 이쁘긴 해",
+      "author": "l*********",
+      "company": "서울교통공사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%88%99%EC%A4%8C-%EC%9D%B4%EC%81%98%EA%B8%B4-%ED%95%B4-c6b6jjo6#463365124",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-01T00:12:28+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T15:12:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -758719,7 +758778,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-01T00:09:02+09:00"
+      "slowAt": "2026-12-01T00:12:28+09:00"
     },
     "ig": {
       "doneIds": [
@@ -782012,6 +782071,7 @@
         "6723661",
         "6723670",
         "6723673",
+        "6723682",
         "6723694",
         "6723703",
         "6723724",
@@ -782055,7 +782115,8 @@
         "6723935",
         "6723938",
         "6723940",
-        "6723944"
+        "6723944",
+        "6723955"
       ]
     },
     "blind": {
