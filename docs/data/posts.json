@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T11:33:18+00:00",
+  "updatedAt": "2026-11-30T11:34:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -743714,6 +743714,46 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T11:33:18+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133666,
+      "source": "dc",
+      "externalId": "cmt-11058507",
+      "title": "폭렬이 참석 할듯 ㅋㅋㅋㅋ",
+      "excerpt": "쥐우성 타고난 쪼다인듯",
+      "author": "송해나",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723264&page=2#cmt_11058507",
+      "postedLabel": "11.30 20:04:53",
+      "postedAt": "2026-11-30T20:04:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T11:34:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133667,
+      "source": "blind",
+      "externalId": "cmt-463327100",
+      "title": "스트레스, 쌓인 피로, 질적으로 낮은 수면",
+      "excerpt": "입맛없고",
+      "author": "Rug_Lov",
+      "company": "한국전력공사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9E%85%EB%A7%9B%EC%97%86%EA%B3%A0-75e1oknz#463327100",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-30T20:34:02+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T11:34:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -743898,7 +743938,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T20:31:01+09:00"
+      "slowAt": "2026-11-30T20:34:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -767023,6 +767063,7 @@
         "6723249",
         "6723251",
         "6723255",
+        "6723264",
         "6723272",
         "6723283",
         "6723288",
