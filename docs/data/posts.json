@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T15:03:39+00:00",
+  "updatedAt": "2026-11-30T15:04:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -758183,6 +758183,63 @@
       "firstSeenAt": "2026-11-30T15:03:39+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 134415,
+      "source": "dc",
+      "externalId": "6723939",
+      "title": "20대 사회초년생 첫출근했는데 너무 괴롭더라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723939&page=1",
+      "postedLabel": "00:03",
+      "postedAt": "2026-12-01T00:03:51+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T15:04:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134416,
+      "source": "dc",
+      "externalId": "6723940",
+      "title": "남자 시청자들의 인식 알려준다.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.159",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723940&page=1",
+      "postedLabel": "00:04",
+      "postedAt": "2026-12-01T00:04:06+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T15:04:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134417,
+      "source": "dc",
+      "externalId": "6723941",
+      "title": "본방 순자2표 씹돼지0표 ㅋㅋㅋㅋㅋㅋㅋㅋz",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723941&page=1",
+      "postedLabel": "00:04",
+      "postedAt": "2026-12-01T00:04:34+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T15:04:52+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -781626,7 +781683,8 @@
         "6723923",
         "6723925",
         "6723930",
-        "6723935"
+        "6723935",
+        "6723938"
       ]
     },
     "blind": {
