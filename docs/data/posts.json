@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T06:21:22+00:00",
+  "updatedAt": "2026-11-30T06:25:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -732174,6 +732174,65 @@
       "firstSeenAt": "2026-11-30T06:21:22+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 133074,
+      "source": "blind",
+      "externalId": "cmt-463290778",
+      "title": "이번주에 어떤 막말할지 궁금하다 ㅋㅋㅋㅋㅋㅋ 상상 이상이라 신기함",
+      "excerpt": "34광수 대체 얼마나 능력이 좋은거냐",
+      "author": "l*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B4%91%EC%88%98-%EB%8C%80%EC%B2%B4-%EC%96%BC%EB%A7%88%EB%82%98-%EB%8A%A5%EB%A0%A5%EC%9D%B4-%EC%A2%8B%EC%9D%80%EA%B1%B0%EB%83%90-46n6juq2#463290778",
+      "postedLabel": "1분",
+      "postedAt": "2026-11-30T15:23:52+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T06:25:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133075,
+      "source": "dc",
+      "externalId": "cmt-11057985",
+      "title": "요즘 스무살도 10시 에들어간다고 혼나진 않을텐데 ..",
+      "excerpt": "나이 40살인데 여친만나고왔는데 밤에싸돌아댕긴다고",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722923&page=1#cmt_11057985",
+      "postedLabel": "11.30 15:24:10",
+      "postedAt": "2026-11-30T15:24:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T06:25:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133076,
+      "source": "dc",
+      "externalId": "6722926",
+      "title": "늙은 한국 여자와 만나면 인생 좆되는 이유",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722926&page=1",
+      "postedLabel": "15:24",
+      "postedAt": "2026-11-30T15:24:50+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T06:25:08+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -732358,7 +732417,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T15:22:22+09:00"
+      "slowAt": "2026-11-30T15:24:52+09:00"
     },
     "dc": {
       "doneIds": [
@@ -755351,7 +755410,8 @@
         "6722914",
         "6722915",
         "6722917",
-        "6722921"
+        "6722921",
+        "6722923"
       ]
     },
     "blind": {
@@ -771066,7 +771126,8 @@
         "4422082165",
         "4422086646",
         "4422204669",
-        "4422331229"
+        "4422331229",
+        "4422348081"
       ]
     },
     "keep": "v2",
