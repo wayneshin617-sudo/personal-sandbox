@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T08:21:58+00:00",
+  "updatedAt": "2026-11-30T08:22:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -736730,6 +736730,123 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T08:21:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133307,
+      "source": "dc",
+      "externalId": "cmt-11058102",
+      "title": "그냥중간중간 리스뜨는거도 생각해바라",
+      "excerpt": "만약 애 한 명 잇는 상황이라고 하면",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722995&page=2#cmt_11058102",
+      "postedLabel": "11.30 16:31:29",
+      "postedAt": "2026-11-30T16:31:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:22:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133308,
+      "source": "dc",
+      "externalId": "cmt-11058198",
+      "title": "아마 거짓말인거 거기 다 알았을듯",
+      "excerpt": "경수 얘도 문제가 많네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723069&page=1#cmt_11058198",
+      "postedLabel": "11.30 17:21:42",
+      "postedAt": "2026-11-30T17:21:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:22:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133309,
+      "source": "dc",
+      "externalId": "cmt-11058199",
+      "title": "캐시플랜 각종 미션으로 하루 몇천 원을 적립할 수 있고 가위바위보를 이기면 한판당 2천원이 추가로 적립됨 추천코드 입력시 2천원을 줌 추천코드 강인한코뿔소80",
+      "excerpt": "경수 얘도 문제가 많네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "146.190",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723069&page=1#cmt_11058199",
+      "postedLabel": "11.30 17:21:44",
+      "postedAt": "2026-11-30T17:21:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:22:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133310,
+      "source": "dc",
+      "externalId": "6723074",
+      "title": "돼지야 재밌게놀아 ㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723074&page=1",
+      "postedLabel": "17:22",
+      "postedAt": "2026-11-30T17:22:05+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:22:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 133311,
+      "source": "dc",
+      "externalId": "6723075",
+      "title": "순자 또 실베감",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "138.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723075&page=1",
+      "postedLabel": "17:22",
+      "postedAt": "2026-11-30T17:22:24+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:22:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 133312,
+      "source": "dc",
+      "externalId": "6723076",
+      "title": "여자 << 이씨발새끼는 진짜",
+      "excerpt": "",
+      "author": "주당비휴틀딱",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723076&page=1",
+      "postedLabel": "17:22",
+      "postedAt": "2026-11-30T17:22:31+09:00",
+      "views": 1,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:22:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -736914,7 +737031,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T17:19:41+09:00"
+      "slowAt": "2026-11-30T17:22:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -759952,6 +760069,7 @@
         "6722991",
         "6722992",
         "6722993",
+        "6722995",
         "6723001",
         "6723002",
         "6723003",
@@ -759968,7 +760086,8 @@
         "6723047",
         "6723057",
         "6723059",
-        "6723064"
+        "6723064",
+        "6723069"
       ]
     },
     "blind": {
