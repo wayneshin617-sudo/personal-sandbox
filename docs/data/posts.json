@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T15:05:53+00:00",
+  "updatedAt": "2026-11-30T15:07:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -758318,6 +758318,123 @@
       "firstSeenAt": "2026-11-30T15:05:53+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 134422,
+      "source": "dc",
+      "externalId": "cmt-11058721",
+      "title": "잠못자면 빠가 확 돈다",
+      "excerpt": "두커플다 공통점이 코골이 당하면 인성야랄나는거",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "155.117",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723658&page=6#cmt_11058721",
+      "postedLabel": "11.30 23:10:00",
+      "postedAt": "2026-11-30T23:10:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T15:07:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 134423,
+      "source": "dc",
+      "externalId": "cmt-11058868",
+      "title": "보르노 제1원칙이지 ㅋㅋ",
+      "excerpt": "남자 시청자들의 인식 알려준다.",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723940&page=1#cmt_11058868",
+      "postedLabel": "12.01 00:05:41",
+      "postedAt": "2026-12-01T00:05:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T15:07:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 134424,
+      "source": "dc",
+      "externalId": "cmt-11058871",
+      "title": "그래서 짝할 때 사건 터졌잖아",
+      "excerpt": "남피디는 성격 안좋은 빌런들 데려다 쓰더라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.236",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723944&page=1#cmt_11058871",
+      "postedLabel": "12.01 00:06:28",
+      "postedAt": "2026-12-01T00:06:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T15:07:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 134425,
+      "source": "dc",
+      "externalId": "6723945",
+      "title": "유퉂 언제올라와?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723945&page=1",
+      "postedLabel": "00:06",
+      "postedAt": "2026-12-01T00:06:33+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T15:07:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134426,
+      "source": "dc",
+      "externalId": "6723946",
+      "title": "그냥 비행기 타고 들어온나",
+      "excerpt": "",
+      "author": "OO",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723946&page=1",
+      "postedLabel": "00:06",
+      "postedAt": "2026-12-01T00:06:41+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T15:07:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134427,
+      "source": "dc",
+      "externalId": "6723947",
+      "title": "씹돼지 이름 개명은 왜했농 ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723947&page=1",
+      "postedLabel": "00:06",
+      "postedAt": "2026-12-01T00:06:47+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T15:07:06+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -758502,7 +758619,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T00:03:21+09:00"
+      "slowAt": "2026-12-01T00:06:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -781718,6 +781835,7 @@
         "6723623",
         "6723637",
         "6723643",
+        "6723658",
         "6723661",
         "6723670",
         "6723673",
@@ -781763,7 +781881,8 @@
         "6723930",
         "6723935",
         "6723938",
-        "6723940"
+        "6723940",
+        "6723944"
       ]
     },
     "blind": {
