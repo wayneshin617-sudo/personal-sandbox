@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T14:26:11+00:00",
+  "updatedAt": "2026-11-30T14:27:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -754244,6 +754244,101 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T14:26:11+00:00",
       "isSeed": false
+    },
+    {
+      "id": 134212,
+      "source": "dc",
+      "externalId": "6723784",
+      "title": "담배를 끊어",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723784&page=1",
+      "postedLabel": "23:26",
+      "postedAt": "2026-11-30T23:26:04+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T14:27:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134213,
+      "source": "dc",
+      "externalId": "6723785",
+      "title": "술 담배 골프 하고싶고 자녀도 원해",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723785&page=1",
+      "postedLabel": "23:26",
+      "postedAt": "2026-11-30T23:26:06+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T14:27:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134214,
+      "source": "dc",
+      "externalId": "6723786",
+      "title": "쥐우성 뒤끝 작렬 ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723786&page=1",
+      "postedLabel": "23:26",
+      "postedAt": "2026-11-30T23:26:11+09:00",
+      "views": 18,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-11-30T14:27:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134215,
+      "source": "dc",
+      "externalId": "6723787",
+      "title": "눈 크게 뜨고 포커페이스 하노",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723787&page=1",
+      "postedLabel": "23:26",
+      "postedAt": "2026-11-30T23:26:35+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T14:27:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134216,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%98%81%EC%88%98%EB%8A%94-%EB%8F%84%ED%8C%8C%EB%AF%BC-%EC%A4%91%EB%8F%85%EC%9D%B4%EB%9D%BC-qgao843q",
+      "title": "영수는 도파민 중독이라",
+      "excerpt": "혼자 사는게 맞다 눈빛이 제정신이 아냐",
+      "author": "l*********",
+      "company": "삼성전자",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%88%98%EB%8A%94-%EB%8F%84%ED%8C%8C%EB%AF%BC-%EC%A4%91%EB%8F%85%EC%9D%B4%EB%9D%BC-qgao843q",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-30T23:26:55+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-11-30T14:27:14+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -754428,7 +754523,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T23:23:56+09:00"
+      "slowAt": "2026-11-30T23:26:55+09:00"
     },
     "dc": {
       "doneIds": [
@@ -777640,7 +777735,8 @@
         "6723757",
         "6723767",
         "6723770",
-        "6723776"
+        "6723776",
+        "6723786"
       ]
     },
     "blind": {
