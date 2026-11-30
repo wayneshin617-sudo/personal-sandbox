@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T10:13:41+00:00",
+  "updatedAt": "2026-11-30T10:14:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -741247,6 +741247,44 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T10:13:41+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133539,
+      "source": "dc",
+      "externalId": "6723232",
+      "title": "순자가 라방에서 여자애들을 범죄자급인양",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723232&page=1",
+      "postedLabel": "19:13",
+      "postedAt": "2026-11-30T19:13:55+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T10:14:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 133540,
+      "source": "dc",
+      "externalId": "6723233",
+      "title": "그럼20만원자리를6만원애파나",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723233&page=1",
+      "postedLabel": "19:14",
+      "postedAt": "2026-11-30T19:14:03+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T10:14:41+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -741431,7 +741469,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T19:11:24+09:00"
+      "slowAt": "2026-11-30T19:14:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -764537,7 +764575,8 @@
         "6723216",
         "6723217",
         "6723222",
-        "6723227"
+        "6723227",
+        "6723231"
       ]
     },
     "blind": {
