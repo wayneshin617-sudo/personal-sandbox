@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T08:15:59+00:00",
+  "updatedAt": "2026-11-30T08:16:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -736439,6 +736439,45 @@
       "firstSeenAt": "2026-11-30T08:15:59+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 133292,
+      "source": "dc",
+      "externalId": "cmt-11058087",
+      "title": "염소옥순 세종시를 지켜라",
+      "excerpt": "세종시 무슨일이냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722992&page=2#cmt_11058087",
+      "postedLabel": "11.30 16:19:49",
+      "postedAt": "2026-11-30T16:19:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:16:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133293,
+      "source": "dc",
+      "externalId": "6723063",
+      "title": "열받아죽네 ㅋ돼지무리들 잘해봐요",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723063&page=1",
+      "postedLabel": "17:16",
+      "postedAt": "2026-11-30T17:16:33+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:16:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -736623,7 +736662,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T17:13:41+09:00"
+      "slowAt": "2026-11-30T17:16:42+09:00"
     },
     "dc": {
       "doneIds": [
@@ -759659,6 +759698,7 @@
         "6722987",
         "6722988",
         "6722991",
+        "6722992",
         "6722993",
         "6723001",
         "6723002",
