@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T15:24:39+00:00",
+  "updatedAt": "2026-11-30T15:25:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -759038,6 +759038,64 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T15:24:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 134459,
+      "source": "dc",
+      "externalId": "6723976",
+      "title": "순자는 못생긴것도 있지만 주책바가지웃음을",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723976&page=1",
+      "postedLabel": "00:24",
+      "postedAt": "2026-12-01T00:24:30+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-11-30T15:25:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134460,
+      "source": "dc",
+      "externalId": "6723977",
+      "title": "라쿤 사진은 안찍네",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723977&page=1",
+      "postedLabel": "00:24",
+      "postedAt": "2026-12-01T00:24:40+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T15:25:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134461,
+      "source": "dc",
+      "externalId": "cmt-11058905",
+      "title": "틱",
+      "excerpt": "순자는 못생긴것도 있지만 주책바가지웃음을",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723976&page=1#cmt_11058905",
+      "postedLabel": "12.01 00:25:07",
+      "postedAt": "2026-12-01T00:25:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T15:25:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -759149,7 +759207,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-01T00:21:55+09:00"
+      "slowAt": "2026-12-01T00:25:21+09:00"
     },
     "ig": {
       "doneIds": [
@@ -782496,7 +782554,9 @@
         "6723962",
         "6723965",
         "6723970",
-        "6723971"
+        "6723971",
+        "6723975",
+        "6723976"
       ]
     },
     "blind": {
