@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T07:42:04+00:00",
+  "updatedAt": "2026-11-30T07:44:27+00:00",
   "posts": [
     {
       "id": 95749,
@@ -735178,6 +735178,45 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T07:42:04+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133227,
+      "source": "dc",
+      "externalId": "6723013",
+      "title": "솔직히 순자가 읽는 시들 넘 한심하지않냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723013&page=1",
+      "postedLabel": "16:43",
+      "postedAt": "2026-11-30T16:43:10+09:00",
+      "views": 7,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T07:44:27+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 133228,
+      "source": "dc",
+      "externalId": "cmt-11058122",
+      "title": "이거 내가 젤 먼저 지적함",
+      "excerpt": "기뇸뇸 파티는 진짜 싸패의 정석이네ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723012&page=1#cmt_11058122",
+      "postedLabel": "11.30 16:43:48",
+      "postedAt": "2026-11-30T16:43:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T07:44:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -758394,7 +758433,8 @@
         "6723001",
         "6723002",
         "6723003",
-        "6723008"
+        "6723008",
+        "6723012"
       ]
     },
     "blind": {
