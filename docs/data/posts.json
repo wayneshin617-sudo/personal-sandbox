@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T01:56:48+00:00",
+  "updatedAt": "2026-11-30T01:58:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -720622,6 +720622,45 @@
       "firstSeenAt": "2026-11-30T01:56:48+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 132483,
+      "source": "dc",
+      "externalId": "6722559",
+      "title": "옥순의오지랍 멍청함만 아니었어도",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722559&page=1",
+      "postedLabel": "10:57",
+      "postedAt": "2026-11-30T10:57:56+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T01:58:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132484,
+      "source": "blind",
+      "externalId": "cmt-463262858",
+      "title": "하나신탁사 랬나?",
+      "excerpt": "광수네 회사는 광수 담당 일진이 없나?",
+      "author": "l*********",
+      "company": "SK 협력사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B4%91%EC%88%98%EB%84%A4-%ED%9A%8C%EC%82%AC%EB%8A%94-%EA%B4%91%EC%88%98-%EB%8B%B4%EB%8B%B9-%EC%9D%BC%EC%A7%84%EC%9D%B4-%EC%97%86%EB%82%98-js8omuxo#463262858",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-30T10:58:32+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T01:58:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -720806,7 +720845,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T10:55:31+09:00"
+      "slowAt": "2026-11-30T10:58:32+09:00"
     },
     "dc": {
       "doneIds": [
