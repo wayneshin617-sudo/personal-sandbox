@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T08:09:00+00:00",
+  "updatedAt": "2026-11-30T08:09:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -736088,6 +736088,65 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T08:09:00+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133274,
+      "source": "dc",
+      "externalId": "cmt-11058074",
+      "title": "결혼한 남자하고 선 봤는데 연락이 저때 온거 아니냐? ㅋㅋㅋㅋ",
+      "excerpt": "이 여잔 갑자기 왜 올려치는거임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722983&page=2#cmt_11058074",
+      "postedLabel": "11.30 16:14:14",
+      "postedAt": "2026-11-30T16:14:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:09:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133275,
+      "source": "dc",
+      "externalId": "6723051",
+      "title": "돼지 팔이 망했다 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723051&page=1",
+      "postedLabel": "17:08",
+      "postedAt": "2026-11-30T17:08:49+09:00",
+      "views": 10,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:09:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 133276,
+      "source": "dc",
+      "externalId": "cmt-11058158",
+      "title": "커피도 한잔 다 비우고 쳐마셨어",
+      "excerpt": "경수가 영숙이한테 슈데안쓴다니까 위경련이 나았어요",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723047&page=1#cmt_11058158",
+      "postedLabel": "11.30 17:09:19",
+      "postedAt": "2026-11-30T17:09:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:09:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -759303,6 +759362,7 @@
         "6722971",
         "6722975",
         "6722979",
+        "6722983",
         "6722988",
         "6722991",
         "6722993",
@@ -759318,7 +759378,8 @@
         "6723029",
         "6723034",
         "6723037",
-        "6723044"
+        "6723044",
+        "6723047"
       ]
     },
     "blind": {
