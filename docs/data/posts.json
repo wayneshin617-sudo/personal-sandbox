@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T04:06:12+00:00",
+  "updatedAt": "2026-11-30T04:07:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -726074,6 +726074,46 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T04:06:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 132761,
+      "source": "dc",
+      "externalId": "cmt-11057687",
+      "title": "비슷한 사람끼리는 원래 안끌려",
+      "excerpt": "수동공격형의 영호 정희, 둘이 인연이었으면 되게 웃겼겠다;",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722715&page=1#cmt_11057687",
+      "postedLabel": "11.30 13:06:52",
+      "postedAt": "2026-11-30T13:06:52+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T04:07:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 132762,
+      "source": "blind",
+      "externalId": "cmt-463276184",
+      "title": "지능이 낮으면 저런것도 깔깔깔 하나.. 보는 사람 불쾌하게 씨1ㅂ소리하면서 어디서 본 듯한 레파토리에 좃중복 드립치면 막 더 안좋은 소리 하고싶어",
+      "excerpt": "광수씨.발아^^",
+      "author": "g*****",
+      "company": "KCC",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B4%91%EC%88%98%EC%94%A8%EB%B0%9C%EC%95%84%5E%5E-ezcigxdc#463276184",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-30T13:06:56+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T04:07:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -726258,7 +726298,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T13:03:57+09:00"
+      "slowAt": "2026-11-30T13:06:56+09:00"
     },
     "dc": {
       "doneIds": [
@@ -749174,7 +749214,8 @@
         "6722696",
         "6722697",
         "6722707",
-        "6722711"
+        "6722711",
+        "6722715"
       ]
     },
     "blind": {
