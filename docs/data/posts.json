@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T06:27:37+00:00",
+  "updatedAt": "2026-11-30T06:28:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -732310,6 +732310,86 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T06:27:37+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133081,
+      "source": "dc",
+      "externalId": "cmt-11057759",
+      "title": "왜 긁혔노? 울지말고 말해 봐라 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "이새끼 하는 짓거리 보니까 경순 욕하는거 잠깐 중지해야겠네",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722754&page=3#cmt_11057759",
+      "postedLabel": "11.30 13:35:39",
+      "postedAt": "2026-11-30T13:35:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T06:28:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133082,
+      "source": "dc",
+      "externalId": "cmt-11057784",
+      "title": "존나웃긴뎅 ㅋㅋㅋ",
+      "excerpt": "이새끼 하는 짓거리 보니까 경순 욕하는거 잠깐 중지해야겠네",
+      "author": "엉밑살사랑꾼",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722754&page=3#cmt_11057784",
+      "postedLabel": "11.30 13:43:25",
+      "postedAt": "2026-11-30T13:43:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T06:28:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133083,
+      "source": "dc",
+      "externalId": "cmt-11057836",
+      "title": "왜열받는데 경수야",
+      "excerpt": "이새끼 하는 짓거리 보니까 경순 욕하는거 잠깐 중지해야겠네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.239",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722754&page=3#cmt_11057836",
+      "postedLabel": "11.30 14:04:34",
+      "postedAt": "2026-11-30T14:04:34+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T06:28:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133084,
+      "source": "dc",
+      "externalId": "cmt-11057987",
+      "title": "적어! 많이 발포해 ㅋㅋㅋ 고마워 자리많아지겠다",
+      "excerpt": "하 도서관에서 여자한테 쪽지 준거 두번인데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.146",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722928&page=1#cmt_11057987",
+      "postedLabel": "11.30 15:28:11",
+      "postedAt": "2026-11-30T15:28:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T06:28:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -732494,7 +732574,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T15:24:52+09:00"
+      "slowAt": "2026-11-30T15:28:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -755489,7 +755569,8 @@
         "6722917",
         "6722921",
         "6722923",
-        "6722926"
+        "6722926",
+        "6722928"
       ]
     },
     "blind": {
