@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T12:06:36+00:00",
+  "updatedAt": "2026-11-30T12:09:09+00:00",
   "posts": [
     {
       "id": 95749,
@@ -744593,6 +744593,45 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T12:06:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133711,
+      "source": "dc",
+      "externalId": "cmt-11058576",
+      "title": "연예인 좋아하듯 그런거지 옛날에 일본아줌마들 욘사마 좋아하듯 - dc App",
+      "excerpt": "스카프리오 정신적 바람 불륜 아님?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "61.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723366&page=1#cmt_11058576",
+      "postedLabel": "11.30 21:06:52",
+      "postedAt": "2026-11-30T21:06:52+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T12:09:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133712,
+      "source": "dc",
+      "externalId": "6723373",
+      "title": "경제적 자립도 이뤘고 천년의 사랑 만났고",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723373&page=1",
+      "postedLabel": "21:08",
+      "postedAt": "2026-11-30T21:08:48+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T12:09:09+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -744777,7 +744816,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T21:06:20+09:00"
+      "slowAt": "2026-11-30T21:08:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -767925,7 +767964,8 @@
         "6723345",
         "6723349",
         "6723352",
-        "6723363"
+        "6723363",
+        "6723366"
       ]
     },
     "blind": {
