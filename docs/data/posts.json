@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T08:36:59+00:00",
+  "updatedAt": "2026-11-30T08:37:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -737429,6 +737429,44 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T08:36:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133343,
+      "source": "dc",
+      "externalId": "6723099",
+      "title": "욱순님이 경수님께 강하게 조언을 하는 중인가요?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.201",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723099&page=1",
+      "postedLabel": "17:36",
+      "postedAt": "2026-11-30T17:36:49+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:37:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 133344,
+      "source": "dc",
+      "externalId": "6723100",
+      "title": "순자경수는 눈앞의 작은돈에 눈이멀어서",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723100&page=1",
+      "postedLabel": "17:37",
+      "postedAt": "2026-11-30T17:37:22+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:37:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -737613,7 +737651,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T17:34:41+09:00"
+      "slowAt": "2026-11-30T17:37:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -760657,6 +760695,7 @@
         "6723002",
         "6723003",
         "6723004",
+        "6723007",
         "6723008",
         "6723012",
         "6723013",
