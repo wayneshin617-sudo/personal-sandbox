@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T01:32:56+00:00",
+  "updatedAt": "2026-11-30T01:34:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -719998,6 +719998,64 @@
       "firstSeenAt": "2026-11-30T01:32:56+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 132451,
+      "source": "dc",
+      "externalId": "6722538",
+      "title": "순까까단이 제일 재밌네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722538&page=1",
+      "postedLabel": "10:32",
+      "postedAt": "2026-11-30T10:32:55+09:00",
+      "views": 13,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T01:34:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132452,
+      "source": "dc",
+      "externalId": "6722539",
+      "title": "그분은 외모정병이 문제임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722539&page=1",
+      "postedLabel": "10:33",
+      "postedAt": "2026-11-30T10:33:48+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T01:34:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132453,
+      "source": "blind",
+      "externalId": "cmt-463260379",
+      "title": "ㄹㅇ ㅠㅠ",
+      "excerpt": "34기",
+      "author": "F***** 작성자",
+      "company": "서울교통공사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-fae52rk1#463260379",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-30T10:33:54+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T01:34:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -720109,7 +720167,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-30T10:31:21+09:00"
+      "slowAt": "2026-11-30T10:33:54+09:00"
     },
     "ig": {
       "doneIds": [
@@ -743036,7 +743094,8 @@
         "6722523",
         "6722525",
         "6722531",
-        "6722532"
+        "6722532",
+        "6722536"
       ]
     },
     "blind": {
