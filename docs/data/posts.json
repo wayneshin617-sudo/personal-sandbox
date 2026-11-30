@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T17:11:22+00:00",
+  "updatedAt": "2026-11-30T17:12:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -761559,6 +761559,26 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T17:11:22+00:00",
       "isSeed": false
+    },
+    {
+      "id": 134588,
+      "source": "dc",
+      "externalId": "cmt-11059041",
+      "title": "나이상관없이 누구나 사회에서 고립된 느낌이 들면 무기력해지고 고통스러운거임",
+      "excerpt": "31살에 인생이 괴로운게 당연한거지?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.33",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724049&page=1#cmt_11059041",
+      "postedLabel": "12.01 02:11:21",
+      "postedAt": "2026-12-01T02:11:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T17:12:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -761743,7 +761763,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T02:09:04+09:00"
+      "slowAt": "2026-12-01T02:12:04+09:00"
     },
     "dc": {
       "doneIds": [
@@ -785057,7 +785077,8 @@
         "6724039",
         "6724040",
         "6724041",
-        "6724043"
+        "6724043",
+        "6724049"
       ]
     },
     "blind": {
