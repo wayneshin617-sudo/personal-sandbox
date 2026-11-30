@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T08:40:58+00:00",
+  "updatedAt": "2026-11-30T08:41:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -737603,6 +737603,64 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T08:40:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133352,
+      "source": "dc",
+      "externalId": "cmt-11058134",
+      "title": "저때 기괴했는데 순천지들도 좋다고 난리더니 영호 안경짤에 노발대발 발작 하는거 봐라 싸패집단이 따로 없음",
+      "excerpt": "기뇸뇸 파티는 진짜 싸패의 정석이네ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723012&page=2#cmt_11058134",
+      "postedLabel": "11.30 16:52:37",
+      "postedAt": "2026-11-30T16:52:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:41:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133353,
+      "source": "dc",
+      "externalId": "6723106",
+      "title": "근데 니들같으면 이럴수있냐 씨발?",
+      "excerpt": "",
+      "author": "주당비휴틀딱",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723106&page=1",
+      "postedLabel": "17:41",
+      "postedAt": "2026-11-30T17:41:12+09:00",
+      "views": 7,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-11-30T08:41:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 133354,
+      "source": "dc",
+      "externalId": "6723107",
+      "title": "방송 관종은 가족도 지옥까지 팔아먹는다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723107&page=1",
+      "postedLabel": "17:41",
+      "postedAt": "2026-11-30T17:41:22+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:41:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -737714,7 +737772,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-30T17:38:41+09:00"
+      "slowAt": "2026-11-30T17:41:41+09:00"
     },
     "ig": {
       "doneIds": [
@@ -760853,7 +760911,8 @@
         "6723088",
         "6723093",
         "6723101",
-        "6723103"
+        "6723103",
+        "6723106"
       ]
     },
     "blind": {
