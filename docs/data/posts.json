@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T07:25:36+00:00",
+  "updatedAt": "2026-11-30T07:27:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -734647,6 +734647,45 @@
       "firstSeenAt": "2026-11-30T07:25:36+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 133200,
+      "source": "dc",
+      "externalId": "cmt-11058011",
+      "title": "짬통에도 진주 한두 알 숨어있겠지만 그걸 찾는 노력을 내가 할 필요는 없지 ㅋ",
+      "excerpt": "문신하는년놈들이 젤 병신같음",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "125.133",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722930&page=2#cmt_11058011",
+      "postedLabel": "11.30 15:48:22",
+      "postedAt": "2026-11-30T15:48:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T07:27:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133201,
+      "source": "dc",
+      "externalId": "6722998",
+      "title": "강남에선 왜 돈자랑 안하는줄알아? 겸손아니야",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722998&page=1",
+      "postedLabel": "16:26",
+      "postedAt": "2026-11-30T16:26:40+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T07:27:36+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -757843,6 +757882,7 @@
         "6722926",
         "6722927",
         "6722928",
+        "6722930",
         "6722933",
         "6722936",
         "6722946",
