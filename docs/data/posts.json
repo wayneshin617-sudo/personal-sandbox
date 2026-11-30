@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T05:29:29+00:00",
+  "updatedAt": "2026-11-30T05:30:30+00:00",
   "posts": [
     {
       "id": 95749,
@@ -729832,6 +729832,45 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T05:29:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 132955,
+      "source": "dc",
+      "externalId": "cmt-11057884",
+      "title": "임마 ㅋㅋ여출들이 순자가 걸스토크라고 말한걸 어떻게 알고 톡방이름을 붙이냐ㅋㅋ 방송보고 순자-영자가 뒷담한거 알았을텐데",
+      "excerpt": "순자가 촬영때 영자한테 저방의 걸스토크가 너무불편해",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722871&page=1#cmt_11057884",
+      "postedLabel": "11.30 14:29:49",
+      "postedAt": "2026-11-30T14:29:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T05:30:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 132956,
+      "source": "dc",
+      "externalId": "6722872",
+      "title": "경수는 순자에게 비싼 카메라 생일선물하고 지가 쓰잖아",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722872&page=1",
+      "postedLabel": "14:30",
+      "postedAt": "2026-11-30T14:30:00+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T05:30:30+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -752978,7 +753017,8 @@
         "6722845",
         "6722854",
         "6722861",
-        "6722867"
+        "6722867",
+        "6722871"
       ]
     },
     "blind": {
