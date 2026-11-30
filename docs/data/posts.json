@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T05:40:29+00:00",
+  "updatedAt": "2026-11-30T05:41:30+00:00",
   "posts": [
     {
       "id": 95749,
@@ -730320,6 +730320,103 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T05:40:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 132980,
+      "source": "blind",
+      "externalId": "cmt-463286027",
+      "title": "그래서 니글의 요지는 영수가 술을 안좋아한다는거임?",
+      "excerpt": "근데 회계사 영수 술 좋아한다고 욕하는데",
+      "author": "!*********",
+      "company": "LS전선",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B7%BC%EB%8D%B0-%ED%9A%8C%EA%B3%84%EC%82%AC-%EC%98%81%EC%88%98-%EC%88%A0-%EC%A2%8B%EC%95%84%ED%95%9C%EB%8B%A4%EA%B3%A0-%EC%9A%95%ED%95%98%EB%8A%94%EB%8D%B0-28c7cisa#463286027",
+      "postedLabel": "1분",
+      "postedAt": "2026-11-30T14:40:12+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T05:41:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 132981,
+      "source": "dc",
+      "externalId": "6722889",
+      "title": "독서실갤 가보면 알거야",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722889&page=1",
+      "postedLabel": "14:40",
+      "postedAt": "2026-11-30T14:40:21+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T05:41:30+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132982,
+      "source": "dc",
+      "externalId": "cmt-11057907",
+      "title": "경수",
+      "excerpt": "경수랑 순자 결혼하면 누가 손해임?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722887&page=1#cmt_11057907",
+      "postedLabel": "11.30 14:40:45",
+      "postedAt": "2026-11-30T14:40:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T05:41:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 132983,
+      "source": "dc",
+      "externalId": "6722890",
+      "title": "그 자체만으로 욕인 단어",
+      "excerpt": "",
+      "author": "애국보수",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722890&page=1",
+      "postedLabel": "14:40",
+      "postedAt": "2026-11-30T14:40:53+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T05:41:30+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132984,
+      "source": "dc",
+      "externalId": "6722891",
+      "title": "걸스토크 간단하게 이해시켜줄게 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722891&page=1",
+      "postedLabel": "14:41",
+      "postedAt": "2026-11-30T14:41:03+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T05:41:30+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -730431,7 +730528,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-30T14:38:11+09:00"
+      "slowAt": "2026-11-30T14:41:12+09:00"
     },
     "ig": {
       "doneIds": [
@@ -753474,7 +753571,8 @@
         "6722871",
         "6722872",
         "6722878",
-        "6722879"
+        "6722879",
+        "6722887"
       ]
     },
     "blind": {
