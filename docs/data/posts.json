@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T09:12:37+00:00",
+  "updatedAt": "2026-11-30T09:13:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -739006,6 +739006,45 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T09:12:37+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133424,
+      "source": "dc",
+      "externalId": "cmt-11058188",
+      "title": "50프로하면 사야지~",
+      "excerpt": "경수가 안경 30프로 세일할 정도면 한개도 안팔리는거네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723055&page=2#cmt_11058188",
+      "postedLabel": "11.30 17:16:54",
+      "postedAt": "2026-11-30T17:16:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T09:13:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133425,
+      "source": "dc",
+      "externalId": "6723153",
+      "title": "경수가 처음부터 안경테 10만원에 팔았으면 욕 안먹었지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723153&page=1",
+      "postedLabel": "18:12",
+      "postedAt": "2026-11-30T18:12:57+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T09:13:48+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -739117,7 +739156,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-30T18:10:02+09:00"
+      "slowAt": "2026-11-30T18:13:31+09:00"
     },
     "ig": {
       "doneIds": [
@@ -762250,6 +762289,7 @@
         "6723037",
         "6723044",
         "6723047",
+        "6723055",
         "6723057",
         "6723059",
         "6723064",
