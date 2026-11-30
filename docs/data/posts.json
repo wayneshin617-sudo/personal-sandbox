@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T13:06:41+00:00",
+  "updatedAt": "2026-11-30T13:07:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -746258,6 +746258,45 @@
       "firstSeenAt": "2026-11-30T13:06:41+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 133796,
+      "source": "dc",
+      "externalId": "cmt-11058627",
+      "title": "복사 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "88.166",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723419&page=1#cmt_11058627",
+      "postedLabel": "11.30 22:06:34",
+      "postedAt": "2026-11-30T22:06:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T13:07:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133797,
+      "source": "dc",
+      "externalId": "6723420",
+      "title": "고소 고발한다는 애들 특징",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723420&page=1",
+      "postedLabel": "22:06",
+      "postedAt": "2026-11-30T22:06:47+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T13:07:40+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -746369,7 +746408,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-30T22:04:23+09:00"
+      "slowAt": "2026-11-30T22:07:23+09:00"
     },
     "ig": {
       "doneIds": [
@@ -769612,7 +769651,8 @@
         "6723403",
         "6723409",
         "6723412",
-        "6723416"
+        "6723416",
+        "6723419"
       ]
     },
     "blind": {
