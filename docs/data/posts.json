@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T01:07:34+00:00",
+  "updatedAt": "2026-11-30T01:09:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -719103,6 +719103,64 @@
       "comments": 0,
       "firstSeenAt": "2026-11-30T01:07:34+00:00",
       "isSeed": false
+    },
+    {
+      "id": 132405,
+      "source": "dc",
+      "externalId": "6722510",
+      "title": "순자 때문에 경수도 싫어짐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722510&page=1",
+      "postedLabel": "10:08",
+      "postedAt": "2026-11-30T10:08:20+09:00",
+      "views": 10,
+      "recommends": 3,
+      "comments": 1,
+      "firstSeenAt": "2026-11-30T01:09:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132406,
+      "source": "dc",
+      "externalId": "6722512",
+      "title": "어라.. 내아이피 왜 58.29지?ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.29",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722512&page=1",
+      "postedLabel": "10:08",
+      "postedAt": "2026-11-30T10:08:48+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T01:09:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132407,
+      "source": "dc",
+      "externalId": "cmt-11057352",
+      "title": "사진보면 경수 완전 쫄은듯 ㅋㅋㅋㅋ",
+      "excerpt": "순자 때문에 경수도 싫어짐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722510&page=1#cmt_11057352",
+      "postedLabel": "11.30 10:09:07",
+      "postedAt": "2026-11-30T10:09:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T01:09:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -719287,7 +719345,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T10:06:17+09:00"
+      "slowAt": "2026-11-30T10:09:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -742129,7 +742187,8 @@
         "6722499",
         "6722503",
         "6722507",
-        "6722508"
+        "6722508",
+        "6722510"
       ]
     },
     "blind": {
