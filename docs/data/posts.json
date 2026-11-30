@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T07:41:04+00:00",
+  "updatedAt": "2026-11-30T07:42:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -735119,6 +735119,65 @@
       "firstSeenAt": "2026-11-30T07:41:04+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 133224,
+      "source": "qoo",
+      "externalId": "cmt-4422364176",
+      "title": "자기들이 보기에도 영호가 진짜 괜찮기도 하고...@1 22",
+      "excerpt": "나솔 출연하면 진짜 시야가 좁아지나?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4422331229#4422364176",
+      "postedLabel": "",
+      "postedAt": "2026-11-30T15:41:38+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T07:42:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133225,
+      "source": "dc",
+      "externalId": "cmt-11058015",
+      "title": "흙수저라 베풀 줄을 모름",
+      "excerpt": "보통 돈받는수강전에 무료진행을 먼저하는데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "180.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722947&page=2#cmt_11058015",
+      "postedLabel": "11.30 15:48:46",
+      "postedAt": "2026-11-30T15:48:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T07:42:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133226,
+      "source": "dc",
+      "externalId": "6723012",
+      "title": "기뇸뇸 파티는 진짜 싸패의 정석이네ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723012&page=1",
+      "postedLabel": "16:41",
+      "postedAt": "2026-11-30T16:41:37+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T07:42:04+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -735303,7 +735362,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T16:38:24+09:00"
+      "slowAt": "2026-11-30T16:41:46+09:00"
     },
     "dc": {
       "doneIds": [
@@ -758321,6 +758380,7 @@
         "6722936",
         "6722944",
         "6722946",
+        "6722947",
         "6722953",
         "6722955",
         "6722960",
