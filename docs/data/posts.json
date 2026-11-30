@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T13:32:54+00:00",
+  "updatedAt": "2026-11-30T13:34:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -747095,6 +747095,46 @@
       "firstSeenAt": "2026-11-30T13:32:54+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 133839,
+      "source": "blind",
+      "externalId": "cmt-463342583",
+      "title": "역쉬이...",
+      "excerpt": "궁금한게 있는데",
+      "author": "l**** 작성자",
+      "company": "유한양행",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B6%81%EA%B8%88%ED%95%9C%EA%B2%8C-%EC%9E%88%EB%8A%94%EB%8D%B0-ivszzb45#463342583",
+      "postedLabel": "27분",
+      "postedAt": "2026-11-30T22:06:47+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T13:34:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133840,
+      "source": "dc",
+      "externalId": "cmt-11058650",
+      "title": "폐강순자 자작까지 하누",
+      "excerpt": "순자 쿠킹클래스 불지르고 싶다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723445&page=1#cmt_11058650",
+      "postedLabel": "11.30 22:32:53",
+      "postedAt": "2026-11-30T22:32:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T13:34:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -770459,7 +770499,8 @@
         "6723434",
         "6723435",
         "6723438",
-        "6723440"
+        "6723440",
+        "6723445"
       ]
     },
     "blind": {
