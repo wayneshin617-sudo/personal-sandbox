@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T10:46:00+00:00",
+  "updatedAt": "2026-11-30T10:47:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -742527,6 +742527,64 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T10:46:00+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133605,
+      "source": "dc",
+      "externalId": "cmt-11058469",
+      "title": "사과한다고 입열고 한단 소리가 순자님이 제 사과 씹었어요 전 했어요",
+      "excerpt": "ㅈ된 상황을 감지해버린 남출들 공통행동",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723283&page=1#cmt_11058469",
+      "postedLabel": "11.30 19:46:22",
+      "postedAt": "2026-11-30T19:46:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T10:47:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133606,
+      "source": "dc",
+      "externalId": "6723285",
+      "title": "31까는 정병플 언제까지 지속될지 ㄹㅇ 궁금하네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723285&page=1",
+      "postedLabel": "19:46",
+      "postedAt": "2026-11-30T19:46:43+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T10:47:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 133607,
+      "source": "dc",
+      "externalId": "6723287",
+      "title": "이 장면 고개들고 도는 장면 처음보는데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723287&page=1",
+      "postedLabel": "19:46",
+      "postedAt": "2026-11-30T19:46:50+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T10:47:07+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -742638,7 +742696,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-30T19:43:36+09:00"
+      "slowAt": "2026-11-30T19:46:51+09:00"
     },
     "ig": {
       "doneIds": [
@@ -765829,7 +765887,8 @@
         "6723249",
         "6723251",
         "6723255",
-        "6723272"
+        "6723272",
+        "6723283"
       ]
     },
     "blind": {
