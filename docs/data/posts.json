@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T10:31:56+00:00",
+  "updatedAt": "2026-11-30T10:32:56+00:00",
   "posts": [
     {
       "id": 95749,
@@ -741810,6 +741810,103 @@
       "firstSeenAt": "2026-11-30T10:31:56+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 133568,
+      "source": "dc",
+      "externalId": "cmt-11058220",
+      "title": "고대여신도 생얼에 머리 자르면 남자처럼 생김",
+      "excerpt": "존예는 많은데 존잘은 적은 이유 알려준다.",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723092&page=3#cmt_11058220",
+      "postedLabel": "11.30 17:33:45",
+      "postedAt": "2026-11-30T17:33:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T10:32:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133569,
+      "source": "dc",
+      "externalId": "6723259",
+      "title": "순천지들은 외모가지고는 암말 안하는게 낫다니깐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723259&page=1",
+      "postedLabel": "19:32",
+      "postedAt": "2026-11-30T19:32:05+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T10:32:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 133570,
+      "source": "dc",
+      "externalId": "6723260",
+      "title": "안경 팔아 먹으려면 모델이 필수인 이유",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723260&page=1",
+      "postedLabel": "19:32",
+      "postedAt": "2026-11-30T19:32:13+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T10:32:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 133571,
+      "source": "dc",
+      "externalId": "cmt-11058461",
+      "title": "왜 조회수 올라가는건 아실거크 성불",
+      "excerpt": "확실히 영자 센스있어",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723249&page=1#cmt_11058461",
+      "postedLabel": "11.30 19:32:22",
+      "postedAt": "2026-11-30T19:32:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T10:32:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133572,
+      "source": "dc",
+      "externalId": "6723261",
+      "title": "영자 10년연애 정희 독일에서 6년장기연애",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723261&page=1",
+      "postedLabel": "19:32",
+      "postedAt": "2026-11-30T19:32:34+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T10:32:56+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -741994,7 +742091,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T19:29:26+09:00"
+      "slowAt": "2026-11-30T19:32:39+09:00"
     },
     "dc": {
       "doneIds": [
@@ -765065,6 +765162,7 @@
         "6723077",
         "6723082",
         "6723088",
+        "6723092",
         "6723093",
         "6723101",
         "6723103",
@@ -765108,6 +765206,7 @@
         "6723237",
         "6723239",
         "6723241",
+        "6723249",
         "6723255"
       ]
     },
