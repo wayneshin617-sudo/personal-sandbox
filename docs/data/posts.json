@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T14:25:13+00:00",
+  "updatedAt": "2026-11-30T14:26:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -754148,6 +754148,102 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T14:25:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 134207,
+      "source": "qoo",
+      "externalId": "4422823036",
+      "title": "프로 방송인 민현씨 모드네",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "onair",
+      "url": "https://theqoo.net/iamsolo/4422823036",
+      "postedLabel": "23:25",
+      "postedAt": "2026-11-30T23:25:00+09:00",
+      "views": 9,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T14:26:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134208,
+      "source": "dc",
+      "externalId": "cmt-11058755",
+      "title": "둘이만남????",
+      "excerpt": "쥐우성 총무 카톡짤 이거잖아ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.245",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723776&page=1#cmt_11058755",
+      "postedLabel": "11.30 23:25:34",
+      "postedAt": "2026-11-30T23:25:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T14:26:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 134209,
+      "source": "dc",
+      "externalId": "6723781",
+      "title": "부모님이랑 보는중인데 부모님 계속 한숨쉬면서 보심 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723781&page=1",
+      "postedLabel": "23:25",
+      "postedAt": "2026-11-30T23:25:35+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T14:26:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134210,
+      "source": "dc",
+      "externalId": "6723782",
+      "title": "코골이가 심하면 본인은 다른곳으로 가서 자는게 예의다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723782&page=1",
+      "postedLabel": "23:25",
+      "postedAt": "2026-11-30T23:25:44+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T14:26:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 134211,
+      "source": "dc",
+      "externalId": "6723783",
+      "title": "살 좀 그만 빼라고!!!!",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723783&page=1",
+      "postedLabel": "23:25",
+      "postedAt": "2026-11-30T23:25:47+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T14:26:11+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -754259,7 +754355,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-30T23:22:55+09:00"
+      "slowAt": "2026-11-30T23:25:55+09:00"
     },
     "ig": {
       "doneIds": [
@@ -777543,7 +777639,8 @@
         "6723724",
         "6723757",
         "6723767",
-        "6723770"
+        "6723770",
+        "6723776"
       ]
     },
     "blind": {
@@ -793310,7 +793407,8 @@
         "4422790544",
         "4422793456",
         "4422794823",
-        "4422819610"
+        "4422819610",
+        "4422823036"
       ]
     },
     "keep": "v2",
