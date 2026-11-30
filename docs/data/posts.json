@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T13:16:40+00:00",
+  "updatedAt": "2026-11-30T13:17:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -746530,6 +746530,45 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T13:16:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133810,
+      "source": "dc",
+      "externalId": "6723428",
+      "title": "리센느 첫 단독 콘서트 vip석 가격도 18만",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723428&page=1",
+      "postedLabel": "22:16",
+      "postedAt": "2026-11-30T22:16:30+09:00",
+      "views": 7,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T13:17:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 133811,
+      "source": "dc",
+      "externalId": "cmt-11058634",
+      "title": "백퍼지 선물받으면 친구태그를 하지 브랜드나 회사태그를 뭐하러함ㅋㅋㅋ",
+      "excerpt": "내가 바이럴쪽 일해봐서 아는데 이거 협찬",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723426&page=1#cmt_11058634",
+      "postedLabel": "11.30 22:16:49",
+      "postedAt": "2026-11-30T22:16:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T13:17:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -746714,7 +746753,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T22:14:23+09:00"
+      "slowAt": "2026-11-30T22:17:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -769886,7 +769925,8 @@
         "6723409",
         "6723412",
         "6723416",
-        "6723419"
+        "6723419",
+        "6723426"
       ]
     },
     "blind": {
