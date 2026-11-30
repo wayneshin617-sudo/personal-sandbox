@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T02:30:49+00:00",
+  "updatedAt": "2026-11-30T02:31:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -722169,6 +722169,45 @@
       "firstSeenAt": "2026-11-30T02:30:49+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 132562,
+      "source": "dc",
+      "externalId": "6722597",
+      "title": "순천지들은 죄없지",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722597&page=1",
+      "postedLabel": "11:31",
+      "postedAt": "2026-11-30T11:31:02+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T02:31:49+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132563,
+      "source": "blind",
+      "externalId": "cmt-463266401",
+      "title": "고려대아니여??",
+      "excerpt": "34 현숙이는",
+      "author": "i********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34-%ED%98%84%EC%88%99%EC%9D%B4%EB%8A%94-afzsmgah#463266401",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-30T11:31:32+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T02:31:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -722353,7 +722392,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T11:28:31+09:00"
+      "slowAt": "2026-11-30T11:31:32+09:00"
     },
     "dc": {
       "doneIds": [
