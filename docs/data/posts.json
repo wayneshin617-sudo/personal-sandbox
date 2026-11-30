@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T13:30:44+00:00",
+  "updatedAt": "2026-11-30T13:31:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -746939,6 +746939,64 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T13:30:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133831,
+      "source": "dc",
+      "externalId": "6723443",
+      "title": "채영이 의상 바로 정상화 ㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723443&page=1",
+      "postedLabel": "22:30",
+      "postedAt": "2026-11-30T22:30:39+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T13:31:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 133832,
+      "source": "dc",
+      "externalId": "cmt-11058649",
+      "title": "근데 야스안할꺼면 남자는 뭐하러 사귐",
+      "excerpt": "근데 키스 안해주는거 사실이긴 한거야 ???",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.170",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723440&page=1#cmt_11058649",
+      "postedLabel": "11.30 22:31:12",
+      "postedAt": "2026-11-30T22:31:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T13:31:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133833,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%98%A4%EB%8A%98-%EC%98%A5%EC%88%9C-%EA%B4%91%EC%88%98-%EC%98%81%EC%8B%9D-%EB%B4%A4%EC%96%B4-2kdw643d",
+      "title": "오늘 옥순 광수 영식 봤어",
+      "excerpt": "광수 살 많이 빼서 반쪽 됐더라 다른 사람인줄",
+      "author": "e*****",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A4%EB%8A%98-%EC%98%A5%EC%88%9C-%EA%B4%91%EC%88%98-%EC%98%81%EC%8B%9D-%EB%B4%A4%EC%96%B4-2kdw643d",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-30T22:31:24+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-11-30T13:31:41+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -747050,7 +747108,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-30T22:28:24+09:00"
+      "slowAt": "2026-11-30T22:31:24+09:00"
     },
     "ig": {
       "doneIds": [
@@ -770302,7 +770360,8 @@
         "6723432",
         "6723434",
         "6723435",
-        "6723438"
+        "6723438",
+        "6723440"
       ]
     },
     "blind": {
