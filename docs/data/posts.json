@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T23:15:01+00:00",
+  "updatedAt": "2026-11-30T23:16:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -764619,6 +764619,46 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T23:15:01+00:00",
       "isSeed": false
+    },
+    {
+      "id": 134744,
+      "source": "dc",
+      "externalId": "cmt-11059300",
+      "title": "순자가 매주 수원가는데 여직원 있으면 머리털 다뽑아버리지 여직원 이것냐?",
+      "excerpt": "순자의 공룡족발이 챙피했던 경수...",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.29",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724128&page=1#cmt_11059300",
+      "postedLabel": "12.01 08:15:41",
+      "postedAt": "2026-12-01T08:15:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T23:16:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 134745,
+      "source": "blind",
+      "externalId": "cmt-463389767",
+      "title": "정숙이 좀 더 똑부러져보임 광수가 좀 더 미친소리를 했음 정도 차이같은데ㅋㅋ 둘다 자기객관화x, 정신승리o ㅋㅋ",
+      "excerpt": "34기 정숙 vs 광수",
+      "author": "1*********",
+      "company": "유플러스아이티",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EC%A0%95%EC%88%99-vs-%EA%B4%91%EC%88%98-koaceq7a#463389767",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-01T08:15:44+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T23:16:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -764803,7 +764843,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T08:12:44+09:00"
+      "slowAt": "2026-12-01T08:15:44+09:00"
     },
     "dc": {
       "doneIds": [
@@ -788154,7 +788194,8 @@
         "6724111",
         "6724113",
         "6724117",
-        "6724122"
+        "6724122",
+        "6724128"
       ]
     },
     "blind": {
