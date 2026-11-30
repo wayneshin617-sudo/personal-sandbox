@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T07:36:30+00:00",
+  "updatedAt": "2026-11-30T07:38:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -734901,6 +734901,44 @@
       "firstSeenAt": "2026-11-30T07:36:30+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 133213,
+      "source": "dc",
+      "externalId": "6723006",
+      "title": "나솔 리뷰 유튜버들이 현대판 기생충이지 뭐 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.222",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723006&page=1",
+      "postedLabel": "16:37",
+      "postedAt": "2026-11-30T16:37:30+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T07:38:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 133214,
+      "source": "dc",
+      "externalId": "6723009",
+      "title": "내가 순자면 방송보구 경수가 끝까지 영숙에게",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723009&page=1",
+      "postedLabel": "16:38",
+      "postedAt": "2026-11-30T16:38:09+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T07:38:42+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -735085,7 +735123,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T16:35:01+09:00"
+      "slowAt": "2026-11-30T16:38:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -758114,7 +758152,8 @@
         "6722993",
         "6723001",
         "6723002",
-        "6723003"
+        "6723003",
+        "6723008"
       ]
     },
     "blind": {
