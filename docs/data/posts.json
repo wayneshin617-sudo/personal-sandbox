@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T05:30:30+00:00",
+  "updatedAt": "2026-11-30T05:31:30+00:00",
   "posts": [
     {
       "id": 95749,
@@ -729871,6 +729871,85 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T05:30:30+00:00",
       "isSeed": false
+    },
+    {
+      "id": 132957,
+      "source": "dc",
+      "externalId": "cmt-11057757",
+      "title": "결혼식 시즌인가보짘ㅋㅋ - dc App",
+      "excerpt": "순자줌 주말마다 결혼식 사진올리는거 섬뜩하노 ㄷㄷㄷㄷㄷ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722761&page=2#cmt_11057757",
+      "postedLabel": "11.30 13:35:29",
+      "postedAt": "2026-11-30T13:35:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T05:31:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 132958,
+      "source": "dc",
+      "externalId": "cmt-11057761",
+      "title": "흙철이는 닥치고 비추야 - dc App",
+      "excerpt": "솔직히 34영철 존잘이면 개추",
+      "author": "Zzz",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722668&page=4#cmt_11057761",
+      "postedLabel": "11.30 13:36:51",
+      "postedAt": "2026-11-30T13:36:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T05:31:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 132959,
+      "source": "dc",
+      "externalId": "6722874",
+      "title": "10초만 공개하고 삭제함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "169.150",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722874&page=1",
+      "postedLabel": "14:31",
+      "postedAt": "2026-11-30T14:31:10+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T05:31:30+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 132960,
+      "source": "blind",
+      "externalId": "cmt-463285082",
+      "title": "술만 먹으면 됨 ㅋㅋ",
+      "excerpt": "근데 회계사 영수 술 좋아한다고 욕하는데",
+      "author": "l*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B7%BC%EB%8D%B0-%ED%9A%8C%EA%B3%84%EC%82%AC-%EC%98%81%EC%88%98-%EC%88%A0-%EC%A2%8B%EC%95%84%ED%95%9C%EB%8B%A4%EA%B3%A0-%EC%9A%95%ED%95%98%EB%8A%94%EB%8D%B0-28c7cisa#463285082",
+      "postedLabel": "방금",
+      "postedAt": "2026-11-30T14:31:12+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T05:31:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -730055,7 +730134,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-11-30T14:28:12+09:00"
+      "slowAt": "2026-11-30T14:31:12+09:00"
     },
     "dc": {
       "doneIds": [
@@ -752966,6 +753045,7 @@
         "6722663",
         "6722665",
         "6722667",
+        "6722668",
         "6722670",
         "6722671",
         "6722673",
@@ -752998,6 +753078,7 @@
         "6722751",
         "6722754",
         "6722756",
+        "6722761",
         "6722764",
         "6722768",
         "6722775",
