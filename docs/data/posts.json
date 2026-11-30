@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T03:28:13+00:00",
+  "updatedAt": "2026-11-30T03:29:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -724537,6 +724537,65 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T03:28:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 132683,
+      "source": "dc",
+      "externalId": "cmt-11057415",
+      "title": "183은 무조건 아니지 179",
+      "excerpt": "투표) 영철 키 얼마일까?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "112.160",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722535&page=3#cmt_11057415",
+      "postedLabel": "11.30 10:39:13",
+      "postedAt": "2026-11-30T10:39:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T03:29:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 132684,
+      "source": "dc",
+      "externalId": "cmt-11057450",
+      "title": "170대 뮤조건",
+      "excerpt": "투표) 영철 키 얼마일까?",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722535&page=3#cmt_11057450",
+      "postedLabel": "11.30 10:57:39",
+      "postedAt": "2026-11-30T10:57:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T03:29:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 132685,
+      "source": "dc",
+      "externalId": "6722665",
+      "title": "34영자는 직업에서 나오는 자신감임?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "180.65",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6722665&page=1",
+      "postedLabel": "12:28",
+      "postedAt": "2026-11-30T12:28:05+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T03:29:12+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -724648,7 +724707,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-30T12:25:56+09:00"
+      "slowAt": "2026-11-30T12:28:56+09:00"
     },
     "ig": {
       "doneIds": [
@@ -747585,6 +747644,7 @@
         "6722529",
         "6722531",
         "6722532",
+        "6722535",
         "6722536",
         "6722542",
         "6722543",
