@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T09:43:41+00:00",
+  "updatedAt": "2026-11-30T09:48:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -740348,6 +740348,45 @@
       "firstSeenAt": "2026-11-30T09:43:41+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 133493,
+      "source": "dc",
+      "externalId": "cmt-11058390",
+      "title": "수능도 20일만 공부했나봐",
+      "excerpt": "20일만에 브랜드 만들고 20일만에 30% 세일하노",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723202&page=1#cmt_11058390",
+      "postedLabel": "11.30 18:47:41",
+      "postedAt": "2026-11-30T18:47:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T09:48:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 133494,
+      "source": "dc",
+      "externalId": "6723205",
+      "title": "일녀 와꾸 이정도면 핱시 1황가능?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723205&page=1",
+      "postedLabel": "18:47",
+      "postedAt": "2026-11-30T18:47:47+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T09:48:41+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -740459,7 +740498,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-30T18:45:24+09:00"
+      "slowAt": "2026-11-30T18:48:24+09:00"
     },
     "ig": {
       "doneIds": [
@@ -763624,7 +763663,8 @@
         "6723165",
         "6723179",
         "6723193",
-        "6723197"
+        "6723197",
+        "6723202"
       ]
     },
     "blind": {
