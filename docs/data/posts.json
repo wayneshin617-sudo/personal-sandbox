@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T07:45:27+00:00",
+  "updatedAt": "2026-11-30T07:46:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -735256,6 +735256,26 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T07:45:27+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133231,
+      "source": "dc",
+      "externalId": "cmt-11058126",
+      "title": "주제를 알고 출연신청하질 말았어야 - dc App",
+      "excerpt": "쥐꼬리만한 출연료받고 악플테러 당할반엔 중도퇴소가 낫다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723014&page=1#cmt_11058126",
+      "postedLabel": "11.30 16:45:42",
+      "postedAt": "2026-11-30T16:45:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T07:46:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -735367,7 +735387,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-11-30T16:42:57+09:00"
+      "slowAt": "2026-11-30T16:46:21+09:00"
     },
     "ig": {
       "doneIds": [
@@ -758474,7 +758494,8 @@
         "6723003",
         "6723008",
         "6723012",
-        "6723013"
+        "6723013",
+        "6723014"
       ]
     },
     "blind": {
