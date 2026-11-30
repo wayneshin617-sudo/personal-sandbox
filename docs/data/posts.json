@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-11-30T08:47:59+00:00",
+  "updatedAt": "2026-11-30T08:48:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -737835,6 +737835,26 @@
       "comments": null,
       "firstSeenAt": "2026-11-30T08:47:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 133364,
+      "source": "dc",
+      "externalId": "cmt-11058267",
+      "title": "악플 쓰려고 했나부네",
+      "excerpt": "강단 있는 순자님",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6723112&page=1#cmt_11058267",
+      "postedLabel": "11.30 17:48:15",
+      "postedAt": "2026-11-30T17:48:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-11-30T08:48:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -761088,7 +761108,8 @@
         "6723103",
         "6723106",
         "6723108",
-        "6723110"
+        "6723110",
+        "6723112"
       ]
     },
     "blind": {
