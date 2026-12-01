@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T07:46:22+00:00",
+  "updatedAt": "2026-12-01T07:47:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -779437,6 +779437,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T07:46:22+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135504,
+      "source": "dc",
+      "externalId": "cmt-11059931",
+      "title": "얼핏 손연재가 보이네",
+      "excerpt": "31퇴소현숙 검사출신 변호사랑 결혼했대",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724597&page=2#cmt_11059931",
+      "postedLabel": "12.01 15:51:02",
+      "postedAt": "2026-12-01T15:51:02+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:47:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135505,
+      "source": "dc",
+      "externalId": "cmt-11059933",
+      "title": "응?",
+      "excerpt": "31퇴소현숙 검사출신 변호사랑 결혼했대",
+      "author": "딸랑딸랑고추",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724597&page=2#cmt_11059933",
+      "postedLabel": "12.01 15:51:30",
+      "postedAt": "2026-12-01T15:51:30+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:47:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135506,
+      "source": "dc",
+      "externalId": "6724674",
+      "title": "그마저도 울산까지 지가 가야 만나줘ㅅㅂㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724674&page=1",
+      "postedLabel": "16:46",
+      "postedAt": "2026-12-01T16:46:19+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:47:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135507,
+      "source": "dc",
+      "externalId": "6724675",
+      "title": "아흐 매력 없어 무매력 돼지ㅋㅋㅋktx 탔어요",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724675&page=1",
+      "postedLabel": "16:46",
+      "postedAt": "2026-12-01T16:46:55+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:47:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135508,
+      "source": "dc",
+      "externalId": "6724676",
+      "title": "경수님 결혼전에 프로포즈도 기대할께요♡",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724676&page=1",
+      "postedLabel": "16:47",
+      "postedAt": "2026-12-01T16:47:17+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:47:39+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -779621,7 +779718,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T16:44:48+09:00"
+      "slowAt": "2026-12-01T16:47:22+09:00"
     },
     "dc": {
       "doneIds": [
@@ -803163,7 +803260,8 @@
         "6724637",
         "6724646",
         "6724649",
-        "6724664"
+        "6724664",
+        "6724673"
       ]
     },
     "blind": {
