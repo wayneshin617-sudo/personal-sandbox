@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T11:50:09+00:00",
+  "updatedAt": "2026-12-01T11:52:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -787715,6 +787715,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T11:50:09+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135931,
+      "source": "dc",
+      "externalId": "cmt-11060286",
+      "title": "결국 둘이 만날듯",
+      "excerpt": "짭숙은 나솔 언급하면 차단인데 컨텐츠는 괜찮은거임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724961&page=1#cmt_11060286",
+      "postedLabel": "12.01 20:03:23",
+      "postedAt": "2026-12-01T20:03:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T11:52:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -787899,7 +787919,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T20:48:55+09:00"
+      "slowAt": "2026-12-01T20:51:55+09:00"
     },
     "dc": {
       "doneIds": [
@@ -811534,7 +811554,8 @@
         "6724997",
         "6725000",
         "6725006",
-        "6725011"
+        "6725011",
+        "6725018"
       ]
     },
     "blind": {
