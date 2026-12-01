@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T03:02:46+00:00",
+  "updatedAt": "2026-12-01T03:03:47+00:00",
   "posts": [
     {
       "id": 95749,
@@ -769939,6 +769939,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T03:02:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135016,
+      "source": "dc",
+      "externalId": "6724314",
+      "title": "계좌 다시 인증하래서 종가로 찍힌거 캡쳐함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.167",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724314&page=1",
+      "postedLabel": "12:03",
+      "postedAt": "2026-12-01T12:03:07+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T03:03:47+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135017,
+      "source": "blind",
+      "externalId": "cmt-463413837",
+      "title": "미친ㄴ",
+      "excerpt": "다들 상처받을 받을 준비해",
+      "author": "헬********",
+      "company": "KT M&S",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%8B%A4%EB%93%A4-%EC%83%81%EC%B2%98%EB%B0%9B%EC%9D%84-%EB%B0%9B%EC%9D%84-%EC%A4%80%EB%B9%84%ED%95%B4-wlzvzrjl#463413837",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-01T12:03:31+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T03:03:47+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -770050,7 +770089,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-01T12:00:31+09:00"
+      "slowAt": "2026-12-01T12:03:31+09:00"
     },
     "ig": {
       "doneIds": [
