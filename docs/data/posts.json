@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T08:00:40+00:00",
+  "updatedAt": "2026-12-01T08:01:56+00:00",
   "posts": [
     {
       "id": 95749,
@@ -780075,6 +780075,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T08:00:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135537,
+      "source": "dc",
+      "externalId": "cmt-11060009",
+      "title": "ㅋㅋㅋㅋ존나웃기네",
+      "excerpt": "가정교육 젤 못받은애가 흙돼지임 유치원도",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724699&page=1#cmt_11060009",
+      "postedLabel": "12.01 17:00:37",
+      "postedAt": "2026-12-01T17:00:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T08:01:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135538,
+      "source": "dc",
+      "externalId": "6724702",
+      "title": "풍호가 아니고 맹호임",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724702&page=1",
+      "postedLabel": "17:00",
+      "postedAt": "2026-12-01T17:00:51+09:00",
+      "views": 8,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T08:01:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135539,
+      "source": "dc",
+      "externalId": "6724703",
+      "title": "경수가 결혼 망설이는 이유중에",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724703&page=1",
+      "postedLabel": "17:01",
+      "postedAt": "2026-12-01T17:01:29+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T08:01:56+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -780186,7 +780244,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-01T16:59:07+09:00"
+      "slowAt": "2026-12-01T17:01:40+09:00"
     },
     "ig": {
       "doneIds": [
@@ -803807,7 +803865,8 @@
         "6724664",
         "6724673",
         "6724686",
-        "6724695"
+        "6724695",
+        "6724699"
       ]
     },
     "blind": {
