@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T20:56:41+00:00",
+  "updatedAt": "2026-12-01T21:00:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -796675,6 +796675,26 @@
       "firstSeenAt": "2026-12-01T20:56:41+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 136390,
+      "source": "dc",
+      "externalId": "cmt-11060803",
+      "title": "그냥 노괴 망상댓글일뿐",
+      "excerpt": "나솔 념글 보다가 소름돋는 댓글 발견함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725313&page=1#cmt_11060803",
+      "postedLabel": "12.02 05:59:44",
+      "postedAt": "2026-12-02T05:59:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T21:00:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -820602,6 +820622,7 @@
         "6725295",
         "6725297",
         "6725299",
+        "6725304",
         "6725309",
         "6725313"
       ]
