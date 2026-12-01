@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T11:45:12+00:00",
+  "updatedAt": "2026-12-01T11:46:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -787500,6 +787500,45 @@
       "firstSeenAt": "2026-12-01T11:45:12+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 135920,
+      "source": "dc",
+      "externalId": "cmt-11060341",
+      "title": "애초에 신발 밑창 떨어질때까지 신는걸로 검소하다는 이미지가 생긴게 웃김 그걸 또 좋게 보는 개돼지새끼들이 넘쳐나니 저런 쇼를 하는거겠지",
+      "excerpt": "이번기수 순자 인기많은거 이해가 안가노 ㅋㅋㅋ",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "220.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725011&page=1#cmt_11060341",
+      "postedLabel": "12.01 20:45:23",
+      "postedAt": "2026-12-01T20:45:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T11:46:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135921,
+      "source": "blind",
+      "externalId": "/kr/post/%EA%B0%95%EB%82%A8-%EB%B6%84%EB%8B%B9-%ED%95%9C%EC%9E%94%EB%8D%94%ED%95%98%EC%8B%A4%EB%B6%84-yfc5qjbp",
+      "title": "강남 분당 한잔더하실분",
+      "excerpt": "30중후 훈",
+      "author": "i********",
+      "company": "한영회계법인",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B0%95%EB%82%A8-%EB%B6%84%EB%8B%B9-%ED%95%9C%EC%9E%94%EB%8D%94%ED%95%98%EC%8B%A4%EB%B6%84-yfc5qjbp",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-01T20:45:56+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-01T11:46:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -787684,7 +787723,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T20:42:56+09:00"
+      "slowAt": "2026-12-01T20:45:56+09:00"
     },
     "dc": {
       "doneIds": [
@@ -811307,6 +811346,7 @@
         "6724947",
         "6724949",
         "6724950",
+        "6724956",
         "6724961",
         "6724966",
         "6724967",
@@ -811317,7 +811357,8 @@
         "6724993",
         "6724997",
         "6725000",
-        "6725006"
+        "6725006",
+        "6725011"
       ]
     },
     "blind": {
