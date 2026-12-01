@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T11:15:10+00:00",
+  "updatedAt": "2026-12-01T11:16:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -786623,6 +786623,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T11:15:10+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135875,
+      "source": "dc",
+      "externalId": "6724982",
+      "title": "순천지 같은 애들 가만 냅둬ㅋ 원래 저런애들이",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724982&page=1",
+      "postedLabel": "20:15",
+      "postedAt": "2026-12-01T20:15:21+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T11:16:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135876,
+      "source": "dc",
+      "externalId": "cmt-11060298",
+      "title": "돈벌어야지",
+      "excerpt": "추억은 추억으로 나두는게 제일 좋은거야",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724979&page=1#cmt_11060298",
+      "postedLabel": "12.01 20:15:21",
+      "postedAt": "2026-12-01T20:15:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T11:16:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135877,
+      "source": "dc",
+      "externalId": "6724984",
+      "title": "돌싱N모솔 볼거면 개추",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724984&page=1",
+      "postedLabel": "20:15",
+      "postedAt": "2026-12-01T20:15:37+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T11:16:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135878,
+      "source": "dc",
+      "externalId": "6724985",
+      "title": "이 유튜브 영상은 너희들이 감당하기 어려울 것이다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "89.238",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724985&page=1",
+      "postedLabel": "20:15",
+      "postedAt": "2026-12-01T20:15:49+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T11:16:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -786807,7 +786884,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T20:12:55+09:00"
+      "slowAt": "2026-12-01T20:15:55+09:00"
     },
     "dc": {
       "doneIds": [
@@ -810430,7 +810507,8 @@
         "6724961",
         "6724966",
         "6724967",
-        "6724978"
+        "6724978",
+        "6724979"
       ]
     },
     "blind": {
