@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T13:01:45+00:00",
+  "updatedAt": "2026-12-01T13:02:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -790149,6 +790149,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T13:01:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136055,
+      "source": "dc",
+      "externalId": "cmt-11060413",
+      "title": "했는데 뭔",
+      "excerpt": "영호한테도 잘생겼다 말해주지",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "222.119",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725027&page=1#cmt_11060413",
+      "postedLabel": "12.01 21:31:42",
+      "postedAt": "2026-12-01T21:31:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T13:02:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136056,
+      "source": "dc",
+      "externalId": "cmt-11060432",
+      "title": "누가봐도 못생기긴함",
+      "excerpt": "영호한테도 잘생겼다 말해주지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "110.13",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725027&page=1#cmt_11060432",
+      "postedLabel": "12.01 21:42:01",
+      "postedAt": "2026-12-01T21:42:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T13:02:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136057,
+      "source": "dc",
+      "externalId": "cmt-11060486",
+      "title": "영호 몰아가기 제일 좋을거같은데 출연자들이 한마디씩 다했을거같은데 그거 모으고 우유부단한 모습 강조하면 됨ㅋㅋ",
+      "excerpt": "34기는 악편이라도 해야될것 같음",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725081&page=1#cmt_11060486",
+      "postedLabel": "12.01 22:02:16",
+      "postedAt": "2026-12-01T22:02:16+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T13:02:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -790260,7 +790320,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-01T21:59:29+09:00"
+      "slowAt": "2026-12-01T22:02:28+09:00"
     },
     "ig": {
       "doneIds": [
@@ -813981,6 +814041,7 @@
         "6725019",
         "6725020",
         "6725023",
+        "6725027",
         "6725028",
         "6725035",
         "6725039",
