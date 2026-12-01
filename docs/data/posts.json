@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T22:51:49+00:00",
+  "updatedAt": "2026-12-01T22:53:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -797889,6 +797889,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T22:51:49+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136452,
+      "source": "dc",
+      "externalId": "cmt-11060845",
+      "title": "보지가 너덜너덜",
+      "excerpt": "나솔 념글 보다가 소름돋는 댓글 발견함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725313&page=1#cmt_11060845",
+      "postedLabel": "12.02 07:47:23",
+      "postedAt": "2026-12-02T07:47:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T22:53:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136453,
+      "source": "dc",
+      "externalId": "cmt-11060853",
+      "title": "이정도로 좆망은 아니였어",
+      "excerpt": "갤러리 망해가는 지름길로 가고 있네",
+      "author": "나갤러",
+      "company": "",
+      "ip": "116.46",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725346&page=1#cmt_11060853",
+      "postedLabel": "12.02 07:51:37",
+      "postedAt": "2026-12-02T07:51:37+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T22:53:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136454,
+      "source": "dc",
+      "externalId": "6725348",
+      "title": "기뇸뇸파티나 펜션 갈 때나 계속",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725348&page=1",
+      "postedLabel": "07:52",
+      "postedAt": "2026-12-02T07:52:23+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T22:53:04+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -798073,7 +798132,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T07:49:16+09:00"
+      "slowAt": "2026-12-02T07:52:46+09:00"
     },
     "dc": {
       "doneIds": [
