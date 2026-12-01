@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T00:01:01+00:00",
+  "updatedAt": "2026-12-01T00:03:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -766002,6 +766002,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T00:01:01+00:00",
       "isSeed": false
+    },
+    {
+      "id": 134815,
+      "source": "dc",
+      "externalId": "cmt-11059343",
+      "title": "걍 방송이라 좋은말 하는거 아닐지 여기서 욕하면 박제되잖아 똑똑한거지",
+      "excerpt": "상철 개쓰레긴데 전남편보다 나아서 가능성이있다니...",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "169.211",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724091&page=2#cmt_11059343",
+      "postedLabel": "12.01 08:58:10",
+      "postedAt": "2026-12-01T08:58:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T00:03:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 134816,
+      "source": "dc",
+      "externalId": "6724176",
+      "title": "옥뚱 턱살 여전하잖아",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724176&page=1",
+      "postedLabel": "09:01",
+      "postedAt": "2026-12-01T09:01:54+09:00",
+      "views": 16,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T00:03:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -789552,7 +789591,8 @@
         "6724158",
         "6724161",
         "6724166",
-        "6724168"
+        "6724168",
+        "6724173"
       ]
     },
     "blind": {
