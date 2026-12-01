@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T00:04:01+00:00",
+  "updatedAt": "2026-12-01T00:06:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -766060,6 +766060,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T00:04:01+00:00",
       "isSeed": false
+    },
+    {
+      "id": 134818,
+      "source": "dc",
+      "externalId": "cmt-11059365",
+      "title": "현실을 살어 남자도 애낳을거면 40초에는 결혼해야함 잘된 케이스만 보면 안됨",
+      "excerpt": "솔직히 여자도 30후반이나 40대라도",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "169.211",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724178&page=1#cmt_11059365",
+      "postedLabel": "12.01 09:04:51",
+      "postedAt": "2026-12-01T09:04:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T00:06:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -789612,7 +789632,8 @@
         "6724166",
         "6724168",
         "6724173",
-        "6724175"
+        "6724175",
+        "6724178"
       ]
     },
     "blind": {
