@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T02:14:45+00:00",
+  "updatedAt": "2026-12-01T02:16:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -768750,6 +768750,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T02:14:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 134955,
+      "source": "dc",
+      "externalId": "cmt-11059514",
+      "title": "이정도면 혐짤임",
+      "excerpt": "순자가 92인가 93인가",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724259&page=1#cmt_11059514",
+      "postedLabel": "12.01 11:16:33",
+      "postedAt": "2026-12-01T11:16:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T02:16:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -768934,7 +768954,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T11:13:29+09:00"
+      "slowAt": "2026-12-01T11:16:29+09:00"
     },
     "dc": {
       "doneIds": [
