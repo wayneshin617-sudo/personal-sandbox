@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T07:41:16+00:00",
+  "updatedAt": "2026-12-01T07:42:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -779262,6 +779262,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T07:41:16+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135495,
+      "source": "dc",
+      "externalId": "cmt-11059991",
+      "title": "+2세 얼른 낫자 고고",
+      "excerpt": "순까단이 오히려 순자데이트 도와준다니까",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724664&page=1#cmt_11059991",
+      "postedLabel": "12.01 16:41:03",
+      "postedAt": "2026-12-01T16:41:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:42:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135496,
+      "source": "dc",
+      "externalId": "6724667",
+      "title": "먹버도 급이있는데 100일도 못간거면",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724667&page=1",
+      "postedLabel": "16:41",
+      "postedAt": "2026-12-01T16:41:46+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:42:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -779446,7 +779485,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T16:38:42+09:00"
+      "slowAt": "2026-12-01T16:42:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -802987,7 +803026,8 @@
         "6724636",
         "6724637",
         "6724646",
-        "6724649"
+        "6724649",
+        "6724664"
       ]
     },
     "blind": {
