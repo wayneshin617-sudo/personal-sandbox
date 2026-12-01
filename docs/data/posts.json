@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T02:54:47+00:00",
+  "updatedAt": "2026-12-01T02:55:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -769650,6 +769650,83 @@
       "firstSeenAt": "2026-12-01T02:54:47+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 135001,
+      "source": "dc",
+      "externalId": "6724298",
+      "title": "순경이 나솔 최고아웃풋인데도 안경할인 북토크폐강보면",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724298&page=1",
+      "postedLabel": "11:54",
+      "postedAt": "2026-12-01T11:54:33+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T02:55:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135002,
+      "source": "dc",
+      "externalId": "cmt-11059562",
+      "title": "얘는 옥천지네",
+      "excerpt": "순천지들이 그동안 바이럴을 얼마나했는데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724296&page=1#cmt_11059562",
+      "postedLabel": "12.01 11:55:05",
+      "postedAt": "2026-12-01T11:55:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T02:55:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135003,
+      "source": "dc",
+      "externalId": "6724299",
+      "title": "이 유튜브 영상은 너희들이 감당하기 어려울 것이다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "185.183",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724299&page=1",
+      "postedLabel": "11:55",
+      "postedAt": "2026-12-01T11:55:21+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T02:55:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135004,
+      "source": "dc",
+      "externalId": "6724300",
+      "title": "옥천지가 어딨어 순까는 순수 순까임 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724300&page=1",
+      "postedLabel": "11:55",
+      "postedAt": "2026-12-01T11:55:27+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T02:55:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -769834,7 +769911,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T11:52:30+09:00"
+      "slowAt": "2026-12-01T11:55:31+09:00"
     },
     "dc": {
       "doneIds": [
@@ -793249,7 +793326,8 @@
         "6724281",
         "6724289",
         "6724291",
-        "6724295"
+        "6724295",
+        "6724296"
       ]
     },
     "blind": {
