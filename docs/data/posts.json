@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T09:38:15+00:00",
+  "updatedAt": "2026-12-01T09:39:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -783624,6 +783624,64 @@
       "firstSeenAt": "2026-12-01T09:38:15+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 135720,
+      "source": "dc",
+      "externalId": "cmt-11060095",
+      "title": "다 자기 과자인가",
+      "excerpt": "여자는 역시 예뻐야돼",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724759&page=2#cmt_11060095",
+      "postedLabel": "12.01 17:59:40",
+      "postedAt": "2026-12-01T17:59:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T09:39:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135721,
+      "source": "dc",
+      "externalId": "6724854",
+      "title": "88쟤는 밤에안 나와?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724854&page=1",
+      "postedLabel": "18:39",
+      "postedAt": "2026-12-01T18:39:17+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T09:39:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135722,
+      "source": "dc",
+      "externalId": "6724855",
+      "title": "순자 오히려 라미하기전이 더낫다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724855&page=1",
+      "postedLabel": "18:39",
+      "postedAt": "2026-12-01T18:39:32+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T09:39:58+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -783808,7 +783866,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T18:36:43+09:00"
+      "slowAt": "2026-12-01T18:39:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -807384,6 +807442,7 @@
         "6724749",
         "6724755",
         "6724756",
+        "6724759",
         "6724762",
         "6724765",
         "6724766",
