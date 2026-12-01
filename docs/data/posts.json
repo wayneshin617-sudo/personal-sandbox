@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T21:55:22+00:00",
+  "updatedAt": "2026-12-01T21:58:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -796950,6 +796950,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T21:55:22+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136404,
+      "source": "dc",
+      "externalId": "cmt-11060814",
+      "title": "이제 그만 망해라.",
+      "excerpt": "요즘 나솔 위기라고 본다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "121.88",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725318&page=1#cmt_11060814",
+      "postedLabel": "12.02 06:57:44",
+      "postedAt": "2026-12-02T06:57:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T21:58:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136405,
+      "source": "blind",
+      "externalId": "cmt-463527867",
+      "title": "나시티, x꼭지, 겨드랑이 샤프심 등 안보고싶은거 다보게됨",
+      "excerpt": "회계사 영수 이번주꺼 좀 귀여웠음",
+      "author": "r****",
+      "company": "포스코인터내셔널",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%9A%8C%EA%B3%84%EC%82%AC-%EC%98%81%EC%88%98-%EC%9D%B4%EB%B2%88%EC%A3%BC%EA%BA%BC-%EC%A2%80-%EA%B7%80%EC%97%AC%EC%9B%A0%EC%9D%8C-j5sv3dno#463527867",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-02T06:58:04+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T21:58:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -797134,7 +797174,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T06:55:05+09:00"
+      "slowAt": "2026-12-02T06:58:04+09:00"
     },
     "dc": {
       "doneIds": [
@@ -820882,7 +820922,8 @@
         "6725309",
         "6725313",
         "6725314",
-        "6725315"
+        "6725315",
+        "6725318"
       ]
     },
     "blind": {
