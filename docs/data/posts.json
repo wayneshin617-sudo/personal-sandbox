@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T12:24:59+00:00",
+  "updatedAt": "2026-12-01T12:26:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -788416,6 +788416,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T12:24:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135967,
+      "source": "dc",
+      "externalId": "cmt-11060407",
+      "title": "그 글 봤는데 걍 학교 다닐때 이미지 나열한 거였고 열등감이라 느낀 건 너 밖에 없음 순자처럼 구라치지 마라",
+      "excerpt": "31옥순보면 34영자 동창 생각남",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725041&page=1#cmt_11060407",
+      "postedLabel": "12.01 21:25:44",
+      "postedAt": "2026-12-01T21:25:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T12:26:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -812244,7 +812264,8 @@
         "6725023",
         "6725028",
         "6725035",
-        "6725039"
+        "6725039",
+        "6725041"
       ]
     },
     "blind": {
