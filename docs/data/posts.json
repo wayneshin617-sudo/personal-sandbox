@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T06:32:35+00:00",
+  "updatedAt": "2026-12-01T06:33:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -776865,6 +776865,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T06:32:35+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135372,
+      "source": "dc",
+      "externalId": "6724581",
+      "title": "34기 ㅈ도 기대없다가 현숙영호 움짤념글",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724581&page=1",
+      "postedLabel": "15:33",
+      "postedAt": "2026-12-01T15:33:27+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T06:33:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135373,
+      "source": "dc",
+      "externalId": "cmt-11059909",
+      "title": "현실은 치과는 동네에서 가는건데 아주 양심치과로 유명하면 멀리서도 오고 아무 타격없는 별점이야",
+      "excerpt": "풍호 치과 테러한게 순천지니까",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724579&page=1#cmt_11059909",
+      "postedLabel": "12.01 15:33:31",
+      "postedAt": "2026-12-01T15:33:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T06:33:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -777049,7 +777088,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T15:31:03+09:00"
+      "slowAt": "2026-12-01T15:33:36+09:00"
     },
     "dc": {
       "doneIds": [
@@ -800559,7 +800598,8 @@
         "6724557",
         "6724569",
         "6724570",
-        "6724574"
+        "6724574",
+        "6724579"
       ]
     },
     "blind": {
