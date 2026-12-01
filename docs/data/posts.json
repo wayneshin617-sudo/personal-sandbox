@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T01:53:04+00:00",
+  "updatedAt": "2026-12-01T01:54:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -768302,6 +768302,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T01:53:04+00:00",
       "isSeed": false
+    },
+    {
+      "id": 134932,
+      "source": "dc",
+      "externalId": "6724245",
+      "title": "폭렬이는 짭숙이 못 잊어",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "140.248",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724245&page=1",
+      "postedLabel": "10:53",
+      "postedAt": "2026-12-01T10:53:45+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T01:54:14+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -768486,7 +768505,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T10:50:37+09:00"
+      "slowAt": "2026-12-01T10:53:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -791888,7 +791907,8 @@
         "6724228",
         "6724231",
         "6724236",
-        "6724241"
+        "6724241",
+        "6724244"
       ]
     },
     "blind": {
