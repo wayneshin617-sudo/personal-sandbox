@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T08:56:40+00:00",
+  "updatedAt": "2026-12-01T08:57:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -782115,6 +782115,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T08:56:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135642,
+      "source": "dc",
+      "externalId": "cmt-11060088",
+      "title": "현숙이가 국산차영철에게 토했어야함",
+      "excerpt": "34 노잼이유가 - 여자들이 너무 착하네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724773&page=1#cmt_11060088",
+      "postedLabel": "12.01 17:57:02",
+      "postedAt": "2026-12-01T17:57:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T08:57:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135643,
+      "source": "dc",
+      "externalId": "6724779",
+      "title": "가위바위보로 한달에 몇만원 버는 방법",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "152.42",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724779&page=1",
+      "postedLabel": "17:57",
+      "postedAt": "2026-12-01T17:57:16+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T08:57:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135644,
+      "source": "blind",
+      "externalId": "cmt-463454066",
+      "title": "그래서 고민이 뭐고 어떤 조언을 바라는겨?",
+      "excerpt": "현실적인조언 좀 해주세요",
+      "author": "i*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%98%84%EC%8B%A4%EC%A0%81%EC%9D%B8%EC%A1%B0%EC%96%B8-%EC%A2%80-%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94-0qmhmqj2#463454066",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-01T17:57:24+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T08:57:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -782226,7 +782285,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-01T17:54:25+09:00"
+      "slowAt": "2026-12-01T17:57:24+09:00"
     },
     "ig": {
       "doneIds": [
@@ -805869,7 +805928,8 @@
         "6724762",
         "6724765",
         "6724766",
-        "6724772"
+        "6724772",
+        "6724773"
       ]
     },
     "blind": {
