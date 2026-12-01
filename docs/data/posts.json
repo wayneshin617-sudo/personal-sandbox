@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T10:20:57+00:00",
+  "updatedAt": "2026-12-01T10:21:57+00:00",
   "posts": [
     {
       "id": 95749,
@@ -784903,6 +784903,64 @@
       "comments": 0,
       "firstSeenAt": "2026-12-01T10:20:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135786,
+      "source": "dc",
+      "externalId": "6724915",
+      "title": "순자 이번엔 휠라광고 받았네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724915&page=1",
+      "postedLabel": "19:20",
+      "postedAt": "2026-12-01T19:20:53+09:00",
+      "views": 17,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T10:21:57+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135787,
+      "source": "dc",
+      "externalId": "cmt-11060204",
+      "title": "깡계 사야지",
+      "excerpt": "순자 휠라광고와함께 16.4만돌파ㅋㅋㅋㅋ",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724913&page=1#cmt_11060204",
+      "postedLabel": "12.01 19:20:58",
+      "postedAt": "2026-12-01T19:20:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T10:21:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135788,
+      "source": "dc",
+      "externalId": "6724916",
+      "title": "휠라 광고 올리고 16.4만 순자",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724916&page=1",
+      "postedLabel": "19:21",
+      "postedAt": "2026-12-01T19:21:25+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T10:21:57+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -785087,7 +785145,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T19:18:41+09:00"
+      "slowAt": "2026-12-01T19:21:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -808691,7 +808749,8 @@
         "6724893",
         "6724903",
         "6724907",
-        "6724911"
+        "6724911",
+        "6724913"
       ]
     },
     "blind": {
@@ -811979,6 +812038,7 @@
         "/kr/post/%EC%86%8D%EC%9D%B4-%EB%BB%A5%EB%9A%AB%EB%A6%AC%EB%8A%94-%EC%9C%A0%EC%BE%8C%EC%83%81%EC%BE%8C%ED%86%B5%EC%BE%8C%ED%95%9C-%EB%82%B4-%EC%B5%9C%EC%95%A0-%EC%9E%A5%EB%A9%B4%E2%9D%A4%EF%B8%8F-d52jxvkg",
         "/kr/post/%EC%86%8D%EC%B4%88-eiefm1od",
         "/kr/post/%EC%86%90%EC%A3%BC-%EC%9D%B4%EB%A6%84%EA%B9%8C%EC%A7%80-%EC%83%9D%EA%B0%81%ED%95%9C%EA%B1%B0-%EA%B0%99%EA%B5%AC%EB%A7%8C-bbwavqys",
+        "/kr/post/%EC%86%90%ED%92%8D%EA%B8%B0%EC%95%84%EC%A0%80%EC%94%A8-ouwgxclg",
         "/kr/post/%EC%86%90-%EB%B0%94%EB%93%A4%EB%B0%94%EB%93%A4%EB%B3%B4%EB%8B%88%EA%B9%8C-%EA%BA%BC%EB%93%9C%EB%9F%AD%EC%9D%B4-%EC%95%84%EB%8B%88%EB%9D%BC-w1nng7m3",
         "/kr/post/%EC%86%94%EA%B9%8C-%EB%AC%B8%EC%8B%A0%ED%95%9C-%EC%82%AC%EB%9E%8C%EC%9D%B4%EB%9E%91-%EA%B2%B0%ED%98%BC%ED%95%98%EA%B8%B0-%EC%8B%AB%EC%9D%80-%EC%9D%B4%EC%9C%A0%EB%8A%94-%EA%B7%B8-%EC%9B%90%EB%A6%AC%EA%B0%80-%EB%A7%A4%EC%9A%B0-%EA%B0%84%EB%8B%A8%ED%95%B4%EC%9A%94-joc1f3za",
         "/kr/post/%EC%86%94%EA%B9%8C-%EC%99%B8%EB%AA%A8%EB%8A%94-%EC%98%81%EC%88%98%EB%B3%B4%EB%8B%A4-%EA%B4%91%EC%88%98%EA%B0%80-%EB%8D%94-%EB%AA%BB%EB%82%A8-toaic60b",
