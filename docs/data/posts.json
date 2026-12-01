@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T07:30:59+00:00",
+  "updatedAt": "2026-12-01T07:31:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -778756,6 +778756,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T07:30:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135469,
+      "source": "dc",
+      "externalId": "cmt-11059916",
+      "title": "순저리 서울대도 고소하자",
+      "excerpt": "스트레스성 위경련에 대해서 알아보자",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724575&page=2#cmt_11059916",
+      "postedLabel": "12.01 15:40:24",
+      "postedAt": "2026-12-01T15:40:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:31:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135470,
+      "source": "dc",
+      "externalId": "cmt-11059917",
+      "title": "ㅇㅇ 고소했으면 좋겠다 아직도 여기서 저런글 쓰는게 금융치료 하려고 모으는 중일지도",
+      "excerpt": "스트레스성 위경련에 대해서 알아보자",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "169.211",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724575&page=2#cmt_11059917",
+      "postedLabel": "12.01 15:41:17",
+      "postedAt": "2026-12-01T15:41:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:31:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135471,
+      "source": "dc",
+      "externalId": "cmt-11059944",
+      "title": "순자 입벌구",
+      "excerpt": "스트레스성 위경련에 대해서 알아보자",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "180.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724575&page=2#cmt_11059944",
+      "postedLabel": "12.01 16:00:34",
+      "postedAt": "2026-12-01T16:00:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:31:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -778867,7 +778927,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-01T16:28:42+09:00"
+      "slowAt": "2026-12-01T16:31:43+09:00"
     },
     "ig": {
       "doneIds": [
@@ -802462,6 +802522,7 @@
         "6724570",
         "6724572",
         "6724574",
+        "6724575",
         "6724579",
         "6724584",
         "6724591",
