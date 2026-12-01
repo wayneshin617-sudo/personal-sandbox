@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T17:48:58+00:00",
+  "updatedAt": "2026-12-01T17:51:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -795956,6 +795956,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T17:48:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136353,
+      "source": "dc",
+      "externalId": "cmt-11060769",
+      "title": "시발 팬 ㅋㅋㅋㅋㅋㅋㅋㅋ어후",
+      "excerpt": "착해서 응원한 사람들 호구 돈줄로 보고 20만원만 수금하네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "210.96",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725282&page=1#cmt_11060769",
+      "postedLabel": "12.02 02:51:04",
+      "postedAt": "2026-12-02T02:51:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T17:51:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -796140,7 +796160,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T02:48:41+09:00"
+      "slowAt": "2026-12-02T02:51:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -819868,7 +819888,8 @@
         "6725261",
         "6725262",
         "6725265",
-        "6725278"
+        "6725278",
+        "6725282"
       ]
     },
     "blind": {
