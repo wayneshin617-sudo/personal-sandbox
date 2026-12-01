@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T13:54:06+00:00",
+  "updatedAt": "2026-12-01T13:56:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -791575,6 +791575,26 @@
       "firstSeenAt": "2026-12-01T13:54:06+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 136128,
+      "source": "dc",
+      "externalId": "cmt-11060485",
+      "title": "꼬우면 고소해",
+      "excerpt": "나솔 출연자, 악의적 편집 저격",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725077&page=2#cmt_11060485",
+      "postedLabel": "12.01 22:01:27",
+      "postedAt": "2026-12-01T22:01:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T13:56:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -791759,7 +791779,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T22:52:38+09:00"
+      "slowAt": "2026-12-01T22:56:03+09:00"
     },
     "dc": {
       "doneIds": [
@@ -815427,6 +815447,7 @@
         "6725072",
         "6725073",
         "6725076",
+        "6725077",
         "6725081",
         "6725084",
         "6725089",
