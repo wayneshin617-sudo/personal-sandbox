@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T05:07:27+00:00",
+  "updatedAt": "2026-12-01T05:10:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -773700,6 +773700,65 @@
       "firstSeenAt": "2026-12-01T05:07:27+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 135209,
+      "source": "dc",
+      "externalId": "cmt-11059683",
+      "title": "애 엄마의 마음을 모르노",
+      "excerpt": "암환자가 왜 미국가서 살려고 하는건데..?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "112.222",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724374&page=2#cmt_11059683",
+      "postedLabel": "12.01 13:12:25",
+      "postedAt": "2026-12-01T13:12:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T05:10:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135210,
+      "source": "dc",
+      "externalId": "cmt-11059704",
+      "title": "이건 좀 ;;",
+      "excerpt": "암환자가 왜 미국가서 살려고 하는건데..?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724374&page=2#cmt_11059704",
+      "postedLabel": "12.01 13:29:08",
+      "postedAt": "2026-12-01T13:29:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T05:10:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135211,
+      "source": "dc",
+      "externalId": "6724455",
+      "title": "폐강 순자 같은 인간들은 자기가 못가진건 뺏어서라도",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724455&page=1",
+      "postedLabel": "14:09",
+      "postedAt": "2026-12-01T14:09:25+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T05:10:28+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -773884,7 +773943,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T14:07:11+09:00"
+      "slowAt": "2026-12-01T14:10:12+09:00"
     },
     "dc": {
       "doneIds": [
@@ -797340,6 +797399,7 @@
         "6724364",
         "6724369",
         "6724372",
+        "6724374",
         "6724375",
         "6724382",
         "6724384",
