@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T06:40:59+00:00",
+  "updatedAt": "2026-12-01T06:41:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -777196,6 +777196,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T06:40:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135389,
+      "source": "dc",
+      "externalId": "cmt-11059836",
+      "title": "전국민에게 폐강 A4 라방 폭로하겠네",
+      "excerpt": "폐강 된거는 전국민이 왕따 시킨거니까 고소해",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "180.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724502&page=2#cmt_11059836",
+      "postedLabel": "12.01 14:44:20",
+      "postedAt": "2026-12-01T14:44:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T06:41:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135390,
+      "source": "dc",
+      "externalId": "cmt-11059848",
+      "title": "그거 하난 잘했다고 칭찬 해줘야겠네",
+      "excerpt": "순천지년들이 북토크 폐강시킨게 팩트 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "123.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724410&page=3#cmt_11059848",
+      "postedLabel": "12.01 14:50:22",
+      "postedAt": "2026-12-01T14:50:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T06:41:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -777380,7 +777420,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T15:38:42+09:00"
+      "slowAt": "2026-12-01T15:41:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -800875,6 +800915,7 @@
         "6724495",
         "6724497",
         "6724500",
+        "6724502",
         "6724504",
         "6724510",
         "6724511",
