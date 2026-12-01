@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T07:26:58+00:00",
+  "updatedAt": "2026-12-01T07:27:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -778580,6 +778580,64 @@
       "firstSeenAt": "2026-12-01T07:26:58+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 135460,
+      "source": "dc",
+      "externalId": "6724641",
+      "title": "가성비의 황제",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724641&page=1",
+      "postedLabel": "16:26",
+      "postedAt": "2026-12-01T16:26:45+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:27:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135461,
+      "source": "dc",
+      "externalId": "cmt-11059976",
+      "title": "귀엽더라 - dc App",
+      "excerpt": "선물로 자기 안경점에 안팔리는 저팔계 선글라스 준게",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724636&page=1#cmt_11059976",
+      "postedLabel": "12.01 16:27:15",
+      "postedAt": "2026-12-01T16:27:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:27:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135462,
+      "source": "dc",
+      "externalId": "6724642",
+      "title": "풍호보소ㅋㅋ옥퇘순 진실알랴드림",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724642&page=1",
+      "postedLabel": "16:27",
+      "postedAt": "2026-12-01T16:27:18+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:27:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -802299,7 +802357,8 @@
         "6724619",
         "6724625",
         "6724626",
-        "6724629"
+        "6724629",
+        "6724636"
       ]
     },
     "blind": {
