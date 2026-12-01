@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T11:03:02+00:00",
+  "updatedAt": "2026-12-01T11:04:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -786257,6 +786257,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T11:03:02+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135856,
+      "source": "dc",
+      "externalId": "cmt-11060219",
+      "title": "저런건 하나 터지면 줄줄이 풀어지는거 아님!?",
+      "excerpt": "영숙 가방 노출 시킬려고 가방 계속 공중부양 시킴",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724892&page=2#cmt_11060219",
+      "postedLabel": "12.01 19:28:06",
+      "postedAt": "2026-12-01T19:28:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T11:04:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135857,
+      "source": "dc",
+      "externalId": "6724969",
+      "title": "홀로탈출 보는 사람있냐 조회수 50만씩 터지던데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.216",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724969&page=1",
+      "postedLabel": "20:02",
+      "postedAt": "2026-12-01T20:02:59+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T11:04:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135858,
+      "source": "dc",
+      "externalId": "cmt-11060284",
+      "title": "ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "순자는 걍 이게 ㄹㅈㄷ임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "116.46",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724967&page=1#cmt_11060284",
+      "postedLabel": "12.01 20:03:00",
+      "postedAt": "2026-12-01T20:03:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T11:04:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135859,
+      "source": "dc",
+      "externalId": "6724970",
+      "title": "왜 공구하면 안되는데? 하면 암말없음ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "61.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724970&page=1",
+      "postedLabel": "20:03",
+      "postedAt": "2026-12-01T20:03:01+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T11:04:11+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -786368,7 +786446,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-01T20:00:33+09:00"
+      "slowAt": "2026-12-01T20:03:54+09:00"
     },
     "ig": {
       "doneIds": [
@@ -810061,7 +810139,8 @@
         "6724949",
         "6724950",
         "6724961",
-        "6724966"
+        "6724966",
+        "6724967"
       ]
     },
     "blind": {
