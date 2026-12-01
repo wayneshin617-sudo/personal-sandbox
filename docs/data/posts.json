@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T02:33:46+00:00",
+  "updatedAt": "2026-12-01T02:34:47+00:00",
   "posts": [
     {
       "id": 95749,
@@ -769064,6 +769064,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T02:33:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 134971,
+      "source": "blind",
+      "externalId": "cmt-463411028",
+      "title": "뭔 개소리야",
+      "excerpt": "회계사님들 골프가 그렇게 중요하나요??",
+      "author": "i******",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%9A%8C%EA%B3%84%EC%82%AC%EB%8B%98%EB%93%A4-%EA%B3%A8%ED%94%84%EA%B0%80-%EA%B7%B8%EB%A0%87%EA%B2%8C-%EC%A4%91%EC%9A%94%ED%95%98%EB%82%98%EC%9A%94-zs58x8zq#463411028",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-01T11:34:30+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T02:34:47+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -769248,7 +769268,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T11:31:30+09:00"
+      "slowAt": "2026-12-01T11:34:30+09:00"
     },
     "dc": {
       "doneIds": [
@@ -792655,7 +792675,8 @@
         "6724241",
         "6724244",
         "6724259",
-        "6724266"
+        "6724266",
+        "6724272"
       ]
     },
     "blind": {
