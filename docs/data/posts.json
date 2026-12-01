@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T11:52:10+00:00",
+  "updatedAt": "2026-12-01T11:53:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -787735,6 +787735,46 @@
       "firstSeenAt": "2026-12-01T11:52:10+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 135932,
+      "source": "blind",
+      "externalId": "cmt-463475686",
+      "title": "관상은 과학, 따봐도 별로지 않나",
+      "excerpt": "34기 상철 얘는 왜 인기가 없는거임?",
+      "author": "헬********",
+      "company": "KT M&S",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EC%83%81%EC%B2%A0-%EC%96%98%EB%8A%94-%EC%99%9C-%EC%9D%B8%EA%B8%B0%EA%B0%80-%EC%97%86%EB%8A%94%EA%B1%B0%EC%9E%84-m8mywj7m#463475686",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-01T20:52:54+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T11:53:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135933,
+      "source": "blind",
+      "externalId": "cmt-463475653",
+      "title": "자존감이 낮아보임 자신없어서 과하게 꺼드럭대는게 티나고 상처받을까봐 계산적인 면모도 보이고 여자들이 끌려할 성격이 아니야",
+      "excerpt": "34기 상철 얘는 왜 인기가 없는거임?",
+      "author": "i******",
+      "company": "COUPANG",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EC%83%81%EC%B2%A0-%EC%96%98%EB%8A%94-%EC%99%9C-%EC%9D%B8%EA%B8%B0%EA%B0%80-%EC%97%86%EB%8A%94%EA%B1%B0%EC%9E%84-m8mywj7m#463475653",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-01T20:52:55+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T11:53:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -787846,7 +787886,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-01T20:49:55+09:00"
+      "slowAt": "2026-12-01T20:52:55+09:00"
     },
     "ig": {
       "doneIds": [
@@ -811555,7 +811595,8 @@
         "6725000",
         "6725006",
         "6725011",
-        "6725018"
+        "6725018",
+        "6725019"
       ]
     },
     "blind": {
