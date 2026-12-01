@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T01:02:58+00:00",
+  "updatedAt": "2026-12-01T01:04:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -767439,6 +767439,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T01:02:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 134888,
+      "source": "dc",
+      "externalId": "cmt-11059431",
+      "title": "남자도 40전에는 결혼해야하는건 맞음(외모나 기타 문제) 하지만 출산만을 놓고보면 사실상 나이제한 없음. 잘된 케이스가 아니라 의학적으로 전혀 문제가 없는걸.",
+      "excerpt": "솔직히 여자도 30후반이나 40대라도",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.221",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724178&page=1#cmt_11059431",
+      "postedLabel": "12.01 09:59:25",
+      "postedAt": "2026-12-01T09:59:25+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T01:04:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -767623,7 +767643,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T10:00:41+09:00"
+      "slowAt": "2026-12-01T10:03:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -791010,7 +791030,8 @@
         "6724204",
         "6724206",
         "6724209",
-        "6724211"
+        "6724211",
+        "6724213"
       ]
     },
     "blind": {
