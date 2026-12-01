@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T13:24:45+00:00",
+  "updatedAt": "2026-12-01T13:25:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -790692,6 +790692,46 @@
       "firstSeenAt": "2026-12-01T13:24:45+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 136083,
+      "source": "dc",
+      "externalId": "cmt-11060465",
+      "title": "와씹",
+      "excerpt": "이 사람도 동안이네 ㄷㄷ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724993&page=2#cmt_11060465",
+      "postedLabel": "12.01 21:53:11",
+      "postedAt": "2026-12-01T21:53:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T13:25:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136084,
+      "source": "dc",
+      "externalId": "cmt-11060506",
+      "title": "한국도 인프라 좋은데 굳이 미국 시골을 갈 이유가 있나...",
+      "excerpt": "유진이가 퐄렬이한테 왜 잘해주는지",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725105&page=1#cmt_11060506",
+      "postedLabel": "12.01 22:25:17",
+      "postedAt": "2026-12-01T22:25:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T13:25:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -814545,7 +814585,8 @@
         "6725084",
         "6725089",
         "6725091",
-        "6725098"
+        "6725098",
+        "6725105"
       ]
     },
     "blind": {
