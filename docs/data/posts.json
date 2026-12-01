@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T03:26:07+00:00",
+  "updatedAt": "2026-12-01T03:27:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -770402,6 +770402,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T03:26:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135040,
+      "source": "dc",
+      "externalId": "6724334",
+      "title": "S&P500과 서울부동산은 늘 같은 방향으로 움직일까?",
+      "excerpt": "",
+      "author": "레리",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724334&page=1",
+      "postedLabel": "12:26",
+      "postedAt": "2026-12-01T12:26:36+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T03:27:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135041,
+      "source": "dc",
+      "externalId": "6724335",
+      "title": "안경수 디피 약간 이런 감성을 의도했었나봄",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "14.32",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724335&page=1",
+      "postedLabel": "12:26",
+      "postedAt": "2026-12-01T12:26:44+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T03:27:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135042,
+      "source": "blind",
+      "externalId": "cmt-463416229",
+      "title": "기사에 베스트 댓글 퍼왔어ㅋㅋㅋㅋ",
+      "excerpt": "상철",
+      "author": "l********* 작성자",
+      "company": "삼성전자",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%83%81%EC%B2%A0-u8pz2m3j#463416229",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-01T12:26:50+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T03:27:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -770586,7 +770644,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T12:23:21+09:00"
+      "slowAt": "2026-12-01T12:26:50+09:00"
     },
     "dc": {
       "doneIds": [
