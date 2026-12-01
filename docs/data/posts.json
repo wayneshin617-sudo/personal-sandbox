@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T12:33:09+00:00",
+  "updatedAt": "2026-12-01T12:34:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -788574,6 +788574,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T12:33:09+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135975,
+      "source": "dc",
+      "externalId": "6725051",
+      "title": "찐감자 아줌마 거울사세요 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725051&page=1",
+      "postedLabel": "21:33",
+      "postedAt": "2026-12-01T21:33:52+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T12:34:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -788758,7 +788777,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T21:30:26+09:00"
+      "slowAt": "2026-12-01T21:33:55+09:00"
     },
     "dc": {
       "doneIds": [
@@ -812406,7 +812425,8 @@
         "6725035",
         "6725039",
         "6725041",
-        "6725046"
+        "6725046",
+        "6725048"
       ]
     },
     "blind": {
