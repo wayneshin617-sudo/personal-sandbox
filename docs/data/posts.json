@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T11:02:01+00:00",
+  "updatedAt": "2026-12-01T11:03:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -786198,6 +786198,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T11:02:01+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135853,
+      "source": "dc",
+      "externalId": "cmt-11060184",
+      "title": "ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "옥순이는 좋겠다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724891&page=2#cmt_11060184",
+      "postedLabel": "12.01 19:06:34",
+      "postedAt": "2026-12-01T19:06:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T11:03:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135854,
+      "source": "dc",
+      "externalId": "cmt-11060282",
+      "title": "누구시노 이 여사님들은",
+      "excerpt": "핑클에서 이진 << 이분 탈퇴함?",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724966&page=1#cmt_11060282",
+      "postedLabel": "12.01 20:01:43",
+      "postedAt": "2026-12-01T20:01:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T11:03:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135855,
+      "source": "dc",
+      "externalId": "6724967",
+      "title": "순자는 걍 이게 ㄹㅈㄷ임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724967&page=1",
+      "postedLabel": "20:02",
+      "postedAt": "2026-12-01T20:02:12+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T11:03:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -786382,7 +786441,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T19:59:23+09:00"
+      "slowAt": "2026-12-01T20:02:44+09:00"
     },
     "dc": {
       "doneIds": [
@@ -809987,6 +810046,7 @@
         "6724885",
         "6724886",
         "6724888",
+        "6724891",
         "6724892",
         "6724893",
         "6724903",
@@ -810000,7 +810060,8 @@
         "6724943",
         "6724949",
         "6724950",
-        "6724961"
+        "6724961",
+        "6724966"
       ]
     },
     "blind": {
