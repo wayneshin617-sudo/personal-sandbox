@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T06:03:29+00:00",
+  "updatedAt": "2026-12-01T06:04:29+00:00",
   "posts": [
     {
       "id": 95749,
@@ -775604,6 +775604,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T06:03:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135307,
+      "source": "dc",
+      "externalId": "cmt-11059792",
+      "title": "ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "김성균 졸라웃기네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724448&page=2#cmt_11059792",
+      "postedLabel": "12.01 14:23:59",
+      "postedAt": "2026-12-01T14:23:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T06:04:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135308,
+      "source": "dc",
+      "externalId": "cmt-11059824",
+      "title": "김성균 목이 더 가늘다",
+      "excerpt": "김성균 졸라웃기네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "183.99",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724448&page=2#cmt_11059824",
+      "postedLabel": "12.01 14:38:35",
+      "postedAt": "2026-12-01T14:38:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T06:04:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135309,
+      "source": "dc",
+      "externalId": "6724526",
+      "title": "퐤강이가 갤질 하드라 ㄷㄷ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724526&page=1",
+      "postedLabel": "15:03",
+      "postedAt": "2026-12-01T15:03:28+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T06:04:29+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -775788,7 +775847,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T15:01:12+09:00"
+      "slowAt": "2026-12-01T15:04:13+09:00"
     },
     "dc": {
       "doneIds": [
@@ -799266,6 +799325,7 @@
         "6724433",
         "6724445",
         "6724447",
+        "6724448",
         "6724449",
         "6724454",
         "6724460",
