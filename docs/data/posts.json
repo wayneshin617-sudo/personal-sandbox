@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T15:49:34+00:00",
+  "updatedAt": "2026-12-01T15:51:35+00:00",
   "posts": [
     {
       "id": 95749,
@@ -794920,6 +794920,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T15:49:34+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136300,
+      "source": "dc",
+      "externalId": "cmt-11060732",
+      "title": "순자한테 주는게 아니라 그냥 소속사에 뿌리는거야 소속사에서 나눠서 할당하는거 ㅋ - dc App",
+      "excerpt": "순자 진심 촌스럽고 따라하고샆지않은데 광고주는게 신기할따름",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "39.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725244&page=1#cmt_11060732",
+      "postedLabel": "12.02 00:50:36",
+      "postedAt": "2026-12-02T00:50:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T15:51:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136301,
+      "source": "dc",
+      "externalId": "6725254",
+      "title": "어쩔수가 없다 34영호는 안된다...",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725254&page=1",
+      "postedLabel": "00:51",
+      "postedAt": "2026-12-02T00:51:13+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T15:51:35+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -818814,7 +818853,8 @@
         "6725225",
         "6725232",
         "6725235",
-        "6725242"
+        "6725242",
+        "6725244"
       ]
     },
     "blind": {
