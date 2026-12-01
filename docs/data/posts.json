@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T12:44:44+00:00",
+  "updatedAt": "2026-12-01T12:45:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -789402,6 +789402,26 @@
       "firstSeenAt": "2026-12-01T12:44:44+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 136017,
+      "source": "dc",
+      "externalId": "cmt-11060442",
+      "title": "소속사에서 물어온 광고임",
+      "excerpt": "K2 수지패딩 광고 환연 나연은 블랙 순자는 실버줬네",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725067&page=1#cmt_11060442",
+      "postedLabel": "12.01 21:45:12",
+      "postedAt": "2026-12-01T21:45:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T12:45:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -789586,7 +789606,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T21:42:28+09:00"
+      "slowAt": "2026-12-01T21:45:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -813244,7 +813264,8 @@
         "6725054",
         "6725055",
         "6725061",
-        "6725063"
+        "6725063",
+        "6725067"
       ]
     },
     "blind": {
