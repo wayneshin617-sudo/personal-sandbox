@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T08:04:29+00:00",
+  "updatedAt": "2026-12-01T08:05:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -780287,6 +780287,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T08:04:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135548,
+      "source": "dc",
+      "externalId": "6724712",
+      "title": "옥순아 적당히 쳐먹어 돈도없는데 마운자로",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724712&page=1",
+      "postedLabel": "17:04",
+      "postedAt": "2026-12-01T17:04:24+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T08:05:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135549,
+      "source": "blind",
+      "externalId": "cmt-463448231",
+      "title": "새로만들면 생기지않나?",
+      "excerpt": "여기서",
+      "author": "i*******",
+      "company": "의사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%97%AC%EA%B8%B0%EC%84%9C-13k3xfgv#463448231",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-01T17:05:31+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T08:05:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -780471,7 +780510,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T17:02:56+09:00"
+      "slowAt": "2026-12-01T17:05:31+09:00"
     },
     "dc": {
       "doneIds": [
