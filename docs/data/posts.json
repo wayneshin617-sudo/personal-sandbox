@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T00:03:00+00:00",
+  "updatedAt": "2026-12-01T00:04:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -766041,6 +766041,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T00:03:00+00:00",
       "isSeed": false
+    },
+    {
+      "id": 134817,
+      "source": "dc",
+      "externalId": "6724178",
+      "title": "솔직히 여자도 30후반이나 40대라도",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.221",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724178&page=1",
+      "postedLabel": "09:02",
+      "postedAt": "2026-12-01T09:02:47+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T00:04:01+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -766225,7 +766244,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T09:00:44+09:00"
+      "slowAt": "2026-12-01T09:03:44+09:00"
     },
     "dc": {
       "doneIds": [
@@ -789592,7 +789611,8 @@
         "6724161",
         "6724166",
         "6724168",
-        "6724173"
+        "6724173",
+        "6724175"
       ]
     },
     "blind": {
