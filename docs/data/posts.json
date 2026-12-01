@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T14:30:27+00:00",
+  "updatedAt": "2026-12-01T14:31:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -792617,6 +792617,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T14:30:27+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136181,
+      "source": "dc",
+      "externalId": "cmt-11060660",
+      "title": "내가 엄청 빨아줬었는데 요즘 뭐하시나",
+      "excerpt": "솔직히 얘도 존나 이쁨",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725158&page=1#cmt_11060660",
+      "postedLabel": "12.01 23:30:22",
+      "postedAt": "2026-12-01T23:30:22+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T14:31:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136182,
+      "source": "dc",
+      "externalId": "6725159",
+      "title": "실물 들통 날까봐 라이브도 못하는데 무슨 모델을 한다고",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725159&page=1",
+      "postedLabel": "23:30",
+      "postedAt": "2026-12-01T23:30:32+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T14:31:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 136183,
+      "source": "dc",
+      "externalId": "cmt-11060663",
+      "title": "존잘남이랑 뜨밤 보내겠지",
+      "excerpt": "솔직히 얘도 존나 이쁨",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725158&page=1#cmt_11060663",
+      "postedLabel": "12.01 23:30:45",
+      "postedAt": "2026-12-01T23:30:45+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T14:31:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136184,
+      "source": "dc",
+      "externalId": "6725160",
+      "title": "솔까 나솔 보다 돌앤모가 더 재미있다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "116.44",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725160&page=1",
+      "postedLabel": "23:30",
+      "postedAt": "2026-12-01T23:30:55+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T14:31:28+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -792801,7 +792879,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T23:28:09+09:00"
+      "slowAt": "2026-12-01T23:31:10+09:00"
     },
     "dc": {
       "doneIds": [
@@ -816488,7 +816566,8 @@
         "6725133",
         "6725139",
         "6725149",
-        "6725153"
+        "6725153",
+        "6725158"
       ]
     },
     "blind": {
