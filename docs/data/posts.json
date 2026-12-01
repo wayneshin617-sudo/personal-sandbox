@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T12:41:42+00:00",
+  "updatedAt": "2026-12-01T12:42:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -789146,6 +789146,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T12:41:42+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136004,
+      "source": "dc",
+      "externalId": "cmt-11060336",
+      "title": "먹버도 아니고 먹뱉 ㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "퐁호도 두달만에 먹뱉 ㅋㅋㅋㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725009&page=1#cmt_11060336",
+      "postedLabel": "12.01 20:42:57",
+      "postedAt": "2026-12-01T20:42:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T12:42:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136005,
+      "source": "blind",
+      "externalId": "cmt-463475363",
+      "title": "따로 관리 안할거같은데 동암이지",
+      "excerpt": "와 근데 34기 상철 동안아님?",
+      "author": "R*****",
+      "company": "삼성전자",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%99%80-%EA%B7%BC%EB%8D%B0-34%EA%B8%B0-%EC%83%81%EC%B2%A0-%EB%8F%99%EC%95%88%EC%95%84%EB%8B%98-6il25wcu#463475363",
+      "postedLabel": "52분",
+      "postedAt": "2026-12-01T20:50:28+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T12:42:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136006,
+      "source": "dc",
+      "externalId": "cmt-11060394",
+      "title": "내 말이 아주 끈질겨",
+      "excerpt": "이제 곧 34기 끝나가는데 아직도 31기 타령이노",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724951&page=2#cmt_11060394",
+      "postedLabel": "12.01 21:16:12",
+      "postedAt": "2026-12-01T21:16:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T12:42:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136007,
+      "source": "dc",
+      "externalId": "6725063",
+      "title": "협찬광고다 순천지야",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725063&page=1",
+      "postedLabel": "21:41",
+      "postedAt": "2026-12-01T21:41:33+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T12:42:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 136008,
+      "source": "dc",
+      "externalId": "6725064",
+      "title": "짭숙이 임성한 드라마 등장 인물 같음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725064&page=1",
+      "postedLabel": "21:42",
+      "postedAt": "2026-12-01T21:42:06+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T12:42:44+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -789330,7 +789428,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T21:39:55+09:00"
+      "slowAt": "2026-12-01T21:42:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -812953,6 +813051,7 @@
         "6724947",
         "6724949",
         "6724950",
+        "6724951",
         "6724956",
         "6724961",
         "6724964",
@@ -812970,6 +813069,7 @@
         "6725001",
         "6725004",
         "6725006",
+        "6725009",
         "6725011",
         "6725018",
         "6725019",
@@ -812983,7 +813083,8 @@
         "6725048",
         "6725052",
         "6725054",
-        "6725055"
+        "6725055",
+        "6725061"
       ]
     },
     "blind": {
