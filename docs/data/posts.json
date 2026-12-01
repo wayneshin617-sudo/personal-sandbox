@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T01:43:56+00:00",
+  "updatedAt": "2026-12-01T01:45:09+00:00",
   "posts": [
     {
       "id": 95749,
@@ -768186,6 +768186,45 @@
       "firstSeenAt": "2026-12-01T01:43:56+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 134926,
+      "source": "dc",
+      "externalId": "cmt-11059449",
+      "title": "기괴하게 생겼다",
+      "excerpt": "보정 최대치 순자",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "180.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724155&page=2#cmt_11059449",
+      "postedLabel": "12.01 10:16:08",
+      "postedAt": "2026-12-01T10:16:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T01:45:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 134927,
+      "source": "dc",
+      "externalId": "6724239",
+      "title": "근데 옥순이 까도 아무런 타격이없는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724239&page=1",
+      "postedLabel": "10:44",
+      "postedAt": "2026-12-01T10:44:38+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T01:45:09+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -791741,6 +791780,7 @@
         "6724150",
         "6724151",
         "6724152",
+        "6724155",
         "6724158",
         "6724161",
         "6724162",
