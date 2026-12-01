@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T08:01:56+00:00",
+  "updatedAt": "2026-12-01T08:03:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -780133,6 +780133,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T08:01:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135540,
+      "source": "dc",
+      "externalId": "6724704",
+      "title": "방금 맹호 남색코트입은 사진 ㄹㅇ 경지처럼",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724704&page=1",
+      "postedLabel": "17:01",
+      "postedAt": "2026-12-01T17:01:45+09:00",
+      "views": 9,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T08:03:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135541,
+      "source": "dc",
+      "externalId": "6724706",
+      "title": "경수 저 흙내나는 검정코트",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724706&page=1",
+      "postedLabel": "17:02",
+      "postedAt": "2026-12-01T17:02:45+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T08:03:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135542,
+      "source": "dc",
+      "externalId": "6724707",
+      "title": "순자는 근데 돈이 어디서 나서",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724707&page=1",
+      "postedLabel": "17:02",
+      "postedAt": "2026-12-01T17:02:46+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T08:03:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135543,
+      "source": "dc",
+      "externalId": "cmt-11060011",
+      "title": "백순데 방값은 어떡함? 순자가 혼자 먹여살림?",
+      "excerpt": "경수가 결혼 망설이는 이유중에",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724703&page=1#cmt_11060011",
+      "postedLabel": "12.01 17:02:55",
+      "postedAt": "2026-12-01T17:02:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T08:03:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -780317,7 +780394,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T17:00:23+09:00"
+      "slowAt": "2026-12-01T17:02:56+09:00"
     },
     "dc": {
       "doneIds": [
@@ -803866,7 +803943,8 @@
         "6724673",
         "6724686",
         "6724695",
-        "6724699"
+        "6724699",
+        "6724703"
       ]
     },
     "blind": {
