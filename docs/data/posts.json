@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T02:55:46+00:00",
+  "updatedAt": "2026-12-01T02:56:47+00:00",
   "posts": [
     {
       "id": 95749,
@@ -769727,6 +769727,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T02:55:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135005,
+      "source": "dc",
+      "externalId": "6724301",
+      "title": "원래 여자들은 '나쁜 남자'만 좋아함 ㅎㅎㅎ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.189",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724301&page=1",
+      "postedLabel": "11:55",
+      "postedAt": "2026-12-01T11:55:34+09:00",
+      "views": 14,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-01T02:56:47+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135006,
+      "source": "dc",
+      "externalId": "cmt-11059565",
+      "title": "이거 진짜예요??",
+      "excerpt": "원래 여자들은 '나쁜 남자'만 좋아함 ㅎㅎㅎ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.119",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724301&page=1#cmt_11059565",
+      "postedLabel": "12.01 11:56:09",
+      "postedAt": "2026-12-01T11:56:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T02:56:47+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -793327,7 +793366,8 @@
         "6724289",
         "6724291",
         "6724295",
-        "6724296"
+        "6724296",
+        "6724301"
       ]
     },
     "blind": {
