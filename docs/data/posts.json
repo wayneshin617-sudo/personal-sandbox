@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T16:58:19+00:00",
+  "updatedAt": "2026-12-01T17:05:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -795760,6 +795760,26 @@
       "firstSeenAt": "2026-12-01T16:58:19+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 136343,
+      "source": "dc",
+      "externalId": "cmt-11060756",
+      "title": "ㅅㅅ",
+      "excerpt": "이 정도 긴장감은 있어야 재밌지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.142",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725278&page=1#cmt_11060756",
+      "postedLabel": "12.02 02:04:23",
+      "postedAt": "2026-12-02T02:04:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T17:05:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -795871,7 +795891,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-02T02:01:29+09:00"
+      "slowAt": "2026-12-02T02:04:58+09:00"
     },
     "ig": {
       "doneIds": [
@@ -819669,7 +819689,8 @@
         "6725256",
         "6725258",
         "6725261",
-        "6725265"
+        "6725265",
+        "6725278"
       ]
     },
     "blind": {
