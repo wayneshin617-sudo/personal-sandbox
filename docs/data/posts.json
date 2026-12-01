@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T03:01:46+00:00",
+  "updatedAt": "2026-12-01T03:02:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -769900,6 +769900,45 @@
       "firstSeenAt": "2026-12-01T03:01:46+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 135014,
+      "source": "dc",
+      "externalId": "cmt-11059572",
+      "title": "나 장사 안된다 광고하는 꼴",
+      "excerpt": "경수는 참투명해서 좋아",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "180.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724305&page=1#cmt_11059572",
+      "postedLabel": "12.01 12:01:55",
+      "postedAt": "2026-12-01T12:01:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T03:02:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135015,
+      "source": "dc",
+      "externalId": "6724311",
+      "title": "나는솔로 새기수 통영서 찍는듯 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724311&page=1",
+      "postedLabel": "12:02",
+      "postedAt": "2026-12-01T12:02:11+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T03:02:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -793501,7 +793540,8 @@
         "6724291",
         "6724295",
         "6724296",
-        "6724301"
+        "6724301",
+        "6724305"
       ]
     },
     "blind": {
