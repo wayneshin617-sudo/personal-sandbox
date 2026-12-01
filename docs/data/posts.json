@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T14:11:07+00:00",
+  "updatedAt": "2026-12-01T14:13:27+00:00",
   "posts": [
     {
       "id": 95749,
@@ -791891,6 +791891,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T14:11:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136144,
+      "source": "dc",
+      "externalId": "cmt-11060607",
+      "title": "내가 그거 보다 껐음 설레긴 뭘 설레 거기도 빌런으로 인기 끄는데 알바 선장에게 설레겠어 자칭 아이유한테 설레겠어",
+      "excerpt": "34영호는 진짜 심각함 옆동네 모쏠보다 설레임없슴",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725139&page=1#cmt_11060607",
+      "postedLabel": "12.01 23:12:16",
+      "postedAt": "2026-12-01T23:12:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T14:13:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136145,
+      "source": "blind",
+      "externalId": "cmt-463499751",
+      "title": "오시리아면 차로 해운대에서 10분",
+      "excerpt": "계결 영숙이",
+      "author": "n*********",
+      "company": "국민건강보험공단",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B3%84%EA%B2%B0-%EC%98%81%EC%88%99%EC%9D%B4-6hvw77lj#463499751",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-01T23:13:09+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T14:13:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -792075,7 +792115,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T23:09:39+09:00"
+      "slowAt": "2026-12-01T23:13:09+09:00"
     },
     "dc": {
       "doneIds": [
@@ -815757,7 +815797,8 @@
         "6725112",
         "6725113",
         "6725127",
-        "6725133"
+        "6725133",
+        "6725139"
       ]
     },
     "blind": {
