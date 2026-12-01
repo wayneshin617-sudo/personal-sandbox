@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T05:05:57+00:00",
+  "updatedAt": "2026-12-01T05:07:27+00:00",
   "posts": [
     {
       "id": 95749,
@@ -773660,6 +773660,46 @@
       "firstSeenAt": "2026-12-01T05:05:57+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 135207,
+      "source": "dc",
+      "externalId": "cmt-11059701",
+      "title": "영숙한테 하는거 보면 만만한 사람한테 행동 어떻게 나올지 대강 보여서 좀 그래",
+      "excerpt": "영수는 볼수록 별로네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.133",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724372&page=2#cmt_11059701",
+      "postedLabel": "12.01 13:27:57",
+      "postedAt": "2026-12-01T13:27:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T05:07:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135208,
+      "source": "dc",
+      "externalId": "cmt-11059769",
+      "title": "자기는 순자 아니고 순자지인이라고 그랫는데 찾아봐 순자응원하니까 사준다고 한거 같음",
+      "excerpt": "58.29 정병러랑 말투 다름 근데 ^^ 이거 쓰는거 같기도하고",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724447&page=1#cmt_11059769",
+      "postedLabel": "12.01 14:07:07",
+      "postedAt": "2026-12-01T14:07:07+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T05:07:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -773844,7 +773884,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T14:04:24+09:00"
+      "slowAt": "2026-12-01T14:07:11+09:00"
     },
     "dc": {
       "doneIds": [
@@ -797299,6 +797339,7 @@
         "6724363",
         "6724364",
         "6724369",
+        "6724372",
         "6724375",
         "6724382",
         "6724384",
