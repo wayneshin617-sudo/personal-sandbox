@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T11:21:10+00:00",
+  "updatedAt": "2026-12-01T11:23:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -786817,6 +786817,45 @@
       "firstSeenAt": "2026-12-01T11:21:10+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 135885,
+      "source": "dc",
+      "externalId": "cmt-11060304",
+      "title": "제정신 아닌년도 강제로 주도록 똑같은 원칙을 세우는게 맞지",
+      "excerpt": "밑에 글 보고 든 생각 양육비",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724988&page=1#cmt_11060304",
+      "postedLabel": "12.01 20:22:01",
+      "postedAt": "2026-12-01T20:22:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T11:23:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135886,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%98%81%EC%88%98%ED%95%A0%EC%95%84%EB%B2%84%EC%A7%80-%ED%98%BC%EC%9E%A3%EB%A7%90-%EC%99%9C%EC%A0%80%EB%A6%AC-%EB%A7%8E%EC%95%84-rauial3j",
+      "title": "영수할아버지 혼잣말 왜저리 많아??",
+      "excerpt": "촬영이어서 저런거야??",
+      "author": "I*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%88%98%ED%95%A0%EC%95%84%EB%B2%84%EC%A7%80-%ED%98%BC%EC%9E%A3%EB%A7%90-%EC%99%9C%EC%A0%80%EB%A6%AC-%EB%A7%8E%EC%95%84-rauial3j",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-01T20:22:56+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-01T11:23:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -786928,7 +786967,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-01T20:19:55+09:00"
+      "slowAt": "2026-12-01T20:22:56+09:00"
     },
     "ig": {
       "doneIds": [
@@ -810627,7 +810666,8 @@
         "6724967",
         "6724978",
         "6724979",
-        "6724981"
+        "6724981",
+        "6724988"
       ]
     },
     "blind": {
