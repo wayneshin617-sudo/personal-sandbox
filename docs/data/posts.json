@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T03:47:10+00:00",
+  "updatedAt": "2026-12-01T03:48:09+00:00",
   "posts": [
     {
       "id": 95749,
@@ -771165,6 +771165,45 @@
       "recommends": 0,
       "comments": null,
       "firstSeenAt": "2026-12-01T03:47:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135079,
+      "source": "dc",
+      "externalId": "6724359",
+      "title": "경순자가 왜 자기들만 사는 길을 택했는지 아직도 모르냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724359&page=1",
+      "postedLabel": "12:47",
+      "postedAt": "2026-12-01T12:47:40+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T03:48:09+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135080,
+      "source": "dc",
+      "externalId": "cmt-11059648",
+      "title": "일본 임장 다니고 그러는 게 일본에 마음이 있는 게 보여",
+      "excerpt": "34기 순자는 본인은 도쿄 갈 생각 없다고 와야 된다고 했는데",
+      "author": "oo",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724357&page=1#cmt_11059648",
+      "postedLabel": "12.01 12:47:53",
+      "postedAt": "2026-12-01T12:47:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T03:48:09+00:00",
       "isSeed": false,
       "kind": "reply"
     }
