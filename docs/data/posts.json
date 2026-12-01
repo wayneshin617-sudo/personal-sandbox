@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T15:24:59+00:00",
+  "updatedAt": "2026-12-01T15:27:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -794434,6 +794434,25 @@
       "firstSeenAt": "2026-12-01T15:24:59+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 136275,
+      "source": "dc",
+      "externalId": "6725232",
+      "title": "여자는 꼭 슬렌더 만나라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "116.126",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725232&page=1",
+      "postedLabel": "00:26",
+      "postedAt": "2026-12-02T00:26:33+09:00",
+      "views": 12,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T15:27:34+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -794618,7 +794637,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T00:24:41+09:00"
+      "slowAt": "2026-12-02T00:27:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -834201,7 +834220,8 @@
         "4423590228",
         "4423725485",
         "4423764659",
-        "4423789722"
+        "4423789722",
+        "4423937811"
       ]
     },
     "keep": "v2",
