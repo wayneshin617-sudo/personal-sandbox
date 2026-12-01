@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T08:42:39+00:00",
+  "updatedAt": "2026-12-01T08:44:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -781785,6 +781785,45 @@
       "firstSeenAt": "2026-12-01T08:42:39+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 135625,
+      "source": "dc",
+      "externalId": "cmt-11060070",
+      "title": "사겼어? - dc App",
+      "excerpt": "조지 아직도 순무랑 사귀냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724762&page=1#cmt_11060070",
+      "postedLabel": "12.01 17:43:31",
+      "postedAt": "2026-12-01T17:43:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T08:44:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135626,
+      "source": "dc",
+      "externalId": "6724766",
+      "title": "요즘은 같은기수끼리 결혼한경우 없어?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "116.127",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724766&page=1",
+      "postedLabel": "17:44",
+      "postedAt": "2026-12-01T17:44:13+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T08:44:40+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -781969,7 +782008,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T17:41:24+09:00"
+      "slowAt": "2026-12-01T17:44:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -805533,7 +805572,8 @@
         "6724745",
         "6724746",
         "6724749",
-        "6724755"
+        "6724755",
+        "6724762"
       ]
     },
     "blind": {
