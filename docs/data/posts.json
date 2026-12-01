@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T07:12:59+00:00",
+  "updatedAt": "2026-12-01T07:13:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -777998,6 +777998,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T07:12:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135430,
+      "source": "dc",
+      "externalId": "cmt-11059952",
+      "title": "90%받고 1+1하면 생각해볼께...",
+      "excerpt": "뿔테 90퍼센트 하면 하나살께",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "1.215",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724616&page=1#cmt_11059952",
+      "postedLabel": "12.01 16:12:56",
+      "postedAt": "2026-12-01T16:12:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:13:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135431,
+      "source": "dc",
+      "externalId": "6724618",
+      "title": "순자는 결혼 누구보다 하고 싶을건데 ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724618&page=1",
+      "postedLabel": "16:13",
+      "postedAt": "2026-12-01T16:13:05+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:13:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -778109,7 +778148,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-01T16:10:43+09:00"
+      "slowAt": "2026-12-01T16:13:43+09:00"
     },
     "ig": {
       "doneIds": [
@@ -801708,7 +801747,8 @@
         "6724600",
         "6724602",
         "6724607",
-        "6724609"
+        "6724609",
+        "6724616"
       ]
     },
     "blind": {
