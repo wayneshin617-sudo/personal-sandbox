@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T12:56:45+00:00",
+  "updatedAt": "2026-12-01T12:57:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -789856,6 +789856,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T12:56:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136040,
+      "source": "blind",
+      "externalId": "cmt-463481292",
+      "title": "내가 보기엔 생각보다 인기가 있는 거 같은데...? 오히려 인기가 있어서 당황스러운데.",
+      "excerpt": "34기 상철 얘는 왜 인기가 없는거임?",
+      "author": "!*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EC%83%81%EC%B2%A0-%EC%96%98%EB%8A%94-%EC%99%9C-%EC%9D%B8%EA%B8%B0%EA%B0%80-%EC%97%86%EB%8A%94%EA%B1%B0%EC%9E%84-m8mywj7m#463481292",
+      "postedLabel": "30분",
+      "postedAt": "2026-12-01T21:27:27+09:00",
+      "views": null,
+      "recommends": 7,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T12:57:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136041,
+      "source": "dc",
+      "externalId": "cmt-11060474",
+      "title": "바꿔야되는게 그거뿐일까 - dc App",
+      "excerpt": "쥐우성은 좀 바꿔야할게",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725073&page=1#cmt_11060474",
+      "postedLabel": "12.01 21:56:40",
+      "postedAt": "2026-12-01T21:56:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T12:57:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136042,
+      "source": "dc",
+      "externalId": "6725078",
+      "title": "돌싱N모솔 좌표",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.151",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725078&page=1",
+      "postedLabel": "21:56",
+      "postedAt": "2026-12-01T21:56:51+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T12:57:44+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -790040,7 +790099,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T21:54:28+09:00"
+      "slowAt": "2026-12-01T21:57:28+09:00"
     },
     "dc": {
       "doneIds": [
