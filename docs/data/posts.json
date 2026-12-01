@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T06:12:14+00:00",
+  "updatedAt": "2026-12-01T06:13:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -775897,6 +775897,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T06:12:14+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135322,
+      "source": "dc",
+      "externalId": "cmt-11059868",
+      "title": "ㅋㅋㅋㅋㅋ",
+      "excerpt": "퐁호는 1달 뒤면 36인데 애미없으면 뭘 못함?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724536&page=1#cmt_11059868",
+      "postedLabel": "12.01 15:12:02",
+      "postedAt": "2026-12-01T15:12:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T06:13:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135323,
+      "source": "dc",
+      "externalId": "6724537",
+      "title": "근데 퐁맙소 저격과는 별개로 퐁맙소안경이 더이쁨",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724537&page=1",
+      "postedLabel": "15:12",
+      "postedAt": "2026-12-01T15:12:48+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T06:13:31+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -776081,7 +776120,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T15:10:40+09:00"
+      "slowAt": "2026-12-01T15:13:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -799580,7 +799619,8 @@
         "6724517",
         "6724524",
         "6724533",
-        "6724534"
+        "6724534",
+        "6724536"
       ]
     },
     "blind": {
