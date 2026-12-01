@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T18:19:32+00:00",
+  "updatedAt": "2026-12-01T18:59:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -796110,6 +796110,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T18:19:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136361,
+      "source": "dc",
+      "externalId": "6725292",
+      "title": "옥천지들 순자는 신경도 안쓰는데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.159",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725292&page=1",
+      "postedLabel": "03:59",
+      "postedAt": "2026-12-02T03:59:34+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T18:59:58+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -820029,7 +820048,8 @@
         "6725280",
         "6725282",
         "6725285",
-        "6725289"
+        "6725289",
+        "6725291"
       ]
     },
     "blind": {
