@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T16:13:33+00:00",
+  "updatedAt": "2026-12-01T16:15:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -795153,6 +795153,45 @@
       "firstSeenAt": "2026-12-01T16:13:33+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 136312,
+      "source": "dc",
+      "externalId": "cmt-11060710",
+      "title": "돈벌이에 아무 도움도 안되는데 계속 만나는게 무슨 의미가 있을까",
+      "excerpt": "장사 1번 망하고 남자 너무 차가워짐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725227&page=1#cmt_11060710",
+      "postedLabel": "12.02 00:30:27",
+      "postedAt": "2026-12-02T00:30:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T16:15:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136313,
+      "source": "dc",
+      "externalId": "6725262",
+      "title": "이 책 하나 장만해두셈",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725262&page=1",
+      "postedLabel": "01:14",
+      "postedAt": "2026-12-02T01:14:31+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T16:15:34+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -819047,6 +819086,7 @@
         "6725223",
         "6725224",
         "6725225",
+        "6725227",
         "6725232",
         "6725235",
         "6725242",
