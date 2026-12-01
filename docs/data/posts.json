@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T05:27:28+00:00",
+  "updatedAt": "2026-12-01T05:28:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -774419,6 +774419,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T05:27:28+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135246,
+      "source": "blind",
+      "externalId": "cmt-463427092",
+      "title": "남출들하고 같이 못어울리는 이유알것같아",
+      "excerpt": "다들 상처받을 받을 준비해",
+      "author": "r****",
+      "company": "포스코인터내셔널",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%8B%A4%EB%93%A4-%EC%83%81%EC%B2%98%EB%B0%9B%EC%9D%84-%EB%B0%9B%EC%9D%84-%EC%A4%80%EB%B9%84%ED%95%B4-wlzvzrjl#463427092",
+      "postedLabel": "27분",
+      "postedAt": "2026-12-01T14:01:11+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T05:28:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135247,
+      "source": "dc",
+      "externalId": "cmt-11059800",
+      "title": "1월말까지 진짜 17부작인지...",
+      "excerpt": "34기가 노잼인 이유=영호 진정성도 없고 여자들도 몸사림",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724476&page=1#cmt_11059800",
+      "postedLabel": "12.01 14:27:45",
+      "postedAt": "2026-12-01T14:27:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T05:28:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135248,
+      "source": "dc",
+      "externalId": "6724481",
+      "title": "그 커플은 그냥 세상을 너무 쉽게 본거야",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724481&page=1",
+      "postedLabel": "14:27",
+      "postedAt": "2026-12-01T14:27:54+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T05:28:28+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -774603,7 +774662,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T14:25:11+09:00"
+      "slowAt": "2026-12-01T14:28:11+09:00"
     },
     "dc": {
       "doneIds": [
@@ -798081,7 +798140,8 @@
         "6724460",
         "6724465",
         "6724466",
-        "6724468"
+        "6724468",
+        "6724476"
       ]
     },
     "blind": {
