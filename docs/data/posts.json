@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T06:02:29+00:00",
+  "updatedAt": "2026-12-01T06:03:29+00:00",
   "posts": [
     {
       "id": 95749,
@@ -775584,6 +775584,25 @@
       "recommends": 1,
       "comments": 1,
       "firstSeenAt": "2026-12-01T06:02:29+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135306,
+      "source": "dc",
+      "externalId": "6724525",
+      "title": "순자 자산 얼마되는데 재테크 해논거 있다고",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724525&page=1",
+      "postedLabel": "15:02",
+      "postedAt": "2026-12-01T15:02:46+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T06:03:29+00:00",
       "isSeed": false
     }
   ],
