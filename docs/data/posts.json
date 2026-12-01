@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T14:24:26+00:00",
+  "updatedAt": "2026-12-01T14:25:27+00:00",
   "posts": [
     {
       "id": 95749,
@@ -792423,6 +792423,45 @@
       "firstSeenAt": "2026-12-01T14:24:26+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 136171,
+      "source": "dc",
+      "externalId": "6725153",
+      "title": "나는 34영호 현숙 ㅈㄴ 설레는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725153&page=1",
+      "postedLabel": "23:24",
+      "postedAt": "2026-12-01T23:24:10+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-01T14:25:27+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 136172,
+      "source": "dc",
+      "externalId": "cmt-11060651",
+      "title": "ㅇㅈ",
+      "excerpt": "나는 34영호 현숙 ㅈㄴ 설레는데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725153&page=1#cmt_11060651",
+      "postedLabel": "12.01 23:24:24",
+      "postedAt": "2026-12-01T23:24:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T14:25:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -792607,7 +792646,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T23:22:10+09:00"
+      "slowAt": "2026-12-01T23:25:10+09:00"
     },
     "dc": {
       "doneIds": [
@@ -816293,7 +816332,8 @@
         "6725127",
         "6725133",
         "6725139",
-        "6725149"
+        "6725149",
+        "6725153"
       ]
     },
     "blind": {
