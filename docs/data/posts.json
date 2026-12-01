@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T12:02:09+00:00",
+  "updatedAt": "2026-12-01T12:03:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -788106,6 +788106,45 @@
       "recommends": 1,
       "comments": null,
       "firstSeenAt": "2026-12-01T12:02:09+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135951,
+      "source": "dc",
+      "externalId": "cmt-11060328",
+      "title": "본인은 이쁘다고 생각하던데?",
+      "excerpt": "순자는 걍 이게 ㄹㅈㄷ임",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "211.213",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724967&page=1#cmt_11060328",
+      "postedLabel": "12.01 20:37:51",
+      "postedAt": "2026-12-01T20:37:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T12:03:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135952,
+      "source": "dc",
+      "externalId": "6725029",
+      "title": "지금보니까 영호는 순자 보험용인듯",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725029&page=1",
+      "postedLabel": "21:02",
+      "postedAt": "2026-12-01T21:02:01+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T12:03:10+00:00",
       "isSeed": false
     }
   ],
