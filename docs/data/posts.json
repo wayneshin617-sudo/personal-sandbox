@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T09:50:58+00:00",
+  "updatedAt": "2026-12-01T09:51:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -784009,6 +784009,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T09:50:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135740,
+      "source": "dc",
+      "externalId": "6724877",
+      "title": "순자는 멍청해 순자밥상 같은거 런칭했으면",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724877&page=1",
+      "postedLabel": "18:51",
+      "postedAt": "2026-12-01T18:51:00+09:00",
+      "views": 6,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T09:51:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135741,
+      "source": "dc",
+      "externalId": "cmt-11060151",
+      "title": "와 통찰력 지림",
+      "excerpt": "옥팔계 자기파괴적 결핍과 열등감",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724874&page=1#cmt_11060151",
+      "postedLabel": "12.01 18:51:08",
+      "postedAt": "2026-12-01T18:51:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T09:51:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135742,
+      "source": "dc",
+      "externalId": "cmt-11060152",
+      "title": "ㄹㅇ",
+      "excerpt": "옥팔계 자기파괴적 결핍과 열등감",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724874&page=1#cmt_11060152",
+      "postedLabel": "12.01 18:51:29",
+      "postedAt": "2026-12-01T18:51:29+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T09:51:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -784193,7 +784252,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T18:48:41+09:00"
+      "slowAt": "2026-12-01T18:51:40+09:00"
     },
     "dc": {
       "doneIds": [
@@ -807786,7 +807845,8 @@
         "6724848",
         "6724856",
         "6724864",
-        "6724868"
+        "6724868",
+        "6724874"
       ]
     },
     "blind": {
