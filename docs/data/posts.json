@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T07:35:59+00:00",
+  "updatedAt": "2026-12-01T07:36:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -779011,6 +779011,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T07:35:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135482,
+      "source": "dc",
+      "externalId": "cmt-11059834",
+      "title": "ㅇㅇ 나솔 포함",
+      "excerpt": "구슬 가방이 걸린다 싶더니",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724495&page=3#cmt_11059834",
+      "postedLabel": "12.01 14:43:41",
+      "postedAt": "2026-12-01T14:43:41+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:36:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135483,
+      "source": "dc",
+      "externalId": "cmt-11059835",
+      "title": "나솔이후 자기 본업만하는 출연진 섭외해야돼 공구.자기일 홍보목적인 사람은 걸러야돼",
+      "excerpt": "구슬 가방이 걸린다 싶더니",
+      "author": "나갤러4",
+      "company": "",
+      "ip": "121.54",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724495&page=3#cmt_11059835",
+      "postedLabel": "12.01 14:44:10",
+      "postedAt": "2026-12-01T14:44:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:36:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135484,
+      "source": "dc",
+      "externalId": "cmt-11059986",
+      "title": "병신 지랄노노 서울 데이트는 방송끝난후 하던건데ㅋㅋㅋ",
+      "excerpt": "그래도 순까단 덕분에 순자 서울에서 데이트한다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724649&page=1#cmt_11059986",
+      "postedLabel": "12.01 16:36:24",
+      "postedAt": "2026-12-01T16:36:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:36:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -802735,7 +802795,8 @@
         "6724629",
         "6724636",
         "6724637",
-        "6724646"
+        "6724646",
+        "6724649"
       ]
     },
     "blind": {
