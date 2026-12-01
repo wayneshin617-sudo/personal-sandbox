@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T05:04:42+00:00",
+  "updatedAt": "2026-12-01T05:05:57+00:00",
   "posts": [
     {
       "id": 95749,
@@ -773582,6 +773582,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T05:04:42+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135203,
+      "source": "dc",
+      "externalId": "cmt-11059724",
+      "title": "성괴",
+      "excerpt": "폭렬이랑 잘해볼 맘이 없고 지금 연기중인게",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724316&page=3#cmt_11059724",
+      "postedLabel": "12.01 13:38:18",
+      "postedAt": "2026-12-01T13:38:18+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T05:05:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135204,
+      "source": "dc",
+      "externalId": "6724450",
+      "title": "쥐우성은 일어나지마자 입냄개나게 가까이 저러냐??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724450&page=1",
+      "postedLabel": "14:04",
+      "postedAt": "2026-12-01T14:04:43+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T05:05:57+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135205,
+      "source": "dc",
+      "externalId": "6724451",
+      "title": "늙은여자와 사귀면 전남친들의 모든 장점을 이겨야함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724451&page=1",
+      "postedLabel": "14:05",
+      "postedAt": "2026-12-01T14:05:03+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T05:05:57+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135206,
+      "source": "dc",
+      "externalId": "cmt-11059766",
+      "title": "왜 사주는데?",
+      "excerpt": "58.29 정병러랑 말투 다름 근데 ^^ 이거 쓰는거 같기도하고",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724447&page=1#cmt_11059766",
+      "postedLabel": "12.01 14:05:20",
+      "postedAt": "2026-12-01T14:05:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T05:05:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -773693,7 +773771,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-01T14:03:07+09:00"
+      "slowAt": "2026-12-01T14:05:41+09:00"
     },
     "ig": {
       "doneIds": [
@@ -797200,6 +797278,7 @@
         "6724307",
         "6724309",
         "6724313",
+        "6724316",
         "6724320",
         "6724322",
         "6724324",
@@ -797231,7 +797310,8 @@
         "6724423",
         "6724429",
         "6724433",
-        "6724445"
+        "6724445",
+        "6724447"
       ]
     },
     "blind": {
