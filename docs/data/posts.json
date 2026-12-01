@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T08:21:39+00:00",
+  "updatedAt": "2026-12-01T08:22:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -781220,6 +781220,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T08:21:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135596,
+      "source": "blind",
+      "externalId": "cmt-463448635",
+      "title": "와 진짜 짜증나더라 사랑 받을 자격이 있다고 ㅎㅎㅎ",
+      "excerpt": "맹숙이아줌마 진짜 질린다",
+      "author": "h***",
+      "company": "LG유플러스",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%A7%B9%EC%88%99%EC%9D%B4%EC%95%84%EC%A4%8C%EB%A7%88-%EC%A7%84%EC%A7%9C-%EC%A7%88%EB%A6%B0%EB%8B%A4-oan478qg#463448635",
+      "postedLabel": "13분",
+      "postedAt": "2026-12-01T17:09:23+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T08:22:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135597,
+      "source": "dc",
+      "externalId": "6724745",
+      "title": "93년생 여자인데 명품 하나도 없어",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724745&page=1",
+      "postedLabel": "17:21",
+      "postedAt": "2026-12-01T17:21:45+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-01T08:22:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135598,
+      "source": "dc",
+      "externalId": "cmt-11060037",
+      "title": "그래 나랑 사귀자",
+      "excerpt": "93년생 여자인데 명품 하나도 없어",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.236",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724745&page=1#cmt_11060037",
+      "postedLabel": "12.01 17:22:10",
+      "postedAt": "2026-12-01T17:22:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T08:22:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -804961,7 +805020,8 @@
         "6724709",
         "6724718",
         "6724725",
-        "6724736"
+        "6724736",
+        "6724745"
       ]
     },
     "blind": {
