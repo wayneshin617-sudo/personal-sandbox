@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T07:10:59+00:00",
+  "updatedAt": "2026-12-01T07:11:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -777921,6 +777921,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T07:10:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135426,
+      "source": "dc",
+      "externalId": "cmt-11059951",
+      "title": "왜 저격한거임????경수가 뭔 잘못했는데",
+      "excerpt": "# 킹영호햄 ㅅㅅㅅ 디자인페스티발... 안경....",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724609&page=1#cmt_11059951",
+      "postedLabel": "12.01 16:11:13",
+      "postedAt": "2026-12-01T16:11:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:11:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135427,
+      "source": "dc",
+      "externalId": "6724615",
+      "title": "경수의 진정성 입증은 순자랑 결혼하는 것 말고는 없음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.201",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724615&page=1",
+      "postedLabel": "16:11",
+      "postedAt": "2026-12-01T16:11:35+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:11:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -778105,7 +778144,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T16:08:42+09:00"
+      "slowAt": "2026-12-01T16:11:42+09:00"
     },
     "dc": {
       "doneIds": [
@@ -801630,7 +801669,8 @@
         "6724597",
         "6724600",
         "6724602",
-        "6724607"
+        "6724607",
+        "6724609"
       ]
     },
     "blind": {
