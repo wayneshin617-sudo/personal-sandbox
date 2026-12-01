@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T15:27:34+00:00",
+  "updatedAt": "2026-12-01T15:28:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -794453,6 +794453,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T15:27:34+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136276,
+      "source": "dc",
+      "externalId": "cmt-11060709",
+      "title": "언럭키 러시아여자",
+      "excerpt": "여자는 꼭 슬렌더 만나라",
+      "author": "친하게지내자",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725232&page=1#cmt_11060709",
+      "postedLabel": "12.02 00:27:44",
+      "postedAt": "2026-12-02T00:27:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T15:28:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136277,
+      "source": "dc",
+      "externalId": "6725233",
+      "title": "멀쩡한 이름 두번 개명한건 정상이 아님.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "180.80",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725233&page=1",
+      "postedLabel": "00:28",
+      "postedAt": "2026-12-02T00:28:08+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T15:28:53+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -794564,7 +794603,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-02T00:26:00+09:00"
+      "slowAt": "2026-12-02T00:28:35+09:00"
     },
     "ig": {
       "doneIds": [
@@ -818341,7 +818380,8 @@
         "6725206",
         "6725217",
         "6725224",
-        "6725225"
+        "6725225",
+        "6725232"
       ]
     },
     "blind": {
