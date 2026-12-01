@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T05:49:29+00:00",
+  "updatedAt": "2026-12-01T05:50:29+00:00",
   "posts": [
     {
       "id": 95749,
@@ -775197,6 +775197,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T05:49:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135286,
+      "source": "dc",
+      "externalId": "cmt-11059847",
+      "title": "더글로리들 지금까지도 더글로리함",
+      "excerpt": "더글로리 <- 별명하나는 기막히게 잘붙였노",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "169.211",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724510&page=1#cmt_11059847",
+      "postedLabel": "12.01 14:50:02",
+      "postedAt": "2026-12-01T14:50:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T05:50:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -775308,7 +775328,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-01T14:47:12+09:00"
+      "slowAt": "2026-12-01T14:50:12+09:00"
     },
     "ig": {
       "doneIds": [
@@ -798869,7 +798889,8 @@
         "6724486",
         "6724488",
         "6724495",
-        "6724504"
+        "6724504",
+        "6724510"
       ]
     },
     "blind": {
