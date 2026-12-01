@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T07:52:58+00:00",
+  "updatedAt": "2026-12-01T07:54:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -779784,6 +779784,45 @@
       "firstSeenAt": "2026-12-01T07:52:58+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 135522,
+      "source": "dc",
+      "externalId": "cmt-11059970",
+      "title": "사람이 아니야",
+      "excerpt": "순자 착장 핏 과장할 거면 걍 AI 모델 쓰는게 낫지",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "180.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724604&page=2#cmt_11059970",
+      "postedLabel": "12.01 16:22:45",
+      "postedAt": "2026-12-01T16:22:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:54:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135523,
+      "source": "dc",
+      "externalId": "6724689",
+      "title": "풍호가 책임지고 핵폐기물 처리해라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724689&page=1",
+      "postedLabel": "16:52",
+      "postedAt": "2026-12-01T16:52:58+09:00",
+      "views": 5,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T07:54:14+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -779895,7 +779934,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-01T16:51:20+09:00"
+      "slowAt": "2026-12-01T16:53:58+09:00"
     },
     "ig": {
       "doneIds": [
@@ -803500,6 +803539,7 @@
         "6724600",
         "6724601",
         "6724602",
+        "6724604",
         "6724607",
         "6724609",
         "6724616",
