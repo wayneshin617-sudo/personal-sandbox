@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T13:19:46+00:00",
+  "updatedAt": "2026-12-01T13:20:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -790518,6 +790518,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T13:19:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136074,
+      "source": "dc",
+      "externalId": "6725099",
+      "title": "또래에 비해 어려 보여도 결국 나잇값은 해야함.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "180.80",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725099&page=1",
+      "postedLabel": "22:19",
+      "postedAt": "2026-12-01T22:19:51+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T13:20:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 136075,
+      "source": "dc",
+      "externalId": "cmt-11060503",
+      "title": "순수와꾸는 ㄹㅇ 압승이지",
+      "excerpt": "이쁘긴 이쁘면 개추",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725098&page=1#cmt_11060503",
+      "postedLabel": "12.01 22:20:19",
+      "postedAt": "2026-12-01T22:20:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T13:20:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -790629,7 +790668,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-01T22:17:28+09:00"
+      "slowAt": "2026-12-01T22:20:28+09:00"
     },
     "ig": {
       "doneIds": [
@@ -814369,7 +814408,8 @@
         "6725081",
         "6725084",
         "6725089",
-        "6725091"
+        "6725091",
+        "6725098"
       ]
     },
     "blind": {
