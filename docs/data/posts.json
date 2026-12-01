@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T03:28:21+00:00",
+  "updatedAt": "2026-12-01T03:29:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -770480,6 +770480,103 @@
       "firstSeenAt": "2026-12-01T03:28:21+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 135044,
+      "source": "dc",
+      "externalId": "cmt-11059613",
+      "title": "이것도 ㅈㄴ 구린데",
+      "excerpt": "안경수 디피 약간 이런 감성을 의도했었나봄",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "219.250",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724335&page=1#cmt_11059613",
+      "postedLabel": "12.01 12:28:31",
+      "postedAt": "2026-12-01T12:28:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T03:29:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135045,
+      "source": "dc",
+      "externalId": "6724338",
+      "title": "순자가 자기객관화가 됐으면 욕 덜먹었지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724338&page=1",
+      "postedLabel": "12:28",
+      "postedAt": "2026-12-01T12:28:40+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T03:29:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135046,
+      "source": "dc",
+      "externalId": "6724339",
+      "title": "여자가 나쁜남자 좋아하는건 본능이야",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724339&page=1",
+      "postedLabel": "12:28",
+      "postedAt": "2026-12-01T12:28:45+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T03:29:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135047,
+      "source": "dc",
+      "externalId": "6724340",
+      "title": "나는솔로에서 인기많을관상 <<<< 이거 기분나쁨?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.168",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724340&page=1",
+      "postedLabel": "12:28",
+      "postedAt": "2026-12-01T12:28:54+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T03:29:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 135048,
+      "source": "blind",
+      "externalId": "cmt-463416429",
+      "title": "둘 다 라인업이...ㄷㄷ",
+      "excerpt": "회계사 vs 한의사 특집 한번 하자",
+      "author": "l*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%9A%8C%EA%B3%84%EC%82%AC-vs-%ED%95%9C%EC%9D%98%EC%82%AC-%ED%8A%B9%EC%A7%91-%ED%95%9C%EB%B2%88-%ED%95%98%EC%9E%90-yot1o8k1#463416429",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-01T12:29:20+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T03:29:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -770664,7 +770761,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T12:26:50+09:00"
+      "slowAt": "2026-12-01T12:29:21+09:00"
     },
     "dc": {
       "doneIds": [
@@ -794089,7 +794186,8 @@
         "6724313",
         "6724324",
         "6724330",
-        "6724333"
+        "6724333",
+        "6724335"
       ]
     },
     "blind": {
