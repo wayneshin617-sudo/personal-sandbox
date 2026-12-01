@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T06:22:24+00:00",
+  "updatedAt": "2026-12-01T06:23:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -776421,6 +776421,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T06:22:24+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135349,
+      "source": "dc",
+      "externalId": "cmt-11059895",
+      "title": "경수 잘생겼다",
+      "excerpt": "소신발언)퐁맙소가 경수보다 잘생김",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724557&page=1#cmt_11059895",
+      "postedLabel": "12.01 15:22:14",
+      "postedAt": "2026-12-01T15:22:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T06:23:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -776605,7 +776625,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T15:20:52+09:00"
+      "slowAt": "2026-12-01T15:23:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -800109,7 +800129,8 @@
         "6724537",
         "6724539",
         "6724542",
-        "6724547"
+        "6724547",
+        "6724557"
       ]
     },
     "blind": {
