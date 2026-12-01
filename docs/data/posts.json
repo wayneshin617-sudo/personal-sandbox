@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T01:23:01+00:00",
+  "updatedAt": "2026-12-01T01:25:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -767770,6 +767770,45 @@
       "firstSeenAt": "2026-12-01T01:23:01+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 134905,
+      "source": "dc",
+      "externalId": "cmt-11059460",
+      "title": "34영호나 이야기 영수 보면 그렇지 않지",
+      "excerpt": "나솔은 여자가 진심인 기수가 재밌네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724228&page=1#cmt_11059460",
+      "postedLabel": "12.01 10:23:44",
+      "postedAt": "2026-12-01T10:23:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T01:25:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 134906,
+      "source": "dc",
+      "externalId": "6724229",
+      "title": "이 유튜브 영상은 너희들이 감당하기 어려울 것이다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "205.147",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724229&page=1",
+      "postedLabel": "10:24",
+      "postedAt": "2026-12-01T10:24:21+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T01:25:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -767954,7 +767993,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-01T10:21:41+09:00"
+      "slowAt": "2026-12-01T10:24:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -791347,7 +791386,8 @@
         "6724216",
         "6724217",
         "6724219",
-        "6724224"
+        "6724224",
+        "6724228"
       ]
     },
     "blind": {
