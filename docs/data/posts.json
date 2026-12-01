@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T04:38:10+00:00",
+  "updatedAt": "2026-12-01T04:39:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -772589,6 +772589,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-01T04:38:10+00:00",
       "isSeed": false
+    },
+    {
+      "id": 135152,
+      "source": "dc",
+      "externalId": "cmt-11059723",
+      "title": "일단 저 안경 자체가 이뻐 완전 비교되게",
+      "excerpt": "순자야 이런게 미감 아니냐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "115.137",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724405&page=1#cmt_11059723",
+      "postedLabel": "12.01 13:38:16",
+      "postedAt": "2026-12-01T13:38:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T04:39:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 135153,
+      "source": "dc",
+      "externalId": "6724408",
+      "title": "영자야 갤꺼라 ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6724408&page=1",
+      "postedLabel": "13:38",
+      "postedAt": "2026-12-01T13:38:19+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T04:39:26+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -796227,7 +796266,8 @@
         "6724384",
         "6724389",
         "6724393",
-        "6724400"
+        "6724400",
+        "6724405"
       ]
     },
     "blind": {
