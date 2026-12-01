@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-01T19:25:58+00:00",
+  "updatedAt": "2026-12-01T19:27:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -796227,6 +796227,46 @@
       "firstSeenAt": "2026-12-01T19:25:58+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 136367,
+      "source": "dc",
+      "externalId": "cmt-11060784",
+      "title": "뭐임? 설명 좀",
+      "excerpt": "한국에서..",
+      "author": "송해나",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725290&page=1#cmt_11060784",
+      "postedLabel": "12.02 04:26:54",
+      "postedAt": "2026-12-02T04:26:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T19:27:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136368,
+      "source": "dc",
+      "externalId": "cmt-11060785",
+      "title": "이거 ㄹㅇ임 악플 이런 정보통신망 수사 마비사태긴함",
+      "excerpt": "고소 고발 ㅋㅋ 지금 시기엔 무서워 하지마라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725295&page=1#cmt_11060785",
+      "postedLabel": "12.02 04:27:24",
+      "postedAt": "2026-12-02T04:27:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-01T19:27:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -796411,7 +796451,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T04:24:41+09:00"
+      "slowAt": "2026-12-02T04:27:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -820148,8 +820188,10 @@
         "6725285",
         "6725287",
         "6725289",
+        "6725290",
         "6725291",
-        "6725292"
+        "6725292",
+        "6725295"
       ]
     },
     "blind": {
