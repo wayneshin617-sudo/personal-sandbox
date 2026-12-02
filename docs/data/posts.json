@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T05:54:43+00:00",
+  "updatedAt": "2026-12-02T05:57:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -808229,6 +808229,45 @@
       "firstSeenAt": "2026-12-02T05:54:43+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 136983,
+      "source": "dc",
+      "externalId": "6725716",
+      "title": "으",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725716&page=1",
+      "postedLabel": "14:56",
+      "postedAt": "2026-12-02T14:56:30+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T05:57:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 136984,
+      "source": "dc",
+      "externalId": "cmt-11061394",
+      "title": "그것도 못갈거면 출연을 안하면 되지 그게 뭔 상관이야",
+      "excerpt": "나솔 촬영 숙소는 좀 교통편한데로 하면 덧나냐??",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725713&page=1#cmt_11061394",
+      "postedLabel": "12.02 14:56:53",
+      "postedAt": "2026-12-02T14:56:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T05:57:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -808413,7 +808452,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T14:54:24+09:00"
+      "slowAt": "2026-12-02T14:57:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -832294,7 +832333,8 @@
         "6725691",
         "6725694",
         "6725700",
-        "6725709"
+        "6725709",
+        "6725713"
       ]
     },
     "blind": {
