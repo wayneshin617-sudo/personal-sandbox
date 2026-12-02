@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T19:16:12+00:00",
+  "updatedAt": "2026-12-02T19:17:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1038074,6 +1038074,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T19:16:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 148936,
+      "source": "dc",
+      "externalId": "cmt-11064544",
+      "title": "그게 비극의 시작이긴 함",
+      "excerpt": "옥순영철진짜 현커면 옥순이 휘어잡고살듯",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733718&page=4#cmt_11064544",
+      "postedLabel": "12.03 03:20:32",
+      "postedAt": "2026-12-03T03:20:32+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:17:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 148937,
+      "source": "dc",
+      "externalId": "cmt-11064783",
+      "title": "그건 ㅇㅈ",
+      "excerpt": "옥순은 영수 말동무 해주는것만 해도 착한거야",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733911&page=1#cmt_11064783",
+      "postedLabel": "12.03 04:16:00",
+      "postedAt": "2026-12-03T04:16:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:17:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 148938,
+      "source": "dc",
+      "externalId": "6733913",
+      "title": "이거 AI야????",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733913&page=1",
+      "postedLabel": "04:16",
+      "postedAt": "2026-12-03T04:16:49+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:17:14+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1063058,7 +1063117,8 @@
         "6733905",
         "6733907",
         "6733908",
-        "6733909"
+        "6733909",
+        "6733911"
       ]
     },
     "blind": {
