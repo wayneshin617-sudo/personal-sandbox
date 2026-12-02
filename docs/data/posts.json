@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T00:31:02+00:00",
+  "updatedAt": "2026-12-02T00:32:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -798803,6 +798803,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T00:31:02+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136499,
+      "source": "dc",
+      "externalId": "cmt-11060861",
+      "title": "거기 댓글 엄청 달더라 ㅎㅎㅎ 다 같은 IP",
+      "excerpt": "가난 열등감 결핍",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "146.168",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725337&page=1#cmt_11060861",
+      "postedLabel": "12.02 07:59:02",
+      "postedAt": "2026-12-02T07:59:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T00:32:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -798987,7 +799007,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T09:29:26+09:00"
+      "slowAt": "2026-12-02T09:32:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -822743,6 +822763,7 @@
         "6725326",
         "6725331",
         "6725334",
+        "6725337",
         "6725338",
         "6725341",
         "6725342",
