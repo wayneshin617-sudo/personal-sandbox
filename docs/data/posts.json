@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T18:31:09+00:00",
+  "updatedAt": "2026-12-02T18:32:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1032522,6 +1032522,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T18:31:09+00:00",
       "isSeed": false
+    },
+    {
+      "id": 148651,
+      "source": "dc",
+      "externalId": "6733762",
+      "title": "외모가 최고의 가치다.",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733762&page=1",
+      "postedLabel": "03:30",
+      "postedAt": "2026-12-03T03:30:58+09:00",
+      "views": 7,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-02T18:32:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 148652,
+      "source": "dc",
+      "externalId": "6733763",
+      "title": "영철 미친새끼ㅋ블라에 계속 스포했네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733763&page=1",
+      "postedLabel": "03:31",
+      "postedAt": "2026-12-03T03:31:09+09:00",
+      "views": 53,
+      "recommends": 4,
+      "comments": 2,
+      "firstSeenAt": "2026-12-02T18:32:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 148653,
+      "source": "dc",
+      "externalId": "cmt-11064587",
+      "title": "일단 잘생기고 이쁘면 무조건 선택",
+      "excerpt": "외모가 최고의 가치다.",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733762&page=1#cmt_11064587",
+      "postedLabel": "12.03 03:31:39",
+      "postedAt": "2026-12-03T03:31:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:32:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 148654,
+      "source": "dc",
+      "externalId": "cmt-11064588",
+      "title": "공무원ㅋㅋ 투명하다",
+      "excerpt": "영철 미친새끼ㅋ블라에 계속 스포했네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733763&page=1#cmt_11064588",
+      "postedLabel": "12.03 03:31:45",
+      "postedAt": "2026-12-03T03:31:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:32:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 148655,
+      "source": "dc",
+      "externalId": "cmt-11064593",
+      "title": "영철은 떠벌리고 다닐 놈이라",
+      "excerpt": "영철 미친새끼ㅋ블라에 계속 스포했네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733763&page=1#cmt_11064593",
+      "postedLabel": "12.03 03:32:15",
+      "postedAt": "2026-12-03T03:32:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:32:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1032633,7 +1032731,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-03T03:28:50+09:00"
+      "slowAt": "2026-12-03T03:32:17+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1057436,7 +1057534,9 @@
         "6733750",
         "6733751",
         "6733754",
-        "6733758"
+        "6733758",
+        "6733762",
+        "6733763"
       ]
     },
     "blind": {
