@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T09:05:24+00:00",
+  "updatedAt": "2026-12-02T09:06:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -815444,6 +815444,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T09:05:24+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137353,
+      "source": "dc",
+      "externalId": "cmt-11061956",
+      "title": "입벌구 입벌구 입벌구 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "입벌구 순자 잦는 88.166 아",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725939&page=1#cmt_11061956",
+      "postedLabel": "12.02 18:05:39",
+      "postedAt": "2026-12-02T18:05:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T09:06:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137354,
+      "source": "dc",
+      "externalId": "6725940",
+      "title": "88.166 얘는 심각한 장애있어보임",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725940&page=1",
+      "postedLabel": "18:05",
+      "postedAt": "2026-12-02T18:05:40+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T09:06:25+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -839581,7 +839620,8 @@
         "6725918",
         "6725923",
         "6725934",
-        "6725936"
+        "6725936",
+        "6725939"
       ]
     },
     "blind": {
