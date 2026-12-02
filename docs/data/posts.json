@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T20:14:16+00:00",
+  "updatedAt": "2026-12-02T20:15:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1042442,6 +1042442,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T20:14:16+00:00",
       "isSeed": false
+    },
+    {
+      "id": 149160,
+      "source": "dc",
+      "externalId": "cmt-11064797",
+      "title": "ㄹㅇ 억지논란만드는 그씹년 역겨움",
+      "excerpt": "(속보) 옥순은 생존을 위해서 영자 먼저를 계속 외친거임 ㅋㅋㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733910&page=2#cmt_11064797",
+      "postedLabel": "12.03 04:24:17",
+      "postedAt": "2026-12-03T04:24:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T20:15:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149161,
+      "source": "dc",
+      "externalId": "cmt-11064845",
+      "title": "광수가 딱임 ㅋㅋ",
+      "excerpt": "얼굴로는 영자는 상철이나 광수가 어울림",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "14.138",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734027&page=1#cmt_11064845",
+      "postedLabel": "12.03 05:14:04",
+      "postedAt": "2026-12-03T05:14:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T20:15:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149162,
+      "source": "dc",
+      "externalId": "6734030",
+      "title": "살면서 남 배려없이 간잽이짓 어장관리하는 인간은 절대 곁에 두면 안됨",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734030&page=1",
+      "postedLabel": "05:15",
+      "postedAt": "2026-12-03T05:15:08+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T20:15:37+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1042626,7 +1042685,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T05:12:36+09:00"
+      "slowAt": "2026-12-03T05:15:18+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1067443,6 +1067502,7 @@
         "6733907",
         "6733908",
         "6733909",
+        "6733910",
         "6733911",
         "6733915",
         "6733917",
@@ -1067466,7 +1067526,8 @@
         "6734013",
         "6734020",
         "6734022",
-        "6734026"
+        "6734026",
+        "6734027"
       ]
     },
     "blind": {
