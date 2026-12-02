@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T03:28:49+00:00",
+  "updatedAt": "2026-12-02T03:29:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -804073,6 +804073,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T03:28:49+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136770,
+      "source": "dc",
+      "externalId": "cmt-11061110",
+      "title": "나도 그간 쉴드 첬는데 지난주 방송 보고 현숙, 영호에게 다 질림 - dc App",
+      "excerpt": "영호야 말로 진정성 없는 출연자임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725580&page=1#cmt_11061110",
+      "postedLabel": "12.02 12:28:48",
+      "postedAt": "2026-12-02T12:28:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T03:29:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136771,
+      "source": "dc",
+      "externalId": "6725582",
+      "title": "나는 남잔데 술담배 아예 안한다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725582&page=1",
+      "postedLabel": "12:29",
+      "postedAt": "2026-12-02T12:29:14+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T03:29:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 136772,
+      "source": "dc",
+      "externalId": "6725583",
+      "title": "갤 망가진것만봐도 순자 붙으면 다 작살남",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725583&page=1",
+      "postedLabel": "12:29",
+      "postedAt": "2026-12-02T12:29:37+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T03:29:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -828083,7 +828141,8 @@
         "6725569",
         "6725572",
         "6725574",
-        "6725578"
+        "6725578",
+        "6725580"
       ]
     },
     "blind": {
