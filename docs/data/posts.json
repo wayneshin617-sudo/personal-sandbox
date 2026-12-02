@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T12:29:44+00:00",
+  "updatedAt": "2026-12-02T12:31:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -822328,6 +822328,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T12:29:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137708,
+      "source": "dc",
+      "externalId": "cmt-11062196",
+      "title": "긴글 안읽고 비추 ㅠ",
+      "excerpt": "이글은 왜 반박을 못하고 계속 삭제시키는 건가요!?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726209&page=1#cmt_11062196",
+      "postedLabel": "12.02 21:29:51",
+      "postedAt": "2026-12-02T21:29:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T12:31:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137709,
+      "source": "dc",
+      "externalId": "6726210",
+      "title": "난 이말이 이해가 안되는데 ,,,?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726210&page=1",
+      "postedLabel": "21:30",
+      "postedAt": "2026-12-02T21:30:13+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T12:31:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137710,
+      "source": "dc",
+      "externalId": "6726211",
+      "title": "돼팔계",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726211&page=1",
+      "postedLabel": "21:30",
+      "postedAt": "2026-12-02T21:30:14+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T12:31:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137711,
+      "source": "blind",
+      "externalId": "cmt-463627614",
+      "title": "222222",
+      "excerpt": "34영자 결혼 못할거라고하는데",
+      "author": "!*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EC%98%81%EC%9E%90-%EA%B2%B0%ED%98%BC-%EB%AA%BB%ED%95%A0%EA%B1%B0%EB%9D%BC%EA%B3%A0%ED%95%98%EB%8A%94%EB%8D%B0-qhbuz5aj#463627614",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-02T21:30:46+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T12:31:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -822439,7 +822517,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-02T21:28:08+09:00"
+      "slowAt": "2026-12-02T21:30:46+09:00"
     },
     "ig": {
       "doneIds": [
@@ -846547,7 +846625,8 @@
         "6726190",
         "6726191",
         "6726204",
-        "6726208"
+        "6726208",
+        "6726209"
       ]
     },
     "blind": {
