@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T21:54:13+00:00",
+  "updatedAt": "2026-12-02T21:55:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1047909,6 +1047909,65 @@
       "firstSeenAt": "2026-12-02T21:54:13+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 149441,
+      "source": "dc",
+      "externalId": "6734188",
+      "title": "영자는 표정이 못생긴게 문제임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734188&page=1",
+      "postedLabel": "06:54",
+      "postedAt": "2026-12-03T06:54:04+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-02T21:55:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149442,
+      "source": "dc",
+      "externalId": "cmt-11064998",
+      "title": "옥순 현숙이 욕하는거 노괴들이야",
+      "excerpt": "차별한건 영철인데 옥순현숙이 욕먹는거 어이없네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734187&page=1#cmt_11064998",
+      "postedLabel": "12.03 06:54:35",
+      "postedAt": "2026-12-03T06:54:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T21:55:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149443,
+      "source": "blind",
+      "externalId": "cmt-463674418",
+      "title": "나도 그 느낌",
+      "excerpt": "옥순도 현타왔나 표정이 계속 뾰로통하네",
+      "author": "r****",
+      "company": "포스코인터내셔널",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C%EB%8F%84-%ED%98%84%ED%83%80%EC%99%94%EB%82%98-%ED%91%9C%EC%A0%95%EC%9D%B4-%EA%B3%84%EC%86%8D-%EB%BE%B0%EB%A1%9C%ED%86%B5%ED%95%98%EB%84%A4-i5ghyi17#463674418",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-03T06:55:15+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T21:55:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1048020,7 +1048079,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-03T06:52:31+09:00"
+      "slowAt": "2026-12-03T06:55:15+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1072996,7 +1073055,9 @@
         "6734179",
         "6734180",
         "6734183",
-        "6734184"
+        "6734184",
+        "6734187",
+        "6734188"
       ]
     },
     "blind": {
