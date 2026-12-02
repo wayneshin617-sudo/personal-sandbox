@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T02:16:15+00:00",
+  "updatedAt": "2026-12-02T02:17:35+00:00",
   "posts": [
     {
       "id": 95749,
@@ -801518,6 +801518,45 @@
       "firstSeenAt": "2026-12-02T02:16:15+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 136639,
+      "source": "dc",
+      "externalId": "6725491",
+      "title": "솔직히 수민 이름 촌스럽긴해 다은보다 더 나이 먹은 이름 같음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725491&page=1",
+      "postedLabel": "11:16",
+      "postedAt": "2026-12-02T11:16:10+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T02:17:35+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 136640,
+      "source": "dc",
+      "externalId": "cmt-11060997",
+      "title": "지가 한다고 설치니 처드셨겠지 ㅂㅅ아",
+      "excerpt": "꼴랑 두번이면 왜 쳐드셨어요?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725488&page=1#cmt_11060997",
+      "postedLabel": "12.02 11:17:02",
+      "postedAt": "2026-12-02T11:17:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T02:17:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -801702,7 +801741,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T11:14:40+09:00"
+      "slowAt": "2026-12-02T11:17:17+09:00"
     },
     "dc": {
       "doneIds": [
@@ -825499,7 +825538,8 @@
         "6725454",
         "6725468",
         "6725471",
-        "6725475"
+        "6725475",
+        "6725488"
       ]
     },
     "blind": {
