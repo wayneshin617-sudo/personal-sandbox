@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T09:26:46+00:00",
+  "updatedAt": "2026-12-02T09:28:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -816565,6 +816565,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T09:26:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137411,
+      "source": "dc",
+      "externalId": "cmt-11061999",
+      "title": "정희랑 옥순이도 힌트주더라",
+      "excerpt": "순천지는 진짜 멍청해서 순천지된거같아",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725982&page=1#cmt_11061999",
+      "postedLabel": "12.02 18:27:10",
+      "postedAt": "2026-12-02T18:27:10+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T09:28:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137412,
+      "source": "dc",
+      "externalId": "cmt-11062000",
+      "title": "무슨 힌트? 이미 결과로 증명하던데 ㅋㅋㅋㅋㅋ",
+      "excerpt": "순천지는 진짜 멍청해서 순천지된거같아",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.246",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725982&page=1#cmt_11062000",
+      "postedLabel": "12.02 18:27:33",
+      "postedAt": "2026-12-02T18:27:33+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T09:28:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137413,
+      "source": "blind",
+      "externalId": "cmt-463602658",
+      "title": "어떡하냐 쟤 왜저리 됐냐 그냥 예전에 자랑하던 어린 여자랑 결혼하지 ㅠㅠ",
+      "excerpt": "크리스마스에 데이트 할 사람?",
+      "author": "1*****",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%EC%97%90-%EB%8D%B0%EC%9D%B4%ED%8A%B8-%ED%95%A0-%EC%82%AC%EB%9E%8C-3n14176c#463602658",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-02T18:27:47+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T09:28:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -816676,7 +816736,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-02T18:25:08+09:00"
+      "slowAt": "2026-12-02T18:27:47+09:00"
     },
     "ig": {
       "doneIds": [
@@ -840712,7 +840772,8 @@
         "6725965",
         "6725975",
         "6725978",
-        "6725979"
+        "6725979",
+        "6725982"
       ]
     },
     "blind": {
