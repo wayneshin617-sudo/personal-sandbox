@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T06:05:42+00:00",
+  "updatedAt": "2026-12-02T06:06:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -808560,6 +808560,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T06:05:42+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137000,
+      "source": "dc",
+      "externalId": "cmt-11061432",
+      "title": "ㅋㅋㅋㅋㅋ",
+      "excerpt": "흙돼지 팔이 망했대요 ㅋㅋㅋㅋㅋㅋㅌㅌㅋㅌ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725721&page=1#cmt_11061432",
+      "postedLabel": "12.02 15:05:28",
+      "postedAt": "2026-12-02T15:05:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T06:06:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137001,
+      "source": "dc",
+      "externalId": "6725724",
+      "title": "오늘은 옥순이 선택이 하이라이트인듯 ㅎㅎ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725724&page=1",
+      "postedLabel": "15:06",
+      "postedAt": "2026-12-02T15:06:02+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T06:06:42+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -808744,7 +808783,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T15:03:25+09:00"
+      "slowAt": "2026-12-02T15:06:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -832629,7 +832668,8 @@
         "6725713",
         "6725715",
         "6725718",
-        "6725720"
+        "6725720",
+        "6725721"
       ]
     },
     "blind": {
