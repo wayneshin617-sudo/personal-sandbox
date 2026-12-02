@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T09:03:25+00:00",
+  "updatedAt": "2026-12-02T09:05:24+00:00",
   "posts": [
     {
       "id": 95749,
@@ -815347,6 +815347,103 @@
       "firstSeenAt": "2026-12-02T09:03:25+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 137348,
+      "source": "dc",
+      "externalId": "cmt-11061951",
+      "title": "이판은 고소로 끝날듯",
+      "excerpt": "정희는 별로 언급도 안됐는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725936&page=1#cmt_11061951",
+      "postedLabel": "12.02 18:04:16",
+      "postedAt": "2026-12-02T18:04:16+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T09:05:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137349,
+      "source": "dc",
+      "externalId": "6725937",
+      "title": "팝업 폭망하고 북클럽 폐강한 대가가 너무 크다 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725937&page=1",
+      "postedLabel": "18:04",
+      "postedAt": "2026-12-02T18:04:38+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T09:05:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137350,
+      "source": "dc",
+      "externalId": "cmt-11061954",
+      "title": "ㅋㅋ 그럼 다행이긴한데",
+      "excerpt": "정희는 별로 언급도 안됐는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725936&page=1#cmt_11061954",
+      "postedLabel": "12.02 18:04:39",
+      "postedAt": "2026-12-02T18:04:39+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T09:05:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137351,
+      "source": "dc",
+      "externalId": "6725938",
+      "title": "34옥순 인터뷰 남자성향을 보면 오늘 선택 알수 있다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725938&page=1",
+      "postedLabel": "18:05",
+      "postedAt": "2026-12-02T18:05:01+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T09:05:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137352,
+      "source": "dc",
+      "externalId": "6725939",
+      "title": "입벌구 순자 잦는 88.166 아",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725939&page=1",
+      "postedLabel": "18:05",
+      "postedAt": "2026-12-02T18:05:05+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T09:05:24+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -815531,7 +815628,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T18:02:07+09:00"
+      "slowAt": "2026-12-02T18:05:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -839483,7 +839580,8 @@
         "6725914",
         "6725918",
         "6725923",
-        "6725934"
+        "6725934",
+        "6725936"
       ]
     },
     "blind": {
