@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T12:37:39+00:00",
+  "updatedAt": "2026-12-02T12:38:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -822620,6 +822620,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T12:37:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137723,
+      "source": "blind",
+      "externalId": "cmt-463628567",
+      "title": "여기 나솔게시판임",
+      "excerpt": "천호 오실분! 술먹어요",
+      "author": "i*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%B2%9C%ED%98%B8-%EC%98%A4%EC%8B%A4%EB%B6%84-%EC%88%A0%EB%A8%B9%EC%96%B4%EC%9A%94-delrgih5#463628567",
+      "postedLabel": "2분",
+      "postedAt": "2026-12-02T21:36:41+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T12:38:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137724,
+      "source": "blind",
+      "externalId": "cmt-463628709",
+      "title": "너 오던가",
+      "excerpt": "천호 오실분! 술먹어요",
+      "author": "E***** 작성자",
+      "company": "유신",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%B2%9C%ED%98%B8-%EC%98%A4%EC%8B%A4%EB%B6%84-%EC%88%A0%EB%A8%B9%EC%96%B4%EC%9A%94-delrgih5#463628709",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-02T21:37:41+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T12:38:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137725,
+      "source": "dc",
+      "externalId": "6726218",
+      "title": "여친 비참하게 하는 하남자",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726218&page=1",
+      "postedLabel": "21:37",
+      "postedAt": "2026-12-02T21:37:43+09:00",
+      "views": 16,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T12:38:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -822731,7 +822790,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-02T21:36:02+09:00"
+      "slowAt": "2026-12-02T21:38:41+09:00"
     },
     "ig": {
       "doneIds": [
@@ -846842,7 +846901,8 @@
         "6726208",
         "6726209",
         "6726212",
-        "6726214"
+        "6726214",
+        "6726216"
       ]
     },
     "blind": {
