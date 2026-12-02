@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T04:38:17+00:00",
+  "updatedAt": "2026-12-02T04:39:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -806173,6 +806173,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T04:38:17+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136878,
+      "source": "dc",
+      "externalId": "cmt-11061251",
+      "title": "여론안좋아지니까 헤어진거라구? - dc App",
+      "excerpt": "여친 나락가자 바로 버린 퐁호 vs 순실이 떡상하자 바로 거머리 붙은 간수",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725653&page=1#cmt_11061251",
+      "postedLabel": "12.02 13:38:19",
+      "postedAt": "2026-12-02T13:38:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T04:39:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -806357,7 +806377,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T13:35:59+09:00"
+      "slowAt": "2026-12-02T13:38:59+09:00"
     },
     "dc": {
       "doneIds": [
@@ -830212,7 +830232,8 @@
         "6725637",
         "6725642",
         "6725645",
-        "6725650"
+        "6725650",
+        "6725653"
       ]
     },
     "blind": {
