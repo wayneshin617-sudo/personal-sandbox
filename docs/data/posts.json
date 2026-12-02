@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T08:41:26+00:00",
+  "updatedAt": "2026-12-02T08:42:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -814397,6 +814397,45 @@
       "firstSeenAt": "2026-12-02T08:41:26+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 137299,
+      "source": "dc",
+      "externalId": "6725899",
+      "title": "옥천지 이새끼 온갖게시글에 분탕댓글쓰는 39.7임",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.246",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725899&page=1",
+      "postedLabel": "17:41",
+      "postedAt": "2026-12-02T17:41:30+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T08:42:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137300,
+      "source": "dc",
+      "externalId": "cmt-11061895",
+      "title": "옥천지네 얘는",
+      "excerpt": "순천지들은 학습능력이 없노ㅋㅋ몇번을 말해줘야 하노ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725891&page=1#cmt_11061895",
+      "postedLabel": "12.02 17:41:31",
+      "postedAt": "2026-12-02T17:41:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T08:42:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -838525,7 +838564,8 @@
         "6725865",
         "6725878",
         "6725886",
-        "6725889"
+        "6725889",
+        "6725891"
       ]
     },
     "blind": {
