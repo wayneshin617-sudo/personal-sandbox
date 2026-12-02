@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T20:22:17+00:00",
+  "updatedAt": "2026-12-02T20:23:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1042755,6 +1042755,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T20:22:17+00:00",
       "isSeed": false
+    },
+    {
+      "id": 149176,
+      "source": "dc",
+      "externalId": "cmt-11064562",
+      "title": "나도 네가 꼭 영철같은 애 만나면 좋겠어",
+      "excerpt": "영철 괜찮은남자야",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "115.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733742&page=5#cmt_11064562",
+      "postedLabel": "12.03 03:25:14",
+      "postedAt": "2026-12-03T03:25:14+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T20:23:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149177,
+      "source": "dc",
+      "externalId": "6734039",
+      "title": "옥순의 선택은 두명을 구하는 행동이였다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734039&page=1",
+      "postedLabel": "05:23",
+      "postedAt": "2026-12-03T05:23:16+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T20:23:36+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1042939,7 +1042978,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T05:20:38+09:00"
+      "slowAt": "2026-12-03T05:23:17+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1067692,6 +1067731,7 @@
         "6733735",
         "6733737",
         "6733740",
+        "6733742",
         "6733743",
         "6733744",
         "6733745",
