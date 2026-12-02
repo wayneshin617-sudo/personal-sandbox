@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T01:21:32+00:00",
+  "updatedAt": "2026-12-02T01:23:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -799953,6 +799953,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T01:21:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136558,
+      "source": "dc",
+      "externalId": "6725422",
+      "title": "S&P500과 서울부동산은 늘 같은 방향으로 움직일까?",
+      "excerpt": "",
+      "author": "셀피",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725422&page=1",
+      "postedLabel": "10:22",
+      "postedAt": "2026-12-02T10:22:33+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T01:23:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 136559,
+      "source": "dc",
+      "externalId": "6725423",
+      "title": "남자도 모지리더만 맨날 쳐우는 마마보이",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725423&page=1",
+      "postedLabel": "10:22",
+      "postedAt": "2026-12-02T10:22:46+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T01:23:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 136560,
+      "source": "blind",
+      "externalId": "cmt-463546324",
+      "title": "난 뽀뽀정숙 이쁘든데",
+      "excerpt": "오늘 욕 들었다 뽀뽀정숙이랑 똑같이 생겼대",
+      "author": "z*******",
+      "company": "여천NCC",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A4%EB%8A%98-%EC%9A%95-%EB%93%A4%EC%97%88%EB%8B%A4-%EB%BD%80%EB%BD%80%EC%A0%95%EC%88%99%EC%9D%B4%EB%9E%91-%EB%98%91%EA%B0%99%EC%9D%B4-%EC%83%9D%EA%B2%BC%EB%8C%80-dsa52lgh#463546324",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-02T10:23:15+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T01:23:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -800137,7 +800195,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T10:20:15+09:00"
+      "slowAt": "2026-12-02T10:23:15+09:00"
     },
     "dc": {
       "doneIds": [
