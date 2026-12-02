@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T11:31:01+00:00",
+  "updatedAt": "2026-12-02T11:32:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -820593,6 +820593,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T11:31:01+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137619,
+      "source": "dc",
+      "externalId": "cmt-11062110",
+      "title": "존함과 품번이?",
+      "excerpt": "여자들 몸매 이정도는 관리해야됨",
+      "author": "북핵※2국가인정★남한⌒러시아석유관연결",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726140&page=1#cmt_11062110",
+      "postedLabel": "12.02 20:31:03",
+      "postedAt": "2026-12-02T20:31:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T11:32:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137620,
+      "source": "dc",
+      "externalId": "6726146",
+      "title": "이쁘게라도 태어나서 다행이다",
+      "excerpt": "",
+      "author": "마키마쨩",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726146&page=1",
+      "postedLabel": "20:31",
+      "postedAt": "2026-12-02T20:31:08+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T11:32:01+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -820777,7 +820816,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T20:28:44+09:00"
+      "slowAt": "2026-12-02T20:31:44+09:00"
     },
     "dc": {
       "doneIds": [
@@ -844790,7 +844829,8 @@
         "6726129",
         "6726133",
         "6726136",
-        "6726138"
+        "6726138",
+        "6726140"
       ]
     },
     "blind": {
