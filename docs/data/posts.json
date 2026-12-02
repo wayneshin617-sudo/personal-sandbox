@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T12:44:15+00:00",
+  "updatedAt": "2026-12-02T12:45:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -822835,6 +822835,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T12:44:15+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137734,
+      "source": "dc",
+      "externalId": "6726223",
+      "title": "연차 0.5일 드립은 많이 슬펐어",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726223&page=1",
+      "postedLabel": "21:44",
+      "postedAt": "2026-12-02T21:44:05+09:00",
+      "views": 11,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T12:45:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137735,
+      "source": "dc",
+      "externalId": "6726224",
+      "title": "광수 또 꼴값 떠는거 오늘 보는거냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726224&page=1",
+      "postedLabel": "21:44",
+      "postedAt": "2026-12-02T21:44:44+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T12:45:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137736,
+      "source": "dc",
+      "externalId": "cmt-11062222",
+      "title": "솔직히 정희는 과하게 욕먹음",
+      "excerpt": "31정희가 6월에 바로 고소 안때리고 참고 증거수집함 ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726220&page=1#cmt_11062222",
+      "postedLabel": "12.02 21:44:44",
+      "postedAt": "2026-12-02T21:44:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T12:45:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -823019,7 +823077,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T21:42:38+09:00"
+      "slowAt": "2026-12-02T21:45:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -847058,7 +847116,8 @@
         "6726209",
         "6726212",
         "6726214",
-        "6726216"
+        "6726216",
+        "6726220"
       ]
     },
     "blind": {
