@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T19:41:13+00:00",
+  "updatedAt": "2026-12-02T19:42:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1040181,6 +1040181,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T19:41:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 149044,
+      "source": "dc",
+      "externalId": "cmt-11064813",
+      "title": "통신사를바꿔",
+      "excerpt": "나랑 같은 아이피가 글 ㅈㄴ 싸니까 현타옴",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733966&page=1#cmt_11064813",
+      "postedLabel": "12.03 04:41:08",
+      "postedAt": "2026-12-03T04:41:08+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:42:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149045,
+      "source": "dc",
+      "externalId": "6733968",
+      "title": "욕심 안부리고 이정도만 만나고 싶다...",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "115.21",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733968&page=1",
+      "postedLabel": "04:41",
+      "postedAt": "2026-12-03T04:41:16+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:42:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149046,
+      "source": "dc",
+      "externalId": "6733969",
+      "title": "정숙이가 뭔 하향지원임???",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733969&page=1",
+      "postedLabel": "04:41",
+      "postedAt": "2026-12-03T04:41:19+09:00",
+      "views": 7,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:42:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149047,
+      "source": "dc",
+      "externalId": "6733970",
+      "title": "나솔갤 아줌마들 옥순이 까는이유 한짤요약",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733970&page=1",
+      "postedLabel": "04:41",
+      "postedAt": "2026-12-03T04:41:52+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:42:13+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1040292,7 +1040369,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-03T04:38:54+09:00"
+      "slowAt": "2026-12-03T04:41:55+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1065179,7 +1065256,8 @@
         "6733936",
         "6733946",
         "6733949",
-        "6733958"
+        "6733958",
+        "6733966"
       ]
     },
     "blind": {
