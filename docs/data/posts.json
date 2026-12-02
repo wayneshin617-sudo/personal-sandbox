@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T20:48:35+00:00",
+  "updatedAt": "2026-12-02T20:49:35+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1043825,6 +1043825,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T20:48:35+00:00",
       "isSeed": false
+    },
+    {
+      "id": 149231,
+      "source": "dc",
+      "externalId": "6734070",
+      "title": "나솔갤 아줌마들 열받을만 함 34기 슴 큰 사람 많음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734070&page=1",
+      "postedLabel": "05:48",
+      "postedAt": "2026-12-03T05:48:19+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T20:49:35+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149232,
+      "source": "dc",
+      "externalId": "cmt-11064868",
+      "title": "도태한남이 말이 많노 ㅋㅋㅋ 방구석에서 딸딸이만 치는 새끼가 ㅋㅋ",
+      "excerpt": "노괴들은 왜이리 음침하냐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734069&page=1#cmt_11064868",
+      "postedLabel": "12.03 05:48:58",
+      "postedAt": "2026-12-03T05:48:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T20:49:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1044009,7 +1044048,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T05:46:17+09:00"
+      "slowAt": "2026-12-03T05:49:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1068866,7 +1068905,8 @@
         "6734054",
         "6734055",
         "6734057",
-        "6734064"
+        "6734064",
+        "6734069"
       ]
     },
     "blind": {
