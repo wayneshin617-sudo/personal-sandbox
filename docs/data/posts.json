@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T08:55:25+00:00",
+  "updatedAt": "2026-12-02T08:57:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -814940,6 +814940,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T08:55:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137327,
+      "source": "dc",
+      "externalId": "cmt-11061521",
+      "title": "맨 아래는 첨 보는뎅",
+      "excerpt": "과즙옥순 베스트컷 TOP3",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.114",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725766&page=3#cmt_11061521",
+      "postedLabel": "12.02 15:59:07",
+      "postedAt": "2026-12-02T15:59:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T08:57:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137328,
+      "source": "dc",
+      "externalId": "cmt-11061933",
+      "title": "ㅋㅋㅋ - dc App",
+      "excerpt": "31정희가 순천지 전부 고소함 ㅋㅋ 순천지들 오열",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725923&page=1#cmt_11061933",
+      "postedLabel": "12.02 17:56:19",
+      "postedAt": "2026-12-02T17:56:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T08:57:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137329,
+      "source": "dc",
+      "externalId": "6725925",
+      "title": "오늘 34기 하는 날이구나",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725925&page=1",
+      "postedLabel": "17:57",
+      "postedAt": "2026-12-02T17:57:00+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T08:57:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137330,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%95%84-%EC%98%A4%EB%8A%98-%EB%82%98%EC%86%94-%EA%B2%8C%EC%8B%9C%ED%8C%90-%EB%93%A4%EC%96%B4%EC%98%A4%EC%A7%80-%EB%A7%90%EC%95%84%EC%95%BC%EC%A7%80-03tuzun0",
+      "title": "아 오늘 나솔 게시판 들어오지 말아야지",
+      "excerpt": "집에 테리비 없어서 나솔 내봐야 하는데 밤에 글 짱마니 올라오더라",
+      "author": "!*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%95%84-%EC%98%A4%EB%8A%98-%EB%82%98%EC%86%94-%EA%B2%8C%EC%8B%9C%ED%8C%90-%EB%93%A4%EC%96%B4%EC%98%A4%EC%A7%80-%EB%A7%90%EC%95%84%EC%95%BC%EC%A7%80-03tuzun0",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-02T17:57:08+09:00",
+      "views": 4,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-02T08:57:25+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -839073,7 +839151,8 @@
         "6725900",
         "6725911",
         "6725914",
-        "6725918"
+        "6725918",
+        "6725923"
       ]
     },
     "blind": {
