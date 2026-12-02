@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T12:32:23+00:00",
+  "updatedAt": "2026-12-02T12:33:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -822425,6 +822425,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T12:32:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137713,
+      "source": "dc",
+      "externalId": "6726214",
+      "title": "이제 한시간후 방송시작인데 34기는 관심들 없는겨?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726214&page=1",
+      "postedLabel": "21:32",
+      "postedAt": "2026-12-02T21:32:37+09:00",
+      "views": 7,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-02T12:33:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137714,
+      "source": "dc",
+      "externalId": "cmt-11062203",
+      "title": "정병새끼들이 다중이인격처럼 도배해대서 그렇지 뭐 - dc App",
+      "excerpt": "이제 한시간후 방송시작인데 34기는 관심들 없는겨?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "1.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726214&page=1#cmt_11062203",
+      "postedLabel": "12.02 21:33:17",
+      "postedAt": "2026-12-02T21:33:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T12:33:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137715,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%A0%80%EB%A5%BC-%EB%86%93%EC%B9%A0-%EC%88%98%EB%8A%94-%EC%9E%88%EB%8B%A4%EA%B5%AC%EC%9A%94-b8632z45",
+      "title": "\"저를 놓칠 수는 있다구요\"",
+      "excerpt": "너무 기대된다",
+      "author": "R*****",
+      "company": "삼성전자",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%A0%80%EB%A5%BC-%EB%86%93%EC%B9%A0-%EC%88%98%EB%8A%94-%EC%9E%88%EB%8B%A4%EA%B5%AC%EC%9A%94-b8632z45",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-02T21:33:24+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-02T12:33:42+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -822536,7 +822594,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-02T21:30:46+09:00"
+      "slowAt": "2026-12-02T21:33:24+09:00"
     },
     "ig": {
       "doneIds": [
@@ -846646,7 +846704,8 @@
         "6726204",
         "6726208",
         "6726209",
-        "6726212"
+        "6726212",
+        "6726214"
       ]
     },
     "blind": {
