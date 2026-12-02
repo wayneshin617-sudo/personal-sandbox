@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T08:46:25+00:00",
+  "updatedAt": "2026-12-02T08:47:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -814570,6 +814570,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T08:46:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137308,
+      "source": "dc",
+      "externalId": "6725909",
+      "title": "34현숙 보면볼수록 매력떨어진다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725909&page=1",
+      "postedLabel": "17:46",
+      "postedAt": "2026-12-02T17:46:23+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T08:47:22+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -814754,7 +814773,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T17:44:07+09:00"
+      "slowAt": "2026-12-02T17:47:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -854610,7 +854629,8 @@
         "4423937811",
         "4424096038",
         "4424281084",
-        "4424512900"
+        "4424512900",
+        "4424547920"
       ]
     },
     "keep": "v2",
