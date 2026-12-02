@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T02:34:33+00:00",
+  "updatedAt": "2026-12-02T02:35:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -802024,6 +802024,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T02:34:33+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136665,
+      "source": "dc",
+      "externalId": "cmt-11060970",
+      "title": "저런 소릴 어떻게 입밖에",
+      "excerpt": "아침천사가 없어서 굶었어요",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "125.133",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725442&page=2#cmt_11060970",
+      "postedLabel": "12.02 10:42:37",
+      "postedAt": "2026-12-02T10:42:37+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T02:35:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136666,
+      "source": "dc",
+      "externalId": "cmt-11060973",
+      "title": "경수도 잘처먹었지 그땐 걔도 순자 밥만 먹고 버릴생각이였을테니",
+      "excerpt": "아침천사가 없어서 굶었어요",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725442&page=2#cmt_11060973",
+      "postedLabel": "12.02 10:45:41",
+      "postedAt": "2026-12-02T10:45:41+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T02:35:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136667,
+      "source": "dc",
+      "externalId": "cmt-11061011",
+      "title": "광수는 건들지마",
+      "excerpt": "아침천사가 없어서 굶었어요",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "27.35",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725442&page=2#cmt_11061011",
+      "postedLabel": "12.02 11:27:39",
+      "postedAt": "2026-12-02T11:27:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T02:35:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -802208,7 +802268,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T11:32:15+09:00"
+      "slowAt": "2026-12-02T11:35:15+09:00"
     },
     "dc": {
       "doneIds": [
@@ -826003,6 +826063,7 @@
         "6725437",
         "6725438",
         "6725439",
+        "6725442",
         "6725446",
         "6725450",
         "6725454",
