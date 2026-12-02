@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T06:17:42+00:00",
+  "updatedAt": "2026-12-02T06:19:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -808911,6 +808911,64 @@
       "firstSeenAt": "2026-12-02T06:17:42+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 137018,
+      "source": "dc",
+      "externalId": "6725735",
+      "title": "그때 갤 새로 판다던 갤러는 결과 어떻게 됐냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725735&page=1",
+      "postedLabel": "15:18",
+      "postedAt": "2026-12-02T15:18:27+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T06:19:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137019,
+      "source": "dc",
+      "externalId": "6725736",
+      "title": "퐁맙소 닮은꼴",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.29",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725736&page=1",
+      "postedLabel": "15:19",
+      "postedAt": "2026-12-02T15:19:15+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T06:19:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137020,
+      "source": "dc",
+      "externalId": "cmt-11061460",
+      "title": "내가 병신이면 옥천지들은 폐급 병신임ㅋㅋ",
+      "excerpt": "옥천지들아 너네 갤 좀 거슬러올라가봐라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725734&page=1#cmt_11061460",
+      "postedLabel": "12.02 15:19:21",
+      "postedAt": "2026-12-02T15:19:21+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T06:19:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -809022,7 +809080,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-02T15:16:24+09:00"
+      "slowAt": "2026-12-02T15:19:24+09:00"
     },
     "ig": {
       "doneIds": [
@@ -832987,7 +833045,8 @@
         "6725723",
         "6725726",
         "6725727",
-        "6725731"
+        "6725731",
+        "6725734"
       ]
     },
     "blind": {
