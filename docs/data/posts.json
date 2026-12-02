@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T22:03:21+00:00",
+  "updatedAt": "2026-12-02T22:05:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1048530,6 +1048530,122 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T22:03:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 149473,
+      "source": "dc",
+      "externalId": "cmt-11064936",
+      "title": "영자는 성격도 이상함 ㅋㅋ",
+      "excerpt": "나솔갤 원투데이 보나 전부 외모가 1등이지 성격?",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "136.226",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734105&page=2#cmt_11064936",
+      "postedLabel": "12.03 06:26:32",
+      "postedAt": "2026-12-03T06:26:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T22:05:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149474,
+      "source": "dc",
+      "externalId": "6734209",
+      "title": "34옥순 전남친 폭로 재조명 해야된다 ㅎㄷㄷ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734209&page=1",
+      "postedLabel": "07:04",
+      "postedAt": "2026-12-03T07:04:04+09:00",
+      "views": 19,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T22:05:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149475,
+      "source": "dc",
+      "externalId": "6734210",
+      "title": "영수는 성형트라우마 있나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734210&page=1",
+      "postedLabel": "07:04",
+      "postedAt": "2026-12-03T07:04:13+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-02T22:05:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149476,
+      "source": "dc",
+      "externalId": "6734211",
+      "title": "영자 표정봐 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.228",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734211&page=1",
+      "postedLabel": "07:04",
+      "postedAt": "2026-12-03T07:04:28+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T22:05:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149477,
+      "source": "dc",
+      "externalId": "6734212",
+      "title": "와 순자 명박이랑 간잽이 사이에서 개벌레 취급받네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.222",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734212&page=1",
+      "postedLabel": "07:04",
+      "postedAt": "2026-12-03T07:04:35+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T22:05:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149478,
+      "source": "dc",
+      "externalId": "cmt-11065029",
+      "title": "누나들 볼 때 마다 얼굴이 달라져서 그럼거 아닐까",
+      "excerpt": "영수는 성형트라우마 있나",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.228",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734210&page=1#cmt_11065029",
+      "postedLabel": "12.03 07:04:49",
+      "postedAt": "2026-12-03T07:04:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T22:05:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1048714,7 +1048830,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T07:02:03+09:00"
+      "slowAt": "2026-12-03T07:05:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1073626,7 +1073742,8 @@
         "6734194",
         "6734196",
         "6734204",
-        "6734207"
+        "6734207",
+        "6734210"
       ]
     },
     "blind": {
