@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T18:09:09+00:00",
+  "updatedAt": "2026-12-02T18:10:09+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1029345,6 +1029345,85 @@
       "firstSeenAt": "2026-12-02T18:09:09+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 148489,
+      "source": "dc",
+      "externalId": "cmt-11064117",
+      "title": "ㅇㅇ 옥순도 솔직히 영호였을걸 현숙 순자랑 경쟁하면 밀릴거 같으니까 여기저기 방황하다 영철로 간거임",
+      "excerpt": "옥순이 그동안 인기 없어서 올려친거지 반대로 말하고 있네ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733387&page=6#cmt_11064117",
+      "postedLabel": "12.03 02:12:43",
+      "postedAt": "2026-12-03T02:12:43+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:10:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 148490,
+      "source": "dc",
+      "externalId": "cmt-11064124",
+      "title": "기구 필라하면서 부닥닥닥거리는 쇼츠 봤나보네ㅋㅋㅋ",
+      "excerpt": "필라테스하면 부들부들 안떨려?? ㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733388&page=6#cmt_11064124",
+      "postedLabel": "12.03 02:13:58",
+      "postedAt": "2026-12-03T02:13:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:10:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 148491,
+      "source": "dc",
+      "externalId": "6733697",
+      "title": "isfj인들은 저런 구라쟁이를 응징해야함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733697&page=1",
+      "postedLabel": "03:08",
+      "postedAt": "2026-12-03T03:08:53+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-02T18:10:09+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 148492,
+      "source": "dc",
+      "externalId": "cmt-11064491",
+      "title": "ㅇㅈ",
+      "excerpt": "isfj인들은 저런 구라쟁이를 응징해야함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733697&page=1#cmt_11064491",
+      "postedLabel": "12.03 03:09:20",
+      "postedAt": "2026-12-03T03:09:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:10:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1029529,7 +1029608,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T03:06:51+09:00"
+      "slowAt": "2026-12-03T03:09:50+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1054224,7 +1054303,8 @@
         "6733682",
         "6733686",
         "6733691",
-        "6733692"
+        "6733692",
+        "6733697"
       ]
     },
     "blind": {
