@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T08:36:26+00:00",
+  "updatedAt": "2026-12-02T08:38:24+00:00",
   "posts": [
     {
       "id": 95749,
@@ -814263,6 +814263,44 @@
       "firstSeenAt": "2026-12-02T08:36:26+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 137292,
+      "source": "dc",
+      "externalId": "6725890",
+      "title": "34기 바닷가 여출선택데이트 마지막 예측",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.85",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725890&page=1",
+      "postedLabel": "17:37",
+      "postedAt": "2026-12-02T17:37:20+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T08:38:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137293,
+      "source": "dc",
+      "externalId": "6725891",
+      "title": "순천지들은 학습능력이 없노ㅋㅋ몇번을 말해줘야 하노ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725891&page=1",
+      "postedLabel": "17:37",
+      "postedAt": "2026-12-02T17:37:36+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T08:38:24+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -814447,7 +814485,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T17:35:07+09:00"
+      "slowAt": "2026-12-02T17:38:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -838377,6 +838415,7 @@
         "6725813",
         "6725815",
         "6725816",
+        "6725821",
         "6725822",
         "6725824",
         "6725829",
@@ -838389,7 +838428,8 @@
         "6725859",
         "6725865",
         "6725878",
-        "6725886"
+        "6725886",
+        "6725889"
       ]
     },
     "blind": {
