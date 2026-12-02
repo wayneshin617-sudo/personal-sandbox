@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T01:30:32+00:00",
+  "updatedAt": "2026-12-02T01:32:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -800222,6 +800222,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T01:30:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136572,
+      "source": "dc",
+      "externalId": "6725435",
+      "title": "너 영자냐 정희냐 팔이 못해서 지랄하는거냐?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725435&page=1",
+      "postedLabel": "10:31",
+      "postedAt": "2026-12-02T10:31:26+09:00",
+      "views": 9,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T01:32:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 136573,
+      "source": "dc",
+      "externalId": "cmt-11060958",
+      "title": "덱스 본인피셜 178임 175만 넘기면 얼굴이 중요함",
+      "excerpt": "투표) 영철 키 얼마로 보이나?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725434&page=1#cmt_11060958",
+      "postedLabel": "12.02 10:32:14",
+      "postedAt": "2026-12-02T10:32:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T01:32:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -800406,7 +800445,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T10:29:15+09:00"
+      "slowAt": "2026-12-02T10:32:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -824192,7 +824231,8 @@
         "6725405",
         "6725409",
         "6725421",
-        "6725428"
+        "6725428",
+        "6725434"
       ]
     },
     "blind": {
