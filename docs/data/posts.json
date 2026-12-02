@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T19:33:13+00:00",
+  "updatedAt": "2026-12-02T19:34:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1039558,6 +1039558,123 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T19:33:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 149012,
+      "source": "dc",
+      "externalId": "cmt-11064604",
+      "title": "ㄹㅇ ㅇㅇ",
+      "excerpt": "노괴들은 진짜 뭘 모르는구나",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733768&page=4#cmt_11064604",
+      "postedLabel": "12.03 03:35:18",
+      "postedAt": "2026-12-03T03:35:18+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:34:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149013,
+      "source": "dc",
+      "externalId": "cmt-11064606",
+      "title": "맞음 형님 하면서 후빨하지 노괴가 문제다",
+      "excerpt": "노괴들은 진짜 뭘 모르는구나",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733768&page=4#cmt_11064606",
+      "postedLabel": "12.03 03:35:46",
+      "postedAt": "2026-12-03T03:35:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:34:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149014,
+      "source": "dc",
+      "externalId": "6733948",
+      "title": "송해나 처음으로 옥순 탓하는거 이해 안됐음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733948&page=1",
+      "postedLabel": "04:33",
+      "postedAt": "2026-12-03T04:33:01+09:00",
+      "views": 12,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:34:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149015,
+      "source": "dc",
+      "externalId": "6733949",
+      "title": "순자 요리 잘한다고 하지 않았어??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "85.253",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733949&page=1",
+      "postedLabel": "04:33",
+      "postedAt": "2026-12-03T04:33:21+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-02T19:34:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149016,
+      "source": "dc",
+      "externalId": "6733950",
+      "title": "최근 기수에서 영수만큼 선택 못 받은 남출이 있나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733950&page=1",
+      "postedLabel": "04:33",
+      "postedAt": "2026-12-03T04:33:36+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:34:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149017,
+      "source": "dc",
+      "externalId": "cmt-11064807",
+      "title": "쉿 ㅎㅎㅎㅎㅎ",
+      "excerpt": "순자 요리 잘한다고 하지 않았어??",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "27.117",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733949&page=1#cmt_11064807",
+      "postedLabel": "12.03 04:33:49",
+      "postedAt": "2026-12-03T04:33:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:34:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1039742,7 +1039859,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T04:30:55+09:00"
+      "slowAt": "2026-12-03T04:33:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1064552,7 +1064669,8 @@
         "6733920",
         "6733927",
         "6733929",
-        "6733936"
+        "6733936",
+        "6733949"
       ]
     },
     "blind": {
