@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T10:12:45+00:00",
+  "updatedAt": "2026-12-02T10:13:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -818269,6 +818269,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T10:12:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137499,
+      "source": "blind",
+      "externalId": "cmt-463602856",
+      "title": "그건 좀 차라리 인스타 공구 및 DM 3년내 금지 정도로 하면 짝 열심히 찾을지도 ?",
+      "excerpt": "최종선택을 강제해야함",
+      "author": "u*********",
+      "company": "스타트업",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%B5%9C%EC%A2%85%EC%84%A0%ED%83%9D%EC%9D%84-%EA%B0%95%EC%A0%9C%ED%95%B4%EC%95%BC%ED%95%A8-tir36g5e#463602856",
+      "postedLabel": "45분",
+      "postedAt": "2026-12-02T18:28:27+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T10:13:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137500,
+      "source": "dc",
+      "externalId": "6726048",
+      "title": "순자 오늘 선택",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726048&page=1",
+      "postedLabel": "19:12",
+      "postedAt": "2026-12-02T19:12:38+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T10:13:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137501,
+      "source": "dc",
+      "externalId": "6726049",
+      "title": "해바쏭이랑 대구돼지랑 연결해주자ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726049&page=1",
+      "postedLabel": "19:12",
+      "postedAt": "2026-12-02T19:12:42+09:00",
+      "views": 9,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T10:13:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137502,
+      "source": "dc",
+      "externalId": "6726050",
+      "title": "나르가 잘해주는 사람은 자기가 못난거라고 생각하면 된다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726050&page=1",
+      "postedLabel": "19:12",
+      "postedAt": "2026-12-02T19:12:45+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T10:13:44+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -818453,7 +818530,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T19:10:27+09:00"
+      "slowAt": "2026-12-02T19:13:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -842437,7 +842514,8 @@
         "6726021",
         "6726022",
         "6726023",
-        "6726031"
+        "6726031",
+        "6726037"
       ]
     },
     "blind": {
