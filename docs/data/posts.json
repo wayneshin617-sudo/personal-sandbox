@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T10:41:46+00:00",
+  "updatedAt": "2026-12-02T10:43:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -819199,6 +819199,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T10:41:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137547,
+      "source": "dc",
+      "externalId": "cmt-11062034",
+      "title": "https://m.dcinside.com/board/iamsolo/6682855 - dc App",
+      "excerpt": "펨코 여론조작 실체 떳다!",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726010&page=2#cmt_11062034",
+      "postedLabel": "12.02 19:04:16",
+      "postedAt": "2026-12-02T19:04:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T10:43:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137548,
+      "source": "dc",
+      "externalId": "6726087",
+      "title": "34기 막방여부는 담주예고편보면 댄다니깐 ㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.85",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726087&page=1",
+      "postedLabel": "19:42",
+      "postedAt": "2026-12-02T19:42:42+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T10:43:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -819383,7 +819422,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T19:40:28+09:00"
+      "slowAt": "2026-12-02T19:43:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -843367,6 +843406,7 @@
         "6726002",
         "6726004",
         "6726008",
+        "6726010",
         "6726017",
         "6726021",
         "6726022",
