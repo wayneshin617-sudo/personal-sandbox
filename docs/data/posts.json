@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T02:05:51+00:00",
+  "updatedAt": "2026-12-02T02:07:09+00:00",
   "posts": [
     {
       "id": 95749,
@@ -801287,6 +801287,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T02:05:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136627,
+      "source": "dc",
+      "externalId": "cmt-11060949",
+      "title": "저때까지는 순자가 참은거자나",
+      "excerpt": "순자 경수 이 지랄로 잘 지내다가 통수 뭐임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725407&page=2#cmt_11060949",
+      "postedLabel": "12.02 10:20:32",
+      "postedAt": "2026-12-02T10:20:32+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T02:07:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136628,
+      "source": "dc",
+      "externalId": "cmt-11060975",
+      "title": "참은게 아니라 본방나오고 여론보고 피해자코스프레 한거겠지 미저리년아 ㅠ",
+      "excerpt": "순자 경수 이 지랄로 잘 지내다가 통수 뭐임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725407&page=2#cmt_11060975",
+      "postedLabel": "12.02 10:46:17",
+      "postedAt": "2026-12-02T10:46:17+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T02:07:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -801471,7 +801511,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T11:04:15+09:00"
+      "slowAt": "2026-12-02T11:06:52+09:00"
     },
     "dc": {
       "doneIds": [
@@ -825256,6 +825296,7 @@
         "6725399",
         "6725402",
         "6725405",
+        "6725407",
         "6725409",
         "6725421",
         "6725428",
