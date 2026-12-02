@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T12:20:01+00:00",
+  "updatedAt": "2026-12-02T12:21:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -822057,6 +822057,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T12:20:01+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137694,
+      "source": "dc",
+      "externalId": "cmt-11062106",
+      "title": "괜찮은데",
+      "excerpt": "정말 싫은 관상이다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "125.249",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726133&page=2#cmt_11062106",
+      "postedLabel": "12.02 20:28:10",
+      "postedAt": "2026-12-02T20:28:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T12:21:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137695,
+      "source": "dc",
+      "externalId": "cmt-11062172",
+      "title": "노잼이야",
+      "excerpt": "니들 솔직히 34기 재밌냐?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726190&page=1#cmt_11062172",
+      "postedLabel": "12.02 21:19:47",
+      "postedAt": "2026-12-02T21:19:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T12:21:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137696,
+      "source": "dc",
+      "externalId": "6726196",
+      "title": "시골에서 배운거 없이 자라서",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726196&page=1",
+      "postedLabel": "21:20",
+      "postedAt": "2026-12-02T21:20:28+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T12:21:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -846271,7 +846330,8 @@
         "6726156",
         "6726166",
         "6726172",
-        "6726188"
+        "6726188",
+        "6726190"
       ]
     },
     "blind": {
