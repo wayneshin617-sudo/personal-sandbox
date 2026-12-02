@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T19:27:14+00:00",
+  "updatedAt": "2026-12-02T19:28:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1038953,6 +1038953,64 @@
       "comments": 0,
       "firstSeenAt": "2026-12-02T19:27:14+00:00",
       "isSeed": false
+    },
+    {
+      "id": 148981,
+      "source": "qoo",
+      "externalId": "4425031378",
+      "title": "영철님 변덕으로 봉변 당한 여출만 2명이네..",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4425031378",
+      "postedLabel": "04:27",
+      "postedAt": "2026-12-03T04:27:00+09:00",
+      "views": 1,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:28:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 148982,
+      "source": "dc",
+      "externalId": "6733935",
+      "title": "영철이 방송보고 영수 개고마울듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733935&page=1",
+      "postedLabel": "04:27",
+      "postedAt": "2026-12-03T04:27:06+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:28:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 148983,
+      "source": "blind",
+      "externalId": "cmt-463670585",
+      "title": "순자라면 어디 배팅하실거에요?",
+      "excerpt": "영호",
+      "author": "누********",
+      "company": "인천환경공단",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%ED%98%B8-gq500hdn#463670585",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-03T04:27:55+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:28:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1039137,7 +1039195,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T04:24:54+09:00"
+      "slowAt": "2026-12-03T04:27:55+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1071118,6 +1071176,7 @@
         "/kr/post/%EC%98%81%ED%98%B8-dywjbun1",
         "/kr/post/%EC%98%81%ED%98%B8-e8bm1dqj",
         "/kr/post/%EC%98%81%ED%98%B8-egwz8o8t",
+        "/kr/post/%EC%98%81%ED%98%B8-gq500hdn",
         "/kr/post/%EC%98%81%ED%98%B8-infj-%EA%B0%99%EB%8B%A4-zx5srquv",
         "/kr/post/%EC%98%81%ED%98%B8-njsq1tla",
         "/kr/post/%EC%98%81%ED%98%B8-plfb3tnl",
@@ -1081382,7 +1081441,8 @@
         "4425016453",
         "4425017653",
         "4425021912",
-        "4425027757"
+        "4425027757",
+        "4425031378"
       ]
     },
     "keep": "v2",
