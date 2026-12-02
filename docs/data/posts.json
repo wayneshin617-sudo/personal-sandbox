@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T11:11:51+00:00",
+  "updatedAt": "2026-12-02T11:13:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -820033,6 +820033,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T11:11:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137590,
+      "source": "dc",
+      "externalId": "cmt-11061975",
+      "title": "심지어 외모만 잘 관리하면 60대 70 나이되어서도 수요가 존재한다는거지. 남자랑은 다르게 - dc App",
+      "excerpt": "여자들이 연애난이도가 압도적으로 쉽다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "1.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725956&page=4#cmt_11061975",
+      "postedLabel": "12.02 18:14:36",
+      "postedAt": "2026-12-02T18:14:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T11:13:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137591,
+      "source": "dc",
+      "externalId": "cmt-11062086",
+      "title": "아님 방송에서 이마 깟자나",
+      "excerpt": "그래서 영호는 가발이냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726120&page=1#cmt_11062086",
+      "postedLabel": "12.02 20:11:59",
+      "postedAt": "2026-12-02T20:11:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T11:13:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -820217,7 +820257,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T20:09:19+09:00"
+      "slowAt": "2026-12-02T20:12:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -844189,6 +844229,7 @@
         "6725946",
         "6725951",
         "6725955",
+        "6725956",
         "6725959",
         "6725965",
         "6725975",
@@ -844220,7 +844261,8 @@
         "6726078",
         "6726090",
         "6726093",
-        "6726098"
+        "6726098",
+        "6726120"
       ]
     },
     "blind": {
