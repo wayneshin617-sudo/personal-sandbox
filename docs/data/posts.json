@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T18:21:09+00:00",
+  "updatedAt": "2026-12-02T18:22:09+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1031348,6 +1031348,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T18:21:09+00:00",
       "isSeed": false
+    },
+    {
+      "id": 148591,
+      "source": "dc",
+      "externalId": "6733735",
+      "title": "나솔갤보면 이쁜 애들은 결국 까인다니까?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733735&page=1",
+      "postedLabel": "03:20",
+      "postedAt": "2026-12-03T03:20:56+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-02T18:22:09+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 148592,
+      "source": "dc",
+      "externalId": "6733736",
+      "title": "영숙이 말을 막 뱉어서 그렇지 유쾌함이 있어서 좋아",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "123.213",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733736&page=1",
+      "postedLabel": "03:21",
+      "postedAt": "2026-12-03T03:21:24+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:22:09+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 148593,
+      "source": "dc",
+      "externalId": "6733737",
+      "title": "니네 라방때 깜짝 놀랄거임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733737&page=1",
+      "postedLabel": "03:21",
+      "postedAt": "2026-12-03T03:21:38+09:00",
+      "views": 12,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:22:09+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 148594,
+      "source": "dc",
+      "externalId": "cmt-11064549",
+      "title": "ㅜ.ㅜ",
+      "excerpt": "나솔갤보면 이쁜 애들은 결국 까인다니까?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733735&page=1#cmt_11064549",
+      "postedLabel": "12.03 03:21:46",
+      "postedAt": "2026-12-03T03:21:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:22:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1031532,7 +1031609,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T03:18:50+09:00"
+      "slowAt": "2026-12-03T03:21:50+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1056247,7 +1056324,8 @@
         "6733719",
         "6733726",
         "6733728",
-        "6733730"
+        "6733730",
+        "6733735"
       ]
     },
     "blind": {
