@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T18:27:09+00:00",
+  "updatedAt": "2026-12-02T18:28:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1032031,6 +1032031,86 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T18:27:09+00:00",
       "isSeed": false
+    },
+    {
+      "id": 148626,
+      "source": "qoo",
+      "externalId": "cmt-4424998574",
+      "title": "이건 영철 잘못아니지 본인도 영자 대단하다 했잖아 맘없다고 대체 몇번을 말함",
+      "excerpt": "영철은 영자 왜 안놔주냐",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4424952351#4424998574",
+      "postedLabel": "",
+      "postedAt": "2026-12-03T01:35:50+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:28:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 148627,
+      "source": "qoo",
+      "externalId": "cmt-4424998747",
+      "title": "ㄹㅇ",
+      "excerpt": "순자 현숙 둘다 영호한테 아까운 것 같음",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4424951945#4424998747",
+      "postedLabel": "",
+      "postedAt": "2026-12-03T01:36:16+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:28:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 148628,
+      "source": "dc",
+      "externalId": "cmt-11064569",
+      "title": "isfj 번복하는 거 안 좋아해서 약속도 지킬 수 있는 약속을 함",
+      "excerpt": "isfj가 우유부단해보여도 속으로 좋다 싫다 이건 확실함",
+      "author": "oo",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733746&page=1#cmt_11064569",
+      "postedLabel": "12.03 03:26:53",
+      "postedAt": "2026-12-03T03:26:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:28:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 148629,
+      "source": "dc",
+      "externalId": "cmt-11064571",
+      "title": "현숙 아니면 다 급이 낮다고 대놓고 선언하는 장면",
+      "excerpt": "영철옥순은 현커여도 깨졌을거같은데??",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "115.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733750&page=1#cmt_11064571",
+      "postedLabel": "12.03 03:27:24",
+      "postedAt": "2026-12-03T03:27:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:28:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1032215,7 +1032295,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T03:24:50+09:00"
+      "slowAt": "2026-12-03T03:27:50+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1056938,7 +1057018,9 @@
         "6733737",
         "6733743",
         "6733744",
-        "6733745"
+        "6733745",
+        "6733746",
+        "6733750"
       ]
     },
     "blind": {
