@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T07:17:38+00:00",
+  "updatedAt": "2026-12-02T07:18:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -810926,6 +810926,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T07:17:38+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137121,
+      "source": "dc",
+      "externalId": "6725790",
+      "title": "단단한오이지보면 전청조생각남",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725790&page=1",
+      "postedLabel": "16:18",
+      "postedAt": "2026-12-02T16:18:06+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T07:18:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -811110,7 +811129,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T16:15:20+09:00"
+      "slowAt": "2026-12-02T16:18:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -835020,7 +835039,8 @@
         "6725772",
         "6725777",
         "6725782",
-        "6725783"
+        "6725783",
+        "6725789"
       ]
     },
     "blind": {
