@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T17:42:09+00:00",
+  "updatedAt": "2026-12-02T17:43:09+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1024372,6 +1024372,122 @@
       "firstSeenAt": "2026-12-02T17:42:09+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 148234,
+      "source": "dc",
+      "externalId": "6733571",
+      "title": "인기있어지니까 까는거보소",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "182.252",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733571&page=1",
+      "postedLabel": "02:41",
+      "postedAt": "2026-12-03T02:41:53+09:00",
+      "views": 10,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T17:43:09+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 148235,
+      "source": "dc",
+      "externalId": "6733572",
+      "title": "소보루는 성형외과가면",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733572&page=1",
+      "postedLabel": "02:42",
+      "postedAt": "2026-12-03T02:42:11+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T17:43:09+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 148236,
+      "source": "dc",
+      "externalId": "6733573",
+      "title": "영자에 빙의해서 옥순 욕하는 애들 얼마나 꼬인지가 드러남",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.236",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733573&page=1",
+      "postedLabel": "02:42",
+      "postedAt": "2026-12-03T02:42:22+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T17:43:09+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 148237,
+      "source": "dc",
+      "externalId": "cmt-11064331",
+      "title": "광수도 영자는 여자로는 싫어해 ㅋㅋ",
+      "excerpt": "솔지기 영자가 너무 욕심부린거 맞자나",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.152",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733570&page=1#cmt_11064331",
+      "postedLabel": "12.03 02:42:26",
+      "postedAt": "2026-12-03T02:42:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T17:43:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 148238,
+      "source": "dc",
+      "externalId": "cmt-11064333",
+      "title": "지랄하네 결혼시장 등급으로 보면 영철이는 3번 죽었다 다시 태어나도 영자급 못만난다",
+      "excerpt": "솔지기 영자가 너무 욕심부린거 맞자나",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733570&page=1#cmt_11064333",
+      "postedLabel": "12.03 02:42:32",
+      "postedAt": "2026-12-03T02:42:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T17:43:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 148239,
+      "source": "dc",
+      "externalId": "6733574",
+      "title": "영철이는 평생 존예들 마주하고 자랐는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733574&page=1",
+      "postedLabel": "02:42",
+      "postedAt": "2026-12-03T02:42:47+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T17:43:09+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1024556,7 +1024672,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T02:39:50+09:00"
+      "slowAt": "2026-12-03T02:42:50+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1049209,7 +1049325,8 @@
         "6733557",
         "6733558",
         "6733564",
-        "6733565"
+        "6733565",
+        "6733570"
       ]
     },
     "blind": {
