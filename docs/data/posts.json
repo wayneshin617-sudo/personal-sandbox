@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T07:35:37+00:00",
+  "updatedAt": "2026-12-02T07:36:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -811524,6 +811524,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T07:35:37+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137152,
+      "source": "dc",
+      "externalId": "cmt-11061640",
+      "title": "빵터짐ㅋㅋㅋㅋ표현력 굿ㅋㅋ - dc App",
+      "excerpt": "순자는 아기동자 빙의된 목소리잖아",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "42.26",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725816&page=1#cmt_11061640",
+      "postedLabel": "12.02 16:35:39",
+      "postedAt": "2026-12-02T16:35:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T07:36:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137153,
+      "source": "dc",
+      "externalId": "6725819",
+      "title": "순자 오늘",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725819&page=1",
+      "postedLabel": "16:36",
+      "postedAt": "2026-12-02T16:36:05+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T07:36:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -811708,7 +811747,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T16:33:20+09:00"
+      "slowAt": "2026-12-02T16:36:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -835626,7 +835665,8 @@
         "6725796",
         "6725805",
         "6725810",
-        "6725815"
+        "6725815",
+        "6725816"
       ]
     },
     "blind": {
