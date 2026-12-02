@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T20:46:35+00:00",
+  "updatedAt": "2026-12-02T20:47:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1043690,6 +1043690,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T20:46:35+00:00",
       "isSeed": false
+    },
+    {
+      "id": 149224,
+      "source": "dc",
+      "externalId": "6734065",
+      "title": "웨딩화보 찍고 결별",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "180.80",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734065&page=1",
+      "postedLabel": "05:46",
+      "postedAt": "2026-12-03T05:46:33+09:00",
+      "views": 17,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T20:47:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149225,
+      "source": "dc",
+      "externalId": "cmt-11064865",
+      "title": "ㅇㅇ 족발들 패턴",
+      "excerpt": "노괴들이 옥순이 빨다가 까는 이유",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734064&page=1#cmt_11064865",
+      "postedLabel": "12.03 05:46:42",
+      "postedAt": "2026-12-03T05:46:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T20:47:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1068729,7 +1068768,8 @@
         "6734035",
         "6734054",
         "6734055",
-        "6734057"
+        "6734057",
+        "6734064"
       ]
     },
     "blind": {
