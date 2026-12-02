@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T13:16:27+00:00",
+  "updatedAt": "2026-12-02T13:17:27+00:00",
   "posts": [
     {
       "id": 95749,
@@ -824383,6 +824383,124 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T13:16:27+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137813,
+      "source": "dc",
+      "externalId": "cmt-11062183",
+      "title": "난 재밌는데",
+      "excerpt": "니들 솔직히 34기 재밌냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726190&page=2#cmt_11062183",
+      "postedLabel": "12.02 21:25:03",
+      "postedAt": "2026-12-02T21:25:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T13:17:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137814,
+      "source": "dc",
+      "externalId": "cmt-11062188",
+      "title": "안솔직해도 재미없어",
+      "excerpt": "니들 솔직히 34기 재밌냐?",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "203.236",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726190&page=2#cmt_11062188",
+      "postedLabel": "12.02 21:26:57",
+      "postedAt": "2026-12-02T21:26:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T13:17:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137815,
+      "source": "dc",
+      "externalId": "cmt-11062195",
+      "title": "초반엔 재밌었음 영철 심연을 보여준덕에ㅋㅋㅋㅋ",
+      "excerpt": "니들 솔직히 34기 재밌냐?",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726190&page=2#cmt_11062195",
+      "postedLabel": "12.02 21:29:09",
+      "postedAt": "2026-12-02T21:29:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T13:17:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137816,
+      "source": "dc",
+      "externalId": "6726259",
+      "title": "나솔 넷플로 라이브 볼 수 있음?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.106",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726259&page=1",
+      "postedLabel": "22:16",
+      "postedAt": "2026-12-02T22:16:49+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T13:17:27+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137817,
+      "source": "dc",
+      "externalId": "cmt-11062268",
+      "title": "거울 봤어?",
+      "excerpt": "아우 시발 토나와 진짜개같음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726258&page=1#cmt_11062268",
+      "postedLabel": "12.02 22:16:50",
+      "postedAt": "2026-12-02T22:16:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T13:17:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137818,
+      "source": "dc",
+      "externalId": "6726260",
+      "title": "링크",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.254",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726260&page=1",
+      "postedLabel": "22:17",
+      "postedAt": "2026-12-02T22:17:01+09:00",
+      "views": 20,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T13:17:27+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -824567,7 +824685,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T22:14:10+09:00"
+      "slowAt": "2026-12-02T22:17:10+09:00"
     },
     "dc": {
       "doneIds": [
@@ -848622,7 +848740,8 @@
         "6726239",
         "6726247",
         "6726249",
-        "6726252"
+        "6726252",
+        "6726258"
       ]
     },
     "blind": {
