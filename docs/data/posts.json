@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T07:04:37+00:00",
+  "updatedAt": "2026-12-02T07:05:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -810478,6 +810478,83 @@
       "firstSeenAt": "2026-12-02T07:04:37+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 137098,
+      "source": "dc",
+      "externalId": "6725777",
+      "title": "순자야,, 가난하게 컸어?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725777&page=1",
+      "postedLabel": "16:04",
+      "postedAt": "2026-12-02T16:04:30+09:00",
+      "views": 11,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-02T07:05:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137099,
+      "source": "dc",
+      "externalId": "6725778",
+      "title": "누가 자꾸 저팔계외모 올려치냐ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725778&page=1",
+      "postedLabel": "16:04",
+      "postedAt": "2026-12-02T16:04:46+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T07:05:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137100,
+      "source": "dc",
+      "externalId": "6725779",
+      "title": "광수같은 남자들이 여자로 태어나서 맘에드는 남자 보면",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725779&page=1",
+      "postedLabel": "16:05",
+      "postedAt": "2026-12-02T16:05:00+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T07:05:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137101,
+      "source": "dc",
+      "externalId": "cmt-11061554",
+      "title": "한글 못읽는 분 한테 컸으니",
+      "excerpt": "순자야,, 가난하게 컸어?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "180.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725777&page=1#cmt_11061554",
+      "postedLabel": "12.02 16:05:01",
+      "postedAt": "2026-12-02T16:05:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T07:05:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -834569,7 +834646,8 @@
         "6725766",
         "6725767",
         "6725769",
-        "6725772"
+        "6725772",
+        "6725777"
       ]
     },
     "blind": {
