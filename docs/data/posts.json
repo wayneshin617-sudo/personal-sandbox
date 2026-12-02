@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T11:52:00+00:00",
+  "updatedAt": "2026-12-02T11:54:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -821124,6 +821124,65 @@
       "firstSeenAt": "2026-12-02T11:52:00+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 137646,
+      "source": "dc",
+      "externalId": "cmt-11062135",
+      "title": "이게 맞지 ㅋㅋㅋ 나솔에서 인기 많고 분량 많으면 노괴들 깐다 ㅋㅋ",
+      "excerpt": "34현숙이 욕먹는 이유",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726156&page=1#cmt_11062135",
+      "postedLabel": "12.02 20:52:56",
+      "postedAt": "2026-12-02T20:52:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T11:54:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137647,
+      "source": "dc",
+      "externalId": "6726159",
+      "title": "나 순자 북토크 갔다옴",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726159&page=1",
+      "postedLabel": "20:53",
+      "postedAt": "2026-12-02T20:53:23+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T11:54:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137648,
+      "source": "blind",
+      "externalId": "cmt-463621771",
+      "title": "여미새잖앜ㅋㅋㅋ",
+      "excerpt": "34영자 결혼 못할거라고하는데",
+      "author": "1******",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EC%98%81%EC%9E%90-%EA%B2%B0%ED%98%BC-%EB%AA%BB%ED%95%A0%EA%B1%B0%EB%9D%BC%EA%B3%A0%ED%95%98%EB%8A%94%EB%8D%B0-qhbuz5aj#463621771",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-02T20:53:43+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T11:54:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -845329,7 +845388,8 @@
         "6726140",
         "6726149",
         "6726151",
-        "6726155"
+        "6726155",
+        "6726156"
       ]
     },
     "blind": {
