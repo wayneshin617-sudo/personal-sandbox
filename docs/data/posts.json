@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T00:10:42+00:00",
+  "updatedAt": "2026-12-02T00:12:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -798668,6 +798668,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T00:10:42+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136492,
+      "source": "dc",
+      "externalId": "cmt-11060897",
+      "title": "31기는 보다말다 했음 31기 여출들 하나같이 쎄서 못보겠더라 그래서 사단나고 지금까지 정병들이 도배하는거겠지",
+      "excerpt": "32 34기는 재미없음",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725374&page=1#cmt_11060897",
+      "postedLabel": "12.02 09:11:40",
+      "postedAt": "2026-12-02T09:11:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T00:12:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -798852,7 +798872,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T09:09:24+09:00"
+      "slowAt": "2026-12-02T09:12:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -822619,7 +822639,8 @@
         "6725364",
         "6725365",
         "6725369",
-        "6725372"
+        "6725372",
+        "6725374"
       ]
     },
     "blind": {
