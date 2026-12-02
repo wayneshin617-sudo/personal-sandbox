@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T09:21:25+00:00",
+  "updatedAt": "2026-12-02T09:22:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -816353,6 +816353,102 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T09:21:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137400,
+      "source": "dc",
+      "externalId": "6725974",
+      "title": "근데 왠지 정희 욕한애들 잡고보면",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725974&page=1",
+      "postedLabel": "18:21",
+      "postedAt": "2026-12-02T18:21:12+09:00",
+      "views": 11,
+      "recommends": 3,
+      "comments": 1,
+      "firstSeenAt": "2026-12-02T09:22:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137401,
+      "source": "dc",
+      "externalId": "6725975",
+      "title": "개노잼 34기 담주까지 하네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "222.98",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725975&page=1",
+      "postedLabel": "18:21",
+      "postedAt": "2026-12-02T18:21:31+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-02T09:22:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137402,
+      "source": "dc",
+      "externalId": "6725976",
+      "title": "88.166 얘는 드립도 재미없고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725976&page=1",
+      "postedLabel": "18:21",
+      "postedAt": "2026-12-02T18:21:36+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T09:22:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137403,
+      "source": "dc",
+      "externalId": "cmt-11061989",
+      "title": "이번주에 끝날줄 알았는데 아쉽",
+      "excerpt": "개노잼 34기 담주까지 하네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725975&page=1#cmt_11061989",
+      "postedLabel": "12.02 18:21:57",
+      "postedAt": "2026-12-02T18:21:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T09:22:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137404,
+      "source": "dc",
+      "externalId": "6725977",
+      "title": "야 대탈출 떴다 같이 보자",
+      "excerpt": "",
+      "author": "ㅁㅇㄹ스굉ㄹ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725977&page=1",
+      "postedLabel": "18:22",
+      "postedAt": "2026-12-02T18:22:01+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T09:22:25+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -816464,7 +816560,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-02T18:19:08+09:00"
+      "slowAt": "2026-12-02T18:22:08+09:00"
     },
     "ig": {
       "doneIds": [
@@ -840496,7 +840592,8 @@
         "6725946",
         "6725951",
         "6725959",
-        "6725965"
+        "6725965",
+        "6725975"
       ]
     },
     "blind": {
