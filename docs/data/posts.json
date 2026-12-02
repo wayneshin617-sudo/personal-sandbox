@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T22:55:21+00:00",
+  "updatedAt": "2026-12-02T22:56:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1053916,6 +1053916,45 @@
       "firstSeenAt": "2026-12-02T22:55:21+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 149750,
+      "source": "dc",
+      "externalId": "6734357",
+      "title": "영철이 영자꺼냐 옥순도 알아볼 수 있는거지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734357&page=1",
+      "postedLabel": "07:55",
+      "postedAt": "2026-12-03T07:55:20+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T22:56:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149751,
+      "source": "dc",
+      "externalId": "cmt-11065252",
+      "title": "운동을 해라",
+      "excerpt": "궁금한거 질문 생각해봐 잘생겼는데 어좁이야",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734355&page=1#cmt_11065252",
+      "postedLabel": "12.03 07:55:37",
+      "postedAt": "2026-12-03T07:55:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T22:56:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1054100,7 +1054139,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T07:53:02+09:00"
+      "slowAt": "2026-12-03T07:56:03+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1079071,7 +1079110,8 @@
         "6734337",
         "6734345",
         "6734348",
-        "6734350"
+        "6734350",
+        "6734355"
       ]
     },
     "blind": {
