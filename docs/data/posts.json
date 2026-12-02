@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T22:57:19+00:00",
+  "updatedAt": "2026-12-02T22:58:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1054032,6 +1054032,122 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T22:57:19+00:00",
       "isSeed": false
+    },
+    {
+      "id": 149756,
+      "source": "blind",
+      "externalId": "cmt-463675817",
+      "title": "순자도 본인이 선택한 거지 영호 말고는 크게 관심있어보이는 사람 없던데",
+      "excerpt": "영호",
+      "author": "f*****",
+      "company": "한국철도공사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%ED%98%B8-gq500hdn#463675817",
+      "postedLabel": "37분",
+      "postedAt": "2026-12-03T07:21:02+09:00",
+      "views": null,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T22:58:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149757,
+      "source": "dc",
+      "externalId": "6734360",
+      "title": "영철 옥순은 연봉도 옥순이 훨씬 높을텐데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.62",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734360&page=1",
+      "postedLabel": "07:57",
+      "postedAt": "2026-12-03T07:57:22+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T22:58:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149758,
+      "source": "dc",
+      "externalId": "6734361",
+      "title": "옥순이한테 지랄할 거면 현숙한텐 왜 지랄한 거임 대체",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734361&page=1",
+      "postedLabel": "07:57",
+      "postedAt": "2026-12-03T07:57:29+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-02T22:58:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149759,
+      "source": "dc",
+      "externalId": "cmt-11065256",
+      "title": "여기는 원래 그 누구한테도 다 지랄하는 정병 천국인데 뭘 ㅋㅋ",
+      "excerpt": "옥순이한테 지랄할 거면 현숙한텐 왜 지랄한 거임 대체",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734361&page=1#cmt_11065256",
+      "postedLabel": "12.03 07:57:48",
+      "postedAt": "2026-12-03T07:57:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T22:58:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149760,
+      "source": "dc",
+      "externalId": "6734362",
+      "title": "옥순이가 영철한테 큰 마음이 없이 오긴 개뿔",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.238",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734362&page=1",
+      "postedLabel": "07:57",
+      "postedAt": "2026-12-03T07:57:53+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T22:58:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149761,
+      "source": "dc",
+      "externalId": "6734363",
+      "title": "영자를 보험처럼 이용했으니 사단난거지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734363&page=1",
+      "postedLabel": "07:57",
+      "postedAt": "2026-12-03T07:57:54+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T22:58:21+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1054143,7 +1054259,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-03T07:55:02+09:00"
+      "slowAt": "2026-12-03T07:58:02+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1079188,7 +1079304,8 @@
         "6734345",
         "6734348",
         "6734350",
-        "6734355"
+        "6734355",
+        "6734361"
       ]
     },
     "blind": {
