@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T03:20:58+00:00",
+  "updatedAt": "2026-12-02T03:22:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -803678,6 +803678,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T03:20:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136750,
+      "source": "dc",
+      "externalId": "cmt-11061096",
+      "title": "너네엄마랑 아빠랑 안어울린다는말 면전에서 해두돼?",
+      "excerpt": "말은 바로 하라고.. 이게 무슨 뒷담화야?? 응??",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725574&page=1#cmt_11061096",
+      "postedLabel": "12.02 12:21:09",
+      "postedAt": "2026-12-02T12:21:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T03:22:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136751,
+      "source": "dc",
+      "externalId": "6725575",
+      "title": "키 170인 옥순이 꾸덕한 니들처럼 열등감이 있겠냐? ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725575&page=1",
+      "postedLabel": "12:21",
+      "postedAt": "2026-12-02T12:21:25+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T03:22:08+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -803789,7 +803828,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-02T12:18:29+09:00"
+      "slowAt": "2026-12-02T12:21:50+09:00"
     },
     "ig": {
       "doneIds": [
@@ -827685,7 +827724,8 @@
         "6725555",
         "6725568",
         "6725569",
-        "6725572"
+        "6725572",
+        "6725574"
       ]
     },
     "blind": {
