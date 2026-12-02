@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T04:29:18+00:00",
+  "updatedAt": "2026-12-02T04:30:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -805958,6 +805958,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T04:29:18+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136867,
+      "source": "dc",
+      "externalId": "cmt-11061147",
+      "title": "난맻개빼고다하는대",
+      "excerpt": "나는 남잔데 술담배 아예 안한다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725582&page=2#cmt_11061147",
+      "postedLabel": "12.02 12:42:59",
+      "postedAt": "2026-12-02T12:42:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T04:30:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136868,
+      "source": "dc",
+      "externalId": "cmt-11061231",
+      "title": "날 미치게 해봐",
+      "excerpt": "정숙언니 부탁 좀 할게요",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725645&page=1#cmt_11061231",
+      "postedLabel": "12.02 13:29:00",
+      "postedAt": "2026-12-02T13:29:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T04:30:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136869,
+      "source": "dc",
+      "externalId": "6725646",
+      "title": "퐁맙소 지금보니까 진짜 웃기네 ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725646&page=1",
+      "postedLabel": "13:29",
+      "postedAt": "2026-12-02T13:29:01+09:00",
+      "views": 15,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T04:30:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 136870,
+      "source": "dc",
+      "externalId": "6725647",
+      "title": "기사예고 2차 뜸 광수포지션들은 왜 이러냐? ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.85",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725647&page=1",
+      "postedLabel": "13:29",
+      "postedAt": "2026-12-02T13:29:49+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T04:30:17+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -806142,7 +806220,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T13:26:59+09:00"
+      "slowAt": "2026-12-02T13:30:00+09:00"
     },
     "dc": {
       "doneIds": [
@@ -829993,7 +830071,8 @@
         "6725626",
         "6725636",
         "6725637",
-        "6725642"
+        "6725642",
+        "6725645"
       ]
     },
     "blind": {
