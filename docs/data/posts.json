@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T08:31:27+00:00",
+  "updatedAt": "2026-12-02T08:32:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -814011,6 +814011,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T08:31:27+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137279,
+      "source": "dc",
+      "externalId": "cmt-11061669",
+      "title": "옥팔 재수없어도 사랑받은티는 나더라. 부모 가족 전남친 다~ 반면 누구는 흠....",
+      "excerpt": "순자가 옥순이는 부모님한테 사랑 듬뿍 받은 키큰 미녀라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725813&page=2#cmt_11061669",
+      "postedLabel": "12.02 16:49:02",
+      "postedAt": "2026-12-02T16:49:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T08:32:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137280,
+      "source": "dc",
+      "externalId": "6725881",
+      "title": "어제 지적당한후로 많이 긁힘 ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725881&page=1",
+      "postedLabel": "17:31",
+      "postedAt": "2026-12-02T17:31:38+09:00",
+      "views": 3,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T08:32:25+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -814195,7 +814234,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T17:29:08+09:00"
+      "slowAt": "2026-12-02T17:32:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -838122,6 +838161,7 @@
         "6725803",
         "6725805",
         "6725810",
+        "6725813",
         "6725815",
         "6725816",
         "6725822",
