@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T12:57:27+00:00",
+  "updatedAt": "2026-12-02T12:58:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -823245,6 +823245,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T12:57:27+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137755,
+      "source": "dc",
+      "externalId": "cmt-11062156",
+      "title": "먼 대단한 벼슬이라고 기수타령~~~유치해",
+      "excerpt": "나솔 전체에서 기수열외된게",
+      "author": "농약통",
+      "company": "",
+      "ip": "61.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726161&page=2#cmt_11062156",
+      "postedLabel": "12.02 21:10:43",
+      "postedAt": "2026-12-02T21:10:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T12:58:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137756,
+      "source": "dc",
+      "externalId": "6726235",
+      "title": "연인끼리 대화하는거 들었는데 여자가",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726235&page=1",
+      "postedLabel": "21:57",
+      "postedAt": "2026-12-02T21:57:57+09:00",
+      "views": 2,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T12:58:26+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -847459,6 +847498,7 @@
         "6726155",
         "6726156",
         "6726158",
+        "6726161",
         "6726166",
         "6726172",
         "6726188",
@@ -847472,7 +847512,8 @@
         "6726216",
         "6726220",
         "6726225",
-        "6726226"
+        "6726226",
+        "6726233"
       ]
     },
     "blind": {
