@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T21:30:35+00:00",
+  "updatedAt": "2026-12-02T21:31:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1046506,6 +1046506,105 @@
       "firstSeenAt": "2026-12-02T21:30:35+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 149369,
+      "source": "dc",
+      "externalId": "cmt-11064857",
+      "title": "선택해야지 시집가려면 별수있냐",
+      "excerpt": "와 이거 미친년이네 ㅡㅡ",
+      "author": "나솔",
+      "company": "",
+      "ip": "222.117",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734049&page=2#cmt_11064857",
+      "postedLabel": "12.03 05:38:02",
+      "postedAt": "2026-12-03T05:38:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T21:31:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149370,
+      "source": "dc",
+      "externalId": "cmt-11064944",
+      "title": "자돕자가 어딨어 아줌마 90% 갤에",
+      "excerpt": "광수 비판 기대하며 나솔갤 왔는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734151&page=1#cmt_11064944",
+      "postedLabel": "12.03 06:28:48",
+      "postedAt": "2026-12-03T06:28:48+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T21:31:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149371,
+      "source": "dc",
+      "externalId": "cmt-11064946",
+      "title": "아 여초갤이였어? 나 이번기수만 보려와서 몰랐음ㅋㅋㅋ",
+      "excerpt": "광수 비판 기대하며 나솔갤 왔는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734151&page=1#cmt_11064946",
+      "postedLabel": "12.03 06:29:42",
+      "postedAt": "2026-12-03T06:29:42+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T21:31:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149372,
+      "source": "qoo",
+      "externalId": "4425038315",
+      "title": "남출들이 대단하다고 한 역대 여출",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4425038315",
+      "postedLabel": "06:30",
+      "postedAt": "2026-12-03T06:30:00+09:00",
+      "views": 8,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T21:31:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149373,
+      "source": "dc",
+      "externalId": "cmt-11064950",
+      "title": "대체 옥순이 욕먹을 포인트가 뭐임..??",
+      "excerpt": "광수 비판 기대하며 나솔갤 왔는데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.202",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734151&page=1#cmt_11064950",
+      "postedLabel": "12.03 06:30:40",
+      "postedAt": "2026-12-03T06:30:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T21:31:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1046690,7 +1046789,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T06:28:16+09:00"
+      "slowAt": "2026-12-03T06:31:17+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1071556,6 +1071655,7 @@
         "6734027",
         "6734032",
         "6734035",
+        "6734049",
         "6734054",
         "6734055",
         "6734057",
@@ -1089022,7 +1089122,8 @@
         "4425031378",
         "4425031545",
         "4425031558",
-        "4425035967"
+        "4425035967",
+        "4425038315"
       ]
     },
     "keep": "v2",
