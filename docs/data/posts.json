@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T11:21:11+00:00",
+  "updatedAt": "2026-12-02T11:22:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -820303,6 +820303,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T11:21:11+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137604,
+      "source": "dc",
+      "externalId": "cmt-11062051",
+      "title": "이거 뒷광고자나",
+      "excerpt": "방송에서 공구 판거라면 내가 광고를 본거네?",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.159",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726064&page=2#cmt_11062051",
+      "postedLabel": "12.02 19:28:40",
+      "postedAt": "2026-12-02T19:28:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T11:22:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137605,
+      "source": "dc",
+      "externalId": "6726135",
+      "title": "과정이 중요한가? 결과가 중요한가?",
+      "excerpt": "",
+      "author": "송해나",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726135&page=1",
+      "postedLabel": "20:21",
+      "postedAt": "2026-12-02T20:21:25+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T11:22:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137606,
+      "source": "dc",
+      "externalId": "cmt-11062100",
+      "title": "이정도면 외형이 7의 남자인데",
+      "excerpt": "정말 싫은 관상이다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726133&page=1#cmt_11062100",
+      "postedLabel": "12.02 20:21:47",
+      "postedAt": "2026-12-02T20:21:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T11:22:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -820414,7 +820473,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-02T20:18:27+09:00"
+      "slowAt": "2026-12-02T20:21:54+09:00"
     },
     "ig": {
       "doneIds": [
@@ -844486,6 +844545,7 @@
         "6726038",
         "6726046",
         "6726061",
+        "6726064",
         "6726066",
         "6726067",
         "6726074",
@@ -844495,7 +844555,8 @@
         "6726098",
         "6726120",
         "6726127",
-        "6726129"
+        "6726129",
+        "6726133"
       ]
     },
     "blind": {
