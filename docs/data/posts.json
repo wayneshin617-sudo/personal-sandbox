@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T05:59:43+00:00",
+  "updatedAt": "2026-12-02T06:00:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -808404,6 +808404,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T05:59:43+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136992,
+      "source": "dc",
+      "externalId": "cmt-11061408",
+      "title": "순천지들 이제 정희 옥팔계 이야기만 하는 중",
+      "excerpt": "천지들 지능 실화냐?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "180.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725720&page=1#cmt_11061408",
+      "postedLabel": "12.02 14:59:29",
+      "postedAt": "2026-12-02T14:59:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T06:00:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136993,
+      "source": "dc",
+      "externalId": "6725721",
+      "title": "흙돼지 팔이 망했대요 ㅋㅋㅋㅋㅋㅋㅌㅌㅋㅌ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725721&page=1",
+      "postedLabel": "15:00",
+      "postedAt": "2026-12-02T15:00:20+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T06:00:43+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -808588,7 +808627,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T14:57:25+09:00"
+      "slowAt": "2026-12-02T15:00:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -832472,7 +832511,8 @@
         "6725709",
         "6725713",
         "6725715",
-        "6725718"
+        "6725718",
+        "6725720"
       ]
     },
     "blind": {
