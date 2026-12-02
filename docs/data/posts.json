@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T02:59:56+00:00",
+  "updatedAt": "2026-12-02T03:00:57+00:00",
   "posts": [
     {
       "id": 95749,
@@ -802957,6 +802957,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T02:59:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136713,
+      "source": "dc",
+      "externalId": "cmt-11061056",
+      "title": "넌 있노?",
+      "excerpt": "팔계는 교양이 없다는게 문제임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725547&page=1#cmt_11061056",
+      "postedLabel": "12.02 11:59:47",
+      "postedAt": "2026-12-02T11:59:47+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T03:00:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 136714,
+      "source": "dc",
+      "externalId": "cmt-11061058",
+      "title": "팔계보단 있지",
+      "excerpt": "팔계는 교양이 없다는게 문제임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725547&page=1#cmt_11061058",
+      "postedLabel": "12.02 12:00:29",
+      "postedAt": "2026-12-02T12:00:29+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T03:00:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -803141,7 +803181,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T11:57:19+09:00"
+      "slowAt": "2026-12-02T12:00:39+09:00"
     },
     "dc": {
       "doneIds": [
@@ -826957,7 +826997,8 @@
         "6725531",
         "6725535",
         "6725541",
-        "6725545"
+        "6725545",
+        "6725547"
       ]
     },
     "blind": {
