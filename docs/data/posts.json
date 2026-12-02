@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T09:18:25+00:00",
+  "updatedAt": "2026-12-02T09:19:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -816216,6 +816216,45 @@
       "firstSeenAt": "2026-12-02T09:18:25+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 137393,
+      "source": "dc",
+      "externalId": "cmt-11061981",
+      "title": "파란줄는 뭐임?",
+      "excerpt": "순자 친엄마 말이야",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "187.15",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725965&page=1#cmt_11061981",
+      "postedLabel": "12.02 18:18:42",
+      "postedAt": "2026-12-02T18:18:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T09:19:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137394,
+      "source": "dc",
+      "externalId": "6725970",
+      "title": "정희 얘는 갑툭튀뭐임?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725970&page=1",
+      "postedLabel": "18:18",
+      "postedAt": "2026-12-02T18:18:57+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T09:19:26+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -816327,7 +816366,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-02T18:16:07+09:00"
+      "slowAt": "2026-12-02T18:19:08+09:00"
     },
     "ig": {
       "doneIds": [
@@ -840358,7 +840397,8 @@
         "6725939",
         "6725946",
         "6725951",
-        "6725959"
+        "6725959",
+        "6725965"
       ]
     },
     "blind": {
