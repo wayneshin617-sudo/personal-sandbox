@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T19:45:12+00:00",
+  "updatedAt": "2026-12-02T19:46:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1040431,6 +1040431,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T19:45:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 149057,
+      "source": "dc",
+      "externalId": "cmt-11064818",
+      "title": "저런애들은 존나 다구리 당해야 인지할까말까야",
+      "excerpt": "광수보면 힘내라고 말해주고 싶네..",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733974&page=1#cmt_11064818",
+      "postedLabel": "12.03 04:45:10",
+      "postedAt": "2026-12-03T04:45:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:46:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149058,
+      "source": "dc",
+      "externalId": "6733979",
+      "title": "옥순이 20대모습",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733979&page=1",
+      "postedLabel": "04:45",
+      "postedAt": "2026-12-03T04:45:37+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:46:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149059,
+      "source": "dc",
+      "externalId": "6733980",
+      "title": "영자 그림체가 너무 말도 안되긴 한다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733980&page=1",
+      "postedLabel": "04:45",
+      "postedAt": "2026-12-03T04:45:43+09:00",
+      "views": 2,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T19:46:14+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1040615,7 +1040673,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T04:42:54+09:00"
+      "slowAt": "2026-12-03T04:45:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1065431,7 +1065489,8 @@
         "6733946",
         "6733949",
         "6733958",
-        "6733966"
+        "6733966",
+        "6733974"
       ]
     },
     "blind": {
