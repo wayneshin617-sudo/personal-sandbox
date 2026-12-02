@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T08:26:25+00:00",
+  "updatedAt": "2026-12-02T08:27:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -813700,6 +813700,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T08:26:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 137263,
+      "source": "dc",
+      "externalId": "cmt-11061780",
+      "title": "ㅋㅋㅋㅋㅋ",
+      "excerpt": "존예여신 옥순맞자나",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725803&page=2#cmt_11061780",
+      "postedLabel": "12.02 17:12:08",
+      "postedAt": "2026-12-02T17:12:08+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T08:27:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137264,
+      "source": "dc",
+      "externalId": "6725870",
+      "title": "S&P500과 서울부동산은 늘 같은 방향으로 움직일까?",
+      "excerpt": "",
+      "author": "소소",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725870&page=1",
+      "postedLabel": "17:26",
+      "postedAt": "2026-12-02T17:26:52+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T08:27:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137265,
+      "source": "dc",
+      "externalId": "cmt-11061866",
+      "title": "+ 조혜련",
+      "excerpt": "이경실 +",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "39.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725865&page=1#cmt_11061866",
+      "postedLabel": "12.02 17:27:01",
+      "postedAt": "2026-12-02T17:27:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T08:27:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137266,
+      "source": "blind",
+      "externalId": "cmt-463595324",
+      "title": "이래 맥이네",
+      "excerpt": "옥순 진짜 예쁘다",
+      "author": "1********",
+      "company": "SK하이닉스",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C-%EC%A7%84%EC%A7%9C-%EC%98%88%EC%81%98%EB%8B%A4-wq0q3jcu#463595324",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-02T17:27:07+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T08:27:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -837807,6 +837886,7 @@
         "6725789",
         "6725795",
         "6725796",
+        "6725803",
         "6725805",
         "6725810",
         "6725815",
@@ -837820,7 +837900,8 @@
         "6725842",
         "6725852",
         "6725853",
-        "6725859"
+        "6725859",
+        "6725865"
       ]
     },
     "blind": {
