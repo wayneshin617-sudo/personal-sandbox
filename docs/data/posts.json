@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T21:15:36+00:00",
+  "updatedAt": "2026-12-02T21:16:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1045749,6 +1045749,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T21:15:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 149330,
+      "source": "dc",
+      "externalId": "cmt-11064918",
+      "title": "우.시장 나왔나 ㅋㅋㅋ",
+      "excerpt": "영수 이새낀 솔직히 화술학원 다니고 남초환경 끊지않곤 노답",
+      "author": "ㅇ",
+      "company": "",
+      "ip": "124.54",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734123&page=1#cmt_11064918",
+      "postedLabel": "12.03 06:14:27",
+      "postedAt": "2026-12-03T06:14:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T21:16:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149331,
+      "source": "dc",
+      "externalId": "6734132",
+      "title": "영호는 걍 첨부터 현숙이였는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734132&page=1",
+      "postedLabel": "06:15",
+      "postedAt": "2026-12-03T06:15:24+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T21:16:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149332,
+      "source": "dc",
+      "externalId": "6734133",
+      "title": "추잡하다 영철이",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734133&page=1",
+      "postedLabel": "06:15",
+      "postedAt": "2026-12-03T06:15:45+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T21:16:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149333,
+      "source": "dc",
+      "externalId": "6734134",
+      "title": "초반에 34영숙 블라인드글은 뭐였지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734134&page=1",
+      "postedLabel": "06:15",
+      "postedAt": "2026-12-03T06:15:46+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T21:16:36+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1045933,7 +1046010,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T06:13:17+09:00"
+      "slowAt": "2026-12-03T06:16:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1070813,6 +1070890,7 @@
         "6734104",
         "6734105",
         "6734112",
+        "6734123",
         "6734126"
       ]
     },
