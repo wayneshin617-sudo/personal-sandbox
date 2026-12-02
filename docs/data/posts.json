@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T06:58:37+00:00",
+  "updatedAt": "2026-12-02T06:59:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -810183,6 +810183,45 @@
       "firstSeenAt": "2026-12-02T06:58:37+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 137083,
+      "source": "dc",
+      "externalId": "cmt-11061518",
+      "title": "手术",
+      "excerpt": "요즘 마른년들도 찌찌 다 크네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.114",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725767&page=1#cmt_11061518",
+      "postedLabel": "12.02 15:58:37",
+      "postedAt": "2026-12-02T15:58:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T06:59:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137084,
+      "source": "dc",
+      "externalId": "6725770",
+      "title": "이런건 당사자들이 나서라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725770&page=1",
+      "postedLabel": "15:59",
+      "postedAt": "2026-12-02T15:59:14+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T06:59:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -834241,6 +834280,7 @@
         "6725663",
         "6725666",
         "6725668",
+        "6725669",
         "6725671",
         "6725674",
         "6725675",
@@ -834270,7 +834310,8 @@
         "6725751",
         "6725754",
         "6725765",
-        "6725766"
+        "6725766",
+        "6725767"
       ]
     },
     "blind": {
