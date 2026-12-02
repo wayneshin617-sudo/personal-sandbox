@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T18:30:10+00:00",
+  "updatedAt": "2026-12-02T18:31:09+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1032425,6 +1032425,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T18:30:10+00:00",
       "isSeed": false
+    },
+    {
+      "id": 148646,
+      "source": "qoo",
+      "externalId": "cmt-4425011128",
+      "title": "ㅇㅇ 잘어울려",
+      "excerpt": "근데 옥순영철이면 비주얼은 어울림",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4424954870#4425011128",
+      "postedLabel": "",
+      "postedAt": "2026-12-03T02:06:40+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:31:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 148647,
+      "source": "dc",
+      "externalId": "6733759",
+      "title": "오늘 옥순 나만 ㅈㄴ표독해보인다고 느낌?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.122",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733759&page=1",
+      "postedLabel": "03:30",
+      "postedAt": "2026-12-03T03:30:15+09:00",
+      "views": 14,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:31:09+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 148648,
+      "source": "dc",
+      "externalId": "cmt-11064580",
+      "title": "순자 불쌍하다 ㅠㅠ",
+      "excerpt": "순자는 옷을 왜",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733758&page=1#cmt_11064580",
+      "postedLabel": "12.03 03:30:16",
+      "postedAt": "2026-12-03T03:30:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:31:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 148649,
+      "source": "dc",
+      "externalId": "6733760",
+      "title": "이짤 와꾸차이 진짜 폭력적이네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "165.132",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733760&page=1",
+      "postedLabel": "03:30",
+      "postedAt": "2026-12-03T03:30:43+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:31:09+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 148650,
+      "source": "dc",
+      "externalId": "6733761",
+      "title": "상철이가 옥순을 너무 만만하게봤음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733761&page=1",
+      "postedLabel": "03:30",
+      "postedAt": "2026-12-03T03:30:50+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T18:31:09+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1032609,7 +1032706,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T03:27:50+09:00"
+      "slowAt": "2026-12-03T03:30:50+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1057338,7 +1057435,8 @@
         "6733746",
         "6733750",
         "6733751",
-        "6733754"
+        "6733754",
+        "6733758"
       ]
     },
     "blind": {
