@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T02:44:34+00:00",
+  "updatedAt": "2026-12-02T02:45:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -802278,6 +802278,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T02:44:34+00:00",
       "isSeed": false
+    },
+    {
+      "id": 136678,
+      "source": "dc",
+      "externalId": "6725523",
+      "title": "응 돼지 꺼지시고 팔이 망한거 ㅊㅋㅊㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725523&page=1",
+      "postedLabel": "11:45",
+      "postedAt": "2026-12-02T11:45:13+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T02:45:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 136679,
+      "source": "dc",
+      "externalId": "cmt-11061028",
+      "title": "알겠어 옥천지야",
+      "excerpt": "순까인 내가 옥순을 까는 글이 올라와도 신경 안 쓰는 이유",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725522&page=1#cmt_11061028",
+      "postedLabel": "12.02 11:45:14",
+      "postedAt": "2026-12-02T11:45:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T02:45:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -802389,7 +802428,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-02T11:42:15+09:00"
+      "slowAt": "2026-12-02T11:45:14+09:00"
     },
     "ig": {
       "doneIds": [
@@ -826271,7 +826310,8 @@
         "6725499",
         "6725501",
         "6725509",
-        "6725512"
+        "6725512",
+        "6725522"
       ]
     },
     "blind": {
