@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T10:24:46+00:00",
+  "updatedAt": "2026-12-02T10:25:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -818694,6 +818694,26 @@
       "firstSeenAt": "2026-12-02T10:24:46+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 137521,
+      "source": "dc",
+      "externalId": "cmt-11062050",
+      "title": "아니지 고소한게 순천진데 ㅋㅋ",
+      "excerpt": "정희가 공격 받는이유",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726067&page=1#cmt_11062050",
+      "postedLabel": "12.02 19:24:43",
+      "postedAt": "2026-12-02T19:24:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T10:25:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -818878,7 +818898,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T19:22:28+09:00"
+      "slowAt": "2026-12-02T19:25:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -842865,7 +842885,8 @@
         "6726031",
         "6726037",
         "6726038",
-        "6726066"
+        "6726066",
+        "6726067"
       ]
     },
     "blind": {
