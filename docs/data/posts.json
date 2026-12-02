@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T10:39:45+00:00",
+  "updatedAt": "2026-12-02T10:40:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -819122,6 +819122,64 @@
       "firstSeenAt": "2026-12-02T10:39:45+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 137543,
+      "source": "dc",
+      "externalId": "cmt-11062032",
+      "title": "킹숙니뮤 몸매도 훌륭하시고 항상 응원합미다!",
+      "excerpt": "도대체 시청자 고소를 왜 하냐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.198",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726004&page=2#cmt_11062032",
+      "postedLabel": "12.02 18:59:42",
+      "postedAt": "2026-12-02T18:59:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T10:40:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 137544,
+      "source": "dc",
+      "externalId": "6726084",
+      "title": "와 시발 챗봇에 푸념해도 좃당하고 경찰오노",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726084&page=1",
+      "postedLabel": "19:40",
+      "postedAt": "2026-12-02T19:40:08+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T10:40:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 137545,
+      "source": "dc",
+      "externalId": "6726085",
+      "title": "부(한)티 나요 옥순",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6726085&page=1",
+      "postedLabel": "19:40",
+      "postedAt": "2026-12-02T19:40:26+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T10:40:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -819306,7 +819364,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T19:37:29+09:00"
+      "slowAt": "2026-12-02T19:40:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -843288,6 +843346,7 @@
         "6725991",
         "6725995",
         "6726002",
+        "6726004",
         "6726008",
         "6726017",
         "6726021",
