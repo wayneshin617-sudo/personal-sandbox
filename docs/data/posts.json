@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T21:01:36+00:00",
+  "updatedAt": "2026-12-02T21:02:35+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1044879,6 +1044879,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-02T21:01:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 149285,
+      "source": "dc",
+      "externalId": "cmt-11064889",
+      "title": "이쁘기만 한데.... - dc App",
+      "excerpt": "34옥순 얼굴 부담스러움",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.210",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6733868&page=4#cmt_11064889",
+      "postedLabel": "12.03 05:56:19",
+      "postedAt": "2026-12-03T05:56:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T21:02:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149286,
+      "source": "dc",
+      "externalId": "cmt-11064897",
+      "title": "아줌마들 너무 억까함",
+      "excerpt": "먼저 주라는게 뭐가 잘못 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734092&page=1#cmt_11064897",
+      "postedLabel": "12.03 06:01:25",
+      "postedAt": "2026-12-03T06:01:25+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T21:02:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149287,
+      "source": "dc",
+      "externalId": "cmt-11064898",
+      "title": "현숙한테 저랬으면 아무일도 없을문젠데 ㅋㅋㅋ - dc App",
+      "excerpt": "먼저 주라는게 뭐가 잘못 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734092&page=1#cmt_11064898",
+      "postedLabel": "12.03 06:02:00",
+      "postedAt": "2026-12-03T06:02:00+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T21:02:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1069934,7 +1069994,8 @@
         "6734078",
         "6734082",
         "6734085",
-        "6734090"
+        "6734090",
+        "6734092"
       ]
     },
     "blind": {
