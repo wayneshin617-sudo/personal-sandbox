@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T23:21:13+00:00",
+  "updatedAt": "2026-12-02T23:22:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1056811,6 +1056811,84 @@
       "firstSeenAt": "2026-12-02T23:21:13+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 149899,
+      "source": "dc",
+      "externalId": "cmt-11065345",
+      "title": "이건 한남들인데 ㅋㅋ",
+      "excerpt": "34옥순 까는 아줌마들 유추해봄",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734431&page=1#cmt_11065345",
+      "postedLabel": "12.03 08:20:03",
+      "postedAt": "2026-12-03T08:20:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T23:22:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149900,
+      "source": "dc",
+      "externalId": "cmt-11065351",
+      "title": "전혀 안 닮음",
+      "excerpt": "옥순은 볼때마다 얘 생각나",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734433&page=1#cmt_11065351",
+      "postedLabel": "12.03 08:21:00",
+      "postedAt": "2026-12-03T08:21:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T23:22:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 149901,
+      "source": "dc",
+      "externalId": "6734436",
+      "title": "35살 넘어가면 늙는거 가속도 붙음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734436&page=1",
+      "postedLabel": "08:21",
+      "postedAt": "2026-12-03T08:21:02+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T23:22:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 149902,
+      "source": "dc",
+      "externalId": "6734437",
+      "title": "남자들이 알파남에 충성하는건 본능임",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734437&page=1",
+      "postedLabel": "08:21",
+      "postedAt": "2026-12-03T08:21:54+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-02T23:22:14+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1056995,7 +1057073,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T08:18:27+09:00"
+      "slowAt": "2026-12-03T08:21:56+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1081990,6 +1082068,7 @@
         "6734412",
         "6734419",
         "6734420",
+        "6734431",
         "6734433"
       ]
     },
