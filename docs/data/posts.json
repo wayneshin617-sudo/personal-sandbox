@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-02T07:20:37+00:00",
+  "updatedAt": "2026-12-02T07:21:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -811080,6 +811080,25 @@
       "firstSeenAt": "2026-12-02T07:20:37+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 137129,
+      "source": "dc",
+      "externalId": "6725796",
+      "title": "기소유예 스토킹썰 푼 사람도 고소해야되니까 못하지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6725796&page=1",
+      "postedLabel": "16:20",
+      "postedAt": "2026-12-02T16:20:59+09:00",
+      "views": 2,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-02T07:21:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -811264,7 +811283,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-02T16:18:20+09:00"
+      "slowAt": "2026-12-02T16:21:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -835175,7 +835194,8 @@
         "6725777",
         "6725782",
         "6725783",
-        "6725789"
+        "6725789",
+        "6725796"
       ]
     },
     "blind": {
