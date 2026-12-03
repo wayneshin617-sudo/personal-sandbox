@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T15:14:32+00:00",
+  "updatedAt": "2026-12-03T15:15:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1220436,6 +1220436,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T15:14:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 158273,
+      "source": "dc",
+      "externalId": "6738195",
+      "title": "노괴들 진짜 보적보 지리긴 하네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738195&page=1",
+      "postedLabel": "00:14",
+      "postedAt": "2026-12-04T00:14:14+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T15:15:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 158274,
+      "source": "dc",
+      "externalId": "cmt-11070096",
+      "title": "ㅋㅋㅋㅋㅋ드뎌 다음주끝이다",
+      "excerpt": "광수 쳐울고 눈 부어서 인터뷰할때",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738192&page=1#cmt_11070096",
+      "postedLabel": "12.04 00:14:49",
+      "postedAt": "2026-12-04T00:14:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T15:15:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 158275,
+      "source": "dc",
+      "externalId": "cmt-11070097",
+      "title": "틱순자도 그렇고 지가 찜하면 지남자야? 연프나와서 노려보고 분위기망치고 남미새 지겨워",
+      "excerpt": "근데 옥순 욕먹는거 좀 불쌍한게",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738191&page=1#cmt_11070097",
+      "postedLabel": "12.04 00:15:08",
+      "postedAt": "2026-12-04T00:15:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T15:15:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 158276,
+      "source": "blind",
+      "externalId": "cmt-463803674",
+      "title": "안보고싳어요..",
+      "excerpt": "34기 영자는 이번에 잘 안되더라도 남규홍 성격상",
+      "author": "l********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EC%98%81%EC%9E%90%EB%8A%94-%EC%9D%B4%EB%B2%88%EC%97%90-%EC%9E%98-%EC%95%88%EB%90%98%EB%8D%94%EB%9D%BC%EB%8F%84-%EB%82%A8%EA%B7%9C%ED%99%8D-%EC%84%B1%EA%B2%A9%EC%83%81-2kzuy7oj#463803674",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-04T00:15:12+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T15:15:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1220547,7 +1220626,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-04T00:12:12+09:00"
+      "slowAt": "2026-12-04T00:15:12+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1246894,7 +1246973,9 @@
         "6738178",
         "6738180",
         "6738188",
-        "6738189"
+        "6738189",
+        "6738191",
+        "6738192"
       ]
     },
     "blind": {
