@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T16:42:59+00:00",
+  "updatedAt": "2026-12-03T16:43:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1232008,6 +1232008,45 @@
       "firstSeenAt": "2026-12-03T16:42:59+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 158863,
+      "source": "dc",
+      "externalId": "6738417",
+      "title": "검은 원피스가 문제인듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738417&page=1",
+      "postedLabel": "01:43",
+      "postedAt": "2026-12-04T01:43:12+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T16:43:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 158864,
+      "source": "dc",
+      "externalId": "cmt-11070389",
+      "title": "말 존나 못되게 하네 이새끼도 ㅋㅋㅋㅋㅋ",
+      "excerpt": "존나 뭔가 몽골제국 기마병같이 생겼음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "125.251",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738416&page=1#cmt_11070389",
+      "postedLabel": "12.04 01:43:16",
+      "postedAt": "2026-12-04T01:43:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T16:43:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1232192,7 +1232231,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T01:40:39+09:00"
+      "slowAt": "2026-12-04T01:43:40+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1258543,7 +1258582,8 @@
         "6738404",
         "6738409",
         "6738413",
-        "6738414"
+        "6738414",
+        "6738416"
       ]
     },
     "blind": {
