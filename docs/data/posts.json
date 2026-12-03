@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T18:26:24+00:00",
+  "updatedAt": "2026-12-03T18:27:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1239566,6 +1239566,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T18:26:24+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159250,
+      "source": "dc",
+      "externalId": "cmt-11070551",
+      "title": "그랬으면 좋겠는데 수수하게 나올 가능성도 있어",
+      "excerpt": "성지) 정숙 라방에서 포텐터질거라고 본다 나는..",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738559&page=2#cmt_11070551",
+      "postedLabel": "12.04 02:30:42",
+      "postedAt": "2026-12-04T02:30:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:27:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159251,
+      "source": "dc",
+      "externalId": "6738617",
+      "title": "영철이 스페셜mc 하는거보고싶음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738617&page=1",
+      "postedLabel": "03:26",
+      "postedAt": "2026-12-04T03:26:42+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:27:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159252,
+      "source": "dc",
+      "externalId": "cmt-11070603",
+      "title": "겉면이 다르잖아",
+      "excerpt": "소금빵이랑 크루아상이랑 차이가 뭐야",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738616&page=1#cmt_11070603",
+      "postedLabel": "12.04 03:26:58",
+      "postedAt": "2026-12-04T03:26:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:27:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1239750,7 +1239809,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T03:24:04+09:00"
+      "slowAt": "2026-12-04T03:27:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1266185,7 +1266244,8 @@
         "6738608",
         "6738609",
         "6738613",
-        "6738615"
+        "6738615",
+        "6738616"
       ]
     },
     "blind": {
