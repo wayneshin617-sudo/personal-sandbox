@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T18:29:24+00:00",
+  "updatedAt": "2026-12-03T18:30:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1239782,6 +1239782,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T18:29:24+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159261,
+      "source": "qoo",
+      "externalId": "cmt-4426319245",
+      "title": "@9 ㄹㅇ..",
+      "excerpt": "글 처음쓰는데 영자 약간 스불재는 맞는거같아 ㅠ",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4426181350#4426319245",
+      "postedLabel": "",
+      "postedAt": "2026-12-04T02:29:23+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:30:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159262,
+      "source": "dc",
+      "externalId": "cmt-11070607",
+      "title": "얼합은 영수가 딱인데",
+      "excerpt": "순자도 수준에 비해 눈이 너무높음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.152",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738620&page=1#cmt_11070607",
+      "postedLabel": "12.04 03:29:55",
+      "postedAt": "2026-12-04T03:29:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:30:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1239966,7 +1240006,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T03:27:07+09:00"
+      "slowAt": "2026-12-04T03:30:08+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1266403,7 +1266443,8 @@
         "6738609",
         "6738613",
         "6738615",
-        "6738616"
+        "6738616",
+        "6738620"
       ]
     },
     "blind": {
