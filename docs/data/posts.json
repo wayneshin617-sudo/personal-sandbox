@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T08:14:29+00:00",
+  "updatedAt": "2026-12-03T08:15:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1147652,6 +1147652,45 @@
       "firstSeenAt": "2026-12-03T08:14:29+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 154546,
+      "source": "dc",
+      "externalId": "6736443",
+      "title": "34기는 옥순 영철 영자가 주인공이네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6736443&page=1",
+      "postedLabel": "17:14",
+      "postedAt": "2026-12-03T17:14:17+09:00",
+      "views": 23,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T08:15:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 154547,
+      "source": "dc",
+      "externalId": "cmt-11068186",
+      "title": "옷은 죄가 없구나",
+      "excerpt": "어제 옥순 영자 옷 바꿔서 입힌 짤이라는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6736442&page=1#cmt_11068186",
+      "postedLabel": "12.03 17:15:04",
+      "postedAt": "2026-12-03T17:15:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T08:15:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1173585,7 +1173624,8 @@
         "6736419",
         "6736427",
         "6736437",
-        "6736440"
+        "6736440",
+        "6736442"
       ]
     },
     "blind": {
