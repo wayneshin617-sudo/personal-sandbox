@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T17:39:18+00:00",
+  "updatedAt": "2026-12-03T17:40:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1237694,6 +1237694,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T17:39:18+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159155,
+      "source": "dc",
+      "externalId": "cmt-11070377",
+      "title": "31ㅈㅎ",
+      "excerpt": "니내 쌍수 잘못돰 사람 못봄??",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738406&page=4#cmt_11070377",
+      "postedLabel": "12.04 01:40:59",
+      "postedAt": "2026-12-04T01:40:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T17:40:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159156,
+      "source": "dc",
+      "externalId": "6738585",
+      "title": "이거 하면 진짜 돈 주네요",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738585&page=1",
+      "postedLabel": "02:39",
+      "postedAt": "2026-12-04T02:39:27+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T17:40:39+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1237805,7 +1237844,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-04T02:37:40+09:00"
+      "slowAt": "2026-12-04T02:40:21+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1264239,6 +1264278,7 @@
         "6738399",
         "6738400",
         "6738404",
+        "6738406",
         "6738409",
         "6738413",
         "6738414",
