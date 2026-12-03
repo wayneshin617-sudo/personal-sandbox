@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T21:14:08+00:00",
+  "updatedAt": "2026-12-03T21:16:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1242536,6 +1242536,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T21:14:08+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159401,
+      "source": "dc",
+      "externalId": "cmt-11070737",
+      "title": "현커되서인듯 영자땜에 걸리겠지ㅋㅋㅋ",
+      "excerpt": "34옥순 어지간히 방송 후가 걱정되나 보네 ㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738675&page=1#cmt_11070737",
+      "postedLabel": "12.04 06:15:05",
+      "postedAt": "2026-12-04T06:15:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T21:16:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1242720,7 +1242740,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T06:12:48+09:00"
+      "slowAt": "2026-12-04T06:15:52+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1269190,7 +1269210,8 @@
         "6738663",
         "6738668",
         "6738670",
-        "6738671"
+        "6738671",
+        "6738675"
       ]
     },
     "blind": {
