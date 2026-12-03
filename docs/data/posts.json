@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T22:38:03+00:00",
+  "updatedAt": "2026-12-03T22:39:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1244447,6 +1244447,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T22:38:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159498,
+      "source": "dc",
+      "externalId": "cmt-11070823",
+      "title": "누구냐?",
+      "excerpt": "넌 엎드릴 때가 이뻐",
+      "author": "메갤러",
+      "company": "",
+      "ip": "211.207",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738705&page=1#cmt_11070823",
+      "postedLabel": "12.04 07:38:14",
+      "postedAt": "2026-12-04T07:38:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T22:39:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159499,
+      "source": "dc",
+      "externalId": "6738707",
+      "title": "아 근데 아닌척해도 여초직장 오래다닌 애들",
+      "excerpt": "",
+      "author": "박우리",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738707&page=1",
+      "postedLabel": "07:38",
+      "postedAt": "2026-12-04T07:38:36+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T22:39:03+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1271123,7 +1271162,8 @@
         "6738696",
         "6738701",
         "6738702",
-        "6738703"
+        "6738703",
+        "6738705"
       ]
     },
     "blind": {
