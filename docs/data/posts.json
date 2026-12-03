@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T03:01:28+00:00",
+  "updatedAt": "2026-12-03T03:02:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1095450,6 +1095450,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T03:01:28+00:00",
       "isSeed": false
+    },
+    {
+      "id": 151875,
+      "source": "blind",
+      "externalId": "cmt-463700790",
+      "title": "여자들이 덜 떨어지는 못난놈 못만나는 이유기도하네 여자는 잘난 남자 비위도 잘 맞춰주고 후려치지도 않는데 남자는 왜그런걸까",
+      "excerpt": "영수 개웃긴게",
+      "author": "W***** 작성자",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%88%98-%EA%B0%9C%EC%9B%83%EA%B8%B4%EA%B2%8C-3w7p51a5#463700790",
+      "postedLabel": "55분",
+      "postedAt": "2026-12-03T11:07:11+09:00",
+      "views": null,
+      "recommends": 4,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T03:02:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 151876,
+      "source": "dc",
+      "externalId": "cmt-11066399",
+      "title": "지내다보면 머가 생기냐 영자야 정신차려",
+      "excerpt": "영자짤 개웃기노 ㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6735269&page=1#cmt_11066399",
+      "postedLabel": "12.03 12:01:37",
+      "postedAt": "2026-12-03T12:01:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T03:02:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 151877,
+      "source": "dc",
+      "externalId": "6735272",
+      "title": "영자누나 진짜 좋은 남자 만낫으면 좋겟다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6735272&page=1",
+      "postedLabel": "12:01",
+      "postedAt": "2026-12-03T12:01:58+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T03:02:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 151878,
+      "source": "dc",
+      "externalId": "6735273",
+      "title": "도쿄 간잽이가 제일 웃긴데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "183.97",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6735273&page=1",
+      "postedLabel": "12:02",
+      "postedAt": "2026-12-03T12:02:01+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T03:02:28+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1095634,7 +1095712,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T11:59:10+09:00"
+      "slowAt": "2026-12-03T12:02:11+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1120933,7 +1121011,8 @@
         "6735256",
         "6735258",
         "6735260",
-        "6735263"
+        "6735263",
+        "6735269"
       ]
     },
     "blind": {
