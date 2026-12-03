@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T18:03:54+00:00",
+  "updatedAt": "2026-12-03T18:05:56+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1238781,6 +1238781,26 @@
       "firstSeenAt": "2026-12-03T18:03:54+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 159210,
+      "source": "dc",
+      "externalId": "cmt-11070499",
+      "title": "나이키 코리아 아님?",
+      "excerpt": "영식이는 직업뭐야",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "49.163",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738507&page=2#cmt_11070499",
+      "postedLabel": "12.04 02:09:01",
+      "postedAt": "2026-12-04T02:09:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:05:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1238965,7 +1238985,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T03:02:35+09:00"
+      "slowAt": "2026-12-04T03:05:37+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1265363,6 +1265383,7 @@
         "6738492",
         "6738497",
         "6738503",
+        "6738507",
         "6738508",
         "6738512",
         "6738515",
