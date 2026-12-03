@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T16:30:58+00:00",
+  "updatedAt": "2026-12-03T16:31:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1230642,6 +1230642,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T16:30:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 158793,
+      "source": "dc",
+      "externalId": "6738382",
+      "title": "영자 문제는 외모 관리를 안 해도 너무 안해",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738382&page=1",
+      "postedLabel": "01:31",
+      "postedAt": "2026-12-04T01:31:13+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T16:31:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 158794,
+      "source": "dc",
+      "externalId": "6738383",
+      "title": "직업이 1순위였으면 이미 인기녀들임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738383&page=1",
+      "postedLabel": "01:31",
+      "postedAt": "2026-12-04T01:31:34+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T16:31:58+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1230826,7 +1230864,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T01:28:40+09:00"
+      "slowAt": "2026-12-04T01:31:39+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1257127,6 +1257165,7 @@
         "6738218",
         "6738222",
         "6738224",
+        "6738225",
         "6738227",
         "6738230",
         "6738233",
