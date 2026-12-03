@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T18:10:00+00:00",
+  "updatedAt": "2026-12-03T18:11:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1238995,6 +1238995,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T18:10:00+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159221,
+      "source": "dc",
+      "externalId": "cmt-11070509",
+      "title": "현숙이 예쁜건 아닌데 분위기가 예뻐서 그럼 ㅇㅇ",
+      "excerpt": "존잘남이 흥미 느낄 와꾸는 오직 현숙뿐임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738524&page=2#cmt_11070509",
+      "postedLabel": "12.04 02:14:14",
+      "postedAt": "2026-12-04T02:14:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:11:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159222,
+      "source": "dc",
+      "externalId": "6738607",
+      "title": "노괴들 진짜 정신병적 히스테리 장난 아니긴 하네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738607&page=1",
+      "postedLabel": "03:10",
+      "postedAt": "2026-12-04T03:10:07+09:00",
+      "views": 7,
+      "recommends": 3,
+      "comments": 1,
+      "firstSeenAt": "2026-12-03T18:11:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159223,
+      "source": "dc",
+      "externalId": "cmt-11070580",
+      "title": "ㄹㅇ 미친년들인줄 - dc App",
+      "excerpt": "노괴들 진짜 정신병적 히스테리 장난 아니긴 하네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "116.41",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738607&page=1#cmt_11070580",
+      "postedLabel": "12.04 03:10:29",
+      "postedAt": "2026-12-04T03:10:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:11:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1239106,7 +1239165,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-04T03:07:40+09:00"
+      "slowAt": "2026-12-04T03:10:43+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1265604,7 +1265663,8 @@
         "6738590",
         "6738591",
         "6738592",
-        "6738602"
+        "6738602",
+        "6738607"
       ]
     },
     "blind": {
