@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T09:36:57+00:00",
+  "updatedAt": "2026-12-03T09:37:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1162287,6 +1162287,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T09:36:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 155293,
+      "source": "dc",
+      "externalId": "cmt-11068350",
+      "title": "솔직히 일반이 중에 영철같은 외모 만나기 쉽진 않잖아 얼굴 괜찮은데 얼굴 두상도 작고 키도 적당히 크고 옷 잘 입고 단 파란 선글은 좀 안 썼으면 좋겠다",
+      "excerpt": "영자도 참....",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6736528&page=5#cmt_11068350",
+      "postedLabel": "12.03 17:44:56",
+      "postedAt": "2026-12-03T17:44:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T09:37:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 155294,
+      "source": "dc",
+      "externalId": "cmt-11068571",
+      "title": "아니 영호가 나솔이니까 이정도지 메인연프 나와서 그정도는 아니야..",
+      "excerpt": "34기 영호 이길만한 연프 출연자 누가있을까",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6736755&page=1#cmt_11068571",
+      "postedLabel": "12.03 18:36:46",
+      "postedAt": "2026-12-03T18:36:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T09:37:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 155295,
+      "source": "dc",
+      "externalId": "6736761",
+      "title": "진심 난 옥순 이쁘다는건 이해가 안된다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.107",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6736761&page=1",
+      "postedLabel": "18:37",
+      "postedAt": "2026-12-03T18:37:03+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T09:37:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 155296,
+      "source": "dc",
+      "externalId": "6736762",
+      "title": "현숙 멀리서 잡은거 보면 얼굴 작고 하얗고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "175.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6736762&page=1",
+      "postedLabel": "18:37",
+      "postedAt": "2026-12-03T18:37:22+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T09:37:58+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1162471,7 +1162549,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T18:34:38+09:00"
+      "slowAt": "2026-12-03T18:37:39+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1188344,7 +1188422,8 @@
         "6736738",
         "6736739",
         "6736742",
-        "6736746"
+        "6736746",
+        "6736755"
       ]
     },
     "blind": {
