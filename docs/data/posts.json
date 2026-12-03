@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T16:45:58+00:00",
+  "updatedAt": "2026-12-03T16:46:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1232337,6 +1232337,122 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T16:45:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 158880,
+      "source": "qoo",
+      "externalId": "cmt-4426233141",
+      "title": "저런 분위기땜에 프로그램도 자꾸 노잼되는거여.. 최대한 여러 럽라 보면 좋지",
+      "excerpt": "나솔이 언제부터 동성 입장 생각해서 데이트 양보를 했다고",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4426201876#4426233141",
+      "postedLabel": "",
+      "postedAt": "2026-12-04T00:46:39+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T16:46:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 158881,
+      "source": "dc",
+      "externalId": "6738428",
+      "title": "상철이도 꺼드럭만 아니면 괜찮은편 아닌가",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738428&page=1",
+      "postedLabel": "01:45",
+      "postedAt": "2026-12-04T01:45:43+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T16:46:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 158882,
+      "source": "dc",
+      "externalId": "6738429",
+      "title": "내가 여출들이 직접 밥차리는 꼬라지를 못봤다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738429&page=1",
+      "postedLabel": "01:45",
+      "postedAt": "2026-12-04T01:45:56+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T16:46:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 158883,
+      "source": "dc",
+      "externalId": "6738430",
+      "title": "근데 영자가 먼저 존나 째려보자나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "219.254",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738430&page=1",
+      "postedLabel": "01:46",
+      "postedAt": "2026-12-04T01:46:05+09:00",
+      "views": 6,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-03T16:46:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 158884,
+      "source": "dc",
+      "externalId": "6738431",
+      "title": "노괴들 34영자 스타일링타령하는게 존나 웃긴이유",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738431&page=1",
+      "postedLabel": "01:46",
+      "postedAt": "2026-12-04T01:46:10+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T16:46:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 158885,
+      "source": "dc",
+      "externalId": "cmt-11070399",
+      "title": "못생겨서",
+      "excerpt": "근데 영자가 먼저 존나 째려보자나",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738430&page=1#cmt_11070399",
+      "postedLabel": "12.04 01:46:26",
+      "postedAt": "2026-12-04T01:46:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T16:46:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1232521,7 +1232637,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T01:43:40+09:00"
+      "slowAt": "2026-12-04T01:46:39+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1258874,7 +1258990,8 @@
         "6738413",
         "6738414",
         "6738416",
-        "6738418"
+        "6738418",
+        "6738430"
       ]
     },
     "blind": {
