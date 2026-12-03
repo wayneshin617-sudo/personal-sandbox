@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T23:04:03+00:00",
+  "updatedAt": "2026-12-03T23:05:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1245819,6 +1245819,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T23:04:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159568,
+      "source": "dc",
+      "externalId": "cmt-11070896",
+      "title": "표독도 시발 어느정도 괜찮은데 성격이 표독스럽네 하는 안타까움의 의미로 쓰이는거지 관심 자체가 좆도 없는걸 - dc App",
+      "excerpt": "정숙도 너무 표독스러워",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738737&page=1#cmt_11070896",
+      "postedLabel": "12.04 08:04:10",
+      "postedAt": "2026-12-04T08:04:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T23:05:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159569,
+      "source": "dc",
+      "externalId": "6738738",
+      "title": "비처녀랑 사귀면 강제로 성병 검사 시켜야됨",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738738&page=1",
+      "postedLabel": "08:04",
+      "postedAt": "2026-12-04T08:04:24+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T23:05:03+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1246003,7 +1246042,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T08:01:46+09:00"
+      "slowAt": "2026-12-04T08:04:46+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1272512,7 +1272551,8 @@
         "6738729",
         "6738730",
         "6738733",
-        "6738734"
+        "6738734",
+        "6738737"
       ]
     },
     "blind": {
