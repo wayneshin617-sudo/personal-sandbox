@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T07:44:29+00:00",
+  "updatedAt": "2026-12-03T07:45:29+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1142575,6 +1142575,64 @@
       "firstSeenAt": "2026-12-03T07:44:29+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 154286,
+      "source": "qoo",
+      "externalId": "cmt-4425506289",
+      "title": "ㅇㅇ",
+      "excerpt": "누가 제일 별로라고 말하기 어려울 정도로 남출들 가지각색의 이유로 다 너무 별로다",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4425492476#4425506289",
+      "postedLabel": "",
+      "postedAt": "2026-12-03T15:44:46+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T07:45:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 154287,
+      "source": "dc",
+      "externalId": "6736328",
+      "title": "송해나가 날이 갈수록 신경이 날카로워지는게 느껴짐...",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.213",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6736328&page=1",
+      "postedLabel": "16:44",
+      "postedAt": "2026-12-03T16:44:41+09:00",
+      "views": 17,
+      "recommends": 3,
+      "comments": 1,
+      "firstSeenAt": "2026-12-03T07:45:29+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 154288,
+      "source": "dc",
+      "externalId": "6736329",
+      "title": "영철 영호 얘네 원픽은 현숙이었고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "175.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6736329&page=1",
+      "postedLabel": "16:44",
+      "postedAt": "2026-12-03T16:44:42+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T07:45:29+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1168416,6 +1168474,7 @@
         "6736139",
         "6736141",
         "6736147",
+        "6736149",
         "6736155",
         "6736160",
         "6736168",
@@ -1168461,7 +1168520,8 @@
         "6736307",
         "6736319",
         "6736322",
-        "6736327"
+        "6736327",
+        "6736328"
       ]
     },
     "blind": {
