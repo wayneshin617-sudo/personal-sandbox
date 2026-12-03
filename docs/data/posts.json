@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T14:45:31+00:00",
+  "updatedAt": "2026-12-03T14:46:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1216899,6 +1216899,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T14:45:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 158092,
+      "source": "dc",
+      "externalId": "cmt-11069974",
+      "title": "정상",
+      "excerpt": "귀칼 처음보는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738104&page=1#cmt_11069974",
+      "postedLabel": "12.03 23:45:27",
+      "postedAt": "2026-12-03T23:45:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T14:46:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 158093,
+      "source": "dc",
+      "externalId": "6738108",
+      "title": "34영수 인기 좆도 없는데 분량은 개많네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.136",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738108&page=1",
+      "postedLabel": "23:45",
+      "postedAt": "2026-12-03T23:45:34+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T14:46:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 158094,
+      "source": "dc",
+      "externalId": "6738109",
+      "title": "옥슨 맹해보이더만",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "59.27",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738109&page=1",
+      "postedLabel": "23:45",
+      "postedAt": "2026-12-03T23:45:41+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T14:46:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 158095,
+      "source": "dc",
+      "externalId": "6738110",
+      "title": "옥순 영자 갖고 노네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738110&page=1",
+      "postedLabel": "23:45",
+      "postedAt": "2026-12-03T23:45:52+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T14:46:31+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1243326,7 +1243403,10 @@
         "6738089",
         "6738095",
         "6738098",
-        "6738102"
+        "6738102",
+        "6738104",
+        "6738105",
+        "6738106"
       ]
     },
     "blind": {
