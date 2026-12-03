@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T15:04:31+00:00",
+  "updatedAt": "2026-12-03T15:05:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1219244,6 +1219244,122 @@
       "comments": 0,
       "firstSeenAt": "2026-12-03T15:04:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 158212,
+      "source": "dc",
+      "externalId": "cmt-11070049",
+      "title": "괜히 모델이 아님 ㄹㅇ",
+      "excerpt": "송해나 볼때마다 존나 매력있네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738162&page=1#cmt_11070049",
+      "postedLabel": "12.04 00:04:16",
+      "postedAt": "2026-12-04T00:04:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T15:05:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 158213,
+      "source": "dc",
+      "externalId": "6738165",
+      "title": "영철 웃긴게 영자로 어장관리함",
+      "excerpt": "",
+      "author": "찬의타티스",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738165&page=1",
+      "postedLabel": "00:04",
+      "postedAt": "2026-12-04T00:04:25+09:00",
+      "views": 17,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T15:05:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 158214,
+      "source": "dc",
+      "externalId": "6738166",
+      "title": "옥순이 영철한테 갈 수 있는데 그럴거면 영철 만날 생각 없다는 말은 하지 말았어야 함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738166&page=1",
+      "postedLabel": "00:04",
+      "postedAt": "2026-12-04T00:04:45+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T15:05:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 158215,
+      "source": "dc",
+      "externalId": "6738167",
+      "title": "이 분 안나오셨는데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738167&page=1",
+      "postedLabel": "00:04",
+      "postedAt": "2026-12-04T00:04:59+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T15:05:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 158216,
+      "source": "dc",
+      "externalId": "6738168",
+      "title": "난 딱 여출 역대 외모만 탑3 꼽자면 (..지극히 주관적)",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738168&page=1",
+      "postedLabel": "00:05",
+      "postedAt": "2026-12-04T00:05:08+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T15:05:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 158217,
+      "source": "blind",
+      "externalId": "cmt-463802248",
+      "title": "이 논쟁 애초에 전제가 잘못됐음 옥순이 여우짓 뭐하러함 옥순은 그정도로 애써서 영철한테 잘보일 생각도없음",
+      "excerpt": "투표글 옥수니가 투표",
+      "author": "ㅏ*****",
+      "company": "현대자동차",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%98%EB%8B%88%EA%B0%80-ea3lv8un#463802248",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-04T00:05:12+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T15:05:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1219428,7 +1219544,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T00:02:12+09:00"
+      "slowAt": "2026-12-04T00:05:12+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1245692,7 +1245808,9 @@
         "6738155",
         "6738156",
         "6738158",
-        "6738159"
+        "6738159",
+        "6738161",
+        "6738162"
       ]
     },
     "blind": {
@@ -1253260,6 +1253378,7 @@
         "/kr/post/%EC%98%A4-%EC%A0%95%EC%88%99%EB%8B%98-%EB%A9%8B%EC%9E%88%EC%97%88%EC%96%B4-nr7nuq7p",
         "/kr/post/%EC%98%A4-%EC%A0%95%EC%88%99-%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B%EB%98%98%EB%98%98%ED%95%98%EB%8B%A4-qnqid1op",
         "/kr/post/%EC%98%A5%EB%AD%90%EC%8B%9C%EA%B8%B0%EB%8A%94-%EC%99%9C-%EC%A0%80%EB%9F%AC%EB%8A%94%EA%B1%B0%EC%95%BC-u6ba2j01",
+        "/kr/post/%EC%98%A5%EC%88%98%EB%8B%88%EA%B0%80-ea3lv8un",
         "/kr/post/%EC%98%A5%EC%88%98%EB%8B%88%EB%8F%84-di8g4y51",
         "/kr/post/%EC%98%A5%EC%88%98%EB%8B%88-%EC%B5%9C%EA%B3%A0%EB%8B%A4-cdff3x35",
         "/kr/post/%EC%98%A5%EC%88%9C%EA%B0%99%EC%9D%80%EC%82%AC%EB%9E%8C%EC%9D%B4%EB%9E%91-%EA%B2%B0%ED%98%BC%ED%95%98%EA%B3%A0%EC%8B%B6%EB%8B%A4-dlgks6yu",
