@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T01:05:28+00:00",
+  "updatedAt": "2026-12-03T01:06:29+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1073537,6 +1073537,83 @@
       "firstSeenAt": "2026-12-03T01:05:28+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 150756,
+      "source": "qoo",
+      "externalId": "4425123285",
+      "title": "영철이 현커면 ㅋㅋ 찐사다",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4425123285",
+      "postedLabel": "10:05",
+      "postedAt": "2026-12-03T10:05:00+09:00",
+      "views": 5,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T01:06:29+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 150757,
+      "source": "dc",
+      "externalId": "6734827",
+      "title": "34기 옥순이 해주니까 그나마 다행이지 ㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734827&page=1",
+      "postedLabel": "10:05",
+      "postedAt": "2026-12-03T10:05:24+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T01:06:29+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 150758,
+      "source": "dc",
+      "externalId": "6734828",
+      "title": "내가 그랬지 34영식이를 잡아야 한다고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6734828&page=1",
+      "postedLabel": "10:05",
+      "postedAt": "2026-12-03T10:05:37+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T01:06:29+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 150759,
+      "source": "blind",
+      "externalId": "cmt-463692980",
+      "title": "응",
+      "excerpt": "어제 현숙 영호데이트",
+      "author": "헬********",
+      "company": "KT M&S",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%96%B4%EC%A0%9C-%ED%98%84%EC%88%99-%EC%98%81%ED%98%B8%EB%8D%B0%EC%9D%B4%ED%8A%B8-0ukmv645#463692980",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-03T10:06:13+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T01:06:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1073648,7 +1073725,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-03T10:03:13+09:00"
+      "slowAt": "2026-12-03T10:06:13+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1116358,7 +1116435,8 @@
         "4425098830",
         "4425099173",
         "4425104106",
-        "4425122518"
+        "4425122518",
+        "4425123285"
       ]
     },
     "keep": "v2",
