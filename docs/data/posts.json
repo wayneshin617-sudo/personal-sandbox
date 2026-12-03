@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T23:01:02+00:00",
+  "updatedAt": "2026-12-03T23:02:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1245664,6 +1245664,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T23:01:02+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159560,
+      "source": "dc",
+      "externalId": "6738733",
+      "title": "보지쉰내나는 것들 락스로 좀 빡빡 씻어라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "159.26",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738733&page=1",
+      "postedLabel": "08:00",
+      "postedAt": "2026-12-04T08:00:56+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": 2,
+      "firstSeenAt": "2026-12-03T23:02:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159561,
+      "source": "dc",
+      "externalId": "6738734",
+      "title": "34정숙은 소닉더헷지혹 닮음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738734&page=1",
+      "postedLabel": "08:01",
+      "postedAt": "2026-12-04T08:01:21+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T23:02:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159562,
+      "source": "dc",
+      "externalId": "cmt-11070889",
+      "title": "ㅋㅋㅋㅋㅋㅋ - dc App",
+      "excerpt": "보지쉰내나는 것들 락스로 좀 빡빡 씻어라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738733&page=1#cmt_11070889",
+      "postedLabel": "12.04 08:01:23",
+      "postedAt": "2026-12-04T08:01:23+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T23:02:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159563,
+      "source": "dc",
+      "externalId": "cmt-11070890",
+      "title": "나이든여자는 입냄새도 심하다 알제? - dc App",
+      "excerpt": "보지쉰내나는 것들 락스로 좀 빡빡 씻어라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738733&page=1#cmt_11070890",
+      "postedLabel": "12.04 08:01:39",
+      "postedAt": "2026-12-04T08:01:39+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T23:02:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1245848,7 +1245926,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T07:58:46+09:00"
+      "slowAt": "2026-12-04T08:01:46+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1272355,7 +1272433,8 @@
         "6738722",
         "6738723",
         "6738729",
-        "6738730"
+        "6738730",
+        "6738733"
       ]
     },
     "blind": {
