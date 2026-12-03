@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T08:03:29+00:00",
+  "updatedAt": "2026-12-03T08:04:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1145856,6 +1145856,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T08:03:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 154454,
+      "source": "qoo",
+      "externalId": "cmt-4425512947",
+      "title": "정말 노이해",
+      "excerpt": "영철이 잘 생긴거임?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4425053997#4425512947",
+      "postedLabel": "",
+      "postedAt": "2026-12-03T15:48:54+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T08:04:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 154455,
+      "source": "qoo",
+      "externalId": "cmt-4425537459",
+      "title": "@9 2222222 성별반전이었으면 영철부터가 더 욕먹었을걸",
+      "excerpt": "영자한테 별 호감은 없는데 억까 레전드 같음...",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4425401080#4425537459",
+      "postedLabel": "",
+      "postedAt": "2026-12-03T16:04:12+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T08:04:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 154456,
+      "source": "dc",
+      "externalId": "cmt-11068126",
+      "title": "여기 나솔갤도 노괴줌마련들이 옥순 밤새도록 오지게 깠음ㅋㅋ",
+      "excerpt": "34영자가 가장 불편한건 여초커뮤하는애들일듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6736398&page=1#cmt_11068126",
+      "postedLabel": "12.03 17:03:49",
+      "postedAt": "2026-12-03T17:03:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T08:04:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 154457,
+      "source": "dc",
+      "externalId": "6736401",
+      "title": "근데 외모보는게 남자문제라고만 생각하는게 이상하지않음?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "156.59",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6736401&page=1",
+      "postedLabel": "17:03",
+      "postedAt": "2026-12-03T17:03:52+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T08:04:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 154458,
+      "source": "dc",
+      "externalId": "6736402",
+      "title": "당근이나 중고나라에 버거킹 무료쿠폰 파는 인간들은",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.172",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6736402&page=1",
+      "postedLabel": "17:04",
+      "postedAt": "2026-12-03T17:04:02+09:00",
+      "views": 1,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T08:04:28+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1146040,7 +1146138,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T17:01:11+09:00"
+      "slowAt": "2026-12-03T17:04:10+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1171776,7 +1171874,8 @@
         "6736390",
         "6736391",
         "6736394",
-        "6736397"
+        "6736397",
+        "6736398"
       ]
     },
     "blind": {
