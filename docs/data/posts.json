@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T23:27:40+00:00",
+  "updatedAt": "2026-12-03T23:29:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1246801,6 +1246801,85 @@
       "firstSeenAt": "2026-12-03T23:27:40+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 159618,
+      "source": "dc",
+      "externalId": "cmt-11070810",
+      "title": "개인적으로 현숙같은애 싫음 좀 줏대가 없고 입맛대로 식의 상황판단이나 자기만의 세계? 그런게 좀 강해보임 친구로도 보기 힘든 스타일 - dc App",
+      "excerpt": "현숙 30대중반인데 아무것도 안하는 이유 뭐임??",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738695&page=2#cmt_11070810",
+      "postedLabel": "12.04 07:30:05",
+      "postedAt": "2026-12-04T07:30:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T23:29:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159619,
+      "source": "dc",
+      "externalId": "6738755",
+      "title": "공짜로 좋은시절 즐긴건 전남친이었는데 책임은 마지막이?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738755&page=1",
+      "postedLabel": "08:27",
+      "postedAt": "2026-12-04T08:27:35+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T23:29:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159620,
+      "source": "blind",
+      "externalId": "cmt-463831124",
+      "title": "긍까 왜 광수따위에 맞춰서 치마를입고 씻어야 하느냐고 ㅋ",
+      "excerpt": "나솔 이번주거 이제 다 봤는데",
+      "author": "a*******",
+      "company": "SK하이닉스",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94-%EC%9D%B4%EB%B2%88%EC%A3%BC%EA%B1%B0-%EC%9D%B4%EC%A0%9C-%EB%8B%A4-%EB%B4%A4%EB%8A%94%EB%8D%B0-psan3a3d#463831124",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-04T08:27:45+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T23:29:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159621,
+      "source": "blind",
+      "externalId": "cmt-463831221",
+      "title": "옥순 이번주에 진짜이쁘더라 옷을 첨부터 저렇게 입지",
+      "excerpt": "지난주는 순자 이번주는 옥순",
+      "author": "p*****",
+      "company": "대한항공",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%A7%80%EB%82%9C%EC%A3%BC%EB%8A%94-%EC%88%9C%EC%9E%90-%EC%9D%B4%EB%B2%88%EC%A3%BC%EB%8A%94-%EC%98%A5%EC%88%9C-57fhxxe2#463831221",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-04T08:28:45+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T23:29:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1246985,7 +1247064,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T08:26:02+09:00"
+      "slowAt": "2026-12-04T08:28:45+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1273481,6 +1273560,7 @@
         "6738691",
         "6738692",
         "6738694",
+        "6738695",
         "6738696",
         "6738701",
         "6738702",
