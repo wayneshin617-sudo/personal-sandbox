@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T18:08:59+00:00",
+  "updatedAt": "2026-12-03T18:10:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1238956,6 +1238956,45 @@
       "firstSeenAt": "2026-12-03T18:08:59+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 159219,
+      "source": "dc",
+      "externalId": "cmt-11070511",
+      "title": "전쟁터 나갈때는 무기 챙겨야지",
+      "excerpt": "34옥순은 아침부터 작정한거였음 ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738521&page=2#cmt_11070511",
+      "postedLabel": "12.04 02:14:45",
+      "postedAt": "2026-12-04T02:14:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:10:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159220,
+      "source": "dc",
+      "externalId": "6738606",
+      "title": "어디서 착한 척이야",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738606&page=1",
+      "postedLabel": "03:09",
+      "postedAt": "2026-12-04T03:09:31+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:10:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1265543,6 +1265582,7 @@
         "6738509",
         "6738512",
         "6738515",
+        "6738521",
         "6738524",
         "6738531",
         "6738534",
