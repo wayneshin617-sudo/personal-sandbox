@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T10:22:23+00:00",
+  "updatedAt": "2026-12-03T10:23:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1169598,6 +1169598,82 @@
       "firstSeenAt": "2026-12-03T10:22:23+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 155666,
+      "source": "qoo",
+      "externalId": "4425820138",
+      "title": "안뇽 처음인데 뭐부터 봐야해?",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4425820138",
+      "postedLabel": "19:22",
+      "postedAt": "2026-12-03T19:22:00+09:00",
+      "views": 5,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T10:23:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 155667,
+      "source": "dc",
+      "externalId": "6736904",
+      "title": "여자가봤을때 영호는 괜찮게생겼는데 영철은 진짜 아님",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6736904&page=1",
+      "postedLabel": "19:22",
+      "postedAt": "2026-12-03T19:22:08+09:00",
+      "views": 12,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T10:23:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 155668,
+      "source": "dc",
+      "externalId": "6736905",
+      "title": "노괴년들 어릴때 싫다는거 억지로해서 인생나아짐??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.175",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6736905&page=1",
+      "postedLabel": "19:22",
+      "postedAt": "2026-12-03T19:22:21+09:00",
+      "views": 3,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-03T10:23:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 155669,
+      "source": "dc",
+      "externalId": "6736906",
+      "title": "노괴들이 얼마나 악랄하나면",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6736906&page=1",
+      "postedLabel": "19:23",
+      "postedAt": "2026-12-03T19:23:03+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T10:23:20+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1169782,7 +1169858,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T19:20:06+09:00"
+      "slowAt": "2026-12-03T19:23:05+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1195722,7 +1195798,8 @@
         "6736891",
         "6736892",
         "6736896",
-        "6736901"
+        "6736901",
+        "6736905"
       ]
     },
     "blind": {
@@ -1213490,7 +1213567,8 @@
         "4425714309",
         "4425726144",
         "4425730780",
-        "4425764092"
+        "4425764092",
+        "4425820138"
       ]
     },
     "keep": "v2",
