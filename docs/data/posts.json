@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T22:17:03+00:00",
+  "updatedAt": "2026-12-03T22:20:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1243522,6 +1243522,65 @@
       "firstSeenAt": "2026-12-03T22:17:03+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 159451,
+      "source": "dc",
+      "externalId": "cmt-11070530",
+      "title": "얘는 직업이라도 좋아서 광수보다는 낫지",
+      "excerpt": "아니 정숙 평가할게 어딨음?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738545&page=3#cmt_11070530",
+      "postedLabel": "12.04 02:21:55",
+      "postedAt": "2026-12-04T02:21:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T22:20:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159452,
+      "source": "dc",
+      "externalId": "cmt-11070789",
+      "title": "심하다 진짜 작가들 안목 개실망 아무리 시청률 노이즈마케팅 의도라지만 진짜 개심하다... 반성하자 애들아 최소한의 컷은 정해둬라 - dc App",
+      "excerpt": "아니 정숙 평가할게 어딨음?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738545&page=3#cmt_11070789",
+      "postedLabel": "12.04 07:15:36",
+      "postedAt": "2026-12-04T07:15:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T22:20:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159453,
+      "source": "dc",
+      "externalId": "6738690",
+      "title": "레슬러 여자랑 잇을 때 벙어리가 되네",
+      "excerpt": "",
+      "author": "조아마심",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738690&page=1",
+      "postedLabel": "07:18",
+      "postedAt": "2026-12-04T07:18:57+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T22:20:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1243706,7 +1243765,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T07:16:45+09:00"
+      "slowAt": "2026-12-04T07:19:45+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1270125,6 +1270184,7 @@
         "6738539",
         "6738540",
         "6738542",
+        "6738545",
         "6738546",
         "6738547",
         "6738552",
