@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T17:16:18+00:00",
+  "updatedAt": "2026-12-03T17:17:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1236431,6 +1236431,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T17:16:18+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159090,
+      "source": "qoo",
+      "externalId": "cmt-4426265743",
+      "title": "영철 옥순 현커 스포 본적있어",
+      "excerpt": "근데 영철옥순 현커썰은 언제 돈거야??",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4426238165#4426265743",
+      "postedLabel": "",
+      "postedAt": "2026-12-04T01:16:33+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T17:17:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159091,
+      "source": "dc",
+      "externalId": "cmt-11070300",
+      "title": "안어림ㅋㅋㅋ",
+      "excerpt": "옥순이 욕먹는 이유는 간단함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738205&page=6#cmt_11070300",
+      "postedLabel": "12.04 01:20:05",
+      "postedAt": "2026-12-04T01:20:05+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T17:17:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159092,
+      "source": "dc",
+      "externalId": "6738540",
+      "title": "회계사 얼굴은 어디가 문제일까?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.88",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738540&page=1",
+      "postedLabel": "02:16",
+      "postedAt": "2026-12-04T02:16:06+09:00",
+      "views": 18,
+      "recommends": 0,
+      "comments": 3,
+      "firstSeenAt": "2026-12-03T17:17:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159093,
+      "source": "dc",
+      "externalId": "6738541",
+      "title": "와 이거 뭐임 이새끼 가지가지했네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738541&page=1",
+      "postedLabel": "02:16",
+      "postedAt": "2026-12-04T02:16:40+09:00",
+      "views": 21,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T17:17:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159094,
+      "source": "dc",
+      "externalId": "cmt-11070518",
+      "title": "턱살 헤어",
+      "excerpt": "회계사 얼굴은 어디가 문제일까?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738540&page=1#cmt_11070518",
+      "postedLabel": "12.04 02:16:41",
+      "postedAt": "2026-12-04T02:16:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T17:17:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1236615,7 +1236713,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T02:13:39+09:00"
+      "slowAt": "2026-12-04T02:17:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1263001,7 +1263099,8 @@
         "6738515",
         "6738524",
         "6738531",
-        "6738534"
+        "6738534",
+        "6738540"
       ]
     },
     "blind": {
