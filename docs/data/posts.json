@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T04:43:17+00:00",
+  "updatedAt": "2026-12-03T04:44:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1113592,6 +1113592,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T04:43:17+00:00",
       "isSeed": false
+    },
+    {
+      "id": 152805,
+      "source": "dc",
+      "externalId": "6735701",
+      "title": "나솔 첨보는데34기 너무재밌는데？",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6735701&page=1",
+      "postedLabel": "13:43",
+      "postedAt": "2026-12-03T13:43:15+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T04:44:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 152806,
+      "source": "dc",
+      "externalId": "cmt-11066921",
+      "title": "두번째짤은 기뻐보이진 않고 슬퍼보이네 - dc App",
+      "excerpt": "다음주 영자 쳐우는 이유",
+      "author": "바실",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6735698&page=1#cmt_11066921",
+      "postedLabel": "12.03 13:43:24",
+      "postedAt": "2026-12-03T13:43:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T04:44:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 152807,
+      "source": "dc",
+      "externalId": "6735702",
+      "title": "송해나야 니 엠시 태도가 더 문제다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6735702&page=1",
+      "postedLabel": "13:43",
+      "postedAt": "2026-12-03T13:43:42+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T04:44:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 152808,
+      "source": "blind",
+      "externalId": "cmt-463718513",
+      "title": "기본 쇼호스트 자질이지 뭐 쇼호스트들 맨날 죄송하다고 얼마 안남았다면서 나중에 재방 삼방하더라",
+      "excerpt": "영철이 홈쇼핑 쇼호스트 잘할거 같지 않아?",
+      "author": "l********* 작성자",
+      "company": "삼성SDS",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%B2%A0%EC%9D%B4-%ED%99%88%EC%87%BC%ED%95%91-%EC%87%BC%ED%98%B8%EC%8A%A4%ED%8A%B8-%EC%9E%98%ED%95%A0%EA%B1%B0-%EA%B0%99%EC%A7%80-%EC%95%8A%EC%95%84-sr0l55du#463718513",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-03T13:43:59+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T04:44:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1113776,7 +1113854,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T13:41:00+09:00"
+      "slowAt": "2026-12-03T13:43:59+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1139241,7 +1139319,8 @@
         "6735688",
         "6735692",
         "6735693",
-        "6735695"
+        "6735695",
+        "6735698"
       ]
     },
     "blind": {
