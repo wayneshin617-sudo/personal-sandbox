@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T17:32:35+00:00",
+  "updatedAt": "2026-12-03T17:33:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1237442,6 +1237442,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T17:32:35+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159142,
+      "source": "dc",
+      "externalId": "6738574",
+      "title": "34영철 이 짤 영화배우같다",
+      "excerpt": "",
+      "author": "이건주",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738574&page=1",
+      "postedLabel": "02:32",
+      "postedAt": "2026-12-04T02:32:29+09:00",
+      "views": 27,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-03T17:33:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159143,
+      "source": "dc",
+      "externalId": "6738575",
+      "title": "내 소원",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738575&page=1",
+      "postedLabel": "02:32",
+      "postedAt": "2026-12-04T02:32:33+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T17:33:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159144,
+      "source": "dc",
+      "externalId": "cmt-11070557",
+      "title": "필리핀배우",
+      "excerpt": "34영철 이 짤 영화배우같다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738574&page=1#cmt_11070557",
+      "postedLabel": "12.04 02:33:07",
+      "postedAt": "2026-12-04T02:33:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T17:33:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1237626,7 +1237684,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T02:30:55+09:00"
+      "slowAt": "2026-12-04T02:33:36+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1264028,7 +1264086,8 @@
         "6738558",
         "6738559",
         "6738567",
-        "6738569"
+        "6738569",
+        "6738574"
       ]
     },
     "blind": {
