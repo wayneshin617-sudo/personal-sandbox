@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T22:50:03+00:00",
+  "updatedAt": "2026-12-03T22:51:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1244916,6 +1244916,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T22:50:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159522,
+      "source": "dc",
+      "externalId": "cmt-11070858",
+      "title": "와 몬 일이냐 일 존나커져있네 - dc App",
+      "excerpt": "누가 진짜 옥순이 전남친이냐????",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738718&page=1#cmt_11070858",
+      "postedLabel": "12.04 07:50:42",
+      "postedAt": "2026-12-04T07:50:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T22:51:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1271599,7 +1271619,8 @@
         "6738710",
         "6738712",
         "6738714",
-        "6738716"
+        "6738716",
+        "6738718"
       ]
     },
     "blind": {
