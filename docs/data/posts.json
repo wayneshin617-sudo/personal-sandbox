@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T18:57:04+00:00",
+  "updatedAt": "2026-12-03T18:58:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1240486,6 +1240486,46 @@
       "firstSeenAt": "2026-12-03T18:57:04+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 159297,
+      "source": "qoo",
+      "externalId": "cmt-4426307606",
+      "title": "코 많이 어색해",
+      "excerpt": "와 옥순 자연미인이구나",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4425401174#4426307606",
+      "postedLabel": "",
+      "postedAt": "2026-12-04T02:09:20+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:58:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159298,
+      "source": "dc",
+      "externalId": "cmt-11070642",
+      "title": "병신아 고소 쳐먹고 자랑스럽게 연락왔고 처벌 받았다고 글을 쓰겠냐? ㅋㅋ",
+      "excerpt": "나솔이 부부도 인스스 올렸네 ㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738637&page=1#cmt_11070642",
+      "postedLabel": "12.04 03:57:47",
+      "postedAt": "2026-12-04T03:57:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:58:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1240670,7 +1240710,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T03:55:13+09:00"
+      "slowAt": "2026-12-04T03:58:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1267117,7 +1267157,8 @@
         "6738621",
         "6738629",
         "6738630",
-        "6738634"
+        "6738634",
+        "6738637"
       ]
     },
     "blind": {
