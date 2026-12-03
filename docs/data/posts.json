@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T18:38:38+00:00",
+  "updatedAt": "2026-12-03T18:41:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1240096,6 +1240096,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T18:38:38+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159277,
+      "source": "dc",
+      "externalId": "cmt-11070383",
+      "title": "ㅠㅡㅜ 누가 너헌테 그런짓 했어?? 힘내...!",
+      "excerpt": "정상인은 옆사람이 소외되는 것 같으면 그사람 위주로 분위기를 풀어줌",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "49.168",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738410&page=4#cmt_11070383",
+      "postedLabel": "12.04 01:42:28",
+      "postedAt": "2026-12-04T01:42:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:41:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159278,
+      "source": "dc",
+      "externalId": "cmt-11070548",
+      "title": "본인이 진심이든 아니든 기분나쁠만도 하네",
+      "excerpt": "정상인은 옆사람이 소외되는 것 같으면 그사람 위주로 분위기를 풀어줌",
+      "author": "애초애",
+      "company": "",
+      "ip": "121.146",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738410&page=4#cmt_11070548",
+      "postedLabel": "12.04 02:29:42",
+      "postedAt": "2026-12-04T02:29:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:41:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159279,
+      "source": "qoo",
+      "externalId": "4426351511",
+      "title": "송해나가 영자입장이었던적이 있는듯 ㅜㅜ",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4426351511",
+      "postedLabel": "03:41",
+      "postedAt": "2026-12-04T03:41:00+09:00",
+      "views": 3,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:41:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159280,
+      "source": "dc",
+      "externalId": "cmt-11070621",
+      "title": "현숙 실제로 보면 엄청 예쁠것 같음 고대여신? 괜히 이런 별명이 붙겠어",
+      "excerpt": "34옥순 34순자 이쁘다는년놈들 걸러라",
+      "author": "역갤러",
+      "company": "",
+      "ip": "24.19",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738621&page=1#cmt_11070621",
+      "postedLabel": "12.04 03:41:12",
+      "postedAt": "2026-12-04T03:41:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:41:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1240207,7 +1240286,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-04T03:38:21+09:00"
+      "slowAt": "2026-12-04T03:41:24+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1266646,6 +1266725,7 @@
         "6738404",
         "6738406",
         "6738409",
+        "6738410",
         "6738413",
         "6738414",
         "6738416",
@@ -1284748,7 +1284828,8 @@
         "4426238165",
         "4426240792",
         "4426275472",
-        "4426311141"
+        "4426311141",
+        "4426351511"
       ]
     },
     "keep": "v2",
