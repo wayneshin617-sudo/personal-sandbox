@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T17:24:28+00:00",
+  "updatedAt": "2026-12-03T17:25:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1236860,6 +1236860,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T17:24:28+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159112,
+      "source": "dc",
+      "externalId": "cmt-11070325",
+      "title": "그개 플러팅이냐??????? 암걸리라고 고사지내는거지",
+      "excerpt": "그래도 직업 좋으면 결혼을 할 수 있음 정숙봐라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "49.168",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738364&page=4#cmt_11070325",
+      "postedLabel": "12.04 01:26:20",
+      "postedAt": "2026-12-04T01:26:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T17:25:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159113,
+      "source": "dc",
+      "externalId": "6738555",
+      "title": "정숙이 정도면 평범한건데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738555&page=1",
+      "postedLabel": "02:24",
+      "postedAt": "2026-12-04T02:24:33+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": 2,
+      "firstSeenAt": "2026-12-03T17:25:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159114,
+      "source": "dc",
+      "externalId": "6738556",
+      "title": "노괴들은 못생긴 여출은 올려치고 이쁜 여출은 내려쳐서",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738556&page=1",
+      "postedLabel": "02:24",
+      "postedAt": "2026-12-04T02:24:38+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T17:25:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159115,
+      "source": "dc",
+      "externalId": "6738557",
+      "title": "영철 옥순 현커 구라아님?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "222.106",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738557&page=1",
+      "postedLabel": "02:25",
+      "postedAt": "2026-12-04T02:25:00+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T17:25:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159116,
+      "source": "dc",
+      "externalId": "cmt-11070536",
+      "title": "오십보백보여",
+      "excerpt": "정숙이 정도면 평범한건데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738555&page=1#cmt_11070536",
+      "postedLabel": "12.04 02:25:29",
+      "postedAt": "2026-12-04T02:25:29+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T17:25:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1237044,7 +1237141,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T02:22:49+09:00"
+      "slowAt": "2026-12-04T02:25:30+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1263438,7 +1263535,8 @@
         "6738540",
         "6738542",
         "6738546",
-        "6738547"
+        "6738547",
+        "6738555"
       ]
     },
     "blind": {
