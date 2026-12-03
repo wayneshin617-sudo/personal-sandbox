@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T23:41:21+00:00",
+  "updatedAt": "2026-12-03T23:42:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1247747,6 +1247747,65 @@
       "firstSeenAt": "2026-12-03T23:41:21+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 159666,
+      "source": "dc",
+      "externalId": "6738768",
+      "title": "나솔 출연자들을 보면서 느끼는점",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738768&page=1",
+      "postedLabel": "08:41",
+      "postedAt": "2026-12-04T08:41:11+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T23:42:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159667,
+      "source": "blind",
+      "externalId": "cmt-463832528",
+      "title": "호텔리어",
+      "excerpt": "연애까지는 괜찮은데 결혼하기 망설여지는 직업",
+      "author": "i*********",
+      "company": "카카오",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%97%B0%EC%95%A0%EA%B9%8C%EC%A7%80%EB%8A%94-%EA%B4%9C%EC%B0%AE%EC%9D%80%EB%8D%B0-%EA%B2%B0%ED%98%BC%ED%95%98%EA%B8%B0-%EB%A7%9D%EC%84%A4%EC%97%AC%EC%A7%80%EB%8A%94-%EC%A7%81%EC%97%85-lpvjdex6#463832528",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-04T08:41:24+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T23:42:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159668,
+      "source": "blind",
+      "externalId": "cmt-463832559",
+      "title": "필테강사는 왜?",
+      "excerpt": "연애까지는 괜찮은데 결혼하기 망설여지는 직업",
+      "author": "l****",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%97%B0%EC%95%A0%EA%B9%8C%EC%A7%80%EB%8A%94-%EA%B4%9C%EC%B0%AE%EC%9D%80%EB%8D%B0-%EA%B2%B0%ED%98%BC%ED%95%98%EA%B8%B0-%EB%A7%9D%EC%84%A4%EC%97%AC%EC%A7%80%EB%8A%94-%EC%A7%81%EC%97%85-lpvjdex6#463832559",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-04T08:41:25+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T23:42:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1247931,7 +1247990,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T08:39:43+09:00"
+      "slowAt": "2026-12-04T08:42:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1274458,6 +1274517,7 @@
         "6738752",
         "6738754",
         "6738757",
+        "6738760",
         "6738762"
       ]
     },
