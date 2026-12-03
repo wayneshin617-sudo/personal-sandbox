@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T05:37:37+00:00",
+  "updatedAt": "2026-12-03T05:38:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1123892,6 +1123892,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T05:37:37+00:00",
       "isSeed": false
+    },
+    {
+      "id": 153331,
+      "source": "qoo",
+      "externalId": "cmt-4425315449",
+      "title": "ᕙ( ︡’︡益’︠)ง",
+      "excerpt": "광수 코찡머야",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4425313153#4425315449",
+      "postedLabel": "",
+      "postedAt": "2026-12-03T13:38:23+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T05:38:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 153332,
+      "source": "dc",
+      "externalId": "cmt-11067288",
+      "title": "걍 반대로 생각해보라고",
+      "excerpt": "영수는 이 짤 하나로 설명 가능하다니까?",
+      "author": "나갤러",
+      "company": "",
+      "ip": "175.200",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6735918&page=1#cmt_11067288",
+      "postedLabel": "12.03 14:37:38",
+      "postedAt": "2026-12-03T14:37:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T05:38:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1124076,7 +1124116,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-03T14:35:19+09:00"
+      "slowAt": "2026-12-03T14:38:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1149640,7 +1149680,8 @@
         "6735898",
         "6735902",
         "6735908",
-        "6735912"
+        "6735912",
+        "6735918"
       ]
     },
     "blind": {
