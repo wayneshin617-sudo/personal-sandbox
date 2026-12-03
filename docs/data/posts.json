@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T17:06:59+00:00",
+  "updatedAt": "2026-12-03T17:07:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1235636,6 +1235636,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T17:06:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159049,
+      "source": "dc",
+      "externalId": "6738512",
+      "title": "피부과가면 뭐하는게 조음?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "49.168",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738512&page=1",
+      "postedLabel": "02:06",
+      "postedAt": "2026-12-04T02:06:40+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T17:07:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159050,
+      "source": "dc",
+      "externalId": "cmt-11070490",
+      "title": "영숙한테 너너거리는것도 좀",
+      "excerpt": "남자기준 영수는 반드시 피해야하는 존재임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738508&page=1#cmt_11070490",
+      "postedLabel": "12.04 02:07:16",
+      "postedAt": "2026-12-04T02:07:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T17:07:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159051,
+      "source": "blind",
+      "externalId": "cmt-463814580",
+      "title": "와.. 장미 라방 뭐야? 본방 때 저렇게 나왔으면 선마태아가 갑질 못 했겠는데.",
+      "excerpt": "영자도 잘만 꾸미면 여성스러워질수 있어",
+      "author": "!*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%9E%90%EB%8F%84-%EC%9E%98%EB%A7%8C-%EA%BE%B8%EB%AF%B8%EB%A9%B4-%EC%97%AC%EC%84%B1%EC%8A%A4%EB%9F%AC%EC%9B%8C%EC%A7%88%EC%88%98-%EC%9E%88%EC%96%B4-qrd2swmk#463814580",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-04T02:07:39+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T17:07:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159052,
+      "source": "dc",
+      "externalId": "cmt-11070493",
+      "title": "상철이 하이닉스인데",
+      "excerpt": "남자기준 영수는 반드시 피해야하는 존재임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738508&page=1#cmt_11070493",
+      "postedLabel": "12.04 02:07:39",
+      "postedAt": "2026-12-04T02:07:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T17:07:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1235820,7 +1235899,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T02:04:39+09:00"
+      "slowAt": "2026-12-04T02:07:39+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1262200,7 +1262279,8 @@
         "6738491",
         "6738492",
         "6738497",
-        "6738503"
+        "6738503",
+        "6738508"
       ]
     },
     "blind": {
