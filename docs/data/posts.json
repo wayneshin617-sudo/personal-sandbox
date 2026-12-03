@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-03T18:07:57+00:00",
+  "updatedAt": "2026-12-03T18:08:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1238936,6 +1238936,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-03T18:07:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159218,
+      "source": "dc",
+      "externalId": "cmt-11070577",
+      "title": "둘이안하면 누구랑하는데?니가말해봐라",
+      "excerpt": "영철 옥순 현커썰은 출처가 어디임??",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738602&page=1#cmt_11070577",
+      "postedLabel": "12.04 03:07:56",
+      "postedAt": "2026-12-04T03:07:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-03T18:08:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1239120,7 +1239140,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T03:05:37+09:00"
+      "slowAt": "2026-12-04T03:08:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1265543,7 +1265563,8 @@
         "6738589",
         "6738590",
         "6738591",
-        "6738592"
+        "6738592",
+        "6738602"
       ]
     },
     "blind": {
