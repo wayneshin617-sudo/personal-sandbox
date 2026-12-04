@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T19:17:25+00:00",
+  "updatedAt": "2026-12-04T19:18:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1357524,6 +1357524,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T19:17:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165257,
+      "source": "dc",
+      "externalId": "cmt-11075320",
+      "title": "돈안내고 받을거다받으면서 만남",
+      "excerpt": "잘생남 능력녀조합은 물리적으로 불가능함",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "222.119",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740833&page=1#cmt_11075320",
+      "postedLabel": "12.05 04:18:38",
+      "postedAt": "2026-12-05T04:18:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T19:18:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165258,
+      "source": "dc",
+      "externalId": "6740834",
+      "title": "이번 기수 기본적으로 영자 무시하는게 맞는게..",
+      "excerpt": "",
+      "author": "갈치얌ʕ••ʕ••ʔ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740834&page=1",
+      "postedLabel": "04:18",
+      "postedAt": "2026-12-05T04:18:41+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T19:18:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1357635,7 +1357674,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T04:15:29+09:00"
+      "slowAt": "2026-12-05T04:18:42+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1385161,7 +1385200,8 @@
         "6740821",
         "6740823",
         "6740824",
-        "6740826"
+        "6740826",
+        "6740833"
       ]
     },
     "blind": {
