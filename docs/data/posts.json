@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T15:14:34+00:00",
+  "updatedAt": "2026-12-04T15:15:35+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1343615,6 +1343615,103 @@
       "firstSeenAt": "2026-12-04T15:14:34+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 164551,
+      "source": "dc",
+      "externalId": "cmt-11074399",
+      "title": "먹버도 못당해 나솔갤 줌마들은",
+      "excerpt": "못생긴 얼빠녀들이 영자한테 이입하는듯",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740481&page=3#cmt_11074399",
+      "postedLabel": "12.04 23:28:10",
+      "postedAt": "2026-12-04T23:28:10+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:15:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164552,
+      "source": "dc",
+      "externalId": "cmt-11074609",
+      "title": "영식이 진짜 잡을라 그러나?? ㅋㅋㅋ",
+      "excerpt": "영숙의 잘살져가 핵공격이었어",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740606&page=1#cmt_11074609",
+      "postedLabel": "12.05 00:14:36",
+      "postedAt": "2026-12-05T00:14:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:15:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164553,
+      "source": "dc",
+      "externalId": "6740608",
+      "title": "영철이 말한마디 한마디가 지능떨어지는느낌",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740608&page=1",
+      "postedLabel": "00:14",
+      "postedAt": "2026-12-05T00:14:48+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:15:35+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164554,
+      "source": "dc",
+      "externalId": "6740609",
+      "title": "영자 은따 당하는 학생 같아...",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740609&page=1",
+      "postedLabel": "00:14",
+      "postedAt": "2026-12-05T00:14:51+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:15:35+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164555,
+      "source": "dc",
+      "externalId": "6740610",
+      "title": "영자가 얼굴 집착하는 이유",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.106",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740610&page=1",
+      "postedLabel": "00:15",
+      "postedAt": "2026-12-05T00:15:01+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:15:35+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1343799,7 +1343896,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T00:12:17+09:00"
+      "slowAt": "2026-12-05T00:15:17+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1371062,6 +1371159,7 @@
         "6740475",
         "6740477",
         "6740479",
+        "6740481",
         "6740483",
         "6740487",
         "6740489",
@@ -1371104,7 +1371202,8 @@
         "6740597",
         "6740600",
         "6740602",
-        "6740604"
+        "6740604",
+        "6740606"
       ]
     },
     "blind": {
