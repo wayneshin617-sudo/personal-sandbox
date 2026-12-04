@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T04:07:13+00:00",
+  "updatedAt": "2026-12-04T04:08:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1273068,6 +1273068,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T04:07:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 160957,
+      "source": "dc",
+      "externalId": "cmt-11072091",
+      "title": "대체 어디가 자글거린다는거냐??",
+      "excerpt": "채수빈 보니까 여잔 역시 나이가 깡패야..",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739253&page=1#cmt_11072091",
+      "postedLabel": "12.04 13:07:20",
+      "postedAt": "2026-12-04T13:07:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:08:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 160958,
+      "source": "dc",
+      "externalId": "cmt-11072093",
+      "title": "저건 조명차이 아님?",
+      "excerpt": "채수빈 보니까 여잔 역시 나이가 깡패야..",
+      "author": "ㅕㅕ",
+      "company": "",
+      "ip": "112.148",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739253&page=1#cmt_11072093",
+      "postedLabel": "12.04 13:07:33",
+      "postedAt": "2026-12-04T13:07:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:08:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 160959,
+      "source": "dc",
+      "externalId": "6739259",
+      "title": "송해나정도면 평생을 알파남들한테 인기많았을텐데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "149.88",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739259&page=1",
+      "postedLabel": "13:08",
+      "postedAt": "2026-12-04T13:08:10+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:08:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 160960,
+      "source": "dc",
+      "externalId": "6739260",
+      "title": "나솔갤에 옥순 전남친(멘헤라) 있는듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739260&page=1",
+      "postedLabel": "13:08",
+      "postedAt": "2026-12-04T13:08:16+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:08:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 160961,
+      "source": "dc",
+      "externalId": "6739261",
+      "title": "송해나정도면 평생을 알파남들한테 인기많았을텐데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "149.88",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739261&page=1",
+      "postedLabel": "13:08",
+      "postedAt": "2026-12-04T13:08:26+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:08:42+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1273252,7 +1273349,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T13:05:29+09:00"
+      "slowAt": "2026-12-04T13:08:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1299947,7 +1300044,8 @@
         "6739231",
         "6739236",
         "6739245",
-        "6739251"
+        "6739251",
+        "6739253"
       ]
     },
     "blind": {
