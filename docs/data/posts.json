@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T20:40:19+00:00",
+  "updatedAt": "2026-12-04T20:43:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1359379,6 +1359379,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T20:40:19+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165352,
+      "source": "dc",
+      "externalId": "cmt-11075440",
+      "title": "걔가 가식 대장임",
+      "excerpt": "이번 기수 다 비호감임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740887&page=1#cmt_11075440",
+      "postedLabel": "12.05 05:41:59",
+      "postedAt": "2026-12-05T05:41:59+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T20:43:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165353,
+      "source": "dc",
+      "externalId": "cmt-11075441",
+      "title": "다 너무 쎄고 인간미를 안흘림",
+      "excerpt": "이번 기수 다 비호감임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740887&page=1#cmt_11075441",
+      "postedLabel": "12.05 05:42:37",
+      "postedAt": "2026-12-05T05:42:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T20:43:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165354,
+      "source": "dc",
+      "externalId": "cmt-11075442",
+      "title": "순자 엿먹이러 나온거 같음",
+      "excerpt": "이번 기수 다 비호감임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740887&page=1#cmt_11075442",
+      "postedLabel": "12.05 05:43:00",
+      "postedAt": "2026-12-05T05:43:00+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T20:43:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1359490,7 +1359550,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T05:40:00+09:00"
+      "slowAt": "2026-12-05T05:43:01+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1387035,7 +1387095,8 @@
         "6740868",
         "6740871",
         "6740875",
-        "6740879"
+        "6740879",
+        "6740887"
       ]
     },
     "blind": {
