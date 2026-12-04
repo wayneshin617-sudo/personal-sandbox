@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T18:01:07+00:00",
+  "updatedAt": "2026-12-04T18:02:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1354797,6 +1354797,45 @@
       "firstSeenAt": "2026-12-04T18:01:07+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 165119,
+      "source": "dc",
+      "externalId": "cmt-11075054",
+      "title": "젊었을 때 인기 많았을텐데 왜 여태 솔로인지 - dc App",
+      "excerpt": "와 순자 프레임이 그냥 남다르네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "222.232",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740756&page=1#cmt_11075054",
+      "postedLabel": "12.05 02:04:10",
+      "postedAt": "2026-12-05T02:04:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T18:02:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165120,
+      "source": "dc",
+      "externalId": "6740799",
+      "title": "필리핀 혼혈 출신 걸그룹 멤버래",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.97",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740799&page=1",
+      "postedLabel": "03:00",
+      "postedAt": "2026-12-05T03:00:54+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T18:02:06+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1354981,7 +1355020,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T02:58:39+09:00"
+      "slowAt": "2026-12-05T03:01:49+09:00"
     },
     "dc": {
       "doneIds": [
