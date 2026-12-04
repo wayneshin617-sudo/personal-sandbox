@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T01:18:54+00:00",
+  "updatedAt": "2026-12-04T01:19:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1255545,6 +1255545,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T01:18:54+00:00",
       "isSeed": false
+    },
+    {
+      "id": 160063,
+      "source": "dc",
+      "externalId": "cmt-11071293",
+      "title": "영자가 미저리처럼 눈부릅뜨고 물어보니까 쫄아서 정리했다고한거",
+      "excerpt": "옥순은 영철 정리햇다면서 왜 선택한거임?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738896&page=1#cmt_11071293",
+      "postedLabel": "12.04 10:18:52",
+      "postedAt": "2026-12-04T10:18:52+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T01:19:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 160064,
+      "source": "dc",
+      "externalId": "cmt-11071294",
+      "title": "제작진 존나 사악하네 완전 대비되잖아;;;",
+      "excerpt": "옥순은 영철 정리햇다면서 왜 선택한거임?",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "183.104",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738896&page=1#cmt_11071294",
+      "postedLabel": "12.04 10:18:57",
+      "postedAt": "2026-12-04T10:18:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T01:19:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 160065,
+      "source": "dc",
+      "externalId": "6738899",
+      "title": "다른여자들이 영자 놀린건",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738899&page=1",
+      "postedLabel": "10:18",
+      "postedAt": "2026-12-04T10:18:59+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T01:19:55+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1282305,7 +1282364,8 @@
         "6738876",
         "6738880",
         "6738884",
-        "6738891"
+        "6738891",
+        "6738896"
       ]
     },
     "blind": {
