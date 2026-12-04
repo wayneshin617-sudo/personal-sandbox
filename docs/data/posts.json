@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T03:09:56+00:00",
+  "updatedAt": "2026-12-04T03:10:57+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1268486,6 +1268486,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T03:09:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 160722,
+      "source": "dc",
+      "externalId": "cmt-11071581",
+      "title": "ㅈㄴ웃기네... 슬픈건가",
+      "excerpt": "영자잇몸은 나이들면 부러운 것임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.173",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738977&page=3#cmt_11071581",
+      "postedLabel": "12.04 11:21:26",
+      "postedAt": "2026-12-04T11:21:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T03:10:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 160723,
+      "source": "dc",
+      "externalId": "6739125",
+      "title": "못생기면 성별불문 존나 진심 시른데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739125&page=1",
+      "postedLabel": "12:10",
+      "postedAt": "2026-12-04T12:10:14+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T03:10:57+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1268670,7 +1268709,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T12:07:42+09:00"
+      "slowAt": "2026-12-04T12:10:42+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1295307,6 +1295346,7 @@
         "6738971",
         "6738975",
         "6738976",
+        "6738977",
         "6738983",
         "6738986",
         "6738988",
