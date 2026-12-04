@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T19:57:27+00:00",
+  "updatedAt": "2026-12-04T19:58:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1358481,6 +1358481,45 @@
       "firstSeenAt": "2026-12-04T19:57:27+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 165306,
+      "source": "dc",
+      "externalId": "6740865",
+      "title": "난 옥순보다 영숙이 영자 대하는게 일진같든데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740865&page=1",
+      "postedLabel": "04:57",
+      "postedAt": "2026-12-05T04:57:15+09:00",
+      "views": 3,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T19:58:26+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 165307,
+      "source": "dc",
+      "externalId": "cmt-11075397",
+      "title": "ㄹㅇㅋㅋ - dc App",
+      "excerpt": "34영자는 ㄹㅇ 방송이여서 덜 무시당한거임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740864&page=1#cmt_11075397",
+      "postedLabel": "12.05 04:57:39",
+      "postedAt": "2026-12-05T04:57:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T19:58:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1358665,7 +1358704,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T04:54:56+09:00"
+      "slowAt": "2026-12-05T04:58:08+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1386127,7 +1386166,8 @@
         "6740853",
         "6740857",
         "6740858",
-        "6740862"
+        "6740862",
+        "6740864"
       ]
     },
     "blind": {
