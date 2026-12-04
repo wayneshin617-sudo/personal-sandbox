@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T02:05:53+00:00",
+  "updatedAt": "2026-12-04T02:06:54+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1261540,6 +1261540,44 @@
       "firstSeenAt": "2026-12-04T02:05:53+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 160367,
+      "source": "dc",
+      "externalId": "6738970",
+      "title": "막판에 34기 존잼이노 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "49.1",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738970&page=1",
+      "postedLabel": "11:05",
+      "postedAt": "2026-12-04T11:05:47+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T02:06:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 160368,
+      "source": "dc",
+      "externalId": "6738971",
+      "title": "34기 한짤요약",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738971&page=1",
+      "postedLabel": "11:06",
+      "postedAt": "2026-12-04T11:06:16+09:00",
+      "views": 8,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-04T02:06:54+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1261724,7 +1261762,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T11:03:35+09:00"
+      "slowAt": "2026-12-04T11:06:36+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1288342,7 +1288380,8 @@
         "6738951",
         "6738957",
         "6738961",
-        "6738965"
+        "6738965",
+        "6738971"
       ]
     },
     "blind": {
