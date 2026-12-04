@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T03:01:56+00:00",
+  "updatedAt": "2026-12-04T03:02:56+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1267844,6 +1267844,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T03:01:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 160689,
+      "source": "dc",
+      "externalId": "6739105",
+      "title": "역시 나솔=5060대 프로그램",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739105&page=1",
+      "postedLabel": "12:01",
+      "postedAt": "2026-12-04T12:01:53+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T03:02:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 160690,
+      "source": "dc",
+      "externalId": "cmt-11071805",
+      "title": "ㅇㅇㄹㅇ",
+      "excerpt": "아니 더쿠줌들 여기서 더쿠 얘기 왜하는데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "169.211",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739103&page=1#cmt_11071805",
+      "postedLabel": "12.04 12:02:38",
+      "postedAt": "2026-12-04T12:02:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T03:02:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 160691,
+      "source": "blind",
+      "externalId": "cmt-463856902",
+      "title": "난 영수에 한표",
+      "excerpt": "현실적으로 광수보다 영수는결혼못할확률이큼.",
+      "author": "헬********",
+      "company": "KT M&S",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%98%84%EC%8B%A4%EC%A0%81%EC%9C%BC%EB%A1%9C-%EA%B4%91%EC%88%98%EB%B3%B4%EB%8B%A4-%EC%98%81%EC%88%98%EB%8A%94%EA%B2%B0%ED%98%BC%EB%AA%BB%ED%95%A0%ED%99%95%EB%A5%A0%EC%9D%B4%ED%81%BC-vsvxgl7a#463856902",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-04T12:02:42+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T03:02:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1294687,7 +1294746,8 @@
         "6739077",
         "6739091",
         "6739099",
-        "6739100"
+        "6739100",
+        "6739103"
       ]
     },
     "blind": {
@@ -1304991,6 +1305051,7 @@
         "/kr/post/%ED%98%84%EC%8B%A4%EC%97%90%EC%84%9C-7%EC%9D%98-%EC%97%AC%EC%9E%90%EB%A9%B4-s020p8gr",
         "/kr/post/%ED%98%84%EC%8B%A4%EC%97%90%EC%84%A0-%EC%98%81%EC%B2%A0-%EB%82%98%EC%9D%B4%EC%97%90-%EC%98%81%EC%B2%A0%EC%A0%95%EB%8F%84-%EB%82%A0%EC%94%AC%ED%95%9C-%EB%82%A8%EC%9E%90%EB%8F%84-%EC%97%86%EC%9D%8C-sns5rk7p",
         "/kr/post/%ED%98%84%EC%8B%A4%EC%97%90%EC%84%A0-%EC%98%81%ED%98%B8-%ED%98%84%EC%88%99-%EC%A4%91-%EB%88%84%EA%B0%80-%EB%8D%94-%EA%B8%89%EC%9D%B4-%EB%86%92%EC%95%84-hay6vit3",
+        "/kr/post/%ED%98%84%EC%8B%A4%EC%A0%81%EC%9C%BC%EB%A1%9C-%EA%B4%91%EC%88%98%EB%B3%B4%EB%8B%A4-%EC%98%81%EC%88%98%EB%8A%94%EA%B2%B0%ED%98%BC%EB%AA%BB%ED%95%A0%ED%99%95%EB%A5%A0%EC%9D%B4%ED%81%BC-vsvxgl7a",
         "/kr/post/%ED%98%84%EC%8B%A4%EC%A0%81%EC%9D%B8%EC%A1%B0%EC%96%B8-%EC%A2%80-%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94-0qmhmqj2",
         "/kr/post/%ED%98%84%EC%8B%A4%ED%8C%90-%EA%B9%80%EC%84%A0%ED%98%B8-%EA%B3%A0%EC%9C%A4%EC%A0%95-s5buhtzv",
         "/kr/post/%ED%98%84%EC%9E%AC-%EB%85%BC%EB%9E%80%EC%9D%B8-%EB%B6%84-dgmruina",
