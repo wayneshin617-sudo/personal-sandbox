@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T05:21:44+00:00",
+  "updatedAt": "2026-12-04T05:22:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1283774,6 +1283774,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T05:21:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 161501,
+      "source": "qoo",
+      "externalId": "cmt-4426729568",
+      "title": "나솔방에도 부모님이 그쪽 공무원인데 그만 뒀다고 했단 글 올라왔다 지워졌을걸 본 덬들 별로 없을거 같지만",
+      "excerpt": "영철 공무원 그만뒀다는거 진짜야?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4426714417#4426729568",
+      "postedLabel": "",
+      "postedAt": "2026-12-04T13:22:20+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:22:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161502,
+      "source": "dc",
+      "externalId": "6739435",
+      "title": "정숙이 광수 싫으면 옥순처럼 영철한테 가든지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739435&page=1",
+      "postedLabel": "14:21",
+      "postedAt": "2026-12-04T14:21:58+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:22:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161503,
+      "source": "dc",
+      "externalId": "cmt-11072396",
+      "title": "생긴거도 애매하지 - dc App",
+      "excerpt": "공고 하이닉스 꺼드럭 버람받앗네 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739434&page=1#cmt_11072396",
+      "postedLabel": "12.04 14:22:10",
+      "postedAt": "2026-12-04T14:22:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:22:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161504,
+      "source": "dc",
+      "externalId": "cmt-11072397",
+      "title": "가난내는 시발아 쟤 성과급 하나로 니 전재산 따잇이다",
+      "excerpt": "공고 하이닉스 꺼드럭 버람받앗네 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739434&page=1#cmt_11072397",
+      "postedLabel": "12.04 14:22:19",
+      "postedAt": "2026-12-04T14:22:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:22:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1283885,7 +1283964,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-04T14:19:26+09:00"
+      "slowAt": "2026-12-04T14:22:26+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1310741,7 +1310820,8 @@
         "6739419",
         "6739423",
         "6739425",
-        "6739426"
+        "6739426",
+        "6739434"
       ]
     },
     "blind": {
