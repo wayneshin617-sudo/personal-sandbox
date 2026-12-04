@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T18:38:49+00:00",
+  "updatedAt": "2026-12-04T18:42:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1356697,6 +1356697,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T18:38:49+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165215,
+      "source": "dc",
+      "externalId": "cmt-11075283",
+      "title": "걍 방송 하려 나온거 맞지 ㅎㅎ",
+      "excerpt": "정숙은 밴드 지령받고 나왔는데 개고생ㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740820&page=1#cmt_11075283",
+      "postedLabel": "12.05 03:40:48",
+      "postedAt": "2026-12-05T03:40:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T18:42:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1384326,7 +1384346,8 @@
         "6740814",
         "6740815",
         "6740816",
-        "6740818"
+        "6740818",
+        "6740820"
       ]
     },
     "blind": {
