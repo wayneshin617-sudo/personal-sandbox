@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T15:56:35+00:00",
+  "updatedAt": "2026-12-04T15:57:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1347519,6 +1347519,83 @@
       "firstSeenAt": "2026-12-04T15:56:35+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 164750,
+      "source": "dc",
+      "externalId": "6740688",
+      "title": "광수도 마운자로 꼽자",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740688&page=1",
+      "postedLabel": "00:56",
+      "postedAt": "2026-12-05T00:56:19+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-04T15:57:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164751,
+      "source": "dc",
+      "externalId": "cmt-11074790",
+      "title": "밑도 별론데 - dc App",
+      "excerpt": "광수도 마운자로 꼽자",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "218.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740688&page=1#cmt_11074790",
+      "postedLabel": "12.05 00:56:43",
+      "postedAt": "2026-12-05T00:56:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:57:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164752,
+      "source": "dc",
+      "externalId": "6740690",
+      "title": "남자들 탈모관리 진짜 중요함 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740690&page=1",
+      "postedLabel": "00:56",
+      "postedAt": "2026-12-05T00:56:47+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:57:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164753,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%98%A5%EC%88%9C%EC%9D%B4%EA%B0%80-%EC%9A%95%EB%A8%B9%EC%9D%84%EB%A7%8C%ED%95%9C-%EC%9D%B4%EC%9C%A0-4uxnn0sp",
+      "title": "옥순이가 욕먹을만한 이유",
+      "excerpt": "말이라는게 아 다르고 어 다른데 영철이 자기 더 좋아하는거 알고 관계 우위에서 갑질하듯이 정색,명령조로 “영자님 먼저 챙겨줘요” 그렇게 영자가 신경쓰이고 미안하면 영철이가 국 떠줬을 때 “아 전 괜찮아요. 영자님 먼저드실래요~?” 이렇게만 했어도 욕 안처먹지 ㅋㅋㅋ 이미 기저에는 영자가 ‘무시할만한 대상’ 이라고 생각들어서 마치 저능아 관심병사 대하듯 옆에 앉아서 뻔히 다 듣고 있는데도 대놓고 쟤 먼저 챙겨주라고 하는 상황 밖에 더되냐 ㅋㅋㅋ",
+      "author": "i********",
+      "company": "HD한국조선해양",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C%EC%9D%B4%EA%B0%80-%EC%9A%95%EB%A8%B9%EC%9D%84%EB%A7%8C%ED%95%9C-%EC%9D%B4%EC%9C%A0-4uxnn0sp",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T00:57:20+09:00",
+      "views": 5,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-04T15:57:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1347703,7 +1347780,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T00:54:17+09:00"
+      "slowAt": "2026-12-05T00:57:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1375052,7 +1375129,8 @@
         "6740673",
         "6740679",
         "6740686",
-        "6740687"
+        "6740687",
+        "6740688"
       ]
     },
     "blind": {
