@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T13:21:00+00:00",
+  "updatedAt": "2026-12-04T13:22:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1330614,6 +1330614,120 @@
       "firstSeenAt": "2026-12-04T13:21:00+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 163889,
+      "source": "dc",
+      "externalId": "6740365",
+      "title": "ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "210.99",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740365&page=1",
+      "postedLabel": "22:20",
+      "postedAt": "2026-12-04T22:20:47+09:00",
+      "views": 22,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T13:22:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 163890,
+      "source": "dc",
+      "externalId": "6740366",
+      "title": "이쁜 여자가 잘생겼다 해야 잘생긴거냐?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740366&page=1",
+      "postedLabel": "22:20",
+      "postedAt": "2026-12-04T22:20:59+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T13:22:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 163891,
+      "source": "dc",
+      "externalId": "6740367",
+      "title": "쪽바리 간잽이 역겨워서 미치겠음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740367&page=1",
+      "postedLabel": "22:20",
+      "postedAt": "2026-12-04T22:20:59+09:00",
+      "views": 21,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T13:22:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 163892,
+      "source": "dc",
+      "externalId": "6740368",
+      "title": "벽 우글 사진 뭐얔ㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740368&page=1",
+      "postedLabel": "22:21",
+      "postedAt": "2026-12-04T22:21:34+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T13:22:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 163893,
+      "source": "dc",
+      "externalId": "6740369",
+      "title": "여우짓이라는거",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740369&page=1",
+      "postedLabel": "22:21",
+      "postedAt": "2026-12-04T22:21:46+09:00",
+      "views": 7,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T13:22:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 163894,
+      "source": "qoo",
+      "externalId": "4427335082",
+      "title": "광수가 치마입어달라는 말들었을때 눈마주침이 개사이다임",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4427335082",
+      "postedLabel": "22:22",
+      "postedAt": "2026-12-04T22:22:00+09:00",
+      "views": 1,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T13:22:31+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1330798,7 +1330912,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T22:19:13+09:00"
+      "slowAt": "2026-12-04T22:22:15+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1357973,7 +1358087,8 @@
         "6740338",
         "6740344",
         "6740349",
-        "6740359"
+        "6740359",
+        "6740364"
       ]
     },
     "blind": {
@@ -1376250,7 +1376365,8 @@
         "4427277937",
         "4427283277",
         "4427302699",
-        "4427330442"
+        "4427330442",
+        "4427335082"
       ]
     },
     "keep": "v2",
