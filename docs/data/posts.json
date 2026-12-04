@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T14:24:51+00:00",
+  "updatedAt": "2026-12-04T14:25:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1338020,6 +1338020,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T14:24:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 164266,
+      "source": "qoo",
+      "externalId": "cmt-4427278688",
+      "title": "아아 더글로리기수 ㅋㅋㅋ 아 그러네 영숙영철 이쁘고 잘생겼는데 나중엔 관상이미지 확 바뀌는거보면 말과 행동이 진짜 중요하긴해",
+      "excerpt": "영철 첫등장때는 잘생겼는데 그게 다 씻겨내려감",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4427266681#4427278688",
+      "postedLabel": "",
+      "postedAt": "2026-12-04T21:35:52+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T14:25:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164267,
+      "source": "dc",
+      "externalId": "6740508",
+      "title": "30대 중에 솔로 기간이 긴 여자보다 옥순 같은 애가 낫다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "221.152",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740508&page=1",
+      "postedLabel": "23:24",
+      "postedAt": "2026-12-04T23:24:43+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T14:25:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164268,
+      "source": "dc",
+      "externalId": "6740509",
+      "title": "어장영호 잘되는거 보고 인기좀 있으면 이제 다 어장칠듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740509&page=1",
+      "postedLabel": "23:24",
+      "postedAt": "2026-12-04T23:24:43+09:00",
+      "views": 8,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-04T14:25:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164269,
+      "source": "dc",
+      "externalId": "cmt-11074387",
+      "title": "영철도 직진하고 욕먹음",
+      "excerpt": "어장영호 잘되는거 보고 인기좀 있으면 이제 다 어장칠듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "169.211",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740509&page=1#cmt_11074387",
+      "postedLabel": "12.04 23:25:22",
+      "postedAt": "2026-12-04T23:25:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T14:25:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1338204,7 +1338282,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T23:22:35+09:00"
+      "slowAt": "2026-12-04T23:25:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1365456,7 +1365534,8 @@
         "6740489",
         "6740491",
         "6740495",
-        "6740502"
+        "6740502",
+        "6740509"
       ]
     },
     "blind": {
