@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T18:57:59+00:00",
+  "updatedAt": "2026-12-04T19:01:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1357070,6 +1357070,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T18:57:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165234,
+      "source": "qoo",
+      "externalId": "cmt-4427560313",
+      "title": "뭔개소리지 옥순도 무시하듯이 한거 맞는데",
+      "excerpt": "여기 보다보니 창조억까네",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4427540226#4427560313",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T03:00:42+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T19:01:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165235,
+      "source": "dc",
+      "externalId": "cmt-11075282",
+      "title": "영식아정신차려도망가",
+      "excerpt": "영숙이가 최대 수혜자네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740754&page=2#cmt_11075282",
+      "postedLabel": "12.05 03:37:11",
+      "postedAt": "2026-12-05T03:37:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T19:01:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165236,
+      "source": "dc",
+      "externalId": "cmt-11075285",
+      "title": "ㅈㄴ트젠같은데????",
+      "excerpt": "필리핀 혼혈 출신 걸그룹 멤버래",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740799&page=1#cmt_11075285",
+      "postedLabel": "12.05 03:41:13",
+      "postedAt": "2026-12-05T03:41:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T19:01:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1357254,7 +1357314,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T03:58:42+09:00"
+      "slowAt": "2026-12-05T04:01:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1384690,6 +1384750,7 @@
         "6740794",
         "6740795",
         "6740797",
+        "6740799",
         "6740800",
         "6740802",
         "6740804",
