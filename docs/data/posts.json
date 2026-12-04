@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T08:09:26+00:00",
+  "updatedAt": "2026-12-04T08:10:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1301239,6 +1301239,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T08:09:26+00:00",
       "isSeed": false
+    },
+    {
+      "id": 162390,
+      "source": "dc",
+      "externalId": "6739749",
+      "title": "얘네들 어쩌냐... 쉽지 않다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739749&page=1",
+      "postedLabel": "17:09",
+      "postedAt": "2026-12-04T17:09:57+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:10:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162391,
+      "source": "dc",
+      "externalId": "cmt-11073150",
+      "title": "방송나오고 경수랑 커플된거임 그전에는 확실치 않았음",
+      "excerpt": "경수순자 현커일줄 누가 알았냐고",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "59.10",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739747&page=1#cmt_11073150",
+      "postedLabel": "12.04 17:10:00",
+      "postedAt": "2026-12-04T17:10:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:10:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 162392,
+      "source": "dc",
+      "externalId": "6739750",
+      "title": "근데 나솔 전효성은 왜 하차한거냐 ㄹㅇ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739750&page=1",
+      "postedLabel": "17:10",
+      "postedAt": "2026-12-04T17:10:05+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:10:45+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1301350,7 +1301408,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-04T17:07:49+09:00"
+      "slowAt": "2026-12-04T17:10:29+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1328362,7 +1328420,8 @@
         "6739733",
         "6739738",
         "6739741",
-        "6739745"
+        "6739745",
+        "6739747"
       ]
     },
     "blind": {
