@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T20:07:46+00:00",
+  "updatedAt": "2026-12-04T20:09:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1358657,6 +1358657,45 @@
       "firstSeenAt": "2026-12-04T20:07:46+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 165315,
+      "source": "dc",
+      "externalId": "6740870",
+      "title": "34기 영자 패기 좋았는데 갈수록 힘빠지네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.231",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740870&page=1",
+      "postedLabel": "05:09",
+      "postedAt": "2026-12-05T05:09:06+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T20:09:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 165316,
+      "source": "dc",
+      "externalId": "cmt-11075412",
+      "title": "영식이랑 현커도 아니겠지만 방송으로 그꼴 다 봤으니 정뚝떨 ㅋ",
+      "excerpt": "영숙이 영철이 꼬셔볼려다가 안넘어오니까 진심 아니다 시전",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740868&page=1#cmt_11075412",
+      "postedLabel": "12.05 05:09:17",
+      "postedAt": "2026-12-05T05:09:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T20:09:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1386305,7 +1386344,8 @@
         "6740858",
         "6740862",
         "6740864",
-        "6740865"
+        "6740865",
+        "6740868"
       ]
     },
     "blind": {
