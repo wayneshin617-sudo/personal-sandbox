@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T14:33:30+00:00",
+  "updatedAt": "2026-12-04T14:34:54+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1338825,6 +1338825,122 @@
       "firstSeenAt": "2026-12-04T14:33:30+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 164307,
+      "source": "dc",
+      "externalId": "cmt-11074200",
+      "title": "내여자한테만 예쁨 받아야지 밖에서만 잘하는 스탈 아님?",
+      "excerpt": "영호 미방 보니 태생이 엉깃남이더라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "123.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740389&page=3#cmt_11074200",
+      "postedLabel": "12.04 22:45:31",
+      "postedAt": "2026-12-04T22:45:31+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T14:34:54+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164308,
+      "source": "dc",
+      "externalId": "6740524",
+      "title": "걍 슴자 본인 객관화가 안 되는 거임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740524&page=1",
+      "postedLabel": "23:33",
+      "postedAt": "2026-12-04T23:33:19+09:00",
+      "views": 18,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T14:34:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164309,
+      "source": "dc",
+      "externalId": "6740525",
+      "title": "옥순이가 대단한건 이거지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740525&page=1",
+      "postedLabel": "23:33",
+      "postedAt": "2026-12-04T23:33:49+09:00",
+      "views": 18,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T14:34:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164310,
+      "source": "dc",
+      "externalId": "6740526",
+      "title": "영식은 현숙정도아니면 다 아까움",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740526&page=1",
+      "postedLabel": "23:33",
+      "postedAt": "2026-12-04T23:33:52+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T14:34:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164311,
+      "source": "dc",
+      "externalId": "6740527",
+      "title": "1년안에 결혼 안하면 보통 각자길로 가더라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.164",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740527&page=1",
+      "postedLabel": "23:34",
+      "postedAt": "2026-12-04T23:34:05+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T14:34:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164312,
+      "source": "dc",
+      "externalId": "cmt-11074429",
+      "title": "외모만 조금 더 영했으면 더 인기있었을텐데... 88이라고하기에는 좀 있어보였음",
+      "excerpt": "영식이 여자들 테스트 안 한 유일한 멤버",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740523&page=1#cmt_11074429",
+      "postedLabel": "12.04 23:34:09",
+      "postedAt": "2026-12-04T23:34:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T14:34:54+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1339009,7 +1339125,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T23:31:49+09:00"
+      "slowAt": "2026-12-04T23:34:37+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1366266,7 +1366382,8 @@
         "6740509",
         "6740517",
         "6740519",
-        "6740521"
+        "6740521",
+        "6740523"
       ]
     },
     "blind": {
