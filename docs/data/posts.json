@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T04:22:44+00:00",
+  "updatedAt": "2026-12-04T04:23:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1274858,6 +1274858,64 @@
       "firstSeenAt": "2026-12-04T04:22:44+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 161049,
+      "source": "dc",
+      "externalId": "6739303",
+      "title": "옥순이 영철 선택은 이해 한다니깐?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.236",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739303&page=1",
+      "postedLabel": "13:22",
+      "postedAt": "2026-12-04T13:22:50+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:23:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161050,
+      "source": "dc",
+      "externalId": "cmt-11072170",
+      "title": "근데 영철 같은 남자랑은 결혼 하는거 아님 안엮이면 된거지",
+      "excerpt": "영숙 극혐인건 맞는데 영자는 쟤 아니었어도 안됨",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "183.109",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739302&page=1#cmt_11072170",
+      "postedLabel": "12.04 13:23:03",
+      "postedAt": "2026-12-04T13:23:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:23:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161051,
+      "source": "dc",
+      "externalId": "6739304",
+      "title": "리섭) 영숙이 제일 미친 년이다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739304&page=1",
+      "postedLabel": "13:23",
+      "postedAt": "2026-12-04T13:23:21+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:23:44+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1275042,7 +1275100,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T13:20:26+09:00"
+      "slowAt": "2026-12-04T13:23:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1301747,7 +1301805,8 @@
         "6739273",
         "6739282",
         "6739296",
-        "6739297"
+        "6739297",
+        "6739302"
       ]
     },
     "blind": {
