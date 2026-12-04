@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T16:07:12+00:00",
+  "updatedAt": "2026-12-04T16:08:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1348208,6 +1348208,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T16:07:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 164785,
+      "source": "qoo",
+      "externalId": "cmt-4427451686",
+      "title": "근데 영철은 이상이 더 높아보임",
+      "excerpt": "7급정도면 서울은 아니여도 지방에선 괜찮지않아??",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4427377958#4427451686",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T00:07:09+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T16:08:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164786,
+      "source": "dc",
+      "externalId": "cmt-11074701",
+      "title": "어떤 세상에 살고 있길래 사기꾼이나 공사치는거 아니면 착한게 되는거냐 시발 ㅋㅋㅋㅋㅋㅋㅋ - dc App",
+      "excerpt": "영자입장에서 영철 쉽사리 못놓지ㅇㅇ",
+      "author": "Zzz",
+      "company": "",
+      "ip": "210.104",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740597&page=2#cmt_11074701",
+      "postedLabel": "12.05 00:36:08",
+      "postedAt": "2026-12-05T00:36:08+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T16:08:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164787,
+      "source": "dc",
+      "externalId": "cmt-11074816",
+      "title": "근데 한국사람임? 장애인같은데 - dc App",
+      "excerpt": "외모 광수가 낫냐 얘가낫냐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "218.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740701&page=1#cmt_11074816",
+      "postedLabel": "12.05 01:07:24",
+      "postedAt": "2026-12-05T01:07:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T16:08:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164788,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%98%81%EC%8B%9D-%EB%A9%8B%EC%9E%88%EB%8B%A4-7161poun",
+      "title": "영식 멋있다",
+      "excerpt": "부드러운 리더십 부드러운 남성미 부드러운 포용력 부드러운 외유내강 부드러운 상남자 부드러운 뭐뭐 다 갖다붙여도 맞을 듯",
+      "author": "어*",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%8B%9D-%EB%A9%8B%EC%9E%88%EB%8B%A4-7161poun",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T01:07:53+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-04T16:08:11+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1375751,7 +1375830,8 @@
         "6740690",
         "6740695",
         "6740696",
-        "6740698"
+        "6740698",
+        "6740701"
       ]
     },
     "blind": {
