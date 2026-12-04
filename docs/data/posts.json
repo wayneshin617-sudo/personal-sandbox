@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T19:30:25+00:00",
+  "updatedAt": "2026-12-04T19:32:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1357797,6 +1357797,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T19:30:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165271,
+      "source": "dc",
+      "externalId": "6740844",
+      "title": "34영자는 방송이라 무시 덜당하는거임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "119.192",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740844&page=1",
+      "postedLabel": "04:31",
+      "postedAt": "2026-12-05T04:31:15+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-04T19:32:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 165272,
+      "source": "dc",
+      "externalId": "cmt-11075348",
+      "title": "양아치 얘기 그만",
+      "excerpt": "34영자는 방송이라 무시 덜당하는거임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740844&page=1#cmt_11075348",
+      "postedLabel": "12.05 04:31:40",
+      "postedAt": "2026-12-05T04:31:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T19:32:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165273,
+      "source": "dc",
+      "externalId": "6740845",
+      "title": "영호현숙 유튜브에서 지루형 커플이래",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740845&page=1",
+      "postedLabel": "04:31",
+      "postedAt": "2026-12-05T04:31:58+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T19:32:34+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1385436,7 +1385494,8 @@
         "6740824",
         "6740826",
         "6740833",
-        "6740834"
+        "6740834",
+        "6740844"
       ]
     },
     "blind": {
