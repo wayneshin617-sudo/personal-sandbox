@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T09:30:16+00:00",
+  "updatedAt": "2026-12-04T09:31:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1309188,6 +1309188,64 @@
       "firstSeenAt": "2026-12-04T09:30:16+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 162795,
+      "source": "dc",
+      "externalId": "cmt-11073362",
+      "title": "맞지",
+      "excerpt": "상철영수 보다는 영철 아니냐??",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739903&page=1#cmt_11073362",
+      "postedLabel": "12.04 18:29:40",
+      "postedAt": "2026-12-04T18:29:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T09:31:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 162796,
+      "source": "dc",
+      "externalId": "6739906",
+      "title": "34기 재밌는편임?",
+      "excerpt": "",
+      "author": "주린3",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739906&page=1",
+      "postedLabel": "18:30",
+      "postedAt": "2026-12-04T18:30:22+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T09:31:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162797,
+      "source": "blind",
+      "externalId": "/kr/post/%EB%B3%80%EA%B2%80%EC%88%A0%EC%82%AC-34%EC%88%9C%EC%9E%90-xmpdtd8o",
+      "title": "변검술사 34순자",
+      "excerpt": "천의 얼굴",
+      "author": "l********",
+      "company": "SK하이닉스",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%B3%80%EA%B2%80%EC%88%A0%EC%82%AC-34%EC%88%9C%EC%9E%90-xmpdtd8o",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-04T18:30:58+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-04T09:31:16+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1309372,7 +1309430,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T18:27:58+09:00"
+      "slowAt": "2026-12-04T18:30:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1336369,6 +1336427,7 @@
         "6739900",
         "6739901",
         "6739902",
+        "6739903",
         "6739905"
       ]
     },
