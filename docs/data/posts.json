@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T11:53:11+00:00",
+  "updatedAt": "2026-12-04T11:54:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1321872,6 +1321872,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T11:53:11+00:00",
       "isSeed": false
+    },
+    {
+      "id": 163443,
+      "source": "dc",
+      "externalId": "cmt-11073664",
+      "title": "화장한거래",
+      "excerpt": "영자 같은 여자는 왜 안 꾸미는거냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740089&page=2#cmt_11073664",
+      "postedLabel": "12.04 20:04:03",
+      "postedAt": "2026-12-04T20:04:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T11:54:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 163444,
+      "source": "dc",
+      "externalId": "cmt-11073669",
+      "title": "한거임. 미방 보면 화장 다르게 해봤다 이런거 나옴 - dc App",
+      "excerpt": "영자 같은 여자는 왜 안 꾸미는거냐?",
+      "author": "나갤러4",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740089&page=2#cmt_11073669",
+      "postedLabel": "12.04 20:05:34",
+      "postedAt": "2026-12-04T20:05:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T11:54:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 163445,
+      "source": "blind",
+      "externalId": "cmt-463922043",
+      "title": "난 좀 옛날 스타일이라고 느꼇으",
+      "excerpt": "와.. 작약 전투복 미쳤네",
+      "author": "j********",
+      "company": "삼성전자",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%99%80-%EC%9E%91%EC%95%BD-%EC%A0%84%ED%88%AC%EB%B3%B5-%EB%AF%B8%EC%B3%A4%EB%84%A4-8cp8f6uc#463922043",
+      "postedLabel": "7분",
+      "postedAt": "2026-12-04T20:47:31+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T11:54:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 163446,
+      "source": "qoo",
+      "externalId": "4427225501",
+      "title": "상철은 저기서 꺼드럭대고 재고 있으면 안될텐데",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4427225501",
+      "postedLabel": "20:53",
+      "postedAt": "2026-12-04T20:53:00+09:00",
+      "views": 7,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T11:54:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 163447,
+      "source": "dc",
+      "externalId": "6740197",
+      "title": "예고편 이장면 뭐냐 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "115.138",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740197&page=1",
+      "postedLabel": "20:53",
+      "postedAt": "2026-12-04T20:53:17+09:00",
+      "views": 41,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T11:54:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1322056,7 +1322154,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T20:51:31+09:00"
+      "slowAt": "2026-12-04T20:54:31+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1367410,7 +1367508,8 @@
         "4427145314",
         "4427161707",
         "4427180851",
-        "4427216731"
+        "4427216731",
+        "4427225501"
       ]
     },
     "keep": "v2",
