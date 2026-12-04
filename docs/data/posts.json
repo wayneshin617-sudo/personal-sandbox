@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T09:53:46+00:00",
+  "updatedAt": "2026-12-04T09:55:09+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1311039,6 +1311039,64 @@
       "firstSeenAt": "2026-12-04T09:53:46+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 162890,
+      "source": "dc",
+      "externalId": "6739958",
+      "title": "근데 34기는 경지들이 많이 보는거냐?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.207",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739958&page=1",
+      "postedLabel": "18:53",
+      "postedAt": "2026-12-04T18:53:58+09:00",
+      "views": 12,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-04T09:55:09+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162891,
+      "source": "dc",
+      "externalId": "6739960",
+      "title": "남자들이 느끼는 색기는 직관적임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739960&page=1",
+      "postedLabel": "18:54",
+      "postedAt": "2026-12-04T18:54:38+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T09:55:09+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162892,
+      "source": "dc",
+      "externalId": "cmt-11073440",
+      "title": "옥순이 누굴 선택하든 그건 자기 마음 ㅋㅋㅋㅋ",
+      "excerpt": "근데 34기는 경지들이 많이 보는거냐?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739958&page=1#cmt_11073440",
+      "postedLabel": "12.04 18:54:38",
+      "postedAt": "2026-12-04T18:54:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T09:55:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1311223,7 +1311281,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T18:52:08+09:00"
+      "slowAt": "2026-12-04T18:54:51+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1338236,7 +1338294,8 @@
         "6739945",
         "6739947",
         "6739953",
-        "6739954"
+        "6739954",
+        "6739958"
       ]
     },
     "blind": {
