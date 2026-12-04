@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T15:29:34+00:00",
+  "updatedAt": "2026-12-04T15:30:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1345248,6 +1345248,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T15:29:34+00:00",
       "isSeed": false
+    },
+    {
+      "id": 164634,
+      "source": "dc",
+      "externalId": "cmt-11074206",
+      "title": "쟈땜에 보기도 싫구만 무슨",
+      "excerpt": "34기 영철 살려준건 놀랍게도",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "123.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740384&page=5#cmt_11074206",
+      "postedLabel": "12.04 22:48:09",
+      "postedAt": "2026-12-04T22:48:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:30:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164635,
+      "source": "dc",
+      "externalId": "cmt-11074675",
+      "title": "현실적으로 해외 거주 장거리 이거 너무 크다 뭐 여자 열녀 만들일 있냐?? 불확실성이 너무 크고 ㅋㅋ",
+      "excerpt": "영호는 현숙도 간잽이인거 이미 눈치챈듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740628&page=1#cmt_11074675",
+      "postedLabel": "12.05 00:29:34",
+      "postedAt": "2026-12-05T00:29:34+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:30:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164636,
+      "source": "dc",
+      "externalId": "cmt-11074679",
+      "title": "영철이는 너무 나대서 부담스럽지 ㅋㅋㅋ",
+      "excerpt": "영호는 현숙도 간잽이인거 이미 눈치챈듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740628&page=1#cmt_11074679",
+      "postedLabel": "12.05 00:30:03",
+      "postedAt": "2026-12-05T00:30:03+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:30:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1345432,7 +1345492,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T00:27:17+09:00"
+      "slowAt": "2026-12-05T00:30:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1372753,7 +1372813,8 @@
         "6740624",
         "6740626",
         "6740627",
-        "6740628"
+        "6740628",
+        "6740633"
       ]
     },
     "blind": {
