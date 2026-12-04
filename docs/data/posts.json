@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T23:28:11+00:00",
+  "updatedAt": "2026-12-04T23:29:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1362943,6 +1362943,45 @@
       "recommends": 3,
       "comments": null,
       "firstSeenAt": "2026-12-04T23:28:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165534,
+      "source": "dc",
+      "externalId": "6740971",
+      "title": "다대일때 맘대로 하게둬라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740971&page=1",
+      "postedLabel": "08:28",
+      "postedAt": "2026-12-05T08:28:21+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T23:29:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 165535,
+      "source": "dc",
+      "externalId": "cmt-11075663",
+      "title": "그렇게 생각할람 그렇게 생각하고",
+      "excerpt": "나솔 20대 모집하네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "183.99",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740969&page=1#cmt_11075663",
+      "postedLabel": "12.05 08:28:53",
+      "postedAt": "2026-12-05T08:28:53+09:00",
+      "views": null,
+      "recommends": 4,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T23:29:11+00:00",
       "isSeed": false,
       "kind": "reply"
     }
