@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T01:50:53+00:00",
+  "updatedAt": "2026-12-04T01:51:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1259647,6 +1259647,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T01:50:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 160271,
+      "source": "dc",
+      "externalId": "cmt-11070868",
+      "title": "시발 백번씻어도 안본다. 살부터 존나 빼야돼 - dc App",
+      "excerpt": "정숙이 어제밤에 씻었다고 안 씻는건 경악스럽더라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738720&page=4#cmt_11070868",
+      "postedLabel": "12.04 07:53:36",
+      "postedAt": "2026-12-04T07:53:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T01:51:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 160272,
+      "source": "dc",
+      "externalId": "cmt-11070901",
+      "title": "연애프로 나와서 안꾸미는것도 직무유기지. 여자셋 존나 꼴페미같던데 ㄹㅇ",
+      "excerpt": "정숙이 어제밤에 씻었다고 안 씻는건 경악스럽더라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.186",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738720&page=4#cmt_11070901",
+      "postedLabel": "12.04 08:06:01",
+      "postedAt": "2026-12-04T08:06:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T01:51:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 160273,
+      "source": "dc",
+      "externalId": "6738947",
+      "title": "여자들이 영자 꾸미면 괜찮다하는게 남자가 광수",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "14.40",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738947&page=1",
+      "postedLabel": "10:50",
+      "postedAt": "2026-12-04T10:50:44+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T01:51:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 160274,
+      "source": "qoo",
+      "externalId": "4426573027",
+      "title": "광수는 빌런으로서 스타성도 없네",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4426573027",
+      "postedLabel": "10:51",
+      "postedAt": "2026-12-04T10:51:00+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T01:51:51+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1259831,7 +1259909,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T10:48:35+09:00"
+      "slowAt": "2026-12-04T10:51:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1286346,6 +1286424,7 @@
         "6738717",
         "6738718",
         "6738719",
+        "6738720",
         "6738721",
         "6738722",
         "6738723",
@@ -1304526,7 +1304605,8 @@
         "4426544747",
         "4426547723",
         "4426550249",
-        "4426553414"
+        "4426553414",
+        "4426573027"
       ]
     },
     "keep": "v2",
