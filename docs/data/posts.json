@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T05:16:45+00:00",
+  "updatedAt": "2026-12-04T05:17:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1283065,6 +1283065,124 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T05:16:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 161465,
+      "source": "qoo",
+      "externalId": "cmt-4426723288",
+      "title": "재밌어졌어. 봐",
+      "excerpt": "나솔 요즘 좀 재밌어졌나벼?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4426678226#4426723288",
+      "postedLabel": "",
+      "postedAt": "2026-12-04T13:16:51+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:17:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161466,
+      "source": "dc",
+      "externalId": "cmt-11072159",
+      "title": "ㅋㅋㅋ",
+      "excerpt": "영수는 느와르 영화에 정숙은 이숙캠...",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739286&page=3#cmt_11072159",
+      "postedLabel": "12.04 13:20:26",
+      "postedAt": "2026-12-04T13:20:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:17:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161467,
+      "source": "dc",
+      "externalId": "cmt-11072191",
+      "title": "여자 팰거 같아 ㄷㄷㄷ 개무섭",
+      "excerpt": "영수는 느와르 영화에 정숙은 이숙캠...",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "183.109",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739286&page=3#cmt_11072191",
+      "postedLabel": "12.04 13:26:47",
+      "postedAt": "2026-12-04T13:26:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:17:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161468,
+      "source": "dc",
+      "externalId": "6739423",
+      "title": "키작남 싫어하는 여자 목조르고 싶다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739423&page=1",
+      "postedLabel": "14:16",
+      "postedAt": "2026-12-04T14:16:50+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-04T05:17:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161469,
+      "source": "dc",
+      "externalId": "6739424",
+      "title": "정숙한텐 광수가 마지막 희망 맞음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739424&page=1",
+      "postedLabel": "14:16",
+      "postedAt": "2026-12-04T14:16:57+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:17:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161470,
+      "source": "dc",
+      "externalId": "cmt-11072369",
+      "title": "호빗검거 ㄹㅇ",
+      "excerpt": "키작남 싫어하는 여자 목조르고 싶다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739423&page=1#cmt_11072369",
+      "postedLabel": "12.04 14:17:02",
+      "postedAt": "2026-12-04T14:17:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:17:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1283249,7 +1283367,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T14:14:26+09:00"
+      "slowAt": "2026-12-04T14:17:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1309998,6 +1310116,7 @@
         "6739278",
         "6739281",
         "6739282",
+        "6739286",
         "6739296",
         "6739297",
         "6739302",
@@ -1310026,7 +1310145,8 @@
         "6739398",
         "6739401",
         "6739407",
-        "6739419"
+        "6739419",
+        "6739423"
       ]
     },
     "blind": {
