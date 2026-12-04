@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T17:12:16+00:00",
+  "updatedAt": "2026-12-04T17:13:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1352907,6 +1352907,64 @@
       "firstSeenAt": "2026-12-04T17:12:16+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 165023,
+      "source": "dc",
+      "externalId": "cmt-11074634",
+      "title": "옥순이 하나도 안부럽네",
+      "excerpt": "담주 영철 상철 영수 = 옥순한데 올인",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740603&page=3#cmt_11074634",
+      "postedLabel": "12.05 00:19:43",
+      "postedAt": "2026-12-05T00:19:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T17:13:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165024,
+      "source": "qoo",
+      "externalId": "4427540226",
+      "title": "여기 보다보니 창조억까네",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4427540226",
+      "postedLabel": "02:12",
+      "postedAt": "2026-12-05T02:12:00+09:00",
+      "views": 1,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T17:13:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 165025,
+      "source": "dc",
+      "externalId": "6740767",
+      "title": "연애도 이젠 외모 상위 30이내아니면 못해",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.238",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740767&page=1",
+      "postedLabel": "02:12",
+      "postedAt": "2026-12-05T02:12:37+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T17:13:14+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1353091,7 +1353149,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T02:09:58+09:00"
+      "slowAt": "2026-12-05T02:12:59+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1380418,6 +1380476,7 @@
         "6740597",
         "6740600",
         "6740602",
+        "6740603",
         "6740604",
         "6740606",
         "6740607",
@@ -1398811,7 +1398870,8 @@
         "4427377958",
         "4427426995",
         "4427439430",
-        "4427536613"
+        "4427536613",
+        "4427540226"
       ]
     },
     "keep": "v2",
