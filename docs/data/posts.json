@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T20:11:58+00:00",
+  "updatedAt": "2026-12-04T20:13:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1358754,6 +1358754,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T20:11:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165320,
+      "source": "dc",
+      "externalId": "6740873",
+      "title": "옥순이는 아무 생각없어",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740873&page=1",
+      "postedLabel": "05:11",
+      "postedAt": "2026-12-05T05:11:45+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T20:13:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 165321,
+      "source": "dc",
+      "externalId": "6740874",
+      "title": "현숙이랑 영식이도 얼굴합 괜찮던데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740874&page=1",
+      "postedLabel": "05:11",
+      "postedAt": "2026-12-05T05:11:53+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T20:13:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 165322,
+      "source": "dc",
+      "externalId": "cmt-11075415",
+      "title": "아 순자한테 아직도 말안했지? 그래서 2대1 데이트 결국 순자의 순정에 능멸을 주는구나 ㅋㅋ",
+      "excerpt": "예고편 보면 영호가 하도 정리를 안하니까",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740871&page=1#cmt_11075415",
+      "postedLabel": "12.05 05:12:35",
+      "postedAt": "2026-12-05T05:12:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T20:13:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1386404,7 +1386462,8 @@
         "6740862",
         "6740864",
         "6740865",
-        "6740868"
+        "6740868",
+        "6740871"
       ]
     },
     "blind": {
