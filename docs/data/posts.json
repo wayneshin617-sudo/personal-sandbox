@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T20:46:19+00:00",
+  "updatedAt": "2026-12-04T20:47:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1359555,6 +1359555,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T20:46:19+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165361,
+      "source": "dc",
+      "externalId": "cmt-11075444",
+      "title": "어쩌라고",
+      "excerpt": "근데 영자도 여초에서 잘못찍히면 좆되는 관상임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740890&page=1#cmt_11075444",
+      "postedLabel": "12.05 05:46:16",
+      "postedAt": "2026-12-05T05:46:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T20:47:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165362,
+      "source": "dc",
+      "externalId": "6740892",
+      "title": "영식은 현커는 아니길 빈다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.168",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740892&page=1",
+      "postedLabel": "05:46",
+      "postedAt": "2026-12-05T05:46:39+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T20:47:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 165363,
+      "source": "dc",
+      "externalId": "6740893",
+      "title": "나 남잔데 취향이란 게 참 신기한 듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740893&page=1",
+      "postedLabel": "05:46",
+      "postedAt": "2026-12-05T05:46:55+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T20:47:50+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1359739,7 +1359797,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T05:44:31+09:00"
+      "slowAt": "2026-12-05T05:47:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1387212,7 +1387270,8 @@
         "6740871",
         "6740875",
         "6740879",
-        "6740887"
+        "6740887",
+        "6740890"
       ]
     },
     "blind": {
