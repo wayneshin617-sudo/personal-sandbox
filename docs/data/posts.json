@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T00:01:17+00:00",
+  "updatedAt": "2026-12-04T00:02:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1248808,6 +1248808,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T00:01:17+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159720,
+      "source": "dc",
+      "externalId": "cmt-11070903",
+      "title": "그런 건 잘 모름 - dc App",
+      "excerpt": "34정숙은 소닉더헷지혹 닮음",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738734&page=1#cmt_11070903",
+      "postedLabel": "12.04 08:07:12",
+      "postedAt": "2026-12-04T08:07:12+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T00:02:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159721,
+      "source": "dc",
+      "externalId": "6738784",
+      "title": "내가 본 34기 정리",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.33",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738784&page=1",
+      "postedLabel": "09:01",
+      "postedAt": "2026-12-04T09:01:13+09:00",
+      "views": 10,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T00:02:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159722,
+      "source": "dc",
+      "externalId": "cmt-11071014",
+      "title": "손 다쳤자나",
+      "excerpt": "정숙이는 트라우마 있냐?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738783&page=1#cmt_11071014",
+      "postedLabel": "12.04 09:01:58",
+      "postedAt": "2026-12-04T09:01:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T00:02:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1248919,7 +1248978,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-04T08:58:56+09:00"
+      "slowAt": "2026-12-04T09:01:58+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1275529,7 +1275588,8 @@
         "6738768",
         "6738772",
         "6738776",
-        "6738779"
+        "6738779",
+        "6738783"
       ]
     },
     "blind": {
