@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T15:25:35+00:00",
+  "updatedAt": "2026-12-04T15:26:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1344716,6 +1344716,84 @@
       "firstSeenAt": "2026-12-04T15:25:35+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 164607,
+      "source": "dc",
+      "externalId": "6740626",
+      "title": "요즘은 남자도 여자도 얼굴로 서열 가림",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740626&page=1",
+      "postedLabel": "00:25",
+      "postedAt": "2026-12-05T00:25:28+09:00",
+      "views": 13,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-04T15:26:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164608,
+      "source": "dc",
+      "externalId": "cmt-11074651",
+      "title": "걍 일단 외모 좋으면 1순위 이게 진리 ㅋㅋㅋㅋ",
+      "excerpt": "나솔보면 왜 세상이 어지러운지 이해됨.",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740624&page=1#cmt_11074651",
+      "postedLabel": "12.05 00:25:31",
+      "postedAt": "2026-12-05T00:25:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:26:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164609,
+      "source": "dc",
+      "externalId": "6740627",
+      "title": "영자 화장 전 후.ai",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "110.15",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740627&page=1",
+      "postedLabel": "00:26",
+      "postedAt": "2026-12-05T00:26:02+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:26:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164610,
+      "source": "dc",
+      "externalId": "cmt-11074656",
+      "title": "남출 이든 여출이든 외모 좋으면 1순위 ㅋㅋ",
+      "excerpt": "요즘은 남자도 여자도 얼굴로 서열 가림",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740626&page=1#cmt_11074656",
+      "postedLabel": "12.05 00:26:13",
+      "postedAt": "2026-12-05T00:26:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:26:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1344827,7 +1344905,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T00:23:16+09:00"
+      "slowAt": "2026-12-05T00:26:17+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1372216,7 +1372294,9 @@
         "6740613",
         "6740614",
         "6740617",
-        "6740618"
+        "6740618",
+        "6740624",
+        "6740626"
       ]
     },
     "blind": {
