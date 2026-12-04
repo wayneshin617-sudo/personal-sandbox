@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T12:17:58+00:00",
+  "updatedAt": "2026-12-04T12:18:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1324266,6 +1324266,65 @@
       "firstSeenAt": "2026-12-04T12:17:58+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 163565,
+      "source": "qoo",
+      "externalId": "cmt-4427185311",
+      "title": "@13 222... 사귀는것도 아닌데 왜 선택하면 안돼 옥순이 여러사람 재려고 영철 선택한것도 아니고",
+      "excerpt": "내기준엔 옥순 진짜 이상함",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4426841287#4427185311",
+      "postedLabel": "",
+      "postedAt": "2026-12-04T20:18:24+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T12:18:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 163566,
+      "source": "qoo",
+      "externalId": "cmt-4427185717",
+      "title": "ㄹㅇ 어이없음",
+      "excerpt": "영자영철 아무 사이도 아닌데 왜 옥순한테 뭐라하지 가 솔직한 생각",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4426991259#4427185717",
+      "postedLabel": "",
+      "postedAt": "2026-12-04T20:18:46+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T12:18:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 163567,
+      "source": "dc",
+      "externalId": "6740240",
+      "title": "옥순이 식당에서 장난 아니였네 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740240&page=1",
+      "postedLabel": "21:18",
+      "postedAt": "2026-12-04T21:18:13+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T12:18:58+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1324450,7 +1324509,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T21:15:38+09:00"
+      "slowAt": "2026-12-04T21:18:40+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1351576,7 +1351635,8 @@
         "6740227",
         "6740230",
         "6740231",
-        "6740237"
+        "6740237",
+        "6740239"
       ]
     },
     "blind": {
