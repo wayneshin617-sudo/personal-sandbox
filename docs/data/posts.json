@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T21:07:55+00:00",
+  "updatedAt": "2026-12-04T21:09:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1360182,6 +1360182,46 @@
       "recommends": 0,
       "comments": null,
       "firstSeenAt": "2026-12-04T21:07:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165393,
+      "source": "qoo",
+      "externalId": "cmt-4427586867",
+      "title": "@1 근데 그거 자체가 피해의식이란 생각은 안 들어..? ㅋㅋ;",
+      "excerpt": "자꾸 옥순이 영자 무시했다하는게 나는 좀 이해가 안되고 웃김",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4427565762#4427586867",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T05:09:49+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T21:09:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165394,
+      "source": "dc",
+      "externalId": "cmt-11075471",
+      "title": "본인은 계속 머리굴리고 있음 의자왕 포지션을 유지하며 현숙보다 적극적으로 자신에게 일본에서 사는것도 고려해보겠다고 말할 미칠정도로 빠질 여자를 구하러 온거임",
+      "excerpt": "영호는 현숙이랑 깨볶았으면 순자 선택을 위해서 말했어야지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740902&page=1#cmt_11075471",
+      "postedLabel": "12.05 06:09:11",
+      "postedAt": "2026-12-05T06:09:11+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T21:09:55+00:00",
       "isSeed": false,
       "kind": "reply"
     }
