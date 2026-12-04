@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T13:14:57+00:00",
+  "updatedAt": "2026-12-04T13:16:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1330030,6 +1330030,65 @@
       "firstSeenAt": "2026-12-04T13:14:57+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 163859,
+      "source": "dc",
+      "externalId": "cmt-11074077",
+      "title": "윗몸ㅅㅂ 윗몸 일으키기나 해라",
+      "excerpt": "영자 솔직히 개 이쁘지 않냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740236&page=3#cmt_11074077",
+      "postedLabel": "12.04 21:59:48",
+      "postedAt": "2026-12-04T21:59:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T13:16:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 163860,
+      "source": "dc",
+      "externalId": "cmt-11074107",
+      "title": "그걸 굳이 알아야 돼? 여우짓도 예쁜애가 하니까 먹히는 거지",
+      "excerpt": "남자지만 친구들중에 옥순같은 여우짓 모르는 애들 많음 ㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740344&page=1#cmt_11074107",
+      "postedLabel": "12.04 22:15:03",
+      "postedAt": "2026-12-04T22:15:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T13:16:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 163861,
+      "source": "dc",
+      "externalId": "6740346",
+      "title": "제작진은 아마 정숙, 영자 넣으면서",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.171",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740346&page=1",
+      "postedLabel": "22:15",
+      "postedAt": "2026-12-04T22:15:12+09:00",
+      "views": 24,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T13:16:28+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1330214,7 +1330273,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T22:13:09+09:00"
+      "slowAt": "2026-12-04T22:16:10+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1357359,6 +1357418,7 @@
         "6740227",
         "6740230",
         "6740231",
+        "6740236",
         "6740237",
         "6740239",
         "6740243",
@@ -1357384,7 +1357444,8 @@
         "6740324",
         "6740328",
         "6740334",
-        "6740338"
+        "6740338",
+        "6740344"
       ]
     },
     "blind": {
