@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T15:47:35+00:00",
+  "updatedAt": "2026-12-04T15:48:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1346912,6 +1346912,65 @@
       "firstSeenAt": "2026-12-04T15:47:35+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 164719,
+      "source": "dc",
+      "externalId": "6740673",
+      "title": "순자도 빡칠만 하지 ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "찬의타티스",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740673&page=1",
+      "postedLabel": "00:47",
+      "postedAt": "2026-12-05T00:47:47+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-04T15:48:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164720,
+      "source": "dc",
+      "externalId": "cmt-11074765",
+      "title": "못 먹는 감 노리니까 어쩔 수 없지 - dc App",
+      "excerpt": "순자도 빡칠만 하지 ㅋㅋㅋㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "218.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740673&page=1#cmt_11074765",
+      "postedLabel": "12.05 00:48:10",
+      "postedAt": "2026-12-05T00:48:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:48:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164721,
+      "source": "dc",
+      "externalId": "cmt-11074766",
+      "title": "방구석에서 디시하는새끼가 뭐연애 통달한거처럼쓰노 즈들끼리 맞아서 만났겠지 ㅋ",
+      "excerpt": "영식은 딱 봐도 여자 많이 못만나본 티가 남",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740669&page=1#cmt_11074766",
+      "postedLabel": "12.05 00:48:15",
+      "postedAt": "2026-12-05T00:48:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:48:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1347096,7 +1347155,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T00:45:17+09:00"
+      "slowAt": "2026-12-05T00:48:17+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1374436,7 +1374495,9 @@
         "6740656",
         "6740659",
         "6740665",
-        "6740667"
+        "6740667",
+        "6740669",
+        "6740673"
       ]
     },
     "blind": {
