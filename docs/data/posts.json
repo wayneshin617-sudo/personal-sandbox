@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T08:16:03+00:00",
+  "updatedAt": "2026-12-04T08:17:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1301846,6 +1301846,104 @@
       "firstSeenAt": "2026-12-04T08:16:03+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 162421,
+      "source": "dc",
+      "externalId": "cmt-11072378",
+      "title": "코찡 ㅅㅂ 볼때마다 토악질나오네",
+      "excerpt": "정숙한텐 광수가 마지막 희망 맞음",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739424&page=6#cmt_11072378",
+      "postedLabel": "12.04 14:18:13",
+      "postedAt": "2026-12-04T14:18:13+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:17:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 162422,
+      "source": "dc",
+      "externalId": "cmt-11072425",
+      "title": "김혜수인줄",
+      "excerpt": "정숙한텐 광수가 마지막 희망 맞음",
+      "author": "ㅕㅕ",
+      "company": "",
+      "ip": "112.148",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739424&page=6#cmt_11072425",
+      "postedLabel": "12.04 14:27:36",
+      "postedAt": "2026-12-04T14:27:36+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:17:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 162423,
+      "source": "qoo",
+      "externalId": "cmt-4426928141",
+      "title": "영철옥순 선택할지도",
+      "excerpt": "담주 영자영철옥순 어케될까?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4426910428#4426928141",
+      "postedLabel": "",
+      "postedAt": "2026-12-04T16:16:05+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:17:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 162424,
+      "source": "dc",
+      "externalId": "6739760",
+      "title": "mc 바꾸자. 전현무-이경실",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "183.104",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739760&page=1",
+      "postedLabel": "17:16",
+      "postedAt": "2026-12-04T17:16:31+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:17:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162425,
+      "source": "dc",
+      "externalId": "6739761",
+      "title": "근데 mc중에 한명은 바람둥이나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739761&page=1",
+      "postedLabel": "17:16",
+      "postedAt": "2026-12-04T17:16:45+09:00",
+      "views": 2,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-04T08:17:23+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1302030,7 +1302128,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T17:14:27+09:00"
+      "slowAt": "2026-12-04T17:17:06+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1328841,6 +1328939,7 @@
         "6739420",
         "6739422",
         "6739423",
+        "6739424",
         "6739425",
         "6739426",
         "6739430",
@@ -1328975,7 +1329074,8 @@
         "6739749",
         "6739750",
         "6739751",
-        "6739758"
+        "6739758",
+        "6739761"
       ]
     },
     "blind": {
