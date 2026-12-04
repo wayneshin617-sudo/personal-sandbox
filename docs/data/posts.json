@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T18:29:20+00:00",
+  "updatedAt": "2026-12-04T18:30:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1356361,6 +1356361,46 @@
       "firstSeenAt": "2026-12-04T18:29:20+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 165198,
+      "source": "dc",
+      "externalId": "cmt-11075271",
+      "title": "평생 책 6권도 안 읽은놈임",
+      "excerpt": "영철 지난주 또 창조단어 나왔네 자막에는 안 잡혔지만",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "173.209",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740814&page=1#cmt_11075271",
+      "postedLabel": "12.05 03:29:55",
+      "postedAt": "2026-12-05T03:29:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T18:30:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165199,
+      "source": "blind",
+      "externalId": "cmt-463970949",
+      "title": "먹고버리겠다는데 왜들 참견이지",
+      "excerpt": "내기준 34기 젤 딱한 영식이형..",
+      "author": "급***",
+      "company": "신세계아이앤씨",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%B4%EA%B8%B0%EC%A4%80-34%EA%B8%B0-%EC%A0%A4-%EB%94%B1%ED%95%9C-%EC%98%81%EC%8B%9D%EC%9D%B4%ED%98%95-sn0e8k4k#463970949",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T03:30:02+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T18:30:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1356545,7 +1356585,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T03:26:54+09:00"
+      "slowAt": "2026-12-05T03:30:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1383986,7 +1384026,8 @@
         "6740807",
         "6740810",
         "6740812",
-        "6740813"
+        "6740813",
+        "6740814"
       ]
     },
     "blind": {
