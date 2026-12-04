@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T20:55:32+00:00",
+  "updatedAt": "2026-12-04T20:57:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1359928,6 +1359928,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T20:55:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165380,
+      "source": "dc",
+      "externalId": "6740899",
+      "title": "솔직히 나솔 색기왕은 얘임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740899&page=1",
+      "postedLabel": "05:55",
+      "postedAt": "2026-12-05T05:55:30+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T20:57:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 165381,
+      "source": "dc",
+      "externalId": "cmt-11075457",
+      "title": "영호가 거절을 안하고 간잽이 짓을 멈추지 않으니까",
+      "excerpt": "순자는 현숙영호 잘되는줄 알면서도 선택한거잖아",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.168",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740895&page=1#cmt_11075457",
+      "postedLabel": "12.05 05:56:11",
+      "postedAt": "2026-12-05T05:56:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T20:57:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1360112,7 +1360151,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T05:53:42+09:00"
+      "slowAt": "2026-12-05T05:56:44+09:00"
     },
     "dc": {
       "doneIds": [
