@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T04:59:44+00:00",
+  "updatedAt": "2026-12-04T05:00:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1280562,6 +1280562,84 @@
       "firstSeenAt": "2026-12-04T04:59:44+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 161338,
+      "source": "dc",
+      "externalId": "cmt-11072305",
+      "title": "영숙은 캐틱터 자체가 처음부터 그랬고 옥순은 약간 다 알면서 뒷통수 느낌있어서 그런듯",
+      "excerpt": "무례로 따지면 영숙이 더한데 영숙이는 냅두고",
+      "author": "안철수덕후",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739386&page=1#cmt_11072305",
+      "postedLabel": "12.04 13:59:51",
+      "postedAt": "2026-12-04T13:59:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:00:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161339,
+      "source": "dc",
+      "externalId": "6739389",
+      "title": "나솔은 웬만한 외모급 안되면 나오지 마라",
+      "excerpt": "",
+      "author": "오링",
+      "company": "",
+      "ip": "58.236",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739389&page=1",
+      "postedLabel": "13:59",
+      "postedAt": "2026-12-04T13:59:59+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:00:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161340,
+      "source": "blind",
+      "externalId": "/kr/post/%ED%98%84%EC%BB%A4%EC%84%A4-%EC%97%86%EC%9D%8C-8b7bd5jd",
+      "title": "현커설 없음?",
+      "excerpt": "궁금하네",
+      "author": "!*********",
+      "company": "제주항공",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%98%84%EC%BB%A4%EC%84%A4-%EC%97%86%EC%9D%8C-8b7bd5jd",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-04T14:00:27+09:00",
+      "views": 11,
+      "recommends": 1,
+      "comments": 0,
+      "firstSeenAt": "2026-12-04T05:00:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161341,
+      "source": "blind",
+      "externalId": "cmt-463870886",
+      "title": "못생긴것도 그런데 영자 하는행동보면 무시당할만 하긴해..",
+      "excerpt": "옥순ㅎㅎ 영철, 영자 두사람을 굉장히 낮춰보네?",
+      "author": "t*****",
+      "company": "JTBC",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C%E3%85%8E%E3%85%8E-%EC%98%81%EC%B2%A0-%EC%98%81%EC%9E%90-%EB%91%90%EC%82%AC%EB%9E%8C%EC%9D%84-%EA%B5%89%EC%9E%A5%ED%9E%88-%EB%82%AE%EC%B6%B0%EB%B3%B4%EB%84%A4-61fuanys#463870886",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-04T14:00:27+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:00:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1307503,7 +1307581,8 @@
         "6739371",
         "6739374",
         "6739383",
-        "6739385"
+        "6739385",
+        "6739386"
       ]
     },
     "blind": {
