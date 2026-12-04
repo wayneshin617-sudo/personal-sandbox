@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T00:50:39+00:00",
+  "updatedAt": "2026-12-04T00:52:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1253298,6 +1253298,65 @@
       "firstSeenAt": "2026-12-04T00:50:39+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 159948,
+      "source": "dc",
+      "externalId": "6738851",
+      "title": "현숙이는 슴 없어도 그냥 인간적으로 끌림",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738851&page=1",
+      "postedLabel": "09:50",
+      "postedAt": "2026-12-04T09:50:49+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T00:52:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159949,
+      "source": "dc",
+      "externalId": "cmt-11071185",
+      "title": "2순위인거지",
+      "excerpt": "영철이 도저히 이해 안가는게 영자를 왜 안쳐내노",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "169.211",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738850&page=1#cmt_11071185",
+      "postedLabel": "12.04 09:50:53",
+      "postedAt": "2026-12-04T09:50:53+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T00:52:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 159950,
+      "source": "dc",
+      "externalId": "cmt-11071191",
+      "title": "2순위도 아니고 99순위임",
+      "excerpt": "영철이 도저히 이해 안가는게 영자를 왜 안쳐내노",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738850&page=1#cmt_11071191",
+      "postedLabel": "12.04 09:51:38",
+      "postedAt": "2026-12-04T09:51:38+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T00:52:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1253482,7 +1253541,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T09:48:52+09:00"
+      "slowAt": "2026-12-04T09:51:50+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1280045,7 +1280104,8 @@
         "6738829",
         "6738832",
         "6738833",
-        "6738845"
+        "6738845",
+        "6738850"
       ]
     },
     "blind": {
