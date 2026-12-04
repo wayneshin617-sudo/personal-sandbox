@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T05:40:45+00:00",
+  "updatedAt": "2026-12-04T05:41:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1285404,6 +1285404,124 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T05:40:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 161584,
+      "source": "dc",
+      "externalId": "cmt-11072254",
+      "title": "키가 173이래 거기에 힐신으면 180넘지",
+      "excerpt": "작약 떡대보소 ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "182.221",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739356&page=3#cmt_11072254",
+      "postedLabel": "12.04 13:41:33",
+      "postedAt": "2026-12-04T13:41:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:41:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161585,
+      "source": "dc",
+      "externalId": "cmt-11072293",
+      "title": "장훈이농",
+      "excerpt": "작약 떡대보소 ㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "121.135",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739356&page=3#cmt_11072293",
+      "postedLabel": "12.04 13:54:39",
+      "postedAt": "2026-12-04T13:54:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:41:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161586,
+      "source": "dc",
+      "externalId": "cmt-11072340",
+      "title": "키크고 예쁜데 스파이는 아니겠지 ㅋㅋ",
+      "excerpt": "작약 떡대보소 ㅋㅋ",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "169.211",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739356&page=3#cmt_11072340",
+      "postedLabel": "12.04 14:07:31",
+      "postedAt": "2026-12-04T14:07:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:41:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161587,
+      "source": "dc",
+      "externalId": "6739468",
+      "title": "비율도 제일 우월하네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739468&page=1",
+      "postedLabel": "14:40",
+      "postedAt": "2026-12-04T14:40:45+09:00",
+      "views": 17,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:41:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161588,
+      "source": "dc",
+      "externalId": "6739469",
+      "title": "옥순이는 아직가진끼의 50프로도 못보여준거같은데？",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.216",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739469&page=1",
+      "postedLabel": "14:41",
+      "postedAt": "2026-12-04T14:41:02+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:41:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161589,
+      "source": "dc",
+      "externalId": "cmt-11072488",
+      "title": "이래보니 김성균 닮긴했네",
+      "excerpt": "순자 쌍수 비엔나 소시지 눈까리 이거 어캐안됨??",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "125.133",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739465&page=1#cmt_11072488",
+      "postedLabel": "12.04 14:41:23",
+      "postedAt": "2026-12-04T14:41:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:41:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1285588,7 +1285706,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T14:38:27+09:00"
+      "slowAt": "2026-12-04T14:41:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1312359,6 +1312477,7 @@
         "6739345",
         "6739349",
         "6739353",
+        "6739356",
         "6739357",
         "6739358",
         "6739361",
@@ -1312387,7 +1312506,8 @@
         "6739455",
         "6739458",
         "6739460",
-        "6739464"
+        "6739464",
+        "6739465"
       ]
     },
     "blind": {
