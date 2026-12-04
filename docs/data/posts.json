@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T04:04:14+00:00",
+  "updatedAt": "2026-12-04T04:05:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1272836,6 +1272836,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T04:04:14+00:00",
       "isSeed": false
+    },
+    {
+      "id": 160945,
+      "source": "dc",
+      "externalId": "cmt-11072079",
+      "title": "영철 입장에서 이성적인 끌림이 있겠냐???",
+      "excerpt": "영자 말하는 꼬라지 보면 성격이 좋지도 않음",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739245&page=1#cmt_11072079",
+      "postedLabel": "12.04 13:04:10",
+      "postedAt": "2026-12-04T13:04:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:05:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 160946,
+      "source": "dc",
+      "externalId": "6739246",
+      "title": "114.199 군대 면제 장애인은 m60을 처음 들어봄 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739246&page=1",
+      "postedLabel": "13:04",
+      "postedAt": "2026-12-04T13:04:29+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:05:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 160947,
+      "source": "dc",
+      "externalId": "6739247",
+      "title": "남잔데 여자처럼 서있는거 나솔에서 처음봄",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739247&page=1",
+      "postedLabel": "13:04",
+      "postedAt": "2026-12-04T13:04:45+09:00",
+      "views": 13,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:05:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 160948,
+      "source": "dc",
+      "externalId": "6739249",
+      "title": "나솔' 34기 옥순, 교제 도중 출연 신청했나…'전 연인 결별 시점' 지적 글 확산",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739249&page=1",
+      "postedLabel": "13:05",
+      "postedAt": "2026-12-04T13:05:30+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:05:44+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1273020,7 +1273097,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T13:02:30+09:00"
+      "slowAt": "2026-12-04T13:05:29+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1299713,7 +1299790,8 @@
         "6739214",
         "6739221",
         "6739231",
-        "6739236"
+        "6739236",
+        "6739245"
       ]
     },
     "blind": {
