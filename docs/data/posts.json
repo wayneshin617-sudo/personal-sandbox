@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T14:44:44+00:00",
+  "updatedAt": "2026-12-04T14:46:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1340117,6 +1340117,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T14:44:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 164373,
+      "source": "dc",
+      "externalId": "cmt-11074482",
+      "title": "88이 중후라니...",
+      "excerpt": "내가 34영식의 잘생김을 느낀.JPG",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740549&page=1#cmt_11074482",
+      "postedLabel": "12.04 23:45:06",
+      "postedAt": "2026-12-04T23:45:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T14:46:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164374,
+      "source": "dc",
+      "externalId": "6740550",
+      "title": "한국에서.",
+      "excerpt": "",
+      "author": "경기",
+      "company": "",
+      "ip": "217.119",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740550&page=1",
+      "postedLabel": "23:45",
+      "postedAt": "2026-12-04T23:45:43+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T14:46:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164375,
+      "source": "blind",
+      "externalId": "cmt-463949574",
+      "title": "요리를 떠나, 광수는 공용거실에서 다른 사람들이랑 잘 안 어울리는 듯.",
+      "excerpt": "광수 요리하는거 한번 못 보고 쳐먹기만 하는거 같다",
+      "author": "!*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B4%91%EC%88%98-%EC%9A%94%EB%A6%AC%ED%95%98%EB%8A%94%EA%B1%B0-%ED%95%9C%EB%B2%88-%EB%AA%BB-%EB%B3%B4%EA%B3%A0-%EC%B3%90%EB%A8%B9%EA%B8%B0%EB%A7%8C-%ED%95%98%EB%8A%94%EA%B1%B0-%EA%B0%99%EB%8B%A4-c6mv0n17#463949574",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-04T23:45:51+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T14:46:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1340301,7 +1340360,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T23:43:02+09:00"
+      "slowAt": "2026-12-04T23:45:51+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1367570,7 +1367629,8 @@
         "6740541",
         "6740543",
         "6740547",
-        "6740548"
+        "6740548",
+        "6740549"
       ]
     },
     "blind": {
