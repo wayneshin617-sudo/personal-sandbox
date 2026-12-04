@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T15:32:34+00:00",
+  "updatedAt": "2026-12-04T15:33:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1345501,6 +1345501,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T15:32:34+00:00",
       "isSeed": false
+    },
+    {
+      "id": 164647,
+      "source": "dc",
+      "externalId": "cmt-11074082",
+      "title": "생각보다 방어기제가 쎔 - dc App",
+      "excerpt": "정숙이는 정색하는게 버릇인데 표정관리 안됨",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740274&page=7#cmt_11074082",
+      "postedLabel": "12.04 22:03:37",
+      "postedAt": "2026-12-04T22:03:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:33:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164648,
+      "source": "dc",
+      "externalId": "cmt-11074685",
+      "title": "근데 그렇게 껄떡대냐ㅋㅋ 영식한테 밀린 거 알고 충격 받은 거 같던데",
+      "excerpt": "영수는 영숙 여자로 보지도 않음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740637&page=1#cmt_11074685",
+      "postedLabel": "12.05 00:32:30",
+      "postedAt": "2026-12-05T00:32:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:33:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1345685,7 +1345725,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T00:30:16+09:00"
+      "slowAt": "2026-12-05T00:33:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1372857,6 +1372897,7 @@
         "6740264",
         "6740265",
         "6740271",
+        "6740274",
         "6740276",
         "6740278",
         "6740280",
@@ -1373009,7 +1373050,8 @@
         "6740627",
         "6740628",
         "6740633",
-        "6740635"
+        "6740635",
+        "6740637"
       ]
     },
     "blind": {
