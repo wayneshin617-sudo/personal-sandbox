@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T05:19:46+00:00",
+  "updatedAt": "2026-12-04T05:20:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1283581,6 +1283581,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T05:19:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 161491,
+      "source": "qoo",
+      "externalId": "cmt-4426727102",
+      "title": "아무도 백프로 정확한건 몰라 블라글에 올라왔으니 그거보고 하는 이야기지",
+      "excerpt": "영철 공무원 그만뒀다는거 진짜야?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4426714417#4426727102",
+      "postedLabel": "",
+      "postedAt": "2026-12-04T13:20:09+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:20:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161492,
+      "source": "dc",
+      "externalId": "6739427",
+      "title": "여자들이 연애난이도가 압도적으로 쉽다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "14.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739427&page=1",
+      "postedLabel": "14:19",
+      "postedAt": "2026-12-04T14:19:30+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:20:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161493,
+      "source": "dc",
+      "externalId": "6739428",
+      "title": "영철이 어장을 어떻게 쳐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739428&page=1",
+      "postedLabel": "14:19",
+      "postedAt": "2026-12-04T14:19:44+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:20:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161494,
+      "source": "dc",
+      "externalId": "cmt-11072389",
+      "title": "구자욱 같은 야구선수도 잘 없는게 현실 변우석에 탑스타인데 말다함 ㅋㅋ",
+      "excerpt": "솔직히 한의사가 9출 만난다 그러면 다 뜯어말리지",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "169.211",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739426&page=1#cmt_11072389",
+      "postedLabel": "12.04 14:20:23",
+      "postedAt": "2026-12-04T14:20:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:20:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1283765,7 +1283843,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T14:17:26+09:00"
+      "slowAt": "2026-12-04T14:20:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1310547,7 +1310625,8 @@
         "6739407",
         "6739419",
         "6739423",
-        "6739425"
+        "6739425",
+        "6739426"
       ]
     },
     "blind": {
