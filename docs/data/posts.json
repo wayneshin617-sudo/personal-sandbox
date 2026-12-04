@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T00:12:26+00:00",
+  "updatedAt": "2026-12-04T00:13:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1249456,6 +1249456,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T00:12:26+00:00",
       "isSeed": false
+    },
+    {
+      "id": 159753,
+      "source": "dc",
+      "externalId": "6738798",
+      "title": "나솔 보면 관상, 속담 다 믿어짐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738798&page=1",
+      "postedLabel": "09:12",
+      "postedAt": "2026-12-04T09:12:12+09:00",
+      "views": 10,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T00:13:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 159754,
+      "source": "dc",
+      "externalId": "cmt-11071051",
+      "title": "넌 못생겨서 영자도 싫어하고",
+      "excerpt": "방송 보고 얼굴만 반반한 하남자들 영자한테 디엠 보내겠다",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.148",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738795&page=1#cmt_11071051",
+      "postedLabel": "12.04 09:12:31",
+      "postedAt": "2026-12-04T09:12:31+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T00:13:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
