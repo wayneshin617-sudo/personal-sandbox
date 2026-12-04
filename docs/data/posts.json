@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T21:56:07+00:00",
+  "updatedAt": "2026-12-04T21:57:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1361086,6 +1361086,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T21:56:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165439,
+      "source": "dc",
+      "externalId": "cmt-11075524",
+      "title": "그때 결혼하려면 20대에 만나서 3년은 연애해야지",
+      "excerpt": "평범남 평범녀는 30대초반에는 결혼하능게 베스트인득",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740923&page=1#cmt_11075524",
+      "postedLabel": "12.05 06:56:06",
+      "postedAt": "2026-12-05T06:56:06+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T21:57:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165440,
+      "source": "dc",
+      "externalId": "cmt-11075525",
+      "title": "30살에 만나도 되지 - dc App",
+      "excerpt": "평범남 평범녀는 30대초반에는 결혼하능게 베스트인득",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740923&page=1#cmt_11075525",
+      "postedLabel": "12.05 06:56:24",
+      "postedAt": "2026-12-05T06:56:24+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T21:57:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1361270,7 +1361310,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T06:53:48+09:00"
+      "slowAt": "2026-12-05T06:56:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1388760,7 +1388800,8 @@
         "6740907",
         "6740913",
         "6740915",
-        "6740920"
+        "6740920",
+        "6740923"
       ]
     },
     "blind": {
