@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T17:51:44+00:00",
+  "updatedAt": "2026-12-04T17:53:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1354343,6 +1354343,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T17:51:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165096,
+      "source": "dc",
+      "externalId": "cmt-11075009",
+      "title": "여자들이쓰는거잖아 여기 성별반반",
+      "excerpt": "근데 애들 눈이 맛이갔나? 영자 이쁘다는고 글 적는거 실화야?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.117",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740743&page=1#cmt_11075009",
+      "postedLabel": "12.05 01:59:31",
+      "postedAt": "2026-12-05T01:59:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T17:53:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165097,
+      "source": "dc",
+      "externalId": "cmt-11075011",
+      "title": "저게 인생샷인거같은데",
+      "excerpt": "근데 애들 눈이 맛이갔나? 영자 이쁘다는고 글 적는거 실화야?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "112.171",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740743&page=1#cmt_11075011",
+      "postedLabel": "12.05 01:59:39",
+      "postedAt": "2026-12-05T01:59:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T17:53:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165098,
+      "source": "dc",
+      "externalId": "6740794",
+      "title": "근데 공무원 월급으로 옥순 옷 감당 가능한가",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740794&page=1",
+      "postedLabel": "02:51",
+      "postedAt": "2026-12-05T02:51:46+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T17:53:05+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1354527,7 +1354586,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T02:50:02+09:00"
+      "slowAt": "2026-12-05T02:52:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1381931,6 +1381990,7 @@
         "6740739",
         "6740740",
         "6740742",
+        "6740743",
         "6740746",
         "6740748",
         "6740752",
