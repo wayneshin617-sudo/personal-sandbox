@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T08:45:19+00:00",
+  "updatedAt": "2026-12-04T08:46:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1305112,6 +1305112,63 @@
       "firstSeenAt": "2026-12-04T08:45:19+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 162587,
+      "source": "dc",
+      "externalId": "6739816",
+      "title": "미방분보니까 상철은 하닉인데 왜 못가는지 알겠노",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "14.46",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739816&page=1",
+      "postedLabel": "17:45",
+      "postedAt": "2026-12-04T17:45:42+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:46:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162588,
+      "source": "dc",
+      "externalId": "6739817",
+      "title": "나 아직 끝까지 안봤는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739817&page=1",
+      "postedLabel": "17:45",
+      "postedAt": "2026-12-04T17:45:49+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:46:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162589,
+      "source": "dc",
+      "externalId": "6739818",
+      "title": "레슬러는 이성적 감정 안들어도",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739818&page=1",
+      "postedLabel": "17:45",
+      "postedAt": "2026-12-04T17:45:50+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:46:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1305296,7 +1305353,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T17:43:42+09:00"
+      "slowAt": "2026-12-04T17:46:21+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1332259,7 +1332316,8 @@
         "6739786",
         "6739795",
         "6739797",
-        "6739810"
+        "6739810",
+        "6739815"
       ]
     },
     "blind": {
