@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T07:33:27+00:00",
+  "updatedAt": "2026-12-04T07:34:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1296465,6 +1296465,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T07:33:27+00:00",
       "isSeed": false
+    },
+    {
+      "id": 162147,
+      "source": "dc",
+      "externalId": "6739661",
+      "title": "결혼은 해도 후회 안해도 후회라는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739661&page=1",
+      "postedLabel": "16:33",
+      "postedAt": "2026-12-04T16:33:31+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T07:34:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162148,
+      "source": "dc",
+      "externalId": "cmt-11072938",
+      "title": "나도 짤만 봤는데 잘못했나 싶은데; 영철이 개오바해서 도저히 못보겠어서 안봄 - dc App",
+      "excerpt": "어제 옥순이 어땠길래 이 난리인거?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739659&page=1#cmt_11072938",
+      "postedLabel": "12.04 16:34:00",
+      "postedAt": "2026-12-04T16:34:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T07:34:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 162149,
+      "source": "dc",
+      "externalId": "6739662",
+      "title": "순자는 입을 너무 비죽대는데 입꼬리가 쳐져서 흉해",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739662&page=1",
+      "postedLabel": "16:34",
+      "postedAt": "2026-12-04T16:34:13+09:00",
+      "views": 1,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T07:34:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162150,
+      "source": "dc",
+      "externalId": "6739663",
+      "title": "솔직히 옥순 잘못 맞긴함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739663&page=1",
+      "postedLabel": "16:34",
+      "postedAt": "2026-12-04T16:34:21+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T07:34:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162151,
+      "source": "dc",
+      "externalId": "cmt-11072942",
+      "title": "연애는 몰라도 결혼상대로 참하고 좋잖아",
+      "excerpt": "남자 시각에서 슴자 인기있는 이유 말해줌",
+      "author": "안갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739660&page=1#cmt_11072942",
+      "postedLabel": "12.04 16:34:28",
+      "postedAt": "2026-12-04T16:34:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T07:34:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1296649,7 +1296746,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T16:31:50+09:00"
+      "slowAt": "2026-12-04T16:34:30+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1323550,7 +1323647,9 @@
         "6739646",
         "6739648",
         "6739652",
-        "6739655"
+        "6739655",
+        "6739659",
+        "6739660"
       ]
     },
     "blind": {
