@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T08:05:22+00:00",
+  "updatedAt": "2026-12-04T08:06:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1300807,6 +1300807,83 @@
       "firstSeenAt": "2026-12-04T08:05:22+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 162368,
+      "source": "qoo",
+      "externalId": "4426981284",
+      "title": "최종선택 철회도 했고 나가서 옥순 만나보고싶다고도 했다는데 선택 못할건 뭐임",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4426981284",
+      "postedLabel": "17:05",
+      "postedAt": "2026-12-04T17:05:00+09:00",
+      "views": 6,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:06:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162369,
+      "source": "dc",
+      "externalId": "6739742",
+      "title": "여자 나이는 35살이 결혼 마지노선임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739742&page=1",
+      "postedLabel": "17:05",
+      "postedAt": "2026-12-04T17:05:11+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:06:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162370,
+      "source": "dc",
+      "externalId": "6739743",
+      "title": "그렇대",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "109.123",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739743&page=1",
+      "postedLabel": "17:06",
+      "postedAt": "2026-12-04T17:06:03+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:06:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162371,
+      "source": "dc",
+      "externalId": "cmt-11073135",
+      "title": "그러네",
+      "excerpt": "정숙손다쳤는데 씻기힘들지 선넘는발언은 조져야함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739741&page=1#cmt_11073135",
+      "postedLabel": "12.04 17:06:03",
+      "postedAt": "2026-12-04T17:06:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:06:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1300991,7 +1301068,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T17:03:45+09:00"
+      "slowAt": "2026-12-04T17:06:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1327927,7 +1328004,8 @@
         "6739728",
         "6739729",
         "6739732",
-        "6739733"
+        "6739733",
+        "6739741"
       ]
     },
     "blind": {
@@ -1346120,7 +1346198,8 @@
         "4426898672",
         "4426910428",
         "4426921787",
-        "4426961240"
+        "4426961240",
+        "4426981284"
       ]
     },
     "keep": "v2",
