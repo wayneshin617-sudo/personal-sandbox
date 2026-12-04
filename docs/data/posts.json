@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T09:45:23+00:00",
+  "updatedAt": "2026-12-04T09:46:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1310570,6 +1310570,65 @@
       "firstSeenAt": "2026-12-04T09:45:23+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 162866,
+      "source": "qoo",
+      "externalId": "cmt-4427024457",
+      "title": "ㄹㅇ",
+      "excerpt": "영자보다 영철이 더 잘못한거같은데",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4426641500#4427024457",
+      "postedLabel": "",
+      "postedAt": "2026-12-04T17:45:03+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T09:46:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 162867,
+      "source": "dc",
+      "externalId": "cmt-11073414",
+      "title": "이분 잘보던데 내년에 가격 오른다며 ㅠ",
+      "excerpt": "황.정.민 사주 성지글 대박ㄷㄷ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "187.40",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739934&page=1#cmt_11073414",
+      "postedLabel": "12.04 18:45:32",
+      "postedAt": "2026-12-04T18:45:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T09:46:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 162868,
+      "source": "dc",
+      "externalId": "6739945",
+      "title": "안본 지 좀 오래됏는데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739945&page=1",
+      "postedLabel": "18:45",
+      "postedAt": "2026-12-04T18:45:39+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T09:46:23+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1310754,7 +1310813,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T18:43:05+09:00"
+      "slowAt": "2026-12-04T18:46:05+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1337758,6 +1337817,7 @@
         "6739920",
         "6739924",
         "6739931",
+        "6739934",
         "6739937"
       ]
     },
