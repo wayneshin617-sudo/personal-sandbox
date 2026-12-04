@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T16:53:16+00:00",
+  "updatedAt": "2026-12-04T16:54:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1351502,6 +1351502,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T16:53:16+00:00",
       "isSeed": false
+    },
+    {
+      "id": 164952,
+      "source": "dc",
+      "externalId": "cmt-11074789",
+      "title": "최커는 맞을듯",
+      "excerpt": "영호 현숙 최커는 맞을 듯",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740684&page=2#cmt_11074789",
+      "postedLabel": "12.05 00:56:33",
+      "postedAt": "2026-12-05T00:56:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T16:54:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164953,
+      "source": "dc",
+      "externalId": "6740748",
+      "title": "그래도 이번 34기가 31기 이후로 제일 재밌긴 하노 ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "아가도리",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740748&page=1",
+      "postedLabel": "01:53",
+      "postedAt": "2026-12-05T01:53:01+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T16:54:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164954,
+      "source": "blind",
+      "externalId": "cmt-463964968",
+      "title": "요즘 트렌드를 모르는거보니 모솔이거나 40대이상인가보네",
+      "excerpt": "결혼은 사실",
+      "author": "q******",
+      "company": "서울특별시교육청",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B2%B0%ED%98%BC%EC%9D%80-%EC%82%AC%EC%8B%A4-24ze2f14#463964968",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T01:53:59+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T16:54:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1351613,7 +1351672,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T01:50:58+09:00"
+      "slowAt": "2026-12-05T01:53:59+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1379049,6 +1379108,7 @@
         "6740675",
         "6740679",
         "6740682",
+        "6740684",
         "6740686",
         "6740687",
         "6740688",
