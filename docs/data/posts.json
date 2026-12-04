@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T17:28:13+00:00",
+  "updatedAt": "2026-12-04T17:29:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1353496,6 +1353496,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T17:28:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165053,
+      "source": "qoo",
+      "externalId": "cmt-4427514004",
+      "title": "우리는 편집본을 보는 거니까 전반적인 거 아울러 얘기한 거겠지",
+      "excerpt": "옥순 영자먼저 챙겨줘라 그렇게 많이 말해놓고",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4427439430#4427514004",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T01:29:27+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T17:29:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165054,
+      "source": "dc",
+      "externalId": "cmt-11075130",
+      "title": "여자 이쁜게 다야 ㅋㅋ",
+      "excerpt": "블라에서 34영자로 기싸움 심하네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740778&page=1#cmt_11075130",
+      "postedLabel": "12.05 02:29:02",
+      "postedAt": "2026-12-05T02:29:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T17:29:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1353607,7 +1353647,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T02:26:32+09:00"
+      "slowAt": "2026-12-05T02:29:22+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1381090,7 +1381130,8 @@
         "6740767",
         "6740771",
         "6740773",
-        "6740775"
+        "6740775",
+        "6740778"
       ]
     },
     "blind": {
