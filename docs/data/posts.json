@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T06:07:59+00:00",
+  "updatedAt": "2026-12-04T06:08:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1287681,6 +1287681,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T06:07:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 161700,
+      "source": "qoo",
+      "externalId": "cmt-4426746942",
+      "title": "아직모르지ㅋㅋ",
+      "excerpt": "영철은 왜그만뒀을까?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4426661193#4426746942",
+      "postedLabel": "",
+      "postedAt": "2026-12-04T13:38:31+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T06:08:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161701,
+      "source": "dc",
+      "externalId": "6739514",
+      "title": "나솔 대표 남상여출 = 북클럽 순자 & 한의사 영자",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739514&page=1",
+      "postedLabel": "15:08",
+      "postedAt": "2026-12-04T15:08:08+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T06:08:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161702,
+      "source": "dc",
+      "externalId": "cmt-11072582",
+      "title": "영철이 그래도 끝까지 상처 안받게 이야기 해주는 면도 있음 ㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "영자는 나솔공간에서 크게 당해봐야 앞으로 현실에서 영철 같은 애한테 안 당함",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739513&page=1#cmt_11072582",
+      "postedLabel": "12.04 15:08:14",
+      "postedAt": "2026-12-04T15:08:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T06:08:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161703,
+      "source": "dc",
+      "externalId": "6739515",
+      "title": "영자가 몇번을 차이는거야 하는데 진짜 많이 웃었다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739515&page=1",
+      "postedLabel": "15:08",
+      "postedAt": "2026-12-04T15:08:23+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T06:08:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161704,
+      "source": "blind",
+      "externalId": "/kr/post/%EB%88%88-%EB%82%AE%EC%B6%B0%EC%84%9C-%EA%B4%91%EC%88%98%EA%B0%99%EC%9D%80-%EB%82%A8%EC%9E%90-%EB%A7%8C%EB%82%A0%EB%B0%94%EC%97%94-%ED%98%BC%EC%9E%90%EC%82%B4%EB%9E%98-cwezjx4t",
+      "title": "눈 낮춰서 광수같은 남자 만날바엔 혼자살래",
+      "excerpt": "뭐 존잘도 아니고 못생이면서, '날 안달나게 해봐' '치마입어줘' ... 경악햇다 진심 룸빵왓오??",
+      "author": "j********",
+      "company": "국세청",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%88%88-%EB%82%AE%EC%B6%B0%EC%84%9C-%EA%B4%91%EC%88%98%EA%B0%99%EC%9D%80-%EB%82%A8%EC%9E%90-%EB%A7%8C%EB%82%A0%EB%B0%94%EC%97%94-%ED%98%BC%EC%9E%90%EC%82%B4%EB%9E%98-cwezjx4t",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-04T15:08:40+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-04T06:08:58+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1287865,7 +1287962,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T15:05:40+09:00"
+      "slowAt": "2026-12-04T15:08:40+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1314610,6 +1314707,7 @@
         "6739251",
         "6739253",
         "6739257",
+        "6739259",
         "6739262",
         "6739266",
         "6739271",
@@ -1314684,7 +1314782,8 @@
         "6739496",
         "6739501",
         "6739502",
-        "6739506"
+        "6739506",
+        "6739513"
       ]
     },
     "blind": {
