@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T05:55:59+00:00",
+  "updatedAt": "2026-12-04T05:56:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1286638,6 +1286638,63 @@
       "firstSeenAt": "2026-12-04T05:55:59+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 161647,
+      "source": "dc",
+      "externalId": "6739496",
+      "title": "꽃다발 영자가 준비한 걸까?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.219",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739496&page=1",
+      "postedLabel": "14:55",
+      "postedAt": "2026-12-04T14:55:44+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:56:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161648,
+      "source": "dc",
+      "externalId": "6739497",
+      "title": "정숙 인상좀 고쳐라 ㅅㅂ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739497&page=1",
+      "postedLabel": "14:55",
+      "postedAt": "2026-12-04T14:55:44+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T05:56:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161649,
+      "source": "blind",
+      "externalId": "/kr/post/%EA%B9%8C%EC%98%80%EB%8B%A4%EA%B3%A0-%EC%A3%BC%EC%A0%80%EB%A6%AC%EC%A3%BC%EC%A0%80%EB%A6%AC-%ED%95%98%EB%8A%94%EA%B1%B0-%EB%84%88%EB%AC%B4-%EC%9B%83%EA%B8%B0%EB%8B%A4-emlzgkgi",
+      "title": "까였다고 주저리주저리 하는거 너무 웃기다",
+      "excerpt": "그냥 니가 못생겨서 까인거야.",
+      "author": "i******",
+      "company": "멀티캠퍼스",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B9%8C%EC%98%80%EB%8B%A4%EA%B3%A0-%EC%A3%BC%EC%A0%80%EB%A6%AC%EC%A3%BC%EC%A0%80%EB%A6%AC-%ED%95%98%EB%8A%94%EA%B1%B0-%EB%84%88%EB%AC%B4-%EC%9B%83%EA%B8%B0%EB%8B%A4-emlzgkgi",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-04T14:56:40+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-04T05:56:58+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1286822,7 +1286879,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T14:53:40+09:00"
+      "slowAt": "2026-12-04T14:56:40+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1313633,7 +1313690,8 @@
         "6739485",
         "6739487",
         "6739490",
-        "6739491"
+        "6739491",
+        "6739495"
       ]
     },
     "blind": {
