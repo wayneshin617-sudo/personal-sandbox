@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T06:28:06+00:00",
+  "updatedAt": "2026-12-04T06:29:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1289765,6 +1289765,123 @@
       "firstSeenAt": "2026-12-04T06:28:06+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 161806,
+      "source": "qoo",
+      "externalId": "cmt-4426791503",
+      "title": "헐 옥순 왜 욕먹은거야 제작진들 뭐임???",
+      "excerpt": "헐 진짜 다시 보니까 \"저는 정리하셨어요\"네",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4426623982#4426791503",
+      "postedLabel": "",
+      "postedAt": "2026-12-04T14:19:55+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T06:29:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161807,
+      "source": "blind",
+      "externalId": "cmt-463879200",
+      "title": "31기 때는 본방 안 봐서 몰랐네 근데 지금 34기가 끝나가는 시점인데 왜 아직까지...",
+      "excerpt": "여기 애들 요즘 부쩍 화난 듯?",
+      "author": "!********* 작성자",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%97%AC%EA%B8%B0-%EC%95%A0%EB%93%A4-%EC%9A%94%EC%A6%98-%EB%B6%80%EC%A9%8D-%ED%99%94%EB%82%9C-%EB%93%AF-h5j4bg84#463879200",
+      "postedLabel": "27분",
+      "postedAt": "2026-12-04T15:01:49+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T06:29:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161808,
+      "source": "qoo",
+      "externalId": "4426872466",
+      "title": "광수 다래끼난거야 부은거야",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4426872466",
+      "postedLabel": "15:28",
+      "postedAt": "2026-12-04T15:28:00+09:00",
+      "views": 2,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T06:29:05+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161809,
+      "source": "dc",
+      "externalId": "cmt-11072661",
+      "title": "개눈깔 별로임",
+      "excerpt": "영자는 써클렌즈 필수임 눈동자가 심각하게 작더라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739543&page=1#cmt_11072661",
+      "postedLabel": "12.04 15:28:09",
+      "postedAt": "2026-12-04T15:28:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T06:29:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161810,
+      "source": "dc",
+      "externalId": "6739544",
+      "title": "옥순이 그렇게 나쁜마음은 아니었던것 같은데...",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.241",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739544&page=1",
+      "postedLabel": "15:28",
+      "postedAt": "2026-12-04T15:28:44+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T06:29:05+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161811,
+      "source": "dc",
+      "externalId": "6739545",
+      "title": "이 승부는 다시 해야함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739545&page=1",
+      "postedLabel": "15:28",
+      "postedAt": "2026-12-04T15:28:48+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T06:29:05+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1289876,7 +1289993,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-04T15:25:50+09:00"
+      "slowAt": "2026-12-04T15:28:50+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1316792,7 +1316909,8 @@
         "6739531",
         "6739533",
         "6739540",
-        "6739541"
+        "6739541",
+        "6739543"
       ]
     },
     "blind": {
@@ -1334962,7 +1335080,8 @@
         "4426841287",
         "4426853588",
         "4426868516",
-        "4426871059"
+        "4426871059",
+        "4426872466"
       ]
     },
     "keep": "v2",
