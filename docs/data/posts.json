@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T23:09:10+00:00",
+  "updatedAt": "2026-12-04T23:10:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1362398,6 +1362398,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T23:09:10+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165506,
+      "source": "dc",
+      "externalId": "cmt-11075629",
+      "title": "존나 조심해야 겠다 ㅋ",
+      "excerpt": "나솔 나갈 애들 필독",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740959&page=1#cmt_11075629",
+      "postedLabel": "12.05 08:09:23",
+      "postedAt": "2026-12-05T08:09:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T23:10:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1362509,7 +1362529,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T08:06:53+09:00"
+      "slowAt": "2026-12-05T08:09:53+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1390091,7 +1390111,8 @@
         "6740947",
         "6740948",
         "6740949",
-        "6740955"
+        "6740955",
+        "6740959"
       ]
     },
     "blind": {
