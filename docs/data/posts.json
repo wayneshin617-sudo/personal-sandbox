@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T01:28:54+00:00",
+  "updatedAt": "2026-12-04T01:29:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1256232,6 +1256232,103 @@
       "firstSeenAt": "2026-12-04T01:28:54+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 160098,
+      "source": "blind",
+      "externalId": "cmt-463845228",
+      "title": "여보",
+      "excerpt": "다들연애는어떻게해?",
+      "author": "l*********",
+      "company": "파라다이스",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%8B%A4%EB%93%A4%EC%97%B0%EC%95%A0%EB%8A%94%EC%96%B4%EB%96%BB%EA%B2%8C%ED%95%B4-puknnt38#463845228",
+      "postedLabel": "2분",
+      "postedAt": "2026-12-04T10:27:36+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T01:29:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 160099,
+      "source": "dc",
+      "externalId": "6738909",
+      "title": "취미도없이 남욕만하다가고",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.72",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738909&page=1",
+      "postedLabel": "10:28",
+      "postedAt": "2026-12-04T10:28:49+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T01:29:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 160100,
+      "source": "qoo",
+      "externalId": "4426542568",
+      "title": "옥순이가 영철한테 계속 거절했다 하다 선택한거 말고는 뭔 잘못인지",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4426542568",
+      "postedLabel": "10:29",
+      "postedAt": "2026-12-04T10:29:00+09:00",
+      "views": 4,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T01:29:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 160101,
+      "source": "dc",
+      "externalId": "cmt-11071330",
+      "title": "노년에 자세도 좋으시고 맥날가면 행복한거다 현생을 살어",
+      "excerpt": "30넘어 보지 거미줄 치면 정병 걸려 맥날에서 살아감",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "169.211",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738907&page=1#cmt_11071330",
+      "postedLabel": "12.04 10:29:19",
+      "postedAt": "2026-12-04T10:29:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T01:29:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 160102,
+      "source": "dc",
+      "externalId": "6738910",
+      "title": "영철이가 진짜 2:1 데이트 뭘 그렇게 잘못함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738910&page=1",
+      "postedLabel": "10:29",
+      "postedAt": "2026-12-04T10:29:28+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T01:29:52+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1256343,7 +1256440,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-04T10:26:36+09:00"
+      "slowAt": "2026-12-04T10:29:36+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1282999,7 +1283096,8 @@
         "6738896",
         "6738898",
         "6738902",
-        "6738905"
+        "6738905",
+        "6738907"
       ]
     },
     "blind": {
@@ -1301077,7 +1301175,8 @@
         "4426516208",
         "4426526816",
         "4426527517",
-        "4426538892"
+        "4426538892",
+        "4426542568"
       ]
     },
     "keep": "v2",
