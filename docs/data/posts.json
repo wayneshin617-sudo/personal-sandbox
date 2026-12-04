@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T03:42:16+00:00",
+  "updatedAt": "2026-12-04T03:43:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1270728,6 +1270728,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T03:42:16+00:00",
       "isSeed": false
+    },
+    {
+      "id": 160837,
+      "source": "dc",
+      "externalId": "cmt-11071982",
+      "title": "병신새끼 ㅗm60이 뭔지 모르는거 보니 훈련소도 안나왔네 ㅋㅋ",
+      "excerpt": "mg50은 아냐 그럼 시발아",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739193&page=1#cmt_11071982",
+      "postedLabel": "12.04 12:42:41",
+      "postedAt": "2026-12-04T12:42:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T03:43:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 160838,
+      "source": "blind",
+      "externalId": "cmt-463861069",
+      "title": "환경보호할려면 정숙 몸무게 부터 줄이는게",
+      "excerpt": "정숙이 안씻은거",
+      "author": "l*********",
+      "company": "삼성전자",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%A0%95%EC%88%99%EC%9D%B4-%EC%95%88%EC%94%BB%EC%9D%80%EA%B1%B0-6tey8vco#463861069",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-04T12:43:01+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T03:43:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1270839,7 +1270879,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-04T12:39:59+09:00"
+      "slowAt": "2026-12-04T12:43:01+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1297595,7 +1297635,8 @@
         "6739176",
         "6739182",
         "6739186",
-        "6739189"
+        "6739189",
+        "6739193"
       ]
     },
     "blind": {
