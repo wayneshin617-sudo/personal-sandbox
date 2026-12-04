@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T18:33:30+00:00",
+  "updatedAt": "2026-12-04T18:34:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1356440,6 +1356440,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T18:33:30+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165202,
+      "source": "dc",
+      "externalId": "cmt-11074935",
+      "title": "병신들인가?영호는 니들처럼 말로만 하는 하남자가 아니거덩 신중한거임 - dc App",
+      "excerpt": "영호는 한국 자주오겠단 말은 절대 안하네 ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "110.12",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740642&page=3#cmt_11074935",
+      "postedLabel": "12.05 01:46:00",
+      "postedAt": "2026-12-05T01:46:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T18:34:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165203,
+      "source": "dc",
+      "externalId": "cmt-11075186",
+      "title": "표정 말투",
+      "excerpt": "영자 불쾌한골짜기가 피부톤이랑 눈썹아니냐?",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "39.121",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740720&page=2#cmt_11075186",
+      "postedLabel": "12.05 02:53:29",
+      "postedAt": "2026-12-05T02:53:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T18:34:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165204,
+      "source": "dc",
+      "externalId": "6740818",
+      "title": "정숙은 덕질하는 가수한테 관심 받고 싶어서 나갔나봄",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.241",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740818&page=1",
+      "postedLabel": "03:33",
+      "postedAt": "2026-12-05T03:33:45+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T18:34:34+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1356551,7 +1356610,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T03:31:07+09:00"
+      "slowAt": "2026-12-05T03:34:17+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1384067,7 +1384126,8 @@
         "6740812",
         "6740813",
         "6740814",
-        "6740815"
+        "6740815",
+        "6740816"
       ]
     },
     "blind": {
