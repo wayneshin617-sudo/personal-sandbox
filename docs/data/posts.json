@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T04:55:44+00:00",
+  "updatedAt": "2026-12-04T04:56:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1279806,6 +1279806,85 @@
       "firstSeenAt": "2026-12-04T04:55:44+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 161300,
+      "source": "dc",
+      "externalId": "cmt-11072074",
+      "title": "아래는 누구?",
+      "excerpt": "송해나 요즘 화가 많아진 이유 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739225&page=3#cmt_11072074",
+      "postedLabel": "12.04 13:01:32",
+      "postedAt": "2026-12-04T13:01:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:56:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161301,
+      "source": "dc",
+      "externalId": "cmt-11072094",
+      "title": "문신이 있구나",
+      "excerpt": "송해나 요즘 화가 많아진 이유 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739225&page=3#cmt_11072094",
+      "postedLabel": "12.04 13:07:55",
+      "postedAt": "2026-12-04T13:07:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:56:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161302,
+      "source": "dc",
+      "externalId": "cmt-11072219",
+      "title": "뭔소리야? 말을 똑바로 해",
+      "excerpt": "송해나 요즘 화가 많아진 이유 ㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "183.109",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739225&page=3#cmt_11072219",
+      "postedLabel": "12.04 13:34:02",
+      "postedAt": "2026-12-04T13:34:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:56:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161303,
+      "source": "dc",
+      "externalId": "6739386",
+      "title": "무례로 따지면 영숙이 더한데 영숙이는 냅두고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739386&page=1",
+      "postedLabel": "13:55",
+      "postedAt": "2026-12-04T13:55:31+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:56:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1279990,7 +1280069,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T13:53:26+09:00"
+      "slowAt": "2026-12-04T13:56:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1306715,6 +1306794,7 @@
         "6739216",
         "6739221",
         "6739222",
+        "6739225",
         "6739231",
         "6739236",
         "6739245",
