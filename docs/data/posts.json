@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T22:43:11+00:00",
+  "updatedAt": "2026-12-04T22:44:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1361673,6 +1361673,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T22:43:11+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165469,
+      "source": "dc",
+      "externalId": "cmt-11075600",
+      "title": "주변 보는눈들이 있어서 자랑해야하거든 - dc App",
+      "excerpt": "여자들이 남자 집안 배경 더 따지는 듯",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740940&page=1#cmt_11075600",
+      "postedLabel": "12.05 07:43:24",
+      "postedAt": "2026-12-05T07:43:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T22:44:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165470,
+      "source": "dc",
+      "externalId": "6740943",
+      "title": "영호현숙은 설레고 영식현숙은 안정감이 듦",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740943&page=1",
+      "postedLabel": "07:43",
+      "postedAt": "2026-12-05T07:43:27+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T22:44:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1389357,7 +1389396,8 @@
         "6740930",
         "6740931",
         "6740934",
-        "6740938"
+        "6740938",
+        "6740940"
       ]
     },
     "blind": {
