@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T04:37:44+00:00",
+  "updatedAt": "2026-12-04T04:38:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1277202,6 +1277202,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T04:37:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 161168,
+      "source": "dc",
+      "externalId": "6739350",
+      "title": "영철 옥순이 솔까 외모나 직업은 맞아",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739350&page=1",
+      "postedLabel": "13:37",
+      "postedAt": "2026-12-04T13:37:45+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:38:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161169,
+      "source": "dc",
+      "externalId": "6739349",
+      "title": "작약 ㅆㅂ 무슨 건담인줄....",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739349&page=1",
+      "postedLabel": "13:37",
+      "postedAt": "2026-12-04T13:37:46+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-04T04:38:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161170,
+      "source": "dc",
+      "externalId": "cmt-11072237",
+      "title": "다리 이쁘네",
+      "excerpt": "작약 ㅆㅂ 무슨 건담인줄....",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739349&page=1#cmt_11072237",
+      "postedLabel": "12.04 13:38:15",
+      "postedAt": "2026-12-04T13:38:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:38:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161171,
+      "source": "dc",
+      "externalId": "6739351",
+      "title": "여자가 40대면 진심 50대 남 만나는게 서로 이득임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739351&page=1",
+      "postedLabel": "13:38",
+      "postedAt": "2026-12-04T13:38:17+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:38:45+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1277386,7 +1277463,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T13:35:26+09:00"
+      "slowAt": "2026-12-04T13:38:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1304112,7 +1304189,8 @@
         "6739330",
         "6739331",
         "6739338",
-        "6739340"
+        "6739340",
+        "6739349"
       ]
     },
     "blind": {
