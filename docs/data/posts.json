@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T03:12:57+00:00",
+  "updatedAt": "2026-12-04T03:15:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1268663,6 +1268663,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T03:12:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 160731,
+      "source": "dc",
+      "externalId": "6739132",
+      "title": "확실히 잘생긴건 좋긴하다 ㄹㅇ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "222.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739132&page=1",
+      "postedLabel": "12:15",
+      "postedAt": "2026-12-04T12:15:01+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T03:15:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 160732,
+      "source": "dc",
+      "externalId": "6739133",
+      "title": "잘쳐줘야 김숙인데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739133&page=1",
+      "postedLabel": "12:15",
+      "postedAt": "2026-12-04T12:15:16+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T03:15:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 160733,
+      "source": "dc",
+      "externalId": "cmt-11071859",
+      "title": "ㅋㅋㅋㅋㅋ",
+      "excerpt": "송해나가 영자에게 영혼까지 감정이입 한 이유.jyp",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739130&page=1#cmt_11071859",
+      "postedLabel": "12.04 12:15:27",
+      "postedAt": "2026-12-04T12:15:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T03:15:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1268774,7 +1268832,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-04T12:12:42+09:00"
+      "slowAt": "2026-12-04T12:15:42+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1295516,7 +1295574,8 @@
         "6739116",
         "6739119",
         "6739125",
-        "6739129"
+        "6739129",
+        "6739130"
       ]
     },
     "blind": {
