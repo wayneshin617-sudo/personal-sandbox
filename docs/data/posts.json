@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T04:40:45+00:00",
+  "updatedAt": "2026-12-04T04:41:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1277496,6 +1277496,104 @@
       "firstSeenAt": "2026-12-04T04:40:45+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 161183,
+      "source": "qoo",
+      "externalId": "cmt-4426619767",
+      "title": "쟁취 이지랄 ㅋㅋㅋㅋ너 영자니?",
+      "excerpt": "말그대로 그냥 영자가 영철 쟁취했음 좋겠음",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4426486798#4426619767",
+      "postedLabel": "",
+      "postedAt": "2026-12-04T11:25:06+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:41:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161184,
+      "source": "dc",
+      "externalId": "cmt-11071677",
+      "title": "실내짤은 더 차이가 크지 영호가 허언이 없다는 점에서 누가 구라를 치는지 명확함",
+      "excerpt": "영철 영수 상철 키 183 맞아?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739049&page=6#cmt_11071677",
+      "postedLabel": "12.04 11:43:54",
+      "postedAt": "2026-12-04T11:43:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:41:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 161185,
+      "source": "dc",
+      "externalId": "6739355",
+      "title": "쌍커풀 크면 동남아 느낌 나서 별로임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739355&page=1",
+      "postedLabel": "13:40",
+      "postedAt": "2026-12-04T13:40:48+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:41:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161186,
+      "source": "dc",
+      "externalId": "6739356",
+      "title": "작약 떡대보소 ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739356&page=1",
+      "postedLabel": "13:41",
+      "postedAt": "2026-12-04T13:41:03+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:41:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 161187,
+      "source": "dc",
+      "externalId": "cmt-11072252",
+      "title": "188 - dc App",
+      "excerpt": "m60 십새야 군번 주특기번호 대봐라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739353&page=1#cmt_11072252",
+      "postedLabel": "12.04 13:41:13",
+      "postedAt": "2026-12-04T13:41:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T04:41:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1277680,7 +1277778,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T13:38:26+09:00"
+      "slowAt": "2026-12-04T13:41:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1304343,6 +1304441,7 @@
         "6739041",
         "6739044",
         "6739046",
+        "6739049",
         "6739054",
         "6739057",
         "6739066",
@@ -1304410,7 +1304509,8 @@
         "6739331",
         "6739338",
         "6739340",
-        "6739349"
+        "6739349",
+        "6739353"
       ]
     },
     "blind": {
