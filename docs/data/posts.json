@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T11:30:46+00:00",
+  "updatedAt": "2026-12-04T11:32:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1320162,6 +1320162,83 @@
       "firstSeenAt": "2026-12-04T11:30:46+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 163355,
+      "source": "dc",
+      "externalId": "6740150",
+      "title": "새로운 패러다임을 열어버린 옥순이",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740150&page=1",
+      "postedLabel": "20:30",
+      "postedAt": "2026-12-04T20:30:34+09:00",
+      "views": 29,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-04T11:32:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 163356,
+      "source": "dc",
+      "externalId": "cmt-11073785",
+      "title": "옥순은 잘못한거 없다 ㅋ",
+      "excerpt": "새로운 패러다임을 열어버린 옥순이",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740150&page=1#cmt_11073785",
+      "postedLabel": "12.04 20:30:59",
+      "postedAt": "2026-12-04T20:30:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T11:32:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 163357,
+      "source": "dc",
+      "externalId": "6740151",
+      "title": "오늘 선배의참견 개웃기네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740151&page=1",
+      "postedLabel": "20:31",
+      "postedAt": "2026-12-04T20:31:01+09:00",
+      "views": 13,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T11:32:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 163358,
+      "source": "dc",
+      "externalId": "6740152",
+      "title": "여자들은 짇짜 34 영철 좋아하나요",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740152&page=1",
+      "postedLabel": "20:31",
+      "postedAt": "2026-12-04T20:31:12+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T11:32:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1320346,7 +1320423,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T20:29:04+09:00"
+      "slowAt": "2026-12-04T20:31:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1347437,7 +1347514,8 @@
         "6740134",
         "6740135",
         "6740136",
-        "6740147"
+        "6740147",
+        "6740150"
       ]
     },
     "blind": {
