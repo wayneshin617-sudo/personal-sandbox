@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T22:37:10+00:00",
+  "updatedAt": "2026-12-04T22:38:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1361614,6 +1361614,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T22:37:10+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165466,
+      "source": "dc",
+      "externalId": "cmt-11075595",
+      "title": "상철이 존나 당황했을듯",
+      "excerpt": "정숙 : 저랑 광수님은 어떤 느낌이죠?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740938&page=1#cmt_11075595",
+      "postedLabel": "12.05 07:37:46",
+      "postedAt": "2026-12-05T07:37:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T22:38:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1389296,7 +1389316,8 @@
         "6740927",
         "6740930",
         "6740931",
-        "6740934"
+        "6740934",
+        "6740938"
       ]
     },
     "blind": {
