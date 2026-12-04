@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T09:09:16+00:00",
+  "updatedAt": "2026-12-04T09:10:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1306989,6 +1306989,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T09:09:16+00:00",
       "isSeed": false
+    },
+    {
+      "id": 162683,
+      "source": "dc",
+      "externalId": "cmt-11073172",
+      "title": "개노답 4자매ㅋㅋ . 마침 현숙 옥순 없음 ㅋㅋ",
+      "excerpt": "얘네들 어쩌냐... 쉽지 않다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739749&page=3#cmt_11073172",
+      "postedLabel": "12.04 17:14:11",
+      "postedAt": "2026-12-04T17:14:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T09:10:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 162684,
+      "source": "dc",
+      "externalId": "cmt-11073301",
+      "title": "진짜 ㅁㅅㄱㄷ - dc App",
+      "excerpt": "아니 사람 눈이 어쩜 이럴 수 있어?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739866&page=1#cmt_11073301",
+      "postedLabel": "12.04 18:09:27",
+      "postedAt": "2026-12-04T18:09:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T09:10:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 162685,
+      "source": "dc",
+      "externalId": "6739867",
+      "title": "근데 영철 현숙은 서로 쌩깐거지? 방송에서는",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739867&page=1",
+      "postedLabel": "18:09",
+      "postedAt": "2026-12-04T18:09:45+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T09:10:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162686,
+      "source": "blind",
+      "externalId": "/kr/post/%EB%82%B4%EA%B0%80%EB%B3%B4%EA%B8%B0%EC%97%90-%EC%A7%84%EC%A7%9C-%EC%B0%90%EB%B9%8C%EB%9F%B0%EC%9D%80-%EC%98%81%EC%88%99%EC%9D%B8%EB%8D%B0-r1uozjlt",
+      "title": "내가보기에 진짜 찐빌런은 영숙인데",
+      "excerpt": "치렁치렁 매달고 다니는 명품귀걸이, 옷, 가방들은 뭐 자기가 벌어서 그럴수 있다쳐도, 땡전한푼 안모아놓고 너무 힘들었다고는 하면 안되지ㅋㅋㅋㅋ 그명품 걸칠거만 안사도 인생난이도 확낮아졌을건데... 그리고 영자가 영철이 꼬실려고 그 노력을 했는데 그 노력들을 말몇마디로 한순간에 물거품 만드는데... 본인이 솔직하다고 말하면서 남한테 상처주는거?를 솔직하다고 표현하는건 진짜 이기적임",
+      "author": "i*******",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%B4%EA%B0%80%EB%B3%B4%EA%B8%B0%EC%97%90-%EC%A7%84%EC%A7%9C-%EC%B0%90%EB%B9%8C%EB%9F%B0%EC%9D%80-%EC%98%81%EC%88%99%EC%9D%B8%EB%8D%B0-r1uozjlt",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-04T18:09:58+09:00",
+      "views": 0,
+      "recommends": 1,
+      "comments": 0,
+      "firstSeenAt": "2026-12-04T09:10:16+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1307173,7 +1307251,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T18:06:59+09:00"
+      "slowAt": "2026-12-04T18:09:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1334154,7 +1334232,8 @@
         "6739841",
         "6739849",
         "6739854",
-        "6739859"
+        "6739859",
+        "6739866"
       ]
     },
     "blind": {
