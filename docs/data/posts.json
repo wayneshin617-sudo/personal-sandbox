@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T23:26:09+00:00",
+  "updatedAt": "2026-12-04T23:27:09+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1362827,6 +1362827,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T23:26:09+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165528,
+      "source": "dc",
+      "externalId": "cmt-11075655",
+      "title": "핱시랑 솔로지옥은 잘생기고 예쁜애들이 나가는건데요?",
+      "excerpt": "나솔 20대 모집하네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "183.99",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740969&page=1#cmt_11075655",
+      "postedLabel": "12.05 08:25:57",
+      "postedAt": "2026-12-05T08:25:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T23:27:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165529,
+      "source": "qoo",
+      "externalId": "4427614042",
+      "title": "상철은 진짜 거실 지박령이냐",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4427614042",
+      "postedLabel": "08:26",
+      "postedAt": "2026-12-05T08:26:00+09:00",
+      "views": 1,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T23:27:09+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1363011,7 +1363050,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T08:23:53+09:00"
+      "slowAt": "2026-12-05T08:26:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1390528,7 +1390567,8 @@
         "6740960",
         "6740962",
         "6740965",
-        "6740967"
+        "6740967",
+        "6740969"
       ]
     },
     "blind": {
@@ -1408860,7 +1408900,8 @@
         "4427540226",
         "4427565762",
         "4427596363",
-        "4427607362"
+        "4427607362",
+        "4427614042"
       ]
     },
     "keep": "v2",
