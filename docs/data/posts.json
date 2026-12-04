@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T12:27:04+00:00",
+  "updatedAt": "2026-12-04T12:28:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1325185,6 +1325185,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T12:27:04+00:00",
       "isSeed": false
+    },
+    {
+      "id": 163612,
+      "source": "dc",
+      "externalId": "cmt-11073993",
+      "title": "제작진 싱글 벙글 ㅋㅋㅋ",
+      "excerpt": "지난주 까지 현숙,순자가 대세였다가 한방에 씹발라버린",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740259&page=1#cmt_11073993",
+      "postedLabel": "12.04 21:26:48",
+      "postedAt": "2026-12-04T21:26:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T12:28:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1325369,7 +1325389,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T21:24:43+09:00"
+      "slowAt": "2026-12-04T21:27:46+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1352502,7 +1352522,8 @@
         "6740243",
         "6740246",
         "6740249",
-        "6740257"
+        "6740257",
+        "6740259"
       ]
     },
     "blind": {
