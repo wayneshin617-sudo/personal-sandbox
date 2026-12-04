@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T09:42:22+00:00",
+  "updatedAt": "2026-12-04T09:43:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1310417,6 +1310417,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T09:42:22+00:00",
       "isSeed": false
+    },
+    {
+      "id": 162858,
+      "source": "dc",
+      "externalId": "6739938",
+      "title": "이름바꾼년 뭘 믿고 먹나 으으",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739938&page=1",
+      "postedLabel": "18:42",
+      "postedAt": "2026-12-04T18:42:12+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T09:43:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162859,
+      "source": "dc",
+      "externalId": "6739939",
+      "title": "송해나 정도면 영철이 만날수 있냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.154",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739939&page=1",
+      "postedLabel": "18:42",
+      "postedAt": "2026-12-04T18:42:41+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T09:43:22+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1310601,7 +1310639,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T18:40:05+09:00"
+      "slowAt": "2026-12-04T18:43:05+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1337604,7 +1337642,8 @@
         "6739918",
         "6739920",
         "6739924",
-        "6739931"
+        "6739931",
+        "6739937"
       ]
     },
     "blind": {
