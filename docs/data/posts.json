@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T15:38:34+00:00",
+  "updatedAt": "2026-12-04T15:39:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1346089,6 +1346089,123 @@
       "firstSeenAt": "2026-12-04T15:38:34+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 164677,
+      "source": "dc",
+      "externalId": "cmt-11074478",
+      "title": "그렇게 생각하고 싶은 거야?",
+      "excerpt": "여자외모가 남자보다 더 중요하단 근거",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740537&page=3#cmt_11074478",
+      "postedLabel": "12.04 23:44:28",
+      "postedAt": "2026-12-04T23:44:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:39:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164678,
+      "source": "dc",
+      "externalId": "cmt-11074544",
+      "title": "여자들운 잘생긴 남자한테만 몰리는데??? 퐁퐁남 애기하나...",
+      "excerpt": "여자외모가 남자보다 더 중요하단 근거",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "218.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740537&page=3#cmt_11074544",
+      "postedLabel": "12.04 23:59:29",
+      "postedAt": "2026-12-04T23:59:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:39:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164679,
+      "source": "dc",
+      "externalId": "6740653",
+      "title": "영수, 영숙이 잘어울린다.",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740653&page=1",
+      "postedLabel": "00:38",
+      "postedAt": "2026-12-05T00:38:21+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-04T15:39:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164680,
+      "source": "dc",
+      "externalId": "6740655",
+      "title": "유툽 썬캡맨 왜케 웃기냐",
+      "excerpt": "",
+      "author": "ㅇㅇㅇㅇ",
+      "company": "",
+      "ip": "211.107",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740655&page=1",
+      "postedLabel": "00:38",
+      "postedAt": "2026-12-05T00:38:39+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:39:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164681,
+      "source": "dc",
+      "externalId": "cmt-11074720",
+      "title": "너무 똑같아서",
+      "excerpt": "영수, 영숙이 잘어울린다.",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740653&page=1#cmt_11074720",
+      "postedLabel": "12.05 00:38:55",
+      "postedAt": "2026-12-05T00:38:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:39:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164682,
+      "source": "dc",
+      "externalId": "6740657",
+      "title": "34는 간잽이들 특집 같음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740657&page=1",
+      "postedLabel": "00:39",
+      "postedAt": "2026-12-05T00:39:09+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:39:34+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1346273,7 +1346390,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T00:36:17+09:00"
+      "slowAt": "2026-12-05T00:39:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1373605,7 +1373722,8 @@
         "6740637",
         "6740639",
         "6740645",
-        "6740646"
+        "6740646",
+        "6740653"
       ]
     },
     "blind": {
