@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T08:10:45+00:00",
+  "updatedAt": "2026-12-04T08:12:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1301297,6 +1301297,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T08:10:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 162393,
+      "source": "dc",
+      "externalId": "6739751",
+      "title": "mc 교체 한번하자",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.171",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739751&page=1",
+      "postedLabel": "17:10",
+      "postedAt": "2026-12-04T17:10:44+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:12:05+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162394,
+      "source": "dc",
+      "externalId": "6739752",
+      "title": "손다쳐서 씻지도못할정도면 나솔은 왜 쳐기어나와",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "119.192",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739752&page=1",
+      "postedLabel": "17:10",
+      "postedAt": "2026-12-04T17:10:59+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:12:05+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 162395,
+      "source": "dc",
+      "externalId": "cmt-11073154",
+      "title": "밤길이 무서워서",
+      "excerpt": "근데 나솔 전효성은 왜 하차한거냐 ㄹㅇ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.213",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739750&page=1#cmt_11073154",
+      "postedLabel": "12.04 17:11:18",
+      "postedAt": "2026-12-04T17:11:18+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:12:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 162396,
+      "source": "dc",
+      "externalId": "cmt-11073157",
+      "title": "페미인데 어케남자들을 화면으로 봄 ㅜㅜ",
+      "excerpt": "근데 나솔 전효성은 왜 하차한거냐 ㄹㅇ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "123.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739750&page=1#cmt_11073157",
+      "postedLabel": "12.04 17:11:32",
+      "postedAt": "2026-12-04T17:11:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:12:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 162397,
+      "source": "dc",
+      "externalId": "cmt-11073158",
+      "title": "그나마 줌마,저씨상 아닌 출연자들끼리 연결된거지",
+      "excerpt": "얘네들 어쩌냐... 쉽지 않다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6739749&page=1#cmt_11073158",
+      "postedLabel": "12.04 17:11:37",
+      "postedAt": "2026-12-04T17:11:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T08:12:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1301481,7 +1301579,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T17:09:09+09:00"
+      "slowAt": "2026-12-04T17:11:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1328421,7 +1328519,9 @@
         "6739738",
         "6739741",
         "6739745",
-        "6739747"
+        "6739747",
+        "6739749",
+        "6739750"
       ]
     },
     "blind": {
