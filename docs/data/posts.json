@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T22:45:10+00:00",
+  "updatedAt": "2026-12-04T22:46:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1361732,6 +1361732,45 @@
       "firstSeenAt": "2026-12-04T22:45:10+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 165472,
+      "source": "dc",
+      "externalId": "cmt-11075587",
+      "title": "ㅆㄹㅇ 조심해야함",
+      "excerpt": "근데 영자도 여초에서 잘못찍히면 좆되는 관상임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740890&page=2#cmt_11075587",
+      "postedLabel": "12.05 07:31:37",
+      "postedAt": "2026-12-05T07:31:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T22:46:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165473,
+      "source": "dc",
+      "externalId": "6740945",
+      "title": "우리나라도 이제 유럽처럼 동질혼 할 때 됐지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740945&page=1",
+      "postedLabel": "07:45",
+      "postedAt": "2026-12-05T07:45:23+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T22:46:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1361843,7 +1361882,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T07:42:53+09:00"
+      "slowAt": "2026-12-05T07:45:52+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1389417,7 +1389456,8 @@
         "6740931",
         "6740934",
         "6740938",
-        "6740940"
+        "6740940",
+        "6740944"
       ]
     },
     "blind": {
