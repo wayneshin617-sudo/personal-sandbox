@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T23:37:19+00:00",
+  "updatedAt": "2026-12-04T23:38:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1363392,6 +1363392,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T23:37:19+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165557,
+      "source": "qoo",
+      "externalId": "cmt-4427599779",
+      "title": "9급으로 들어갔다그러던뎅",
+      "excerpt": "7급정도면 서울은 아니여도 지방에선 괜찮지않아??",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4427377958#4427599779",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T07:38:24+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T23:38:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165558,
+      "source": "dc",
+      "externalId": "cmt-11075683",
+      "title": "ㄴㄴ 옥순영철",
+      "excerpt": "영자영철 현커임??",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740980&page=1#cmt_11075683",
+      "postedLabel": "12.05 08:37:37",
+      "postedAt": "2026-12-05T08:37:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T23:38:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1363576,7 +1363616,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T08:35:39+09:00"
+      "slowAt": "2026-12-05T08:38:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1391096,7 +1391136,8 @@
         "6740967",
         "6740969",
         "6740974",
-        "6740979"
+        "6740979",
+        "6740980"
       ]
     },
     "blind": {
