@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T23:15:11+00:00",
+  "updatedAt": "2026-12-04T23:16:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1362495,6 +1362495,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T23:15:11+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165511,
+      "source": "dc",
+      "externalId": "cmt-11075635",
+      "title": "이거 보니 집안이 존나게 중요한거같음",
+      "excerpt": "남잔 집안 필요없다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740960&page=1#cmt_11075635",
+      "postedLabel": "12.05 08:15:51",
+      "postedAt": "2026-12-05T08:15:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T23:16:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1362606,7 +1362626,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T08:12:52+09:00"
+      "slowAt": "2026-12-05T08:15:53+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1390189,7 +1390209,8 @@
         "6740948",
         "6740949",
         "6740955",
-        "6740959"
+        "6740959",
+        "6740960"
       ]
     },
     "blind": {
