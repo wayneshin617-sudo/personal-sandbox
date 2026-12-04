@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T10:41:40+00:00",
+  "updatedAt": "2026-12-04T10:42:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1315687,6 +1315687,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T10:41:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 163127,
+      "source": "qoo",
+      "externalId": "4427145314",
+      "title": "현숙이 자기마음 상관없이 영호보고 선택하면 좋겠다고 하는거 좋더라",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4427145314",
+      "postedLabel": "19:41",
+      "postedAt": "2026-12-04T19:41:00+09:00",
+      "views": 3,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T10:42:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 163128,
+      "source": "dc",
+      "externalId": "cmt-11073611",
+      "title": "영식말하는거냐??",
+      "excerpt": "상철 전형적인 중산층 고학력집안 느낌",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.46",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740059&page=1#cmt_11073611",
+      "postedLabel": "12.04 19:41:46",
+      "postedAt": "2026-12-04T19:41:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T10:42:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 163129,
+      "source": "dc",
+      "externalId": "6740061",
+      "title": "나도 여자들이 나한테만 질문하고 칭찬하는거 겪어봐서아는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740061&page=1",
+      "postedLabel": "19:41",
+      "postedAt": "2026-12-04T19:41:48+09:00",
+      "views": 7,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T10:42:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 163130,
+      "source": "dc",
+      "externalId": "6740062",
+      "title": "옥순 조커웃짤",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740062&page=1",
+      "postedLabel": "19:42",
+      "postedAt": "2026-12-04T19:42:22+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T10:42:37+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1315798,7 +1315875,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-04T19:39:22+09:00"
+      "slowAt": "2026-12-04T19:42:22+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1342921,7 +1342998,8 @@
         "6740040",
         "6740045",
         "6740054",
-        "6740056"
+        "6740056",
+        "6740059"
       ]
     },
     "blind": {
@@ -1361146,7 +1361224,8 @@
         "4427015939",
         "4427016873",
         "4427060083",
-        "4427124680"
+        "4427124680",
+        "4427145314"
       ]
     },
     "keep": "v2",
