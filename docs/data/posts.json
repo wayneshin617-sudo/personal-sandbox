@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T17:43:34+00:00",
+  "updatedAt": "2026-12-04T17:44:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1354048,6 +1354048,26 @@
       "firstSeenAt": "2026-12-04T17:43:34+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 165081,
+      "source": "dc",
+      "externalId": "cmt-11074939",
+      "title": "미방분 봤는데 서로 관심은 있는거 같은데 텐션은 별로 느껴지지 않고 걍 맴도는 이야기만 하는거 같음",
+      "excerpt": "영호는 뭐 물어보면 제대로 대답하는게 하나도 없어",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740734&page=1#cmt_11074939",
+      "postedLabel": "12.05 01:46:52",
+      "postedAt": "2026-12-05T01:46:52+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T17:44:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1354232,7 +1354252,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T02:41:56+09:00"
+      "slowAt": "2026-12-05T02:44:38+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1381630,6 +1381650,7 @@
         "6740729",
         "6740730",
         "6740732",
+        "6740734",
         "6740735",
         "6740740",
         "6740742",
