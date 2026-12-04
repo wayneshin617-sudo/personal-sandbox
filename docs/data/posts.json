@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T18:07:23+00:00",
+  "updatedAt": "2026-12-04T18:08:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1355094,6 +1355094,46 @@
       "firstSeenAt": "2026-12-04T18:07:23+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 165134,
+      "source": "dc",
+      "externalId": "cmt-11075083",
+      "title": "안그럴수도 있자너 ㅋㅋ",
+      "excerpt": "영식은 가방무새 견딜수 있으려나",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740763&page=1#cmt_11075083",
+      "postedLabel": "12.05 02:12:57",
+      "postedAt": "2026-12-05T02:12:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T18:08:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165135,
+      "source": "dc",
+      "externalId": "cmt-11075218",
+      "title": "근데 송해나만 얘기하는건 아니고 엠씨들이 분위기 만드는건 있지 솔까 영숙이었으면 걍 웃고 넘어갔을걸",
+      "excerpt": "송해나가 뭘 잘못함? ㄹㅇ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740802&page=1#cmt_11075218",
+      "postedLabel": "12.05 03:08:05",
+      "postedAt": "2026-12-05T03:08:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T18:08:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1355278,7 +1355318,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T03:04:57+09:00"
+      "slowAt": "2026-12-05T03:08:05+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1382692,6 +1382732,7 @@
         "6740758",
         "6740759",
         "6740762",
+        "6740763",
         "6740764",
         "6740766",
         "6740767",
@@ -1382706,7 +1382747,8 @@
         "6740792",
         "6740794",
         "6740797",
-        "6740800"
+        "6740800",
+        "6740802"
       ]
     },
     "blind": {
