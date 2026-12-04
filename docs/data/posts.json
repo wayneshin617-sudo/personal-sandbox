@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T02:02:51+00:00",
+  "updatedAt": "2026-12-04T02:03:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1261226,6 +1261226,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T02:02:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 160351,
+      "source": "dc",
+      "externalId": "cmt-11071261",
+      "title": "거긴 광수들이니까",
+      "excerpt": "펨코가보면 영수보고 수요있는 남자라 한다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738869&page=2#cmt_11071261",
+      "postedLabel": "12.04 10:11:14",
+      "postedAt": "2026-12-04T10:11:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T02:03:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 160352,
+      "source": "dc",
+      "externalId": "6738966",
+      "title": "제일 억울한 새끼는 영호지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6738966&page=1",
+      "postedLabel": "11:02",
+      "postedAt": "2026-12-04T11:02:51+09:00",
+      "views": 17,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T02:03:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 160353,
+      "source": "qoo",
+      "externalId": "4426589665",
+      "title": "에둘러 거절하는 사람과 끊임없이 들이대는 사람이 최악의 조합이 된거지",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4426589665",
+      "postedLabel": "11:03",
+      "postedAt": "2026-12-04T11:03:00+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T02:03:51+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1261410,7 +1261468,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-04T11:00:35+09:00"
+      "slowAt": "2026-12-04T11:03:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1306123,7 +1306181,8 @@
         "4426550249",
         "4426553414",
         "4426573027",
-        "4426587250"
+        "4426587250",
+        "4426589665"
       ]
     },
     "keep": "v2",
