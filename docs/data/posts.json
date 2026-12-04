@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T11:18:41+00:00",
+  "updatedAt": "2026-12-04T11:19:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1319305,6 +1319305,64 @@
       "firstSeenAt": "2026-12-04T11:18:41+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 163311,
+      "source": "dc",
+      "externalId": "cmt-11073741",
+      "title": "ㅁㅈ 아무리 심한 대우 받아도 얼굴 마주하면 잇몸만개임 ㅜ - dc App",
+      "excerpt": "영자는 지금 영철이가 연락하면 받아줄거 같음",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740125&page=1#cmt_11073741",
+      "postedLabel": "12.04 20:18:40",
+      "postedAt": "2026-12-04T20:18:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T11:19:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 163312,
+      "source": "dc",
+      "externalId": "6740126",
+      "title": "밥이 목구멍으로 안넘어가서 몇숟갈 못 떳다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740126&page=1",
+      "postedLabel": "20:19",
+      "postedAt": "2026-12-04T20:19:01+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T11:19:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 163313,
+      "source": "dc",
+      "externalId": "6740127",
+      "title": "좀 글터라 정숙이랑 옥순이",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "175.114",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740127&page=1",
+      "postedLabel": "20:19",
+      "postedAt": "2026-12-04T20:19:05+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T11:19:39+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1346571,7 +1346629,8 @@
         "6740111",
         "6740118",
         "6740119",
-        "6740124"
+        "6740124",
+        "6740125"
       ]
     },
     "blind": {
