@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T23:23:10+00:00",
+  "updatedAt": "2026-12-04T23:24:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1362690,6 +1362690,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-04T23:23:10+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165521,
+      "source": "dc",
+      "externalId": "6740967",
+      "title": "옥순은 스스로 악역을 자처한거야",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "183.99",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740967&page=1",
+      "postedLabel": "08:22",
+      "postedAt": "2026-12-05T08:22:58+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-04T23:24:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 165522,
+      "source": "dc",
+      "externalId": "cmt-11075652",
+      "title": "대옥순 ㅋ",
+      "excerpt": "옥순은 스스로 악역을 자처한거야",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740967&page=1#cmt_11075652",
+      "postedLabel": "12.05 08:23:18",
+      "postedAt": "2026-12-05T08:23:18+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T23:24:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165523,
+      "source": "blind",
+      "externalId": "cmt-463981018",
+      "title": "딱보니까 누나들이 밥만 제때 처먹인듯",
+      "excerpt": "영수..",
+      "author": "급***",
+      "company": "신세계아이앤씨",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%88%98-p30jb238#463981018",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T08:23:53+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T23:24:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1362874,7 +1362933,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T08:20:53+09:00"
+      "slowAt": "2026-12-05T08:23:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1390388,7 +1390447,8 @@
         "6740959",
         "6740960",
         "6740962",
-        "6740965"
+        "6740965",
+        "6740967"
       ]
     },
     "blind": {
