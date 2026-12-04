@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T16:18:00+00:00",
+  "updatedAt": "2026-12-04T16:20:57+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1348861,6 +1348861,64 @@
       "firstSeenAt": "2026-12-04T16:18:00+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 164818,
+      "source": "dc",
+      "externalId": "6740710",
+      "title": "근데 30살 순자면 현숙이김",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.117",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740710&page=1",
+      "postedLabel": "01:20",
+      "postedAt": "2026-12-05T01:20:15+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-04T16:20:57+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164819,
+      "source": "dc",
+      "externalId": "6740711",
+      "title": "존경할 수 있는 남자 의 등치",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740711&page=1",
+      "postedLabel": "01:20",
+      "postedAt": "2026-12-05T01:20:21+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T16:20:57+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164820,
+      "source": "dc",
+      "externalId": "cmt-11074852",
+      "title": "지금 몇살인데??",
+      "excerpt": "근데 30살 순자면 현숙이김",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740710&page=1#cmt_11074852",
+      "postedLabel": "12.05 01:20:37",
+      "postedAt": "2026-12-05T01:20:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T16:20:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1348972,7 +1349030,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T01:17:42+09:00"
+      "slowAt": "2026-12-05T01:20:39+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1376409,7 +1376467,8 @@
         "6740704",
         "6740705",
         "6740706",
-        "6740708"
+        "6740708",
+        "6740710"
       ]
     },
     "blind": {
