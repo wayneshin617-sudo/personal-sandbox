@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-04T15:05:35+00:00",
+  "updatedAt": "2026-12-04T15:06:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1342412,6 +1342412,65 @@
       "firstSeenAt": "2026-12-04T15:05:35+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 164490,
+      "source": "dc",
+      "externalId": "cmt-11074303",
+      "title": "나도 현커까지 보긴함",
+      "excerpt": "영호, 현숙 최커, 현커 같다.",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740449&page=3#cmt_11074303",
+      "postedLabel": "12.04 23:08:01",
+      "postedAt": "2026-12-04T23:08:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:06:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 164491,
+      "source": "dc",
+      "externalId": "6740593",
+      "title": "한국인 약간 이상하게생김",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.236",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740593&page=1",
+      "postedLabel": "00:06",
+      "postedAt": "2026-12-05T00:06:00+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:06:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 164492,
+      "source": "blind",
+      "externalId": "cmt-463952371",
+      "title": "ㅋㅋ 잘치네",
+      "excerpt": "34기 닮은 사람들",
+      "author": "l********",
+      "company": "신한카드",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EB%8B%AE%EC%9D%80-%EC%82%AC%EB%9E%8C%EB%93%A4-x4y8dn6n#463952371",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T00:06:17+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-04T15:06:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1342596,7 +1342655,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T00:03:17+09:00"
+      "slowAt": "2026-12-05T00:06:17+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1369887,7 +1369946,8 @@
         "6740583",
         "6740585",
         "6740590",
-        "6740591"
+        "6740591",
+        "6740592"
       ]
     },
     "blind": {
