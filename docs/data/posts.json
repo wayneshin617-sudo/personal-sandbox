@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T15:43:16+00:00",
+  "updatedAt": "2026-12-05T15:44:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1433827,6 +1433827,45 @@
       "firstSeenAt": "2026-12-05T15:43:16+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 169149,
+      "source": "dc",
+      "externalId": "cmt-11078528",
+      "title": "건설현장 사무실에서 담배피는 업무함",
+      "excerpt": "남자로서 까놓고 말해서 영수 이새끼는 포주스타일임.",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742396&page=2#cmt_11078528",
+      "postedLabel": "12.05 23:46:54",
+      "postedAt": "2026-12-05T23:46:54+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T15:44:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 169150,
+      "source": "dc",
+      "externalId": "6742509",
+      "title": "망도 거지새끼는 동물원에서 철창에 가두고 구경해야 함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742509&page=1",
+      "postedLabel": "00:43",
+      "postedAt": "2026-12-06T00:43:24+09:00",
+      "views": 5,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T15:44:17+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1434011,7 +1434050,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T00:40:59+09:00"
+      "slowAt": "2026-12-06T00:44:00+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1462206,7 +1462245,8 @@
         "6742495",
         "6742499",
         "6742501",
-        "6742502"
+        "6742502",
+        "6742506"
       ]
     },
     "blind": {
