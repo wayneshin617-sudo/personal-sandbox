@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T06:24:28+00:00",
+  "updatedAt": "2026-12-05T06:25:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1396446,6 +1396446,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T06:24:28+00:00",
       "isSeed": false
+    },
+    {
+      "id": 167242,
+      "source": "dc",
+      "externalId": "6741646",
+      "title": "근데 영숙 왜 자꾸 열심히 살았다면서 즙짬?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741646&page=1",
+      "postedLabel": "15:24",
+      "postedAt": "2026-12-05T15:24:27+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:25:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167243,
+      "source": "dc",
+      "externalId": "cmt-11077091",
+      "title": "뭘 어떻게 한거냐?",
+      "excerpt": "캔디 여주상 ㅇㅈ?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741645&page=1#cmt_11077091",
+      "postedLabel": "12.05 15:24:35",
+      "postedAt": "2026-12-05T15:24:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:25:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167244,
+      "source": "dc",
+      "externalId": "6741648",
+      "title": "영숙이가 맞다이 뜨면 지겠다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741648&page=1",
+      "postedLabel": "15:24",
+      "postedAt": "2026-12-05T15:24:54+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:25:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167245,
+      "source": "dc",
+      "externalId": "cmt-11077094",
+      "title": "AI 사진보니 잇몸이 문제가 아닌거 같기도 하고",
+      "excerpt": "캔디 여주상 ㅇㅈ?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "222.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741645&page=1#cmt_11077094",
+      "postedLabel": "12.05 15:25:02",
+      "postedAt": "2026-12-05T15:25:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:25:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1396630,7 +1396708,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T15:22:03+09:00"
+      "slowAt": "2026-12-05T15:25:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1424465,7 +1424543,8 @@
         "6741631",
         "6741638",
         "6741640",
-        "6741641"
+        "6741641",
+        "6741645"
       ]
     },
     "blind": {
