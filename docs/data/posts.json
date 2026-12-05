@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T09:35:11+00:00",
+  "updatedAt": "2026-12-05T09:36:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1410233,6 +1410233,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T09:35:11+00:00",
       "isSeed": false
+    },
+    {
+      "id": 167945,
+      "source": "qoo",
+      "externalId": "cmt-4428086658",
+      "title": "남미새",
+      "excerpt": "영자는 상황을 이렇게 만든 영철한테 화내야지 왜 옥순한테 화내지",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4428011526#4428086658",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T17:35:53+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T09:36:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167946,
+      "source": "dc",
+      "externalId": "cmt-11077602",
+      "title": "앵간치해야지",
+      "excerpt": "근데 31기도 보고 34기도 보니까 뭔가 비슷한게",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.117",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741936&page=1#cmt_11077602",
+      "postedLabel": "12.05 18:35:09",
+      "postedAt": "2026-12-05T18:35:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T09:36:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1410417,7 +1410457,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T18:32:53+09:00"
+      "slowAt": "2026-12-05T18:35:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1438372,7 +1438412,8 @@
         "6741928",
         "6741929",
         "6741930",
-        "6741931"
+        "6741931",
+        "6741936"
       ]
     },
     "blind": {
