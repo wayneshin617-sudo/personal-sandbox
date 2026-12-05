@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T06:25:34+00:00",
+  "updatedAt": "2026-12-05T06:26:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1396524,6 +1396524,84 @@
       "firstSeenAt": "2026-12-05T06:25:34+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 167246,
+      "source": "blind",
+      "externalId": "cmt-464028274",
+      "title": "예선을 통과해야 본선을 가지",
+      "excerpt": "옥순은 첨부터 영철이 맘에 있던게 맞는데",
+      "author": "무*****",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C%EC%9D%80-%EC%B2%A8%EB%B6%80%ED%84%B0-%EC%98%81%EC%B2%A0%EC%9D%B4-%EB%A7%98%EC%97%90-%EC%9E%88%EB%8D%98%EA%B2%8C-%EB%A7%9E%EB%8A%94%EB%8D%B0-7g3ep4xv#464028274",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-05T15:25:21+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:26:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167247,
+      "source": "dc",
+      "externalId": "6741649",
+      "title": "영자가 잘못한게 뭐냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741649&page=1",
+      "postedLabel": "15:25",
+      "postedAt": "2026-12-05T15:25:28+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:26:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167248,
+      "source": "dc",
+      "externalId": "6741650",
+      "title": "영철이 현커 목격 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741650&page=1",
+      "postedLabel": "15:25",
+      "postedAt": "2026-12-05T15:25:36+09:00",
+      "views": 20,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:26:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167249,
+      "source": "dc",
+      "externalId": "cmt-11077095",
+      "title": "너도 짜",
+      "excerpt": "근데 영숙 왜 자꾸 열심히 살았다면서 즙짬?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741646&page=1#cmt_11077095",
+      "postedLabel": "12.05 15:25:36",
+      "postedAt": "2026-12-05T15:25:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:26:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1424544,7 +1424622,8 @@
         "6741638",
         "6741640",
         "6741641",
-        "6741645"
+        "6741645",
+        "6741646"
       ]
     },
     "blind": {
