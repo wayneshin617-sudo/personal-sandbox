@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T08:04:16+00:00",
+  "updatedAt": "2026-12-05T08:05:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1404139,6 +1404139,103 @@
       "firstSeenAt": "2026-12-05T08:04:16+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 167635,
+      "source": "dc",
+      "externalId": "6741828",
+      "title": "진짜 닮은건 투레지",
+      "excerpt": "",
+      "author": "아가도리",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741828&page=1",
+      "postedLabel": "17:04",
+      "postedAt": "2026-12-05T17:04:00+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T08:05:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167636,
+      "source": "dc",
+      "externalId": "cmt-11077384",
+      "title": "이뿐데",
+      "excerpt": "영호야 잘 생각해라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741827&page=1#cmt_11077384",
+      "postedLabel": "12.05 17:04:08",
+      "postedAt": "2026-12-05T17:04:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T08:05:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167637,
+      "source": "dc",
+      "externalId": "6741829",
+      "title": "???:애교! 애교해봐, 날 미치게 해줘봐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741829&page=1",
+      "postedLabel": "17:04",
+      "postedAt": "2026-12-05T17:04:34+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T08:05:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167638,
+      "source": "dc",
+      "externalId": "6741830",
+      "title": "유주택·무주택자든 부동산하락을 즐길 수 있어야 합니다.",
+      "excerpt": "",
+      "author": "급초",
+      "company": "",
+      "ip": "39.125",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741830&page=1",
+      "postedLabel": "17:04",
+      "postedAt": "2026-12-05T17:04:51+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T08:05:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167639,
+      "source": "blind",
+      "externalId": "cmt-464040840",
+      "title": "ㅋㅋㅋ 정확하다.",
+      "excerpt": "옥순 상철은 왜 틀어진거야?",
+      "author": "!*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C-%EC%83%81%EC%B2%A0%EC%9D%80-%EC%99%9C-%ED%8B%80%EC%96%B4%EC%A7%84%EA%B1%B0%EC%95%BC-d7s00hm2#464040840",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T17:04:59+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T08:05:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1404323,7 +1404420,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T17:01:58+09:00"
+      "slowAt": "2026-12-05T17:04:59+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1432222,7 +1432319,8 @@
         "6741818",
         "6741820",
         "6741824",
-        "6741826"
+        "6741826",
+        "6741827"
       ]
     },
     "blind": {
