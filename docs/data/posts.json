@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T17:21:38+00:00",
+  "updatedAt": "2026-12-05T17:22:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1439070,6 +1439070,45 @@
       "firstSeenAt": "2026-12-05T17:21:38+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 169415,
+      "source": "dc",
+      "externalId": "cmt-11078688",
+      "title": "ㅋㅋㅋㅋㅋ",
+      "excerpt": "옥순이 삿포로 착장 너무 이쁘다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "125.249",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742350&page=5#cmt_11078688",
+      "postedLabel": "12.06 00:24:24",
+      "postedAt": "2026-12-06T00:24:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T17:22:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 169416,
+      "source": "dc",
+      "externalId": "6742602",
+      "title": "사귀고 나서 문신 있는거 들켜서 신뢰감 떨어지는거 보다 낫지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742602&page=1",
+      "postedLabel": "02:21",
+      "postedAt": "2026-12-06T02:21:57+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T17:22:37+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1439254,7 +1439293,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T02:19:07+09:00"
+      "slowAt": "2026-12-06T02:22:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1467406,6 +1467445,7 @@
         "6742344",
         "6742345",
         "6742348",
+        "6742350",
         "6742354",
         "6742357",
         "6742360",
