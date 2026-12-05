@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T17:12:01+00:00",
+  "updatedAt": "2026-12-05T17:13:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1438320,6 +1438320,46 @@
       "firstSeenAt": "2026-12-05T17:12:01+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 169377,
+      "source": "dc",
+      "externalId": "cmt-11078681",
+      "title": "다음 예고편에서 한번 더 알아가고 싶은 마음이라고 함 백퍼 현숙픽 함",
+      "excerpt": "영호:5박6일은 누군가를 선택하기엔",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.152",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742447&page=3#cmt_11078681",
+      "postedLabel": "12.06 00:21:17",
+      "postedAt": "2026-12-06T00:21:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T17:13:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 169378,
+      "source": "dc",
+      "externalId": "cmt-11078961",
+      "title": "많이 해라 순자야 - dc App",
+      "excerpt": "간호사도 빅5면 억대 연봉받긴 하는구나",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.145",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742587&page=1#cmt_11078961",
+      "postedLabel": "12.06 02:12:13",
+      "postedAt": "2026-12-06T02:12:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T17:13:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1438504,7 +1438544,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T02:09:32+09:00"
+      "slowAt": "2026-12-06T02:12:44+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1466749,7 +1466789,8 @@
         "6742581",
         "6742582",
         "6742584",
-        "6742586"
+        "6742586",
+        "6742587"
       ]
     },
     "blind": {
