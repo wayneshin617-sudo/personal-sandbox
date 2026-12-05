@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T16:16:43+00:00",
+  "updatedAt": "2026-12-05T16:18:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1435479,6 +1435479,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T16:16:43+00:00",
       "isSeed": false
+    },
+    {
+      "id": 169233,
+      "source": "dc",
+      "externalId": "6742547",
+      "title": "잇몸돌출은 교정 안되나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742547&page=1",
+      "postedLabel": "01:16",
+      "postedAt": "2026-12-06T01:16:30+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": 2,
+      "firstSeenAt": "2026-12-05T16:18:08+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 169234,
+      "source": "dc",
+      "externalId": "cmt-11078813",
+      "title": "양악 - dc App",
+      "excerpt": "잇몸돌출은 교정 안되나",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742547&page=1#cmt_11078813",
+      "postedLabel": "12.06 01:16:49",
+      "postedAt": "2026-12-06T01:16:49+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T16:18:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 169235,
+      "source": "dc",
+      "externalId": "6742548",
+      "title": "<짝> 이 땐 ㄹㅇ 가식따윈 없이 넘나 솔직해따 ㅜ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742548&page=1",
+      "postedLabel": "01:17",
+      "postedAt": "2026-12-06T01:17:12+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T16:18:08+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 169236,
+      "source": "dc",
+      "externalId": "cmt-11078817",
+      "title": "교정으로는 안되는구나 치열진짜 이상해서 잇몸까지 보이던 친구 교정하고 딴사람되던데",
+      "excerpt": "잇몸돌출은 교정 안되나",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742547&page=1#cmt_11078817",
+      "postedLabel": "12.06 01:17:42",
+      "postedAt": "2026-12-06T01:17:42+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T16:18:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1435663,7 +1435741,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T01:14:00+09:00"
+      "slowAt": "2026-12-06T01:17:51+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1463877,7 +1463955,8 @@
         "6742531",
         "6742533",
         "6742536",
-        "6742543"
+        "6742543",
+        "6742547"
       ]
     },
     "blind": {
