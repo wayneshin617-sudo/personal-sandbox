@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T13:08:36+00:00",
+  "updatedAt": "2026-12-05T13:09:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1421615,6 +1421615,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T13:08:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 168526,
+      "source": "dc",
+      "externalId": "cmt-11077960",
+      "title": "인성을 찾는데 영철?",
+      "excerpt": "옥순은 어릴때부터 예뻐서 공주대접 받고 커서",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742144&page=2#cmt_11077960",
+      "postedLabel": "12.05 21:23:04",
+      "postedAt": "2026-12-05T21:23:04+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T13:09:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168527,
+      "source": "dc",
+      "externalId": "cmt-11077965",
+      "title": "공주대접 잘하고 의외로 착하잖아",
+      "excerpt": "옥순은 어릴때부터 예뻐서 공주대접 받고 커서",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742144&page=2#cmt_11077965",
+      "postedLabel": "12.05 21:24:37",
+      "postedAt": "2026-12-05T21:24:37+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T13:09:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168528,
+      "source": "dc",
+      "externalId": "6742215",
+      "title": "난 성형은 티나게 하는게 더 조아",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.164",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742215&page=1",
+      "postedLabel": "22:08",
+      "postedAt": "2026-12-05T22:08:38+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T13:09:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168529,
+      "source": "dc",
+      "externalId": "cmt-11078073",
+      "title": "계산없이 맑아서 착해 ㅜ",
+      "excerpt": "진짜 영자 이 얘기는 왜 한거야? 영자 심리 아는 사람?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742213&page=1#cmt_11078073",
+      "postedLabel": "12.05 22:09:13",
+      "postedAt": "2026-12-05T22:09:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T13:09:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1421799,7 +1421878,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T22:06:11+09:00"
+      "slowAt": "2026-12-05T22:09:21+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1449849,6 +1449928,7 @@
         "6742132",
         "6742139",
         "6742141",
+        "6742144",
         "6742146",
         "6742148",
         "6742149",
@@ -1449862,7 +1449942,8 @@
         "6742202",
         "6742207",
         "6742211",
-        "6742212"
+        "6742212",
+        "6742213"
       ]
     },
     "blind": {
