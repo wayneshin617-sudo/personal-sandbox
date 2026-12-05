@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T10:50:25+00:00",
+  "updatedAt": "2026-12-05T10:51:24+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1414480,6 +1414480,84 @@
       "firstSeenAt": "2026-12-05T10:50:25+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 168161,
+      "source": "dc",
+      "externalId": "cmt-11077661",
+      "title": "영숙선에서 정리",
+      "excerpt": "경리는 웬만한 여출보다 이쁘다고?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "112.171",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741950&page=2#cmt_11077661",
+      "postedLabel": "12.05 18:56:04",
+      "postedAt": "2026-12-05T18:56:04+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:51:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168162,
+      "source": "dc",
+      "externalId": "cmt-11077668",
+      "title": "미친새끼 ㅋㅋㅋ",
+      "excerpt": "경리는 웬만한 여출보다 이쁘다고?",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741950&page=2#cmt_11077668",
+      "postedLabel": "12.05 18:58:42",
+      "postedAt": "2026-12-05T18:58:42+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:51:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168163,
+      "source": "dc",
+      "externalId": "6742017",
+      "title": "쥐우성은 말하는거나 얼굴에 공부dna가 없어보이는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742017&page=1",
+      "postedLabel": "19:50",
+      "postedAt": "2026-12-05T19:50:09+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:51:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168164,
+      "source": "dc",
+      "externalId": "6742018",
+      "title": "삿포로 맛집투어 vs 허름한 식당 연포탕",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742018&page=1",
+      "postedLabel": "19:50",
+      "postedAt": "2026-12-05T19:50:52+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:51:24+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1414664,7 +1414742,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T19:47:56+09:00"
+      "slowAt": "2026-12-05T19:51:05+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1442645,6 +1442723,7 @@
         "6741943",
         "6741945",
         "6741946",
+        "6741950",
         "6741956",
         "6741957",
         "6741958",
