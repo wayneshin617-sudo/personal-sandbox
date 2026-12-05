@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T05:01:05+00:00",
+  "updatedAt": "2026-12-05T05:02:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1387739,6 +1387739,64 @@
       "firstSeenAt": "2026-12-05T05:01:05+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 166800,
+      "source": "dc",
+      "externalId": "6741515",
+      "title": "(공지) 조작글 올리는 옥팔계와 알바들한테 경고한다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "222.106",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741515&page=1",
+      "postedLabel": "14:00",
+      "postedAt": "2026-12-05T14:00:51+09:00",
+      "views": 5,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T05:02:05+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 166801,
+      "source": "dc",
+      "externalId": "6741516",
+      "title": "친구들에게 남친 소개할때 영호 데려가면 ㅈㄴ 자랑할수있을듯",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741516&page=1",
+      "postedLabel": "14:01",
+      "postedAt": "2026-12-05T14:01:07+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-05T05:02:05+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 166802,
+      "source": "dc",
+      "externalId": "cmt-11076824",
+      "title": "ㄹㅇ임",
+      "excerpt": "영식이 옛날에는 잘생겼었다는데",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "222.107",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741513&page=1#cmt_11076824",
+      "postedLabel": "12.05 14:01:23",
+      "postedAt": "2026-12-05T14:01:23+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T05:02:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1387923,7 +1387981,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T13:58:49+09:00"
+      "slowAt": "2026-12-05T14:01:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1415668,7 +1415726,8 @@
         "6741503",
         "6741508",
         "6741509",
-        "6741513"
+        "6741513",
+        "6741516"
       ]
     },
     "blind": {
