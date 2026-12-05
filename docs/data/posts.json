@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T09:44:12+00:00",
+  "updatedAt": "2026-12-05T09:45:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1410607,6 +1410607,44 @@
       "firstSeenAt": "2026-12-05T09:44:12+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 167964,
+      "source": "dc",
+      "externalId": "6741945",
+      "title": "나는솔로 최대의 수혜자",
+      "excerpt": "",
+      "author": "미스미스터",
+      "company": "",
+      "ip": "218.146",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741945&page=1",
+      "postedLabel": "18:44",
+      "postedAt": "2026-12-05T18:44:11+09:00",
+      "views": 12,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T09:45:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167965,
+      "source": "dc",
+      "externalId": "6741946",
+      "title": "무시받을 짓 했다고 무시하는게 당연한거냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741946&page=1",
+      "postedLabel": "18:44",
+      "postedAt": "2026-12-05T18:44:29+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T09:45:12+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1410791,7 +1410829,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T18:41:54+09:00"
+      "slowAt": "2026-12-05T18:44:54+09:00"
     },
     "dc": {
       "doneIds": [
