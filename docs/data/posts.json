@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T00:02:39+00:00",
+  "updatedAt": "2026-12-05T00:04:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1364253,6 +1364253,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T00:02:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165601,
+      "source": "dc",
+      "externalId": "cmt-11075735",
+      "title": "이러고싶냐 이러는 너가 더못났어",
+      "excerpt": "34기 미소천사 GOAT...",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740996&page=1#cmt_11075735",
+      "postedLabel": "12.05 09:02:31",
+      "postedAt": "2026-12-05T09:02:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T00:04:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165602,
+      "source": "dc",
+      "externalId": "6740999",
+      "title": "아침을 여는 러시아정숙의 몸매",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6740999&page=1",
+      "postedLabel": "09:02",
+      "postedAt": "2026-12-05T09:02:36+09:00",
+      "views": 21,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T00:04:23+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1364437,7 +1364476,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T09:00:57+09:00"
+      "slowAt": "2026-12-05T09:04:05+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1391962,7 +1392001,8 @@
         "6740979",
         "6740980",
         "6740985",
-        "6740990"
+        "6740990",
+        "6740996"
       ]
     },
     "blind": {
