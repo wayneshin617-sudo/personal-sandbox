@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T07:53:15+00:00",
+  "updatedAt": "2026-12-05T07:54:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1403332,6 +1403332,65 @@
       "firstSeenAt": "2026-12-05T07:53:15+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 167594,
+      "source": "dc",
+      "externalId": "6741814",
+      "title": "옥순이 예쁘다는 것도 까쓰라이팅임",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741814&page=1",
+      "postedLabel": "16:53",
+      "postedAt": "2026-12-05T16:53:25+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-05T07:54:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167595,
+      "source": "dc",
+      "externalId": "cmt-11077351",
+      "title": "순자급은 아니지 객관적으로 이쁘지는 않지만 출연자 중에서는 이쁨",
+      "excerpt": "옥순이 예쁘다는 것도 까쓰라이팅임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741814&page=1#cmt_11077351",
+      "postedLabel": "12.05 16:53:53",
+      "postedAt": "2026-12-05T16:53:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:54:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167596,
+      "source": "blind",
+      "externalId": "cmt-464039481",
+      "title": "표현안하고 간잽이질한다고 느껴서?",
+      "excerpt": "옥순 상철은 왜 틀어진거야?",
+      "author": "I********",
+      "company": "한전원자력연료",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C-%EC%83%81%EC%B2%A0%EC%9D%80-%EC%99%9C-%ED%8B%80%EC%96%B4%EC%A7%84%EA%B1%B0%EC%95%BC-d7s00hm2#464039481",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T16:53:57+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:54:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1431406,7 +1431465,8 @@
         "6741803",
         "6741808",
         "6741810",
-        "6741811"
+        "6741811",
+        "6741814"
       ]
     },
     "blind": {
