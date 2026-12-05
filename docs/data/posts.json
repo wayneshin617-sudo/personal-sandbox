@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T03:17:21+00:00",
+  "updatedAt": "2026-12-05T03:18:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1377885,6 +1377885,63 @@
       "firstSeenAt": "2026-12-05T03:17:21+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 166297,
+      "source": "qoo",
+      "externalId": "4427762021",
+      "title": "알아갈때(혹은 만날때) 정떨어지는 포인트 뭐있어",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4427762021",
+      "postedLabel": "12:17",
+      "postedAt": "2026-12-05T12:17:00+09:00",
+      "views": 1,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:18:19+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 166298,
+      "source": "dc",
+      "externalId": "6741307",
+      "title": "연애 경험 있던 여자랑 결혼 하는 남자는 비위가 좋네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741307&page=1",
+      "postedLabel": "12:17",
+      "postedAt": "2026-12-05T12:17:10+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:18:19+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 166299,
+      "source": "dc",
+      "externalId": "6741308",
+      "title": "고소당할 애가 왜 없어 하루종일 순까글 쓰는 106=118=58",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741308&page=1",
+      "postedLabel": "12:17",
+      "postedAt": "2026-12-05T12:17:35+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:18:19+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1378069,7 +1378126,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T12:15:03+09:00"
+      "slowAt": "2026-12-05T12:18:04+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1405715,7 +1405772,8 @@
         "6741292",
         "6741296",
         "6741301",
-        "6741305"
+        "6741305",
+        "6741306"
       ]
     },
     "blind": {
@@ -1424084,7 +1424142,8 @@
         "4427681220",
         "4427696671",
         "4427718768",
-        "4427752962"
+        "4427752962",
+        "4427762021"
       ]
     },
     "keep": "v2",
