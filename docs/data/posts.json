@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T11:30:47+00:00",
+  "updatedAt": "2026-12-05T11:31:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1416685,6 +1416685,45 @@
       "firstSeenAt": "2026-12-05T11:30:47+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 168274,
+      "source": "dc",
+      "externalId": "6742083",
+      "title": "순자가 경수한테 연락 안하면 간단히 해결됨",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742083&page=1",
+      "postedLabel": "20:31",
+      "postedAt": "2026-12-05T20:31:15+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T11:31:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168275,
+      "source": "dc",
+      "externalId": "cmt-11077868",
+      "title": "그런건 대부분 편집이지. 실제 데이트 하면 촬영 시간 고려해도 최소 1시간은 같이 대화할텐데 그 중에 방송에 나오는건 몇 분 밖에 안되잖아. 소소한 대화는 대부분 편집되고 러브라인 구도에 관련된 질문, 누구한테 관심있냐 몇 분한테 관심있냐 누구랑 정리 되었냐 이런 질문들 위주로 방송에 나오지",
+      "excerpt": "나솔 보면서 제일 신기한 점",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "218.52",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742080&page=1#cmt_11077868",
+      "postedLabel": "12.05 20:31:20",
+      "postedAt": "2026-12-05T20:31:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T11:31:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1444887,7 +1444926,8 @@
         "6742058",
         "6742061",
         "6742064",
-        "6742077"
+        "6742077",
+        "6742080"
       ]
     },
     "blind": {
