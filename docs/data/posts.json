@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T04:40:04+00:00",
+  "updatedAt": "2026-12-05T04:41:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1385911,6 +1385911,85 @@
       "firstSeenAt": "2026-12-05T04:40:04+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 166707,
+      "source": "dc",
+      "externalId": "cmt-11076554",
+      "title": "엥?",
+      "excerpt": "남자새끼가 엥 이지랄하면 패죽이고싶음..",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "59.14",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741365&page=3#cmt_11076554",
+      "postedLabel": "12.05 12:42:27",
+      "postedAt": "2026-12-05T12:42:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T04:41:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 166708,
+      "source": "dc",
+      "externalId": "cmt-11076577",
+      "title": "앵?",
+      "excerpt": "남자새끼가 엥 이지랄하면 패죽이고싶음..",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741365&page=3#cmt_11076577",
+      "postedLabel": "12.05 12:48:48",
+      "postedAt": "2026-12-05T12:48:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T04:41:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 166709,
+      "source": "qoo",
+      "externalId": "4427830438",
+      "title": "영호차에서 현숙 조잘조잘 귀엽네",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4427830438",
+      "postedLabel": "13:40",
+      "postedAt": "2026-12-05T13:40:00+09:00",
+      "views": 3,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T04:41:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 166710,
+      "source": "blind",
+      "externalId": "cmt-464015806",
+      "title": "응 다음 현숙 질투하는 못난 아줌마 ㅋ",
+      "excerpt": "ㅋㅋ 현숙 ㅋㅋ진짜 씹프피 ㅋㅋ",
+      "author": "N*******",
+      "company": "K2코리아",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%E3%85%8B%E3%85%8B-%ED%98%84%EC%88%99-%E3%85%8B%E3%85%8B%EC%A7%84%EC%A7%9C-%EC%94%B9%ED%94%84%ED%94%BC-%E3%85%8B%E3%85%8B-ntrxk6qk#464015806",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T13:40:48+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T04:41:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1386095,7 +1386174,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T13:37:48+09:00"
+      "slowAt": "2026-12-05T13:40:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1432209,7 +1432288,8 @@
         "4427752962",
         "4427762021",
         "4427777966",
-        "4427804478"
+        "4427804478",
+        "4427830438"
       ]
     },
     "keep": "v2",
