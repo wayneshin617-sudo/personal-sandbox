@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T21:13:17+00:00",
+  "updatedAt": "2026-12-05T21:14:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1444327,6 +1444327,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T21:13:17+00:00",
       "isSeed": false
+    },
+    {
+      "id": 169682,
+      "source": "dc",
+      "externalId": "6742703",
+      "title": "아니 진짜 봐봐 리프팅 조언이라도 해줘",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742703&page=1",
+      "postedLabel": "06:14",
+      "postedAt": "2026-12-06T06:14:10+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T21:14:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 169683,
+      "source": "blind",
+      "externalId": "cmt-464122962",
+      "title": "많이 맞았어. 근데 시간지나니 취업도 하도 그러면서 그 무리들이 주변에 없는거지.",
+      "excerpt": "근데 솔직히 광수는 잘못 없다",
+      "author": "s***",
+      "company": "한국공항공사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B7%BC%EB%8D%B0-%EC%86%94%EC%A7%81%ED%9E%88-%EA%B4%91%EC%88%98%EB%8A%94-%EC%9E%98%EB%AA%BB-%EC%97%86%EB%8B%A4-umvg0xee#464122962",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T06:14:27+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T21:14:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1444438,7 +1444477,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-06T06:11:32+09:00"
+      "slowAt": "2026-12-06T06:14:27+09:00"
     },
     "ig": {
       "doneIds": [
