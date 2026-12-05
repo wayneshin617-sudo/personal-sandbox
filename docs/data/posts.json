@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T09:42:11+00:00",
+  "updatedAt": "2026-12-05T09:43:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1410528,6 +1410528,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T09:42:11+00:00",
       "isSeed": false
+    },
+    {
+      "id": 167960,
+      "source": "dc",
+      "externalId": "cmt-11077589",
+      "title": "이게맞지",
+      "excerpt": "옥순은 인생 끝났지",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741579&page=7#cmt_11077589",
+      "postedLabel": "12.05 18:31:43",
+      "postedAt": "2026-12-05T18:31:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T09:43:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167961,
+      "source": "dc",
+      "externalId": "6741944",
+      "title": "영식아 누가 영숙이 택하라고 등떠밈?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741944&page=1",
+      "postedLabel": "18:42",
+      "postedAt": "2026-12-05T18:42:44+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T09:43:12+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1438529,6 +1438568,7 @@
         "6741572",
         "6741576",
         "6741577",
+        "6741579",
         "6741580",
         "6741586",
         "6741589",
