@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T14:14:42+00:00",
+  "updatedAt": "2026-12-05T14:15:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1426033,6 +1426033,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T14:14:42+00:00",
       "isSeed": false
+    },
+    {
+      "id": 168752,
+      "source": "dc",
+      "externalId": "cmt-11078350",
+      "title": "알았으니까 이제 그만 눈 감으세여 할아버지",
+      "excerpt": "딴놈한테 순결 다바쳐 놓고 왜 엄한놈한테 평생 먹여살려달라함?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742329&page=1#cmt_11078350",
+      "postedLabel": "12.05 23:14:27",
+      "postedAt": "2026-12-05T23:14:27+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T14:15:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168753,
+      "source": "dc",
+      "externalId": "6742338",
+      "title": "옥순아 좋겠다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742338&page=1",
+      "postedLabel": "23:15",
+      "postedAt": "2026-12-05T23:15:09+09:00",
+      "views": 6,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T14:15:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168754,
+      "source": "dc",
+      "externalId": "cmt-11078354",
+      "title": "왜??? 긁혔어??? ㅋㅋㅋ",
+      "excerpt": "딴놈한테 순결 다바쳐 놓고 왜 엄한놈한테 평생 먹여살려달라함?",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.88",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742329&page=1#cmt_11078354",
+      "postedLabel": "12.05 23:15:09",
+      "postedAt": "2026-12-05T23:15:09+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T14:15:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1426144,7 +1426203,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T23:12:26+09:00"
+      "slowAt": "2026-12-05T23:15:25+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1454331,7 +1454390,8 @@
         "6742314",
         "6742315",
         "6742319",
-        "6742324"
+        "6742324",
+        "6742329"
       ]
     },
     "blind": {
