@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T03:50:22+00:00",
+  "updatedAt": "2026-12-05T03:51:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1381286,6 +1381286,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T03:50:22+00:00",
       "isSeed": false
+    },
+    {
+      "id": 166471,
+      "source": "dc",
+      "externalId": "6741392",
+      "title": "옥순은 처음부터 쎄했지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741392&page=1",
+      "postedLabel": "12:50",
+      "postedAt": "2026-12-05T12:50:22+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:51:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 166472,
+      "source": "dc",
+      "externalId": "cmt-11076589",
+      "title": "영철이 들고나올듯?",
+      "excerpt": "안되겠다 영자야 a4 준비해라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741390&page=1#cmt_11076589",
+      "postedLabel": "12.05 12:50:54",
+      "postedAt": "2026-12-05T12:50:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:51:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 166473,
+      "source": "dc",
+      "externalId": "6741393",
+      "title": "영자는 옥순이때문에 망친거라고 현실도피하는거임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741393&page=1",
+      "postedLabel": "12:50",
+      "postedAt": "2026-12-05T12:50:58+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:51:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 166474,
+      "source": "blind",
+      "externalId": "cmt-464010462",
+      "title": "나이는 꽉 찼는데 개념은 없으신..",
+      "excerpt": "34 영숙 진짜 인간으로도 개별로인데 왜이렇게 올려치기해",
+      "author": "급***",
+      "company": "신세계아이앤씨",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34-%EC%98%81%EC%88%99-%EC%A7%84%EC%A7%9C-%EC%9D%B8%EA%B0%84%EC%9C%BC%EB%A1%9C%EB%8F%84-%EA%B0%9C%EB%B3%84%EB%A1%9C%EC%9D%B8%EB%8D%B0-%EC%99%9C%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%98%AC%EB%A0%A4%EC%B9%98%EA%B8%B0%ED%95%B4-lh5ygtg4#464010462",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T12:51:04+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:51:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1381470,7 +1381548,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T12:48:03+09:00"
+      "slowAt": "2026-12-05T12:51:04+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1409149,7 +1409227,8 @@
         "6741374",
         "6741384",
         "6741387",
-        "6741388"
+        "6741388",
+        "6741390"
       ]
     },
     "blind": {
