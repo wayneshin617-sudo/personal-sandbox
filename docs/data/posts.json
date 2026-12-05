@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T04:32:33+00:00",
+  "updatedAt": "2026-12-05T04:34:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1385084,6 +1385084,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T04:32:33+00:00",
       "isSeed": false
+    },
+    {
+      "id": 166665,
+      "source": "dc",
+      "externalId": "cmt-11076506",
+      "title": "최대 4번, 5번까지 될수도 있음",
+      "excerpt": "짜장은 최대 몇회까지 먹을 수 있냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741346&page=3#cmt_11076506",
+      "postedLabel": "12.05 12:35:20",
+      "postedAt": "2026-12-05T12:35:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T04:34:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 166666,
+      "source": "dc",
+      "externalId": "6741477",
+      "title": "현금 7ㅇㅇㅇㅇ원 이벤트 참여 가이드.jpg",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741477&page=1",
+      "postedLabel": "13:32",
+      "postedAt": "2026-12-05T13:32:45+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T04:34:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 166667,
+      "source": "dc",
+      "externalId": "6741478",
+      "title": "간잽아 랜덤 갔다와서 순자나 바로 정리해주지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741478&page=1",
+      "postedLabel": "13:33",
+      "postedAt": "2026-12-05T13:33:11+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T04:34:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 166668,
+      "source": "blind",
+      "externalId": "cmt-464015028",
+      "title": "여기 나는솔로 게시판임",
+      "excerpt": "순천 솔로",
+      "author": "l*******",
+      "company": "서울특별시",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%88%9C%EC%B2%9C-%EC%86%94%EB%A1%9C-c8trvown#464015028",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T13:33:42+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T04:34:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1385195,7 +1385273,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T13:30:51+09:00"
+      "slowAt": "2026-12-05T13:33:42+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1412957,6 +1413035,7 @@
         "6741335",
         "6741342",
         "6741344",
+        "6741346",
         "6741350",
         "6741353",
         "6741354",
@@ -1412986,7 +1413065,8 @@
         "6741456",
         "6741458",
         "6741470",
-        "6741471"
+        "6741471",
+        "6741476"
       ]
     },
     "blind": {
