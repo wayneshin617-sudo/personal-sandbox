@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T03:27:21+00:00",
+  "updatedAt": "2026-12-05T03:28:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1378565,6 +1378565,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T03:27:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 166332,
+      "source": "dc",
+      "externalId": "6741326",
+      "title": "처녀 안중요하다는 걸레들의 속마음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741326&page=1",
+      "postedLabel": "12:27",
+      "postedAt": "2026-12-05T12:27:26+09:00",
+      "views": 2,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:28:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 166333,
+      "source": "dc",
+      "externalId": "cmt-11076470",
+      "title": "옥순 잘못한거 없다 ㅋㅋ",
+      "excerpt": "옥순이 타임라인 정리 및 감정선 정리 잘못 1도 없다.. 어이없네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741325&page=1#cmt_11076470",
+      "postedLabel": "12.05 12:27:59",
+      "postedAt": "2026-12-05T12:27:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:28:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1378676,7 +1378715,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T12:25:03+09:00"
+      "slowAt": "2026-12-05T12:28:03+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1406369,6 +1406408,7 @@
         "6741161",
         "6741169",
         "6741171",
+        "6741172",
         "6741180",
         "6741181",
         "6741185",
@@ -1406402,7 +1406442,8 @@
         "6741311",
         "6741313",
         "6741316",
-        "6741322"
+        "6741322",
+        "6741325"
       ]
     },
     "blind": {
