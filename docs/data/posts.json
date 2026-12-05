@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T13:13:52+00:00",
+  "updatedAt": "2026-12-05T13:14:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1422062,6 +1422062,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T13:13:52+00:00",
       "isSeed": false
+    },
+    {
+      "id": 168549,
+      "source": "dc",
+      "externalId": "cmt-11078096",
+      "title": "영호 영철 둘 다 키 182인가 그럴걸",
+      "excerpt": "여자는 남자 키만 본다",
+      "author": "나갤러11",
+      "company": "",
+      "ip": "211.213",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742222&page=1#cmt_11078096",
+      "postedLabel": "12.05 22:13:37",
+      "postedAt": "2026-12-05T22:13:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T13:14:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168550,
+      "source": "dc",
+      "externalId": "6742229",
+      "title": "영호현숙 유툽 댓글 다 순자 얘기로 도배됐두만",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742229&page=1",
+      "postedLabel": "22:14",
+      "postedAt": "2026-12-05T22:14:26+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T13:14:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168551,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%B0%A8%EC%98%80%EB%8A%94%EB%8D%B0-%EC%95%88%EB%B6%99%EC%9E%A1%EB%8A%94-%EC%82%AC%EB%9E%8C-wwcgcyc3",
+      "title": "차였는데 안붙잡는 사람",
+      "excerpt": "남자친구가 말 안하고 혼술바같은곳을가서 헤어지자했어 5년정도 만났는데 근데 적극적으로 잡지를 않더라고 수긍하더라고 왜 적극적으로 안잡냐하니까 지쳤대 이런경우 재회한 사람있어?",
+      "author": "w*****",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%B0%A8%EC%98%80%EB%8A%94%EB%8D%B0-%EC%95%88%EB%B6%99%EC%9E%A1%EB%8A%94-%EC%82%AC%EB%9E%8C-wwcgcyc3",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T22:14:32+09:00",
+      "views": 3,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-05T13:14:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168552,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%BD%94%EB%A0%88%EC%9D%BC%EC%9D%80-%EC%A7%84%EC%A7%9C-%EB%B0%98%EC%84%B1-%EC%A2%80-%ED%95%B4%EB%9D%BC-6ifrzark",
+      "title": "코레일은 진짜 반성 좀 해라",
+      "excerpt": "어케 매번 지연이냐 오늘 당일치기로 왕복 이용중인데 둘다 지연임 대구갈때는 35분지연 올라가는것도 꼬라지보니 최소 30분은 지연될듯",
+      "author": "h******",
+      "company": "현대자동차",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%BD%94%EB%A0%88%EC%9D%BC%EC%9D%80-%EC%A7%84%EC%A7%9C-%EB%B0%98%EC%84%B1-%EC%A2%80-%ED%95%B4%EB%9D%BC-6ifrzark",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T22:14:33+09:00",
+      "views": 2,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-05T13:14:51+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1422173,7 +1422250,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T22:11:25+09:00"
+      "slowAt": "2026-12-05T22:14:33+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1450314,7 +1450391,8 @@
         "6742212",
         "6742213",
         "6742215",
-        "6742221"
+        "6742221",
+        "6742222"
       ]
     },
     "blind": {
