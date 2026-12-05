@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T07:43:16+00:00",
+  "updatedAt": "2026-12-05T07:44:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1402408,6 +1402408,65 @@
       "firstSeenAt": "2026-12-05T07:43:16+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 167547,
+      "source": "qoo",
+      "externalId": "cmt-4427954303",
+      "title": "ㄹㅇ 남출들은 백만가지 잘못해도 아주 하나잘하면 위인이여위인 ㅋㅋㅋㅋ",
+      "excerpt": "근데 순자가 본인이 요리를 잘한다고 했었어?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4427932388#4427954303",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T15:43:31+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:44:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167548,
+      "source": "dc",
+      "externalId": "6741798",
+      "title": "옥순사태로 알수있는거",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.171",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741798&page=1",
+      "postedLabel": "16:43",
+      "postedAt": "2026-12-05T16:43:03+09:00",
+      "views": 10,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:44:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167549,
+      "source": "blind",
+      "externalId": "cmt-464038350",
+      "title": "근데 영숙이 정숙한테 ㅈㄹ할땐 영숙 쟤 왜저래? 라는 생각이 들었는데.. 영숙이가 영자한테 그러는거 볼땐 막 그정도 생각 까지는 안드는거 보면 영자도 참 복없는 사람인것 같가는 생각이 들어…",
+      "excerpt": "영자는 짠하다",
+      "author": "l*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%9E%90%EB%8A%94-%EC%A7%A0%ED%95%98%EB%8B%A4-avucyomx#464038350",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T16:43:57+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:44:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1402592,7 +1402651,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T16:40:57+09:00"
+      "slowAt": "2026-12-05T16:43:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1430474,7 +1430533,8 @@
         "6741782",
         "6741783",
         "6741787",
-        "6741788"
+        "6741788",
+        "6741791"
       ]
     },
     "blind": {
