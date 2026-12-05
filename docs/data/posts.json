@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T01:30:48+00:00",
+  "updatedAt": "2026-12-05T01:32:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1368830,6 +1368830,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T01:30:48+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165833,
+      "source": "dc",
+      "externalId": "6741059",
+      "title": "와ㅡㅡ곧 51살인데 여자 어케 구해ㅡㅡ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741059&page=1",
+      "postedLabel": "10:30",
+      "postedAt": "2026-12-05T10:30:42+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T01:32:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 165834,
+      "source": "dc",
+      "externalId": "cmt-11075954",
+      "title": "수요 있다는 소리 아무도 안하는데 혼자 망상 하고 있노 ㅋㅋ",
+      "excerpt": "남자들이 영수에 환상 있어?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741057&page=1#cmt_11075954",
+      "postedLabel": "12.05 10:30:44",
+      "postedAt": "2026-12-05T10:30:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T01:32:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165835,
+      "source": "dc",
+      "externalId": "6741060",
+      "title": "누가 영숙 저축0원이래 명품 당근에만 팔아도",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741060&page=1",
+      "postedLabel": "10:31",
+      "postedAt": "2026-12-05T10:31:24+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T01:32:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 165836,
+      "source": "dc",
+      "externalId": "6741061",
+      "title": "영수가 남자들에게 호감인 점은",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.123",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741061&page=1",
+      "postedLabel": "10:31",
+      "postedAt": "2026-12-05T10:31:50+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T01:32:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 165837,
+      "source": "dc",
+      "externalId": "cmt-11075955",
+      "title": "남자들은 좋아할수 있어 근데 여자는??",
+      "excerpt": "남자들이 영수에 환상 있어?",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741057&page=1#cmt_11075955",
+      "postedLabel": "12.05 10:32:00",
+      "postedAt": "2026-12-05T10:32:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T01:32:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1369014,7 +1369111,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T10:29:07+09:00"
+      "slowAt": "2026-12-05T10:31:56+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1396579,7 +1396676,8 @@
         "6741045",
         "6741047",
         "6741052",
-        "6741055"
+        "6741055",
+        "6741057"
       ]
     },
     "blind": {
