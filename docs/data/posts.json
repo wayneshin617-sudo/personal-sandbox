@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T14:23:43+00:00",
+  "updatedAt": "2026-12-05T14:24:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1426502,6 +1426502,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T14:23:43+00:00",
       "isSeed": false
+    },
+    {
+      "id": 168776,
+      "source": "blind",
+      "externalId": "cmt-464083227",
+      "title": "내가 간단히 말하려다보니 표현이 왜곡됐다. 정량적인 스팩만 보면 조금더 적극적으로 해도 될것같은데 순자한테나 다른 여출들을 너무 배려하는 느낌이 답답해보였어",
+      "excerpt": "평범한 여자가 생각하는 34기 출연진들 한줄평",
+      "author": "7****** 작성자",
+      "company": "유진투자증권",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%8F%89%EB%B2%94%ED%95%9C-%EC%97%AC%EC%9E%90%EA%B0%80-%EC%83%9D%EA%B0%81%ED%95%98%EB%8A%94-34%EA%B8%B0-%EC%B6%9C%EC%97%B0%EC%A7%84%EB%93%A4-%ED%95%9C%EC%A4%84%ED%8F%89-ef32oua5#464083227",
+      "postedLabel": "57분",
+      "postedAt": "2026-12-05T22:27:26+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T14:24:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168777,
+      "source": "dc",
+      "externalId": "cmt-11078390",
+      "title": "ㅇㅇ 금방찜ㅋㅋㅋ",
+      "excerpt": "한번 뚱녀는 영원한 뚱녀임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742348&page=1#cmt_11078390",
+      "postedLabel": "12.05 23:23:36",
+      "postedAt": "2026-12-05T23:23:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T14:24:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1426613,7 +1426653,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T23:21:26+09:00"
+      "slowAt": "2026-12-05T23:24:26+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1454809,7 +1454849,8 @@
         "6742329",
         "6742338",
         "6742344",
-        "6742345"
+        "6742345",
+        "6742348"
       ]
     },
     "blind": {
