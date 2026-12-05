@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T01:58:44+00:00",
+  "updatedAt": "2026-12-05T01:59:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1370420,6 +1370420,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T01:58:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165914,
+      "source": "qoo",
+      "externalId": "cmt-4427660259",
+      "title": "옥순이 의도적으로 했다기엔 그정도로 영철한테 호감있어보이지않아서 배려로 한게 맞을듯 근데 영자입장에선 민망할것같긴함",
+      "excerpt": "옥순 이해되는데 오해 살 수 있는 흐름이었긴 한듯...",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4427655523#4427660259",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T09:59:38+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T01:59:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165915,
+      "source": "dc",
+      "externalId": "6741094",
+      "title": "리센느 앨범, 배달의 민족 주문\"…뜻밖의 손님 '팬덤', 왜 몰렸나",
+      "excerpt": "",
+      "author": "갈라드리엘",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741094&page=1",
+      "postedLabel": "10:58",
+      "postedAt": "2026-12-05T10:58:47+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T01:59:43+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1370604,7 +1370643,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T10:56:25+09:00"
+      "slowAt": "2026-12-05T10:59:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1398185,7 +1398224,8 @@
         "6741075",
         "6741079",
         "6741084",
-        "6741086"
+        "6741086",
+        "6741093"
       ]
     },
     "blind": {
