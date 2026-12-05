@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T02:20:10+00:00",
+  "updatedAt": "2026-12-05T02:21:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1372385,6 +1372385,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T02:20:10+00:00",
       "isSeed": false
+    },
+    {
+      "id": 166015,
+      "source": "qoo",
+      "externalId": "cmt-4427673470",
+      "title": "그것도 막판에나 정리한거지 그전까지 잡아둔건 맞잖아 최종선택하겠다고하고",
+      "excerpt": "영철 싫지만 영자 거절 표현 여러번했지 이성적 호감이 없다 보다 더 한 거절이 있나?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4427669399#4427673470",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T10:20:57+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T02:21:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 166016,
+      "source": "dc",
+      "externalId": "cmt-11076145",
+      "title": "그게 아니라, 지금 3일 넘게 짜장면만 쳐먹다가 누가 자기 선택해줘서 고마운 마음이 더 큰듯 ㅋㅋ",
+      "excerpt": "영식아재는 곱게만 자라서 여자보는눈이 ㅎㅌㅊ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741152&page=1#cmt_11076145",
+      "postedLabel": "12.05 11:20:22",
+      "postedAt": "2026-12-05T11:20:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T02:21:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1372569,7 +1372609,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T11:17:50+09:00"
+      "slowAt": "2026-12-05T11:20:51+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1400167,7 +1400207,8 @@
         "6741131",
         "6741141",
         "6741146",
-        "6741149"
+        "6741149",
+        "6741152"
       ]
     },
     "blind": {
