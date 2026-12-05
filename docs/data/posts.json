@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T07:07:58+00:00",
+  "updatedAt": "2026-12-05T07:08:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1399850,6 +1399850,66 @@
       "firstSeenAt": "2026-12-05T07:07:58+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 167416,
+      "source": "qoo",
+      "externalId": "cmt-4427909014",
+      "title": "@2 444",
+      "excerpt": "영수가 나쁜사람은 아닌데 너무 필터링이없다",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4427804478#4427909014",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T15:01:57+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:08:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167417,
+      "source": "dc",
+      "externalId": "cmt-11077208",
+      "title": "혼자만 사귈수도 있고 의미가 여러가지니까",
+      "excerpt": "34영자가 10살 연하사겼다는거 진짜 맞냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.220",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741725&page=1#cmt_11077208",
+      "postedLabel": "12.05 16:07:41",
+      "postedAt": "2026-12-05T16:07:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:08:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167418,
+      "source": "dc",
+      "externalId": "cmt-11077211",
+      "title": "사겼겠냐? 더 심한 말은 안한다 - dc App",
+      "excerpt": "34영자가 10살 연하사겼다는거 진짜 맞냐?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "112.151",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741725&page=1#cmt_11077211",
+      "postedLabel": "12.05 16:08:36",
+      "postedAt": "2026-12-05T16:08:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:08:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1399961,7 +1400021,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T16:05:31+09:00"
+      "slowAt": "2026-12-05T16:08:40+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1427891,7 +1427951,8 @@
         "6741708",
         "6741715",
         "6741721",
-        "6741723"
+        "6741723",
+        "6741725"
       ]
     },
     "blind": {
