@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T03:19:21+00:00",
+  "updatedAt": "2026-12-05T03:20:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1378000,6 +1378000,65 @@
       "firstSeenAt": "2026-12-05T03:19:21+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 166303,
+      "source": "qoo",
+      "externalId": "cmt-4427715370",
+      "title": "@6 그래서 영호도 어장이라고 뭐라 하는 사람 많잖아",
+      "excerpt": "영철 싫지만 영자 거절 표현 여러번했지 이성적 호감이 없다 보다 더 한 거절이 있나?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4427669399#4427715370",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T11:20:09+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:20:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 166304,
+      "source": "dc",
+      "externalId": "cmt-11076439",
+      "title": "피싸개년 수준",
+      "excerpt": "한준호 장관 키 185임ㅋㅋㅋㅋㅋㅋ개쩐다 씹 알파남 ㅋㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741310&page=1#cmt_11076439",
+      "postedLabel": "12.05 12:19:56",
+      "postedAt": "2026-12-05T12:19:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:20:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 166305,
+      "source": "dc",
+      "externalId": "6741311",
+      "title": "영자는 화장기술만 늘어도 현숙급 맞다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741311&page=1",
+      "postedLabel": "12:19",
+      "postedAt": "2026-12-05T12:19:59+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:20:22+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1405832,7 +1405891,8 @@
         "6741301",
         "6741305",
         "6741306",
-        "6741307"
+        "6741307",
+        "6741310"
       ]
     },
     "blind": {
