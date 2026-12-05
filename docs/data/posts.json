@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T15:40:16+00:00",
+  "updatedAt": "2026-12-05T15:41:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1433612,6 +1433612,103 @@
       "firstSeenAt": "2026-12-05T15:40:16+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 169138,
+      "source": "dc",
+      "externalId": "cmt-11078510",
+      "title": "인간이.기괴함",
+      "excerpt": "영자는 좀 무섭다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742386&page=2#cmt_11078510",
+      "postedLabel": "12.05 23:44:32",
+      "postedAt": "2026-12-05T23:44:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T15:41:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 169139,
+      "source": "dc",
+      "externalId": "cmt-11078667",
+      "title": "사회면 뉴스에 나올 느낌임",
+      "excerpt": "영자는 좀 무섭다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742386&page=2#cmt_11078667",
+      "postedLabel": "12.06 00:15:32",
+      "postedAt": "2026-12-06T00:15:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T15:41:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 169140,
+      "source": "dc",
+      "externalId": "6742503",
+      "title": "옥순 전투복 입고 영철한테 가는거 ㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742503&page=1",
+      "postedLabel": "00:40",
+      "postedAt": "2026-12-06T00:40:07+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T15:41:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 169141,
+      "source": "dc",
+      "externalId": "6742504",
+      "title": "얼굴보면 토나오게 생긴 망도 거지새끼 바퀴벌레",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742504&page=1",
+      "postedLabel": "00:40",
+      "postedAt": "2026-12-06T00:40:14+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T15:41:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 169142,
+      "source": "dc",
+      "externalId": "6742505",
+      "title": "상철 다운펌 하니까 더 납작 감자 대가리같음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.239",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742505&page=1",
+      "postedLabel": "00:40",
+      "postedAt": "2026-12-06T00:40:31+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T15:41:16+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1433796,7 +1433893,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T00:38:00+09:00"
+      "slowAt": "2026-12-06T00:40:59+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1461959,6 +1462056,7 @@
         "6742382",
         "6742383",
         "6742385",
+        "6742386",
         "6742390",
         "6742396",
         "6742402",
