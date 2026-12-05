@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T15:04:46+00:00",
+  "updatedAt": "2026-12-05T15:06:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1430491,6 +1430491,104 @@
       "firstSeenAt": "2026-12-05T15:04:46+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 168979,
+      "source": "qoo",
+      "externalId": "cmt-4428523059",
+      "title": "나도 보면서 미소짓게되더라 그냥 기분좋아",
+      "excerpt": "현숙 영호 꿀노잼이네",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4428088497#4428523059",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T23:04:56+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T15:06:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168980,
+      "source": "dc",
+      "externalId": "6742434",
+      "title": "34옥순 선택과 언행/송해나 멘트 총 정리",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742434&page=1",
+      "postedLabel": "00:04",
+      "postedAt": "2026-12-06T00:04:24+09:00",
+      "views": 14,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-05T15:06:08+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168981,
+      "source": "dc",
+      "externalId": "6742435",
+      "title": "예를 들어 임상병리사 영호vs한의사 광수면 둘 중 누가 인기 더 잇음?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742435&page=1",
+      "postedLabel": "00:04",
+      "postedAt": "2026-12-06T00:04:54+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T15:06:08+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168982,
+      "source": "dc",
+      "externalId": "cmt-11078626",
+      "title": "레전드다 ㅋㅋ",
+      "excerpt": "34옥순 선택과 언행/송해나 멘트 총 정리",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742434&page=1#cmt_11078626",
+      "postedLabel": "12.06 00:05:35",
+      "postedAt": "2026-12-06T00:05:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T15:06:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168983,
+      "source": "blind",
+      "externalId": "cmt-464098305",
+      "title": "광수도 그런 생각으로 나왔으니까 코찡긋하지 않았을까?",
+      "excerpt": "나 나솔 나가면 인기 개쩔거 같은데",
+      "author": "J*********",
+      "company": "COUPANG",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98-%EB%82%98%EC%86%94-%EB%82%98%EA%B0%80%EB%A9%B4-%EC%9D%B8%EA%B8%B0-%EA%B0%9C%EC%A9%94%EA%B1%B0-%EA%B0%99%EC%9D%80%EB%8D%B0-4rau2347#464098305",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T00:05:50+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T15:06:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1430675,7 +1430773,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T00:03:07+09:00"
+      "slowAt": "2026-12-06T00:05:50+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1458832,7 +1458930,8 @@
         "6742421",
         "6742427",
         "6742430",
-        "6742431"
+        "6742431",
+        "6742434"
       ]
     },
     "blind": {
