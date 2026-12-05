@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T16:19:34+00:00",
+  "updatedAt": "2026-12-05T16:21:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1435635,6 +1435635,46 @@
       "firstSeenAt": "2026-12-05T16:19:34+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 169241,
+      "source": "dc",
+      "externalId": "cmt-11078697",
+      "title": "와 사진 진짜.......",
+      "excerpt": "34영철인 31기 안나간게 조상님이 도와줌",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "125.249",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742239&page=6#cmt_11078697",
+      "postedLabel": "12.06 00:28:19",
+      "postedAt": "2026-12-06T00:28:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T16:21:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 169242,
+      "source": "dc",
+      "externalId": "cmt-11078823",
+      "title": "이런게 상부상조지",
+      "excerpt": "정숙 광수는 서로에게 왜 저럼",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742550&page=1#cmt_11078823",
+      "postedLabel": "12.06 01:20:07",
+      "postedAt": "2026-12-06T01:20:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T16:21:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1435819,7 +1435859,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T01:17:51+09:00"
+      "slowAt": "2026-12-06T01:20:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1464034,7 +1464074,8 @@
         "6742533",
         "6742536",
         "6742543",
-        "6742547"
+        "6742547",
+        "6742550"
       ]
     },
     "blind": {
