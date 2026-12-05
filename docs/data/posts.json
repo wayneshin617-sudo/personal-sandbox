@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T07:58:16+00:00",
+  "updatedAt": "2026-12-05T07:59:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1403606,6 +1403606,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T07:58:16+00:00",
       "isSeed": false
+    },
+    {
+      "id": 167608,
+      "source": "dc",
+      "externalId": "cmt-11077363",
+      "title": "딘딘은 할머니가 편애하고 부모는 평등한 사랑 줬기에 가능한데 영수는 부모가 편애했을듯ㅋ - dc App",
+      "excerpt": "영수는 딘딘 누나들처럼 쳐맞고다녔으면 그런소리 못함ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741818&page=1#cmt_11077363",
+      "postedLabel": "12.05 16:58:48",
+      "postedAt": "2026-12-05T16:58:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:59:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167609,
+      "source": "blind",
+      "externalId": "cmt-464040068",
+      "title": "같이 다니는 건 괜찮은데, 친구랑 같이 만나면...",
+      "excerpt": "영철이",
+      "author": "!*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%B2%A0%EC%9D%B4-jglkgq1h#464040068",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T16:58:58+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:59:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167610,
+      "source": "blind",
+      "externalId": "cmt-464040114",
+      "title": "ㅋㅋㅋㅋ 글쓴거 읽어보니 진짜 그림이 그려지네ㅋㅋㅋ",
+      "excerpt": "옥순 상철은 왜 틀어진거야?",
+      "author": "i*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C-%EC%83%81%EC%B2%A0%EC%9D%80-%EC%99%9C-%ED%8B%80%EC%96%B4%EC%A7%84%EA%B1%B0%EC%95%BC-d7s00hm2#464040114",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T16:58:59+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:59:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1403790,7 +1403850,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T16:55:57+09:00"
+      "slowAt": "2026-12-05T16:58:59+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1431682,7 +1431742,8 @@
         "6741810",
         "6741811",
         "6741814",
-        "6741816"
+        "6741816",
+        "6741818"
       ]
     },
     "blind": {
