@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T09:49:12+00:00",
+  "updatedAt": "2026-12-05T09:50:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1410744,6 +1410744,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T09:49:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 167971,
+      "source": "dc",
+      "externalId": "cmt-11077505",
+      "title": "정병이 뭐래",
+      "excerpt": "영철아 갤질 그만하렴 걱정된다 진심",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741882&page=2#cmt_11077505",
+      "postedLabel": "12.05 17:55:50",
+      "postedAt": "2026-12-05T17:55:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T09:50:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167972,
+      "source": "dc",
+      "externalId": "cmt-11077644",
+      "title": "칭찬하는 척 하면서 개같이 조롱하는걸 쟤가 모르겠냐 미친놈아? 수혜는 시발 ㅋㅋㅋㅋㅋ",
+      "excerpt": "나는솔로 최대의 수혜자",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.61",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741945&page=1#cmt_11077644",
+      "postedLabel": "12.05 18:49:44",
+      "postedAt": "2026-12-05T18:49:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T09:50:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1410855,7 +1410895,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T18:46:54+09:00"
+      "slowAt": "2026-12-05T18:49:53+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1438876,6 +1438916,7 @@
         "6741877",
         "6741879",
         "6741880",
+        "6741882",
         "6741886",
         "6741890",
         "6741894",
@@ -1438891,7 +1438932,8 @@
         "6741936",
         "6741937",
         "6741939",
-        "6741941"
+        "6741941",
+        "6741945"
       ]
     },
     "blind": {
