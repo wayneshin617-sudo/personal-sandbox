@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T08:43:38+00:00",
+  "updatedAt": "2026-12-05T08:44:57+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1406834,6 +1406834,63 @@
       "firstSeenAt": "2026-12-05T08:43:38+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 167772,
+      "source": "qoo",
+      "externalId": "4428096898",
+      "title": "다음 특집 제목 뭐라고 하고 올지 궁금하다",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4428096898",
+      "postedLabel": "17:44",
+      "postedAt": "2026-12-05T17:44:00+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T08:44:57+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167773,
+      "source": "dc",
+      "externalId": "6741877",
+      "title": "여자들은 연애했었다고 믿는게 웃기네 걍 먹버라니깐?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741877&page=1",
+      "postedLabel": "17:44",
+      "postedAt": "2026-12-05T17:44:04+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T08:44:57+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167774,
+      "source": "blind",
+      "externalId": "/kr/post/%EA%B4%91%EC%88%98-%EB%B3%B4%EB%8B%88%EA%B9%8C-lsqzbza6",
+      "title": "광수 보니까",
+      "excerpt": "여자든 ,남자든 오냐오냐 오구오구 공주, 왕자로 키우면 ㅈ되는듯 저 나이에 누나가 반찬 챙겨주는 집 광수말고 있음? 광수 성격 보면 별 고마워하지도 않을거 같은데 누나분도 동생 사람 만들 생각있으면 당장 반찬 셔틀 멈추고 등짝이나 때리세요",
+      "author": "i*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B4%91%EC%88%98-%EB%B3%B4%EB%8B%88%EA%B9%8C-lsqzbza6",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T17:44:41+09:00",
+      "views": 1,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-05T08:44:57+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1407018,7 +1407075,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T17:40:59+09:00"
+      "slowAt": "2026-12-05T17:44:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1434941,7 +1434998,8 @@
         "6741851",
         "6741854",
         "6741858",
-        "6741868"
+        "6741868",
+        "6741875"
       ]
     },
     "blind": {
@@ -1453369,7 +1453427,8 @@
         "4427985436",
         "4428009481",
         "4428011526",
-        "4428088497"
+        "4428088497",
+        "4428096898"
       ]
     },
     "keep": "v2",
