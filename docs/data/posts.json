@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T22:20:30+00:00",
+  "updatedAt": "2026-12-05T22:21:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1445195,6 +1445195,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T22:20:30+00:00",
       "isSeed": false
+    },
+    {
+      "id": 169727,
+      "source": "dc",
+      "externalId": "cmt-11079324",
+      "title": "지랄 존나 재밌는데? ㅋㅋ 시청률도 존나 잘나오고? ㅋㅋ",
+      "excerpt": "34기는 왜 이렇게 노잼이냐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742715&page=1#cmt_11079324",
+      "postedLabel": "12.06 07:11:58",
+      "postedAt": "2026-12-06T07:11:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T22:21:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1445379,7 +1445399,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T07:18:42+09:00"
+      "slowAt": "2026-12-06T07:21:39+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1473690,6 +1473710,7 @@
         "6742703",
         "6742708",
         "6742714",
+        "6742715",
         "6742722",
         "6742728",
         "6742730",
