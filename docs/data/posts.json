@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T16:45:16+00:00",
+  "updatedAt": "2026-12-05T16:46:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1436985,6 +1436985,45 @@
       "firstSeenAt": "2026-12-05T16:45:16+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 169309,
+      "source": "dc",
+      "externalId": "6742562",
+      "title": "옥순이는 급 해외여행 가도",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742562&page=1",
+      "postedLabel": "01:45",
+      "postedAt": "2026-12-06T01:45:02+09:00",
+      "views": 18,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-05T16:46:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 169310,
+      "source": "dc",
+      "externalId": "cmt-11078890",
+      "title": "당연히 미리 약속잡고 여행떠난거겟지 ... - dc App",
+      "excerpt": "옥순이는 급 해외여행 가도",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742562&page=1#cmt_11078890",
+      "postedLabel": "12.06 01:46:01",
+      "postedAt": "2026-12-06T01:46:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T16:46:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1465394,7 +1465433,8 @@
         "6742550",
         "6742552",
         "6742557",
-        "6742561"
+        "6742561",
+        "6742562"
       ]
     },
     "blind": {
