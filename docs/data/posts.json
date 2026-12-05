@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T06:12:53+00:00",
+  "updatedAt": "2026-12-05T06:13:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1395546,6 +1395546,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T06:12:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 167196,
+      "source": "dc",
+      "externalId": "6741626",
+      "title": "영자는 본인이 이쁜줄 아는거냐?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741626&page=1",
+      "postedLabel": "15:13",
+      "postedAt": "2026-12-05T15:13:17+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:13:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167197,
+      "source": "dc",
+      "externalId": "6741627",
+      "title": "경수 순자 연포탕 먹네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741627&page=1",
+      "postedLabel": "15:13",
+      "postedAt": "2026-12-05T15:13:19+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:13:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167198,
+      "source": "dc",
+      "externalId": "6741628",
+      "title": "아무리 뭐라해도 영숙이는 운이 좋았다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741628&page=1",
+      "postedLabel": "15:13",
+      "postedAt": "2026-12-05T15:13:29+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:13:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167199,
+      "source": "dc",
+      "externalId": "cmt-11077059",
+      "title": "노괴들은 못생긴여자한테만 감정이입함 - dc App",
+      "excerpt": "34옥순과 34영철은 서로 호감을 느꼈다는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741625&page=1#cmt_11077059",
+      "postedLabel": "12.05 15:13:31",
+      "postedAt": "2026-12-05T15:13:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:13:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1423555,7 +1423632,8 @@
         "6741609",
         "6741614",
         "6741616",
-        "6741620"
+        "6741620",
+        "6741625"
       ]
     },
     "blind": {
