@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T06:13:59+00:00",
+  "updatedAt": "2026-12-05T06:14:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1395623,6 +1395623,45 @@
       "firstSeenAt": "2026-12-05T06:13:59+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 167200,
+      "source": "dc",
+      "externalId": "6741629",
+      "title": "글구보니 코드 언제 사라졌노",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741629&page=1",
+      "postedLabel": "15:14",
+      "postedAt": "2026-12-05T15:14:17+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:14:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167201,
+      "source": "dc",
+      "externalId": "cmt-11077061",
+      "title": "난 외모가 문제가아니라 표정좀 잘관리했음좋겠어",
+      "excerpt": "영자는 본인이 이쁜줄 아는거냐?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "183.99",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741626&page=1#cmt_11077061",
+      "postedLabel": "12.05 15:14:23",
+      "postedAt": "2026-12-05T15:14:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:14:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1395734,7 +1395773,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T15:11:33+09:00"
+      "slowAt": "2026-12-05T15:14:39+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1423633,7 +1423672,8 @@
         "6741614",
         "6741616",
         "6741620",
-        "6741625"
+        "6741625",
+        "6741626"
       ]
     },
     "blind": {
