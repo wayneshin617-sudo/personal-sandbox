@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T01:01:26+00:00",
+  "updatedAt": "2026-12-05T01:02:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1367115,6 +1367115,25 @@
       "firstSeenAt": "2026-12-05T01:01:26+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 165746,
+      "source": "dc",
+      "externalId": "6741035",
+      "title": "영철이는 사방팔방 다 얘기하면서",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741035&page=1",
+      "postedLabel": "10:01",
+      "postedAt": "2026-12-05T10:01:39+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T01:02:26+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1367226,7 +1367245,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T09:59:09+09:00"
+      "slowAt": "2026-12-05T10:02:09+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1394849,7 +1394868,8 @@
         "6741027",
         "6741028",
         "6741030",
-        "6741031"
+        "6741031",
+        "6741034"
       ]
     },
     "blind": {
