@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T07:30:27+00:00",
+  "updatedAt": "2026-12-05T07:32:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1401533,6 +1401533,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T07:30:27+00:00",
       "isSeed": false
+    },
+    {
+      "id": 167502,
+      "source": "qoo",
+      "externalId": "cmt-4427941294",
+      "title": "미친개웃겨ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "미방분 상철이 이거 왜케웃김ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4427696671#4427941294",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T15:31:30+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:32:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167503,
+      "source": "dc",
+      "externalId": "cmt-11077119",
+      "title": "너무 아름다워서 3자장 먹고 가네",
+      "excerpt": "영자 안울때도 이뻐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741656&page=3#cmt_11077119",
+      "postedLabel": "12.05 15:34:33",
+      "postedAt": "2026-12-05T15:34:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:32:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167504,
+      "source": "dc",
+      "externalId": "6741773",
+      "title": "34 영자 진짜 쌍수만하면 존예될거같은데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741773&page=1",
+      "postedLabel": "16:31",
+      "postedAt": "2026-12-05T16:31:16+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:32:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1401717,7 +1401776,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T16:28:35+09:00"
+      "slowAt": "2026-12-05T16:31:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1429568,6 +1429627,7 @@
         "6741647",
         "6741649",
         "6741652",
+        "6741656",
         "6741661",
         "6741662",
         "6741667",
