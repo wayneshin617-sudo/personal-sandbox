@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T11:14:43+00:00",
+  "updatedAt": "2026-12-05T11:15:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1415623,6 +1415623,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T11:14:43+00:00",
       "isSeed": false
+    },
+    {
+      "id": 168220,
+      "source": "dc",
+      "externalId": "cmt-11077713",
+      "title": "눈알파손당할뻔",
+      "excerpt": "시발 참가자랑 시청자 존중좀해라 영수랑 영철옷갈아입는 장면 대화가 중요하면 오디오만써주면안될까?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741973&page=2#cmt_11077713",
+      "postedLabel": "12.05 19:20:38",
+      "postedAt": "2026-12-05T19:20:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T11:15:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168221,
+      "source": "dc",
+      "externalId": "cmt-11077840",
+      "title": "니같음 하겠냐",
+      "excerpt": "남사친순자 틱순자 동갑인데",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742058&page=1#cmt_11077840",
+      "postedLabel": "12.05 20:15:13",
+      "postedAt": "2026-12-05T20:15:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T11:15:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168222,
+      "source": "dc",
+      "externalId": "6742061",
+      "title": "옥순 상철 거른 이유",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "183.108",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742061&page=1",
+      "postedLabel": "20:15",
+      "postedAt": "2026-12-05T20:15:28+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T11:15:55+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1443798,6 +1443857,7 @@
         "6741966",
         "6741968",
         "6741970",
+        "6741973",
         "6741976",
         "6741977",
         "6741982",
@@ -1443817,7 +1443877,8 @@
         "6742042",
         "6742044",
         "6742047",
-        "6742049"
+        "6742049",
+        "6742058"
       ]
     },
     "blind": {
