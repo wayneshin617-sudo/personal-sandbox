@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T10:37:17+00:00",
+  "updatedAt": "2026-12-05T10:38:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1413640,6 +1413640,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T10:37:17+00:00",
       "isSeed": false
+    },
+    {
+      "id": 168118,
+      "source": "qoo",
+      "externalId": "cmt-4428118598",
+      "title": "둘만의 세계에선 잼인가봐 ㅋㅋㅋㅋ 나도 웃으몀서봄",
+      "excerpt": "현숙 영호 꿀노잼이네",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4428088497#4428118598",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T18:03:24+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:38:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168119,
+      "source": "qoo",
+      "externalId": "cmt-4428139706",
+      "title": "둘이 간만보는거 같은데 나도 노잼임",
+      "excerpt": "현숙 영호 꿀노잼이네",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4428088497#4428139706",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T18:22:03+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:38:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168120,
+      "source": "dc",
+      "externalId": "cmt-11077627",
+      "title": "내 아들이 영자 같은 애 데려오면 등짝 후려침",
+      "excerpt": "근데 영자 딱 시어머니들이 환장하는 상 아닌가",
+      "author": "나갤러6",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741791&page=4#cmt_11077627",
+      "postedLabel": "12.05 18:44:13",
+      "postedAt": "2026-12-05T18:44:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:38:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168121,
+      "source": "dc",
+      "externalId": "6741999",
+      "title": "영자가 강남 자가 있는 피부과의사라도 영철이랑 안 된다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741999&page=1",
+      "postedLabel": "19:37",
+      "postedAt": "2026-12-05T19:37:53+09:00",
+      "views": 1,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-05T10:38:45+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1413824,7 +1413903,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T19:35:32+09:00"
+      "slowAt": "2026-12-05T19:38:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1441817,7 +1441896,8 @@
         "6741983",
         "6741985",
         "6741992",
-        "6741996"
+        "6741996",
+        "6741999"
       ]
     },
     "blind": {
