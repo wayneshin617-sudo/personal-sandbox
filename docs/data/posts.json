@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T10:05:13+00:00",
+  "updatedAt": "2026-12-05T10:06:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1411547,6 +1411547,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T10:05:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 168012,
+      "source": "qoo",
+      "externalId": "cmt-4428121223",
+      "title": "선택후 인터뷰에서도 일대일 드디어 하나보다 했는데 옥순와서 어이없었지만 결국 내가 흘린말때문인거같아서 본인탓 하지 않았음? 옥순 면전에 대고 왜왔냐 배신이다 뭐 이런것도 아닌데...",
+      "excerpt": "근데 영자가 그렇게 옥순 눈치 줌?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4428113668#4428121223",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T18:05:33+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:06:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168013,
+      "source": "dc",
+      "externalId": "cmt-11077556",
+      "title": "강아지 수준의 지능이라도 있으면 못할 소리네",
+      "excerpt": "영철이는 전문직 집안인게 언행에서 티가 남",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "110.14",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741897&page=2#cmt_11077556",
+      "postedLabel": "12.05 18:17:57",
+      "postedAt": "2026-12-05T18:17:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:06:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168014,
+      "source": "dc",
+      "externalId": "6741967",
+      "title": "영자도 방송에서 본인 모습 보고 놀랐을듯",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741967&page=1",
+      "postedLabel": "19:05",
+      "postedAt": "2026-12-05T19:05:03+09:00",
+      "views": 7,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:06:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168015,
+      "source": "dc",
+      "externalId": "6741968",
+      "title": "남규홍은 집안일 열심히 하는 출연자 존나 좋아하더라고",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741968&page=1",
+      "postedLabel": "19:05",
+      "postedAt": "2026-12-05T19:05:41+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:06:12+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1411731,7 +1411809,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T19:02:54+09:00"
+      "slowAt": "2026-12-05T19:05:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1439685,6 +1439763,7 @@
         "6741890",
         "6741892",
         "6741894",
+        "6741897",
         "6741898",
         "6741907",
         "6741909",
