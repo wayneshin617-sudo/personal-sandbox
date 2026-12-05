@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T10:49:20+00:00",
+  "updatedAt": "2026-12-05T10:50:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1414420,6 +1414420,66 @@
       "firstSeenAt": "2026-12-05T10:49:20+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 168158,
+      "source": "qoo",
+      "externalId": "cmt-4428167670",
+      "title": "엄청 째려보던데",
+      "excerpt": "근데 영자가 그렇게 옥순 눈치 줌?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4428113668#4428167670",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T18:49:34+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:50:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168159,
+      "source": "dc",
+      "externalId": "cmt-11077769",
+      "title": "송해나 정도 하는 사람 어딨다고",
+      "excerpt": "송해나 짤렸으면 좋겠으면 개추",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742016&page=1#cmt_11077769",
+      "postedLabel": "12.05 19:49:11",
+      "postedAt": "2026-12-05T19:49:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:50:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168160,
+      "source": "blind",
+      "externalId": "cmt-464060854",
+      "title": "마음의 창",
+      "excerpt": "이가 없으면",
+      "author": "🐴***",
+      "company": "한국자산관리공사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9D%B4%EA%B0%80-%EC%97%86%EC%9C%BC%EB%A9%B4-s0s18gqa#464060854",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T19:50:06+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:50:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1442603,7 +1442663,8 @@
         "6742003",
         "6742007",
         "6742010",
-        "6742012"
+        "6742012",
+        "6742016"
       ]
     },
     "blind": {
