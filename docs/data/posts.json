@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T07:28:53+00:00",
+  "updatedAt": "2026-12-05T07:30:27+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1401494,6 +1401494,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T07:28:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 167500,
+      "source": "qoo",
+      "externalId": "cmt-4427939570",
+      "title": "미방분 얘기하는구야??",
+      "excerpt": "개개인의 호불호는 있지만 비하인드 보니",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4427673060#4427939570",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T15:29:56+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:30:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167501,
+      "source": "dc",
+      "externalId": "6741769",
+      "title": "가자미랑 부엉이 섞어놓은거 같음 근데 몸매빨로 1황먹은거",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "115.22",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741769&page=1",
+      "postedLabel": "16:28",
+      "postedAt": "2026-12-05T16:28:48+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:30:27+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1401605,7 +1401644,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T16:27:01+09:00"
+      "slowAt": "2026-12-05T16:30:09+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1429552,7 +1429591,8 @@
         "6741746",
         "6741751",
         "6741755",
-        "6741766"
+        "6741766",
+        "6741770"
       ]
     },
     "blind": {
