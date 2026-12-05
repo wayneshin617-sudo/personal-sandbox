@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T21:55:57+00:00",
+  "updatedAt": "2026-12-05T21:56:57+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1444980,6 +1444980,46 @@
       "firstSeenAt": "2026-12-05T21:55:57+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 169716,
+      "source": "dc",
+      "externalId": "cmt-11079306",
+      "title": "갤에서 똥글만 쓰는 니한테 하는 말인가",
+      "excerpt": "삶이 평화롭고 몸이 편하면 잡생각만 많아져r",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742728&page=1#cmt_11079306",
+      "postedLabel": "12.06 06:55:41",
+      "postedAt": "2026-12-06T06:55:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T21:56:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 169717,
+      "source": "blind",
+      "externalId": "cmt-464124178",
+      "title": "첫글은 ㅊㅋ하지만 여긴 나솔게",
+      "excerpt": "새글!",
+      "author": "무*****",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%83%88%EA%B8%80-ixfgqo8d#464124178",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T06:56:38+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T21:56:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1445091,7 +1445131,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-06T06:53:37+09:00"
+      "slowAt": "2026-12-06T06:56:38+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1473473,7 +1473513,8 @@
         "6742689",
         "6742703",
         "6742714",
-        "6742722"
+        "6742722",
+        "6742728"
       ]
     },
     "blind": {
