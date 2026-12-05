@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T06:53:10+00:00",
+  "updatedAt": "2026-12-05T06:54:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1398731,6 +1398731,84 @@
       "firstSeenAt": "2026-12-05T06:53:10+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 167359,
+      "source": "dc",
+      "externalId": "6741704",
+      "title": "복수선택3개가능",
+      "excerpt": "",
+      "author": "kike^-^",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741704&page=1",
+      "postedLabel": "15:53",
+      "postedAt": "2026-12-05T15:53:03+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:54:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167360,
+      "source": "dc",
+      "externalId": "6741705",
+      "title": "정숙이도 노답이구만 팡수를 믿고 선택",
+      "excerpt": "",
+      "author": "ㅗ",
+      "company": "",
+      "ip": "61.99",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741705&page=1",
+      "postedLabel": "15:53",
+      "postedAt": "2026-12-05T15:53:10+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:54:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167361,
+      "source": "dc",
+      "externalId": "cmt-11077158",
+      "title": "ㅇㅈ",
+      "excerpt": "나는솔로 연령대 20후 30초로 제한햇으면",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741703&page=1#cmt_11077158",
+      "postedLabel": "12.05 15:53:48",
+      "postedAt": "2026-12-05T15:53:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:54:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167362,
+      "source": "blind",
+      "externalId": "cmt-464032015",
+      "title": "증권사 아이티라던데",
+      "excerpt": "영호 직업 왜 올려치기 하는거임?",
+      "author": "l********",
+      "company": "현대해상",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%ED%98%B8-%EC%A7%81%EC%97%85-%EC%99%9C-%EC%98%AC%EB%A0%A4%EC%B9%98%EA%B8%B0-%ED%95%98%EB%8A%94%EA%B1%B0%EC%9E%84-kj7uuwub#464032015",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T15:53:57+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:54:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1398915,7 +1398993,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T15:50:45+09:00"
+      "slowAt": "2026-12-05T15:53:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1426767,7 +1426845,8 @@
         "6741672",
         "6741679",
         "6741691",
-        "6741698"
+        "6741698",
+        "6741703"
       ]
     },
     "blind": {
