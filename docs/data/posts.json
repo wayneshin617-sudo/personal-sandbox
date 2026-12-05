@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T16:58:08+00:00",
+  "updatedAt": "2026-12-05T16:59:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1437493,6 +1437493,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T16:58:08+00:00",
       "isSeed": false
+    },
+    {
+      "id": 169335,
+      "source": "dc",
+      "externalId": "6742574",
+      "title": "순자야 걍 퇴갤해라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742574&page=1",
+      "postedLabel": "01:58",
+      "postedAt": "2026-12-06T01:58:04+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T16:59:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 169336,
+      "source": "dc",
+      "externalId": "6742575",
+      "title": "영자는 쌍수만해도 훨씬 나아질거같은데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742575&page=1",
+      "postedLabel": "01:58",
+      "postedAt": "2026-12-06T01:58:17+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T16:59:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 169337,
+      "source": "dc",
+      "externalId": "cmt-11078925",
+      "title": "급하게 잡으려면 어쩔수 없었겠지..",
+      "excerpt": "저녁 7시 결혼식ㅋㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742573&page=1#cmt_11078925",
+      "postedLabel": "12.06 01:58:29",
+      "postedAt": "2026-12-06T01:58:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T16:59:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 169338,
+      "source": "dc",
+      "externalId": "6742576",
+      "title": "문신 담배 술 무조건 걸러야 함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742576&page=1",
+      "postedLabel": "01:58",
+      "postedAt": "2026-12-06T01:58:42+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T16:59:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1465911,7 +1465988,8 @@
         "6742562",
         "6742563",
         "6742567",
-        "6742570"
+        "6742570",
+        "6742573"
       ]
     },
     "blind": {
