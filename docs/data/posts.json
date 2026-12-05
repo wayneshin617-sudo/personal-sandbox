@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T12:23:36+00:00",
+  "updatedAt": "2026-12-05T12:26:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1419246,6 +1419246,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T12:23:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 168405,
+      "source": "dc",
+      "externalId": "6742153",
+      "title": "영자는 훼방걱정할때가 아니라 거울을좀봐야",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.154",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742153&page=1",
+      "postedLabel": "21:25",
+      "postedAt": "2026-12-05T21:25:30+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T12:26:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168406,
+      "source": "dc",
+      "externalId": "cmt-11077970",
+      "title": "맞음ㅠ 초반 퀸카로 얼굴 알린 게 마이너스될 지경임",
+      "excerpt": "순자는 이번 나솔이 조금 가혹하네 ㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.108",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742149&page=1#cmt_11077970",
+      "postedLabel": "12.05 21:25:57",
+      "postedAt": "2026-12-05T21:25:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T12:26:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1447469,7 +1447508,8 @@
         "6742125",
         "6742141",
         "6742146",
-        "6742148"
+        "6742148",
+        "6742149"
       ]
     },
     "blind": {
