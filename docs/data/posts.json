@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T07:36:39+00:00",
+  "updatedAt": "2026-12-05T07:38:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1402017,6 +1402017,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T07:36:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 167527,
+      "source": "qoo",
+      "externalId": "cmt-4427947633",
+      "title": "잘한다고는 아니고 평소에 한다고 했을 걸 그래서 처음에 콩나물 할 때부터 평소에 안 하는 거 같다는 말 나왔고",
+      "excerpt": "근데 순자가 본인이 요리를 잘한다고 했었어?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4427932388#4427947633",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T15:37:27+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:38:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167528,
+      "source": "dc",
+      "externalId": "6741789",
+      "title": "34순자도 화장안하면 34영자임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741789&page=1",
+      "postedLabel": "16:36",
+      "postedAt": "2026-12-05T16:36:34+09:00",
+      "views": 29,
+      "recommends": 4,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:38:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167529,
+      "source": "dc",
+      "externalId": "6741790",
+      "title": "옥순 돈스파이크 닮지 않았냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "110.13",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741790&page=1",
+      "postedLabel": "16:36",
+      "postedAt": "2026-12-05T16:36:57+09:00",
+      "views": 14,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:38:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167530,
+      "source": "dc",
+      "externalId": "6741791",
+      "title": "근데 영자 딱 시어머니들이 환장하는 상 아닌가",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741791&page=1",
+      "postedLabel": "16:37",
+      "postedAt": "2026-12-05T16:37:06+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:38:17+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1402201,7 +1402278,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T16:34:47+09:00"
+      "slowAt": "2026-12-05T16:37:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1430080,7 +1430157,8 @@
         "6741770",
         "6741773",
         "6741782",
-        "6741783"
+        "6741783",
+        "6741787"
       ]
     },
     "blind": {
