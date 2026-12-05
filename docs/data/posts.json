@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T09:14:08+00:00",
+  "updatedAt": "2026-12-05T09:15:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1409077,6 +1409077,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T09:14:08+00:00",
       "isSeed": false
+    },
+    {
+      "id": 167886,
+      "source": "dc",
+      "externalId": "cmt-11077542",
+      "title": "그냥 글만 봐도 판타지네",
+      "excerpt": "구라안까고 살면서 여자한테 잘생겼다 소리 100번은 들어봤는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741909&page=1#cmt_11077542",
+      "postedLabel": "12.05 18:14:25",
+      "postedAt": "2026-12-05T18:14:25+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T09:15:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167887,
+      "source": "dc",
+      "externalId": "6741912",
+      "title": "옥순이 예뻐 보일 수 있는 조건가진 남자는",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741912&page=1",
+      "postedLabel": "18:14",
+      "postedAt": "2026-12-05T18:14:26+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T09:15:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167888,
+      "source": "dc",
+      "externalId": "6741913",
+      "title": "나솔 여출은 왜 사진으로 사기를 치냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741913&page=1",
+      "postedLabel": "18:14",
+      "postedAt": "2026-12-05T18:14:50+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T09:15:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1409261,7 +1409319,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T18:11:53+09:00"
+      "slowAt": "2026-12-05T18:14:52+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1437204,7 +1437262,8 @@
         "6741890",
         "6741894",
         "6741898",
-        "6741907"
+        "6741907",
+        "6741909"
       ]
     },
     "blind": {
