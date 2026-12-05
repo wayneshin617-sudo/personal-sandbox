@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T08:16:16+00:00",
+  "updatedAt": "2026-12-05T08:17:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1404983,6 +1404983,103 @@
       "firstSeenAt": "2026-12-05T08:16:16+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 167678,
+      "source": "dc",
+      "externalId": "6741843",
+      "title": "그냥 이둘이 제일 연프같음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741843&page=1",
+      "postedLabel": "17:16",
+      "postedAt": "2026-12-05T17:16:14+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-05T08:17:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167679,
+      "source": "dc",
+      "externalId": "6741844",
+      "title": "여자는 나이가 깡패다....",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "180.182",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741844&page=1",
+      "postedLabel": "17:16",
+      "postedAt": "2026-12-05T17:16:23+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T08:17:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167680,
+      "source": "dc",
+      "externalId": "6741845",
+      "title": "이제 늙은 여자들은 결혼을 못하는 시대임 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741845&page=1",
+      "postedLabel": "17:16",
+      "postedAt": "2026-12-05T17:16:31+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T08:17:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167681,
+      "source": "dc",
+      "externalId": "cmt-11077414",
+      "title": "출연자도 어색하고 시청자도 보기 어색한 다대일보다 일대일 자리를 많이 만들어주면 좋겠다",
+      "excerpt": "그냥 이둘이 제일 연프같음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741843&page=1#cmt_11077414",
+      "postedLabel": "12.05 17:16:48",
+      "postedAt": "2026-12-05T17:16:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T08:17:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167682,
+      "source": "blind",
+      "externalId": "cmt-464042269",
+      "title": "정신과",
+      "excerpt": "라포 이거 어디서 나온 단어냐",
+      "author": "i*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%9D%BC%ED%8F%AC-%EC%9D%B4%EA%B1%B0-%EC%96%B4%EB%94%94%EC%84%9C-%EB%82%98%EC%98%A8-%EB%8B%A8%EC%96%B4%EB%83%90-xms00pp7#464042269",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T17:16:59+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T08:17:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1405167,7 +1405264,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T17:13:59+09:00"
+      "slowAt": "2026-12-05T17:16:59+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1433074,7 +1433171,8 @@
         "6741833",
         "6741837",
         "6741840",
-        "6741842"
+        "6741842",
+        "6741843"
       ]
     },
     "blind": {
