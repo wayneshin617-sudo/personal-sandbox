@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T00:11:23+00:00",
+  "updatedAt": "2026-12-05T00:12:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1364725,6 +1364725,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T00:11:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 165625,
+      "source": "dc",
+      "externalId": "cmt-11075754",
+      "title": "펨코에 이번주 영수 관련 글 포텐 올라왔는데 댓글 씹창났어 ㅋㅋ",
+      "excerpt": "영수 좋아하는 남자가 딱 펨코남 스타일임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741004&page=1#cmt_11075754",
+      "postedLabel": "12.05 09:11:38",
+      "postedAt": "2026-12-05T09:11:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T00:12:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 165626,
+      "source": "blind",
+      "externalId": "cmt-463985252",
+      "title": "방구석 시청자야 너나 나솔 출연자좀 놔줘라!!!",
+      "excerpt": "영철 ㅅㅍㄹㅁ 영자 그만 놔줘라 ㅅㅂㄹㅁ",
+      "author": "i*******",
+      "company": "공무원연금공단",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%B2%A0-%E3%85%85%E3%85%8D%E3%84%B9%E3%85%81-%EC%98%81%EC%9E%90-%EA%B7%B8%EB%A7%8C-%EB%86%94%EC%A4%98%EB%9D%BC-%E3%85%85%E3%85%82%E3%84%B9%E3%85%81-jzolk8h2#463985252",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T09:12:06+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T00:12:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1392438,7 +1392478,8 @@
         "6740996",
         "6740999",
         "6741001",
-        "6741002"
+        "6741002",
+        "6741004"
       ]
     },
     "blind": {
