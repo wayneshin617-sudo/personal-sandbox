@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T13:54:43+00:00",
+  "updatedAt": "2026-12-05T13:55:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1424450,6 +1424450,46 @@
       "firstSeenAt": "2026-12-05T13:54:43+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 168671,
+      "source": "dc",
+      "externalId": "cmt-11078099",
+      "title": "제작진이 시청자 헷갈리게 할라고 뿌리는거란 얘기 있더라",
+      "excerpt": "영호 순자 현커썰은 뭐임?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "39.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742198&page=2#cmt_11078099",
+      "postedLabel": "12.05 22:14:36",
+      "postedAt": "2026-12-05T22:14:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T13:55:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168672,
+      "source": "blind",
+      "externalId": "cmt-464087545",
+      "title": "그랬으면 나솔 안 나왔겠지",
+      "excerpt": "영식은 현실에서 영숙이랑 안엮이는 중이면",
+      "author": "i*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%8B%9D%EC%9D%80-%ED%98%84%EC%8B%A4%EC%97%90%EC%84%9C-%EC%98%81%EC%88%99%EC%9D%B4%EB%9E%91-%EC%95%88%EC%97%AE%EC%9D%B4%EB%8A%94-%EC%A4%91%EC%9D%B4%EB%A9%B4-rb4f38nv#464087545",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T22:55:25+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T13:55:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1424634,7 +1424674,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T22:52:25+09:00"
+      "slowAt": "2026-12-05T22:55:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1452706,6 +1452746,7 @@
         "6742193",
         "6742194",
         "6742195",
+        "6742198",
         "6742202",
         "6742207",
         "6742211",
@@ -1452727,7 +1452768,8 @@
         "6742270",
         "6742275",
         "6742280",
-        "6742281"
+        "6742281",
+        "6742292"
       ]
     },
     "blind": {
