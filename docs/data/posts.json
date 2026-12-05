@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T07:27:19+00:00",
+  "updatedAt": "2026-12-05T07:28:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1401436,6 +1401436,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T07:27:19+00:00",
       "isSeed": false
+    },
+    {
+      "id": 167497,
+      "source": "qoo",
+      "externalId": "cmt-4427938483",
+      "title": "너랑은 죽어도 아니다라고 할 수도 없고 어디까지 해야되냐ㅋㅋㅋㅋ",
+      "excerpt": "영철 싫지만 영자 거절 표현 여러번했지 이성적 호감이 없다 보다 더 한 거절이 있나?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4427669399#4427938483",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T15:28:51+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:28:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167498,
+      "source": "dc",
+      "externalId": "6741767",
+      "title": "ㅇㅇㅇ 이 걸레년도 돼지년 친척 ㅋㅋ 장애년",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741767&page=1",
+      "postedLabel": "16:27",
+      "postedAt": "2026-12-05T16:27:10+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:28:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167499,
+      "source": "dc",
+      "externalId": "6741768",
+      "title": "으음~ 연포탕과 진격의 거인",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.29",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741768&page=1",
+      "postedLabel": "16:28",
+      "postedAt": "2026-12-05T16:28:26+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:28:53+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1401620,7 +1401678,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T16:25:28+09:00"
+      "slowAt": "2026-12-05T16:28:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1429493,7 +1429551,8 @@
         "6741744",
         "6741746",
         "6741751",
-        "6741755"
+        "6741755",
+        "6741766"
       ]
     },
     "blind": {
