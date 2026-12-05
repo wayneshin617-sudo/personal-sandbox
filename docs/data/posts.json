@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T08:31:16+00:00",
+  "updatedAt": "2026-12-05T08:32:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1406162,6 +1406162,45 @@
       "firstSeenAt": "2026-12-05T08:31:16+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 167738,
+      "source": "dc",
+      "externalId": "cmt-11077290",
+      "title": "함 봐보셈 논란있을수도 있을거같음",
+      "excerpt": "영숙 관련해서 어느 유명결정사유투버가",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741775&page=2#cmt_11077290",
+      "postedLabel": "12.05 16:33:29",
+      "postedAt": "2026-12-05T16:33:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T08:32:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167739,
+      "source": "dc",
+      "externalId": "6741865",
+      "title": "34옥순 30기 갔으면 무수리 순자였음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741865&page=1",
+      "postedLabel": "17:31",
+      "postedAt": "2026-12-05T17:31:11+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T08:32:16+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1406346,7 +1406385,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T17:28:59+09:00"
+      "slowAt": "2026-12-05T17:31:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1434239,6 +1434278,7 @@
         "6741771",
         "6741772",
         "6741773",
+        "6741775",
         "6741782",
         "6741783",
         "6741787",
