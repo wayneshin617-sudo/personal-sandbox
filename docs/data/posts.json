@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T11:40:21+00:00",
+  "updatedAt": "2026-12-05T11:42:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1417211,6 +1417211,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T11:40:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 168301,
+      "source": "dc",
+      "externalId": "cmt-11077887",
+      "title": "순자 만날꺼면 뭐하러 꾸미겠음",
+      "excerpt": "경수 데이트차림보니",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742099&page=1#cmt_11077887",
+      "postedLabel": "12.05 20:41:26",
+      "postedAt": "2026-12-05T20:41:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T11:42:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168302,
+      "source": "dc",
+      "externalId": "6742101",
+      "title": "울 농식이 요즘 외롭나봐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742101&page=1",
+      "postedLabel": "20:41",
+      "postedAt": "2026-12-05T20:41:50+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T11:42:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168303,
+      "source": "dc",
+      "externalId": "6742102",
+      "title": "남자들 사이에서 불문율",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742102&page=1",
+      "postedLabel": "20:42",
+      "postedAt": "2026-12-05T20:42:02+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T11:42:25+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1417395,7 +1417453,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T20:38:57+09:00"
+      "slowAt": "2026-12-05T20:42:08+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1445418,7 +1445476,8 @@
         "6742080",
         "6742085",
         "6742091",
-        "6742098"
+        "6742098",
+        "6742099"
       ]
     },
     "blind": {
