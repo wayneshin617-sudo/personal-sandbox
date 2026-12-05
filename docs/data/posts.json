@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T09:39:12+00:00",
+  "updatedAt": "2026-12-05T09:40:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1410410,6 +1410410,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T09:39:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 167954,
+      "source": "dc",
+      "externalId": "cmt-11077464",
+      "title": "짭새들이 했겠찌",
+      "excerpt": "이거 영철이가 신고한 거지?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741873&page=2#cmt_11077464",
+      "postedLabel": "12.05 17:46:59",
+      "postedAt": "2026-12-05T17:46:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T09:40:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167955,
+      "source": "dc",
+      "externalId": "cmt-11077522",
+      "title": "청소부가 롤스로이스를 타던 벤틀리를 타던 뭔 상관",
+      "excerpt": "이거 영철이가 신고한 거지?",
+      "author": "ㅁㅇㄹ스굉ㄹ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741873&page=2#cmt_11077522",
+      "postedLabel": "12.05 18:03:26",
+      "postedAt": "2026-12-05T18:03:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T09:40:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1438534,6 +1438574,7 @@
         "6741864",
         "6741868",
         "6741869",
+        "6741873",
         "6741875",
         "6741877",
         "6741879",
@@ -1438551,7 +1438592,8 @@
         "6741930",
         "6741931",
         "6741936",
-        "6741937"
+        "6741937",
+        "6741939"
       ]
     },
     "blind": {
