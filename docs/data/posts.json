@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T18:43:04+00:00",
+  "updatedAt": "2026-12-05T18:44:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1442162,6 +1442162,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T18:43:04+00:00",
       "isSeed": false
+    },
+    {
+      "id": 169572,
+      "source": "dc",
+      "externalId": "cmt-11079200",
+      "title": "인스타같은거 사진 존나 예쁘게 잘 올릴 상이긴함",
+      "excerpt": "34기 옥순 93년생 맞냐 진짜 존나 예쁨 너무 예쁘다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742656&page=1#cmt_11079200",
+      "postedLabel": "12.06 03:43:03",
+      "postedAt": "2026-12-06T03:43:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T18:44:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1442346,7 +1442366,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T03:40:40+09:00"
+      "slowAt": "2026-12-06T03:43:45+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1470638,7 +1470658,8 @@
         "6742649",
         "6742651",
         "6742652",
-        "6742653"
+        "6742653",
+        "6742656"
       ]
     },
     "blind": {
