@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T09:28:12+00:00",
+  "updatedAt": "2026-12-05T09:29:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1409881,6 +1409881,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T09:28:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 167927,
+      "source": "dc",
+      "externalId": "cmt-11077577",
+      "title": "연예인치고 안이쁜거고 일반인은 압살임",
+      "excerpt": "송해나 여자들이 엄청 올려치는데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741928&page=1#cmt_11077577",
+      "postedLabel": "12.05 18:28:32",
+      "postedAt": "2026-12-05T18:28:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T09:29:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167928,
+      "source": "blind",
+      "externalId": "cmt-464050785",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "현숙 한기범 닮았다는글 보고 계속 한기범이 보여",
+      "author": "i********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%98%84%EC%88%99-%ED%95%9C%EA%B8%B0%EB%B2%94-%EB%8B%AE%EC%95%98%EB%8B%A4%EB%8A%94%EA%B8%80-%EB%B3%B4%EA%B3%A0-%EA%B3%84%EC%86%8D-%ED%95%9C%EA%B8%B0%EB%B2%94%EC%9D%B4-%EB%B3%B4%EC%97%AC-t81ts7el#464050785",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T18:28:54+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T09:29:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1409992,7 +1410032,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T18:25:53+09:00"
+      "slowAt": "2026-12-05T18:28:54+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1438013,7 +1438053,8 @@
         "6741907",
         "6741909",
         "6741912",
-        "6741926"
+        "6741926",
+        "6741928"
       ]
     },
     "blind": {
