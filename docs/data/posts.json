@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T22:41:18+00:00",
+  "updatedAt": "2026-12-05T22:42:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1445511,6 +1445511,45 @@
       "firstSeenAt": "2026-12-05T22:41:18+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 169743,
+      "source": "dc",
+      "externalId": "cmt-11079352",
+      "title": "맥시멈으로 잡은거야 그래서 저정도면 떡친다고 했자나 순자 돈 많다더니 완전 개뻥",
+      "excerpt": "일본 주말 200이면 떡을치는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742742&page=1#cmt_11079352",
+      "postedLabel": "12.06 07:41:42",
+      "postedAt": "2026-12-06T07:41:42+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T22:42:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 169744,
+      "source": "dc",
+      "externalId": "6742743",
+      "title": "난 광수가 방송욕심 있는 거 설마 했느데 영철이가....",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742743&page=1",
+      "postedLabel": "07:42",
+      "postedAt": "2026-12-06T07:42:24+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T22:42:44+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1445695,7 +1445734,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T07:39:25+09:00"
+      "slowAt": "2026-12-06T07:42:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1474010,6 +1474049,7 @@
         "6742718",
         "6742722",
         "6742723",
+        "6742726",
         "6742728",
         "6742730",
         "6742733",
