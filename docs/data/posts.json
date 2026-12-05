@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T06:22:22+00:00",
+  "updatedAt": "2026-12-05T06:23:24+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1396331,6 +1396331,83 @@
       "firstSeenAt": "2026-12-05T06:22:22+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 167236,
+      "source": "qoo",
+      "externalId": "4427932388",
+      "title": "근데 순자가 본인이 요리를 잘한다고 했었어?",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4427932388",
+      "postedLabel": "15:23",
+      "postedAt": "2026-12-05T15:23:00+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:23:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167237,
+      "source": "dc",
+      "externalId": "6741642",
+      "title": "영식이 영숙데려가면 부모님한테 혼날정도지",
+      "excerpt": "",
+      "author": "1212",
+      "company": "",
+      "ip": "121.65",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741642&page=1",
+      "postedLabel": "15:23",
+      "postedAt": "2026-12-05T15:23:08+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:23:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167238,
+      "source": "dc",
+      "externalId": "6741643",
+      "title": "내가 34영숙 이분을 싫어하는 이유",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741643&page=1",
+      "postedLabel": "15:23",
+      "postedAt": "2026-12-05T15:23:08+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:23:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167239,
+      "source": "dc",
+      "externalId": "cmt-11077085",
+      "title": "진짜순자야?? 에이아이 아니고?",
+      "excerpt": "생긴건 김장 50포기 혼자도 하게 생겼네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741640&page=1#cmt_11077085",
+      "postedLabel": "12.05 15:23:09",
+      "postedAt": "2026-12-05T15:23:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:23:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1442755,7 +1442832,8 @@
         "4427839888",
         "4427899398",
         "4427902508",
-        "4427920143"
+        "4427920143",
+        "4427932388"
       ]
     },
     "keep": "v2",
