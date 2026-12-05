@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T12:03:57+00:00",
+  "updatedAt": "2026-12-05T12:05:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1418106,6 +1418106,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T12:03:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 168347,
+      "source": "dc",
+      "externalId": "cmt-11077928",
+      "title": "글 맥락 이해못함? ㅋㅋ",
+      "excerpt": "나솔 영포티 마지노선은 쌈배형임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742125&page=1#cmt_11077928",
+      "postedLabel": "12.05 20:58:41",
+      "postedAt": "2026-12-05T20:58:41+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T12:05:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168348,
+      "source": "dc",
+      "externalId": "6742133",
+      "title": "난 \"노잼이\" 별로임 친구로도 두기싫어",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742133&page=1",
+      "postedLabel": "21:03",
+      "postedAt": "2026-12-05T21:03:42+09:00",
+      "views": 12,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T12:05:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168349,
+      "source": "dc",
+      "externalId": "6742134",
+      "title": "정들었던 영자에게 이별꽃 전하러가는 영철 (feat.)",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742134&page=1",
+      "postedLabel": "21:04",
+      "postedAt": "2026-12-05T21:04:15+09:00",
+      "views": 17,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T12:05:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168350,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%9D%BC%EC%82%B0%EC%97%90%EC%84%9C-33-%EC%86%8C%EA%B0%9C%ED%8C%85%EC%9D%84-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B3%B4%EB%A0%A4%EA%B3%A0-%ED%95%B4-tfme6v4e",
+      "title": "일산에서 3:3 소개팅을 만들어보려고 해!",
+      "excerpt": "연말 맞이 작은 도전을 해보려고 해. 일산, 파주, 김포, 부천, 인천에 사는 친구들 있지? 새로운 사람 만나려고 매번 서울까지 나가는 것도 은근히 힘들잖아. 우리도 가까운 동네에서 좋은 인연을 만날 수 있으면 좋겠다는 생각에 일산에서 남녀 3:3 소개팅을 기획해 봤어. 술집이 아닌 아늑한 작은 서재에서 서로의 취향과 연애 가치관을 알아가는 만남이야. 처음 만나는 사람들끼리 어색하지 않도록 프로그램도 나름 열심히 준비했어. 가벼운 자기소개와 첫인상 이야기 서로의 책과 취향 알아가기 연애 밸런스 게임 사랑과 연애 가치관",
+      "author": "m********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9D%BC%EC%82%B0%EC%97%90%EC%84%9C-33-%EC%86%8C%EA%B0%9C%ED%8C%85%EC%9D%84-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B3%B4%EB%A0%A4%EA%B3%A0-%ED%95%B4-tfme6v4e",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T21:05:13+09:00",
+      "views": 4,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-05T12:05:31+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1418217,7 +1418294,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T21:02:02+09:00"
+      "slowAt": "2026-12-05T21:05:13+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1446322,7 +1446399,8 @@
         "6742107",
         "6742109",
         "6742118",
-        "6742119"
+        "6742119",
+        "6742125"
       ]
     },
     "blind": {
