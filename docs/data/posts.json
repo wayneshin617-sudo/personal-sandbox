@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T18:21:04+00:00",
+  "updatedAt": "2026-12-05T18:22:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1441630,6 +1441630,45 @@
       "firstSeenAt": "2026-12-05T18:21:04+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 169545,
+      "source": "dc",
+      "externalId": "cmt-11078720",
+      "title": "귀여운데 ㅋㅋㅋ",
+      "excerpt": "이말까진 안하려고 했는데 사실 팔자주름도",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742468&page=4#cmt_11078720",
+      "postedLabel": "12.06 00:33:16",
+      "postedAt": "2026-12-06T00:33:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T18:22:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 169546,
+      "source": "dc",
+      "externalId": "6742649",
+      "title": "34기 사실상 주인공",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "175.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742649&page=1",
+      "postedLabel": "03:21",
+      "postedAt": "2026-12-06T03:21:44+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T18:22:04+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1441814,7 +1441853,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T03:18:43+09:00"
+      "slowAt": "2026-12-06T03:21:46+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1470021,6 +1470060,7 @@
         "6742462",
         "6742465",
         "6742467",
+        "6742468",
         "6742471",
         "6742478",
         "6742480",
@@ -1470086,6 +1470126,7 @@
         "6742597",
         "6742598",
         "6742599",
+        "6742600",
         "6742602",
         "6742603",
         "6742604",
