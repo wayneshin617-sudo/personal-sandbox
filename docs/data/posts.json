@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T10:17:07+00:00",
+  "updatedAt": "2026-12-05T10:18:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1412199,6 +1412199,65 @@
       "firstSeenAt": "2026-12-05T10:17:07+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 168045,
+      "source": "qoo",
+      "externalId": "cmt-4428135033",
+      "title": "나도 옥순한테 눈치 준 거 딱히 모르겠어; 표정관리가 원레 안되는 스타일인 거 같던데 그걸 잘했다는 건 아니지만",
+      "excerpt": "근데 영자가 그렇게 옥순 눈치 줌?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4428113668#4428135033",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T18:17:49+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:18:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168046,
+      "source": "blind",
+      "externalId": "cmt-464057057",
+      "title": "콩깍지",
+      "excerpt": "애교란 뭘까",
+      "author": "u*********",
+      "company": "H&M",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%95%A0%EA%B5%90%EB%9E%80-%EB%AD%98%EA%B9%8C-1mpo41b1#464057057",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-05T19:17:15+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:18:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168047,
+      "source": "dc",
+      "externalId": "6741977",
+      "title": "기초적인 화장술 차이도 몰랐다면 영철 잘못 맞지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741977&page=1",
+      "postedLabel": "19:18",
+      "postedAt": "2026-12-05T19:18:12+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:18:33+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1412383,7 +1412442,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T19:15:24+09:00"
+      "slowAt": "2026-12-05T19:18:15+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1440347,6 +1440406,7 @@
         "6741911",
         "6741912",
         "6741914",
+        "6741918",
         "6741926",
         "6741928",
         "6741929",
@@ -1440364,7 +1440424,8 @@
         "6741959",
         "6741960",
         "6741968",
-        "6741970"
+        "6741970",
+        "6741976"
       ]
     },
     "blind": {
