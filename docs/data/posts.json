@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T15:28:16+00:00",
+  "updatedAt": "2026-12-05T15:29:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1432189,6 +1432189,46 @@
       "firstSeenAt": "2026-12-05T15:28:16+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 169066,
+      "source": "dc",
+      "externalId": "cmt-11078696",
+      "title": "정직하게 돈벌자",
+      "excerpt": "내가 니들보단 잘생겼을듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742478&page=1#cmt_11078696",
+      "postedLabel": "12.06 00:28:01",
+      "postedAt": "2026-12-06T00:28:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T15:29:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 169067,
+      "source": "dc",
+      "externalId": "cmt-11078698",
+      "title": "네 다음 저지능",
+      "excerpt": "공감능력도 지능임",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742482&page=1#cmt_11078698",
+      "postedLabel": "12.06 00:28:27",
+      "postedAt": "2026-12-06T00:28:27+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T15:29:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1432373,7 +1432413,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T00:25:59+09:00"
+      "slowAt": "2026-12-06T00:28:59+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1460552,6 +1460592,7 @@
         "6742462",
         "6742465",
         "6742471",
+        "6742478",
         "6742482"
       ]
     },
