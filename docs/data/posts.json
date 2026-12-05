@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T06:11:51+00:00",
+  "updatedAt": "2026-12-05T06:12:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1395469,6 +1395469,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T06:11:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 167192,
+      "source": "qoo",
+      "externalId": "cmt-4427857043",
+      "title": "@1 22222222",
+      "excerpt": "영철이랑 엮이면 다 욕먹네",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4427752962#4427857043",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T14:12:23+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:12:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167193,
+      "source": "qoo",
+      "externalId": "4427920143",
+      "title": "나솔방 북적거리는 건 좋은데",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4427920143",
+      "postedLabel": "15:11",
+      "postedAt": "2026-12-05T15:11:00+09:00",
+      "views": 6,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:12:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167194,
+      "source": "dc",
+      "externalId": "6741623",
+      "title": "지팔지꼰인데 저렇게 불쌍해보이는 전문직 여출은",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "115.22",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741623&page=1",
+      "postedLabel": "15:11",
+      "postedAt": "2026-12-05T15:11:35+09:00",
+      "views": 14,
+      "recommends": 4,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:12:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167195,
+      "source": "dc",
+      "externalId": "6741625",
+      "title": "34옥순과 34영철은 서로 호감을 느꼈다는데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "183.99",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741625&page=1",
+      "postedLabel": "15:12",
+      "postedAt": "2026-12-05T15:12:11+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:12:53+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1395653,7 +1395730,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T15:09:28+09:00"
+      "slowAt": "2026-12-05T15:12:38+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1441880,7 +1441957,8 @@
         "4427838481",
         "4427839888",
         "4427899398",
-        "4427902508"
+        "4427902508",
+        "4427920143"
       ]
     },
     "keep": "v2",
