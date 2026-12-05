@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T10:54:37+00:00",
+  "updatedAt": "2026-12-05T10:55:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1414731,6 +1414731,26 @@
       "firstSeenAt": "2026-12-05T10:54:37+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 168174,
+      "source": "dc",
+      "externalId": "cmt-11077779",
+      "title": "불가능함",
+      "excerpt": "다음주 라방에서 영자 보고 뒤집어지겠네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "222.98",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742021&page=1#cmt_11077779",
+      "postedLabel": "12.05 19:54:27",
+      "postedAt": "2026-12-05T19:54:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T10:55:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1414842,7 +1414862,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T19:52:12+09:00"
+      "slowAt": "2026-12-05T19:55:24+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1442918,7 +1442938,8 @@
         "6742010",
         "6742012",
         "6742016",
-        "6742017"
+        "6742017",
+        "6742021"
       ]
     },
     "blind": {
