@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T14:05:43+00:00",
+  "updatedAt": "2026-12-05T14:07:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1425156,6 +1425156,122 @@
       "firstSeenAt": "2026-12-05T14:05:43+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 168707,
+      "source": "dc",
+      "externalId": "cmt-11078085",
+      "title": "착한게 아니고 멍청한거지 착하긴 뭐가착해",
+      "excerpt": "진짜 영자 이 얘기는 왜 한거야? 영자 심리 아는 사람?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.162",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742213&page=2#cmt_11078085",
+      "postedLabel": "12.05 22:10:37",
+      "postedAt": "2026-12-05T22:10:37+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T14:07:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168708,
+      "source": "dc",
+      "externalId": "cmt-11078138",
+      "title": "영철이 최종선택한다는말 믿고 여유있는척",
+      "excerpt": "진짜 영자 이 얘기는 왜 한거야? 영자 심리 아는 사람?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742213&page=2#cmt_11078138",
+      "postedLabel": "12.05 22:24:59",
+      "postedAt": "2026-12-05T22:24:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T14:07:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168709,
+      "source": "qoo",
+      "externalId": "4428525899",
+      "title": "다둥이 특집으로 누나많은 남자들 편견 더 커짐",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4428525899",
+      "postedLabel": "23:06",
+      "postedAt": "2026-12-05T23:06:00+09:00",
+      "views": 1,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T14:07:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168710,
+      "source": "dc",
+      "externalId": "6742315",
+      "title": "31 씨발년아 누가 더 예쁘다고 싸우지말고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742315&page=1",
+      "postedLabel": "23:06",
+      "postedAt": "2026-12-05T23:06:32+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T14:07:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168711,
+      "source": "dc",
+      "externalId": "6742316",
+      "title": "저팔계는 솔로가 맞나보네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742316&page=1",
+      "postedLabel": "23:06",
+      "postedAt": "2026-12-05T23:06:36+09:00",
+      "views": 10,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T14:07:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168712,
+      "source": "dc",
+      "externalId": "6742317",
+      "title": "요즘급증하는 신혼이혼 이란다ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742317&page=1",
+      "postedLabel": "23:06",
+      "postedAt": "2026-12-05T23:06:52+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T14:07:40+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1425340,7 +1425456,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T23:04:26+09:00"
+      "slowAt": "2026-12-05T23:07:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1453448,7 +1453564,8 @@
         "6742302",
         "6742306",
         "6742309",
-        "6742312"
+        "6742312",
+        "6742314"
       ]
     },
     "blind": {
@@ -1471927,7 +1472044,8 @@
         "4428244836",
         "4428262731",
         "4428377702",
-        "4428484533"
+        "4428484533",
+        "4428525899"
       ]
     },
     "keep": "v2",
