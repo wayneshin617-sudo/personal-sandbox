@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T03:41:22+00:00",
+  "updatedAt": "2026-12-05T03:42:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1380190,6 +1380190,122 @@
       "firstSeenAt": "2026-12-05T03:41:22+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 166415,
+      "source": "dc",
+      "externalId": "cmt-11076242",
+      "title": "지나가다보니 관심생겼을수도",
+      "excerpt": "난 데이트에서 옥순이가 영자 뺨을 쳐도 알빠인데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741213&page=3#cmt_11076242",
+      "postedLabel": "12.05 11:43:28",
+      "postedAt": "2026-12-05T11:43:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:42:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 166416,
+      "source": "dc",
+      "externalId": "6741366",
+      "title": "비율은 현숙이 제일 이상함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741366&page=1",
+      "postedLabel": "12:41",
+      "postedAt": "2026-12-05T12:41:15+09:00",
+      "views": 14,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-05T03:42:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 166417,
+      "source": "dc",
+      "externalId": "6741367",
+      "title": "옥순이는 근데 끼부리면 안됨??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741367&page=1",
+      "postedLabel": "12:41",
+      "postedAt": "2026-12-05T12:41:22+09:00",
+      "views": 9,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:42:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 166418,
+      "source": "dc",
+      "externalId": "cmt-11076549",
+      "title": "이번 기수 외모는 옥순이 1티어가 맞음",
+      "excerpt": "비율은 현숙이 제일 이상함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741366&page=1#cmt_11076549",
+      "postedLabel": "12.05 12:41:38",
+      "postedAt": "2026-12-05T12:41:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:42:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 166419,
+      "source": "dc",
+      "externalId": "6741368",
+      "title": "정숙 기분 아는데 받아들이긴 해야함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741368&page=1",
+      "postedLabel": "12:41",
+      "postedAt": "2026-12-05T12:41:50+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:42:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 166420,
+      "source": "dc",
+      "externalId": "6741369",
+      "title": "영철이 작작좀",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "183.109",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741369&page=1",
+      "postedLabel": "12:42",
+      "postedAt": "2026-12-05T12:42:04+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T03:42:22+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1380374,7 +1380490,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T12:39:03+09:00"
+      "slowAt": "2026-12-05T12:42:04+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1408044,7 +1408160,8 @@
         "6741353",
         "6741354",
         "6741356",
-        "6741365"
+        "6741365",
+        "6741366"
       ]
     },
     "blind": {
