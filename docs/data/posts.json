@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T12:14:15+00:00",
+  "updatedAt": "2026-12-05T12:15:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1418731,6 +1418731,104 @@
       "firstSeenAt": "2026-12-05T12:14:15+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 168379,
+      "source": "qoo",
+      "externalId": "cmt-4428260693",
+      "title": "눈치를 봤으니까 영자 먼저 주라고 한거임",
+      "excerpt": "옥순이 영자 눈치 본 것 같진 않잖아ㅋㅋㅋ영자가 눈치를 줬다해도ㅋㅋㅋ",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4428177509#4428260693",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T20:14:52+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T12:15:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168380,
+      "source": "dc",
+      "externalId": "cmt-11077847",
+      "title": "경순자 결혼하려나 크리스마스까지 아무것도 없으면 나가리라고 보는데",
+      "excerpt": "남사친순자 틱순자 동갑인데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742058&page=2#cmt_11077847",
+      "postedLabel": "12.05 20:18:39",
+      "postedAt": "2026-12-05T20:18:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T12:15:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168381,
+      "source": "dc",
+      "externalId": "6742147",
+      "title": "노잼이 한국에 올생각도 없으면 방송 안해야 되지않나?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742147&page=1",
+      "postedLabel": "21:14",
+      "postedAt": "2026-12-05T21:14:02+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T12:15:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168382,
+      "source": "dc",
+      "externalId": "6742148",
+      "title": "충청도새끼들이 생각보다 전라도보다 심각한새끼들임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742148&page=1",
+      "postedLabel": "21:14",
+      "postedAt": "2026-12-05T21:14:26+09:00",
+      "views": 9,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-05T12:15:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168383,
+      "source": "blind",
+      "externalId": "cmt-464072222",
+      "title": "그날 내가 남편을 음주운전 신고해서 징계먹었어 내가 할수있는 최고의 보복이었음",
+      "excerpt": "광수 보다가 펑펑 울었다",
+      "author": "n******** 작성자",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B4%91%EC%88%98-%EB%B3%B4%EB%8B%A4%EA%B0%80-%ED%8E%91%ED%8E%91-%EC%9A%B8%EC%97%88%EB%8B%A4-pxg3yidl#464072222",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T21:14:57+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T12:15:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1418842,7 +1418940,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T21:11:51+09:00"
+      "slowAt": "2026-12-05T21:14:57+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1446952,7 +1447050,8 @@
         "6742119",
         "6742125",
         "6742141",
-        "6742146"
+        "6742146",
+        "6742148"
       ]
     },
     "blind": {
