@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T17:18:24+00:00",
+  "updatedAt": "2026-12-05T17:19:24+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1438833,6 +1438833,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T17:18:24+00:00",
       "isSeed": false
+    },
+    {
+      "id": 169403,
+      "source": "qoo",
+      "externalId": "cmt-4428691790",
+      "title": "@10 사람마다 괜찮다 생각하는 기준이 다르니깐~ @9 ㅇㅎㅇㅎ! 딸딸딸 아들 조합을 순간 잊고있었음 그치 이건 어느정도 편견이 다 있지 ㅠ",
+      "excerpt": "다둥이 특집으로 누나많은 남자들 편견 더 커짐",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4428525899#4428691790",
+      "postedLabel": "",
+      "postedAt": "2026-12-06T01:19:21+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T17:19:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 169404,
+      "source": "dc",
+      "externalId": "cmt-11078880",
+      "title": "짜장 기싸움",
+      "excerpt": "정숙 광수는 서로에게 왜 저럼",
+      "author": "아가도리",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742550&page=1#cmt_11078880",
+      "postedLabel": "12.06 01:44:20",
+      "postedAt": "2026-12-06T01:44:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T17:19:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 169405,
+      "source": "dc",
+      "externalId": "6742596",
+      "title": "하여튼 34기 이 세분 너무 좋아 jpg",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742596&page=1",
+      "postedLabel": "02:18",
+      "postedAt": "2026-12-06T02:18:33+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T17:19:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 169406,
+      "source": "dc",
+      "externalId": "cmt-11078997",
+      "title": "중매 프로이면서 사회 실험 같은 프로 ㅋㅋㅋ",
+      "excerpt": "나솔은 미팅개념이라 여러명이다보니 비교가 돼서",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742590&page=1#cmt_11078997",
+      "postedLabel": "12.06 02:19:01",
+      "postedAt": "2026-12-06T02:19:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T17:19:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1439017,7 +1439096,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T02:15:55+09:00"
+      "slowAt": "2026-12-06T02:19:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1467270,7 +1467349,8 @@
         "6742586",
         "6742587",
         "6742588",
-        "6742589"
+        "6742589",
+        "6742590"
       ]
     },
     "blind": {
