@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T07:11:09+00:00",
+  "updatedAt": "2026-12-05T07:12:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1400164,6 +1400164,45 @@
       "firstSeenAt": "2026-12-05T07:11:09+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 167432,
+      "source": "dc",
+      "externalId": "6741735",
+      "title": "그럼 이건 연프였냐?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741735&page=1",
+      "postedLabel": "16:11",
+      "postedAt": "2026-12-05T16:11:23+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:12:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167433,
+      "source": "dc",
+      "externalId": "cmt-11077216",
+      "title": "너무 이쁘다 ㅋㅋㅋ",
+      "excerpt": "영자 눈에 옥순 눈 넣어봤는데 어때?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741734&page=1#cmt_11077216",
+      "postedLabel": "12.05 16:11:26",
+      "postedAt": "2026-12-05T16:11:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T07:12:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1400275,7 +1400314,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-05T16:08:40+09:00"
+      "slowAt": "2026-12-05T16:11:51+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1428209,7 +1428248,8 @@
         "6741723",
         "6741725",
         "6741726",
-        "6741733"
+        "6741733",
+        "6741734"
       ]
     },
     "blind": {
@@ -1446625,7 +1446665,8 @@
         "4427899398",
         "4427902508",
         "4427920143",
-        "4427932388"
+        "4427932388",
+        "4427985436"
       ]
     },
     "keep": "v2",
