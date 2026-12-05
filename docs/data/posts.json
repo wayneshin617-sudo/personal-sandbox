@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T04:25:20+00:00",
+  "updatedAt": "2026-12-05T04:26:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1384299,6 +1384299,65 @@
       "firstSeenAt": "2026-12-05T04:25:20+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 166625,
+      "source": "dc",
+      "externalId": "cmt-11076467",
+      "title": "ㅇㅇ걔네 맞음 106",
+      "excerpt": "31기글 진짜 정신병자같아 나솔갤은 주딱이없냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741324&page=3#cmt_11076467",
+      "postedLabel": "12.05 12:27:17",
+      "postedAt": "2026-12-05T12:27:17+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T04:26:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 166626,
+      "source": "dc",
+      "externalId": "6741458",
+      "title": "이이경 데프콘 언제부터 시니컬하게 바뀐 거냐??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741458&page=1",
+      "postedLabel": "13:25",
+      "postedAt": "2026-12-05T13:25:12+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-05T04:26:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 166627,
+      "source": "dc",
+      "externalId": "cmt-11076712",
+      "title": "제작진이 시켯겟지 - dc App",
+      "excerpt": "이이경 데프콘 언제부터 시니컬하게 바뀐 거냐??",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741458&page=1#cmt_11076712",
+      "postedLabel": "12.05 13:25:41",
+      "postedAt": "2026-12-05T13:25:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T04:26:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1384483,7 +1384542,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T13:23:39+09:00"
+      "slowAt": "2026-12-05T13:26:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1412165,6 +1412224,7 @@
         "6741313",
         "6741316",
         "6741322",
+        "6741324",
         "6741325",
         "6741327",
         "6741335",
@@ -1412195,7 +1412255,8 @@
         "6741447",
         "6741449",
         "6741452",
-        "6741456"
+        "6741456",
+        "6741458"
       ]
     },
     "blind": {
@@ -1416369,6 +1416430,7 @@
         "/kr/post/%EC%88%9C%EC%9E%90==%EB%9F%AD%ED%82%A4%EC%98%81%EC%88%99-dxhxdicf",
         "/kr/post/%EC%88%9C%EC%A0%95%EB%82%A8-%EC%98%81%EC%88%98-y4kd1prm",
         "/kr/post/%EC%88%9C%EC%B2%9C%EC%A7%80%EB%93%A4%EC%95%84-%EC%96%BC%EB%A5%B8-%EB%B6%81%ED%81%B4%EB%9F%BD-%EC%88%98%EA%B0%95%ED%95%98%EB%9F%AC-%EA%B0%80-0zy6dxui",
+        "/kr/post/%EC%88%9C%EC%B2%9C-%EC%86%94%EB%A1%9C-c8trvown",
         "/kr/post/%EC%88%A0-%EC%95%88-%EB%A7%88%EC%8B%9C%EA%B3%A0-%EC%B7%A8%ED%96%88%EB%83%90-rgimdkph",
         "/kr/post/%EC%89%A3-%EB%85%BC%EC%82%B0-%EC%84%B8%EC%A2%85-%EA%B0%80%EA%B9%9D%EC%9E%96%EC%95%84-jto50jsr",
         "/kr/post/%EC%89%AC%EB%8A%94-%EB%82%A0-18%EA%B8%B0-%EB%B3%B5%EC%8A%B5%EC%9D%B4%EB%82%98-gy22pdsn",
