@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T13:29:52+00:00",
+  "updatedAt": "2026-12-05T13:31:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1422961,6 +1422961,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T13:29:52+00:00",
       "isSeed": false
+    },
+    {
+      "id": 168595,
+      "source": "qoo",
+      "externalId": "cmt-4428372588",
+      "title": "원덬은 왜 영철도 여지준걸 인정을 못하는건데ㅋㅋㅋ",
+      "excerpt": "아니 어장이면 이성적 느낌 아니라고 말도 안한다고",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4428099768#4428372588",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T21:29:57+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T13:31:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168596,
+      "source": "dc",
+      "externalId": "6742251",
+      "title": "좀 재밌는 기수 추천좀 제발",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "183.109",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742251&page=1",
+      "postedLabel": "22:29",
+      "postedAt": "2026-12-05T22:29:46+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": 4,
+      "firstSeenAt": "2026-12-05T13:31:26+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168597,
+      "source": "dc",
+      "externalId": "cmt-11078160",
+      "title": "19",
+      "excerpt": "좀 재밌는 기수 추천좀 제발",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742251&page=1#cmt_11078160",
+      "postedLabel": "12.05 22:30:45",
+      "postedAt": "2026-12-05T22:30:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T13:31:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168598,
+      "source": "dc",
+      "externalId": "cmt-11078163",
+      "title": "난 28",
+      "excerpt": "좀 재밌는 기수 추천좀 제발",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "220.76",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742251&page=1#cmt_11078163",
+      "postedLabel": "12.05 22:31:07",
+      "postedAt": "2026-12-05T22:31:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T13:31:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1423145,7 +1423224,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T22:28:02+09:00"
+      "slowAt": "2026-12-05T22:31:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1451222,7 +1451301,8 @@
         "6742238",
         "6742242",
         "6742246",
-        "6742247"
+        "6742247",
+        "6742251"
       ]
     },
     "blind": {
