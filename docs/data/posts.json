@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T06:37:11+00:00",
+  "updatedAt": "2026-12-05T06:38:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1397325,6 +1397325,85 @@
       "firstSeenAt": "2026-12-05T06:37:11+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 167287,
+      "source": "dc",
+      "externalId": "cmt-11077006",
+      "title": "이 글쓸 시간에 검색하긋네",
+      "excerpt": "영숙이 전문대 나왔어?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.156",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741572&page=2#cmt_11077006",
+      "postedLabel": "12.05 15:00:05",
+      "postedAt": "2026-12-05T15:00:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:38:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167288,
+      "source": "dc",
+      "externalId": "cmt-11077126",
+      "title": "작약이랑 흑누나가 젤이쁜거 아님?",
+      "excerpt": "여자들 검스는 진짜 사기템이네 ㄷㄷ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741667&page=1#cmt_11077126",
+      "postedLabel": "12.05 15:37:34",
+      "postedAt": "2026-12-05T15:37:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:38:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167289,
+      "source": "dc",
+      "externalId": "6741668",
+      "title": "통피 자삭 << 무적",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741668&page=1",
+      "postedLabel": "15:37",
+      "postedAt": "2026-12-05T15:37:46+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:38:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167290,
+      "source": "blind",
+      "externalId": "cmt-464029741",
+      "title": "상철이도 추가해줘",
+      "excerpt": "광수 영수 메타인지 무엇......",
+      "author": "J*********",
+      "company": "COUPANG",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B4%91%EC%88%98-%EC%98%81%EC%88%98-%EB%A9%94%ED%83%80%EC%9D%B8%EC%A7%80-%EB%AC%B4%EC%97%87-pxmxj18q#464029741",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-05T15:37:57+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:38:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1397509,7 +1397588,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T15:34:48+09:00"
+      "slowAt": "2026-12-05T15:37:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1425353,7 +1425432,8 @@
         "6741647",
         "6741652",
         "6741661",
-        "6741662"
+        "6741662",
+        "6741667"
       ]
     },
     "blind": {
