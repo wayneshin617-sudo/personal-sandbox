@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T06:08:40+00:00",
+  "updatedAt": "2026-12-05T06:09:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1395177,6 +1395177,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-05T06:08:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 167177,
+      "source": "dc",
+      "externalId": "cmt-11077043",
+      "title": "근데 그 4명도 속내를 알고 보니 옥순이 제일 이쁘다 이러더라 옥순은 내 수준에 가능성이 없어 보여서 제외하고 그나마 가능성 높은 순자를 픽했던 것",
+      "excerpt": "초반에 순자도 퀸놀이 하다가 망한거야",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741614&page=1#cmt_11077043",
+      "postedLabel": "12.05 15:08:36",
+      "postedAt": "2026-12-05T15:08:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:09:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 167178,
+      "source": "dc",
+      "externalId": "6741615",
+      "title": "엥 이거 영자 왜케 이쁨",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.96",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741615&page=1",
+      "postedLabel": "15:09",
+      "postedAt": "2026-12-05T15:09:01+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:09:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167179,
+      "source": "dc",
+      "externalId": "6741616",
+      "title": "객관적 인생평가좀",
+      "excerpt": "",
+      "author": "ㄴㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741616&page=1",
+      "postedLabel": "15:09",
+      "postedAt": "2026-12-05T15:09:04+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:09:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 167180,
+      "source": "dc",
+      "externalId": "cmt-11077044",
+      "title": "저건 재는게 아닌데 ㅋㅋㅋ",
+      "excerpt": "초반에 순자도 퀸놀이 하다가 망한거야",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741614&page=1#cmt_11077044",
+      "postedLabel": "12.05 15:09:16",
+      "postedAt": "2026-12-05T15:09:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T06:09:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1395361,7 +1395439,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T15:06:36+09:00"
+      "slowAt": "2026-12-05T15:09:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1423182,7 +1423260,8 @@
         "6741604",
         "6741605",
         "6741608",
-        "6741609"
+        "6741609",
+        "6741614"
       ]
     },
     "blind": {
