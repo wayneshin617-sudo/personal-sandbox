@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T00:08:23+00:00",
+  "updatedAt": "2026-12-05T00:09:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1364510,6 +1364510,64 @@
       "firstSeenAt": "2026-12-05T00:08:23+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 165614,
+      "source": "dc",
+      "externalId": "6741002",
+      "title": "34영수 미안한데 실수령 월 5-600밖에 못벌거 같음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741002&page=1",
+      "postedLabel": "09:08",
+      "postedAt": "2026-12-05T09:08:19+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-05T00:09:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 165615,
+      "source": "dc",
+      "externalId": "6741003",
+      "title": "영수보고 소보로래 ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741003&page=1",
+      "postedLabel": "09:08",
+      "postedAt": "2026-12-05T09:08:46+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T00:09:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 165616,
+      "source": "dc",
+      "externalId": "cmt-11075746",
+      "title": "곰보 자국 없앨 돈도 못버는듯",
+      "excerpt": "34영수 미안한데 실수령 월 5-600밖에 못벌거 같음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6741002&page=1#cmt_11075746",
+      "postedLabel": "12.05 09:08:53",
+      "postedAt": "2026-12-05T09:08:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T00:09:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1392222,7 +1392280,8 @@
         "6740990",
         "6740996",
         "6740999",
-        "6741001"
+        "6741001",
+        "6741002"
       ]
     },
     "blind": {
