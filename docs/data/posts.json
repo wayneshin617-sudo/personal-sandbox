@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-05T11:31:53+00:00",
+  "updatedAt": "2026-12-05T11:32:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1416724,6 +1416724,84 @@
       "firstSeenAt": "2026-12-05T11:31:53+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 168276,
+      "source": "qoo",
+      "externalId": "cmt-4428211804",
+      "title": "@1 22ㅋㅋㅋ 그럼 거기서 누굴 골라야했어? 상철한텐 맘떴고 영수 별로인거 땅땅했고 영철이 자기 알아보고싶다하는거 들었으니 그나마로 고른거같은데.. 그리고 옥순이 왜 영자선택 고려해야해 나솔은 원래 그런곳인디",
+      "excerpt": "옥순이 영자 눈치 본 것 같진 않잖아ㅋㅋㅋ영자가 눈치를 줬다해도ㅋㅋㅋ",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4428177509#4428211804",
+      "postedLabel": "",
+      "postedAt": "2026-12-05T19:31:52+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T11:32:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 168277,
+      "source": "dc",
+      "externalId": "6742085",
+      "title": "어 성악하는 키작은 사람 언제 결혼함? ㄷㄷㄷ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "115.22",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742085&page=1",
+      "postedLabel": "20:32",
+      "postedAt": "2026-12-05T20:32:10+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-05T11:32:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168278,
+      "source": "dc",
+      "externalId": "6742086",
+      "title": "117이랑 88은 세뚜세뚜야?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742086&page=1",
+      "postedLabel": "20:32",
+      "postedAt": "2026-12-05T20:32:10+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T11:32:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 168279,
+      "source": "dc",
+      "externalId": "cmt-11077870",
+      "title": "순자! - dc App",
+      "excerpt": "어 성악하는 키작은 사람 언제 결혼함? ㄷㄷㄷ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742085&page=1#cmt_11077870",
+      "postedLabel": "12.05 20:32:24",
+      "postedAt": "2026-12-05T20:32:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-05T11:32:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1416908,7 +1416986,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-05T20:29:23+09:00"
+      "slowAt": "2026-12-05T20:32:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1444927,7 +1445005,8 @@
         "6742061",
         "6742064",
         "6742077",
-        "6742080"
+        "6742080",
+        "6742085"
       ]
     },
     "blind": {
