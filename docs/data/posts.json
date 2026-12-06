@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T02:14:16+00:00",
+  "updatedAt": "2026-12-06T02:15:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1452794,6 +1452794,45 @@
       "firstSeenAt": "2026-12-06T02:14:16+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 170117,
+      "source": "dc",
+      "externalId": "cmt-11079636",
+      "title": "명품은 영숙 옥순이가 제일 심함",
+      "excerpt": "연봉은 현숙정숙순자 셋이 많을텐데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742947&page=1#cmt_11079636",
+      "postedLabel": "12.06 11:14:05",
+      "postedAt": "2026-12-06T11:14:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:15:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170118,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%8D%B8%EB%B6%95%EB%82%98%EB%8B%88%EA%B9%8C-hu5tt0v3",
+      "title": "썸붕나니까",
+      "excerpt": "이제 연애도 썸도 싫다 귀찮고 맞는사람 만나기가 이렇게 어렵다니",
+      "author": "l********",
+      "company": "한화손해보험",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%8D%B8%EB%B6%95%EB%82%98%EB%8B%88%EA%B9%8C-hu5tt0v3",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T11:14:58+09:00",
+      "views": 4,
+      "recommends": 2,
+      "comments": 0,
+      "firstSeenAt": "2026-12-06T02:15:16+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1452978,7 +1453017,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T11:11:58+09:00"
+      "slowAt": "2026-12-06T11:14:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1481366,7 +1481405,8 @@
         "6742934",
         "6742939",
         "6742940",
-        "6742946"
+        "6742946",
+        "6742947"
       ]
     },
     "blind": {
