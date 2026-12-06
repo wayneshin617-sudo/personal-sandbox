@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T03:13:31+00:00",
+  "updatedAt": "2026-12-06T03:14:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1455638,6 +1455638,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T03:13:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170263,
+      "source": "dc",
+      "externalId": "cmt-11079640",
+      "title": "과시는 결핍",
+      "excerpt": "연봉은 현숙정숙순자 셋이 많을텐데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742947&page=2#cmt_11079640",
+      "postedLabel": "12.06 11:15:04",
+      "postedAt": "2026-12-06T11:15:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T03:14:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170264,
+      "source": "dc",
+      "externalId": "6743039",
+      "title": "나도 남친이랑 데이트라는것을 한번 해보고 싶다 ㅠ",
+      "excerpt": "",
+      "author": "도태한녀",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743039&page=1",
+      "postedLabel": "12:13",
+      "postedAt": "2026-12-06T12:13:32+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-06T03:14:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170265,
+      "source": "dc",
+      "externalId": "cmt-11079828",
+      "title": "한숨 자",
+      "excerpt": "나도 남친이랑 데이트라는것을 한번 해보고 싶다 ㅠ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743039&page=1#cmt_11079828",
+      "postedLabel": "12.06 12:14:12",
+      "postedAt": "2026-12-06T12:14:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T03:14:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170266,
+      "source": "blind",
+      "externalId": "cmt-464151917",
+      "title": "16 먼저보지마 16보면 다른 거 재미없음",
+      "excerpt": "나솔 요새 자주뜨길래 보려하는데",
+      "author": "I*********",
+      "company": "쿠팡풀필먼트서비스",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94-%EC%9A%94%EC%83%88-%EC%9E%90%EC%A3%BC%EB%9C%A8%EA%B8%B8%EB%9E%98-%EB%B3%B4%EB%A0%A4%ED%95%98%EB%8A%94%EB%8D%B0-n40x10r5#464151917",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T12:14:31+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T03:14:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1455822,7 +1455901,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T12:11:56+09:00"
+      "slowAt": "2026-12-06T12:14:31+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1484249,7 +1484328,8 @@
         "6743030",
         "6743031",
         "6743033",
-        "6743034"
+        "6743034",
+        "6743039"
       ]
     },
     "blind": {
