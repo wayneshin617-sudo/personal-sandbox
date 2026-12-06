@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T01:59:16+00:00",
+  "updatedAt": "2026-12-06T02:00:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1452075,6 +1452075,84 @@
       "firstSeenAt": "2026-12-06T01:59:16+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 170080,
+      "source": "qoo",
+      "externalId": "4428903394",
+      "title": "영철 되게 거절 못하는 성격이다",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4428903394",
+      "postedLabel": "10:59",
+      "postedAt": "2026-12-06T10:59:00+09:00",
+      "views": 5,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:00:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170081,
+      "source": "dc",
+      "externalId": "6742928",
+      "title": "송해나 vs 대옥순 .. 다음주 매치 기대되노",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742928&page=1",
+      "postedLabel": "10:59",
+      "postedAt": "2026-12-06T10:59:45+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:00:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170082,
+      "source": "blind",
+      "externalId": "cmt-464143621",
+      "title": "밖에서 잘생긴남자면 순자 안만남 순자도 그걸 알아서 무원 말대로 나솔이니까 적극적으로 노력하는것 같음",
+      "excerpt": "이번에 순자만 새된거네 ㅜㅜ",
+      "author": "나*******",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9D%B4%EB%B2%88%EC%97%90-%EC%88%9C%EC%9E%90%EB%A7%8C-%EC%83%88%EB%90%9C%EA%B1%B0%EB%84%A4-%E3%85%9C%E3%85%9C-lm8eq5v4#464143621",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T10:59:57+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:00:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170083,
+      "source": "blind",
+      "externalId": "cmt-464143616",
+      "title": "잘못오셨어요",
+      "excerpt": "공허하다",
+      "author": "I*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B3%B5%ED%97%88%ED%95%98%EB%8B%A4-ine82znt#464143616",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T10:59:58+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:00:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1452259,7 +1452337,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T10:56:58+09:00"
+      "slowAt": "2026-12-06T10:59:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1499148,7 +1499226,8 @@
         "4428525899",
         "4428642373",
         "4428722351",
-        "4428794997"
+        "4428794997",
+        "4428903394"
       ]
     },
     "keep": "v2",
