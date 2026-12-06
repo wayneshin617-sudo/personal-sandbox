@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T10:11:32+00:00",
+  "updatedAt": "2026-12-06T10:12:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1478192,6 +1478192,46 @@
       "firstSeenAt": "2026-12-06T10:11:32+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 171413,
+      "source": "dc",
+      "externalId": "cmt-11080802",
+      "title": "눈",
+      "excerpt": "근데 현숙은 자연아님?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.140",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743492&page=2#cmt_11080802",
+      "postedLabel": "12.06 18:34:04",
+      "postedAt": "2026-12-06T18:34:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T10:12:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171414,
+      "source": "blind",
+      "externalId": "cmt-464198338",
+      "title": "ㅇㅇ 두번이나 선택했는데 후보없냐할때 알아봤음 본인이 호감있고 좋아서 선택해 놓고는 본인 기준선 정해서 상대한테 반응 안오면 정숙같은 저런 생각하는 사람 어디에나 꼭 있음 정숙같은 유형은 인기인의 숙명이라 영호도 익숙할거임ㅋㅋ",
+      "excerpt": "정숙도 자존감 낮지",
+      "author": "u*********",
+      "company": "스타트업",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%A0%95%EC%88%99%EB%8F%84-%EC%9E%90%EC%A1%B4%EA%B0%90-%EB%82%AE%EC%A7%80-04nqgplw#464198338",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T19:12:14+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T10:12:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1478376,7 +1478416,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T19:09:14+09:00"
+      "slowAt": "2026-12-06T19:12:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1507045,6 +1507085,7 @@
         "6743483",
         "6743485",
         "6743489",
+        "6743492",
         "6743494",
         "6743503",
         "6743507",
