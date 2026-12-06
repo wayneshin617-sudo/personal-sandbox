@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T00:43:07+00:00",
+  "updatedAt": "2026-12-06T00:44:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1448304,6 +1448304,64 @@
       "firstSeenAt": "2026-12-06T00:43:07+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 169887,
+      "source": "dc",
+      "externalId": "6742828",
+      "title": "영호키가 185라고했으니",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "180.231",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742828&page=1",
+      "postedLabel": "09:43",
+      "postedAt": "2026-12-06T09:43:06+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T00:44:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 169888,
+      "source": "dc",
+      "externalId": "6742829",
+      "title": "영철이도 감아보려고 오지게 어필했지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742829&page=1",
+      "postedLabel": "09:43",
+      "postedAt": "2026-12-06T09:43:24+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T00:44:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 169889,
+      "source": "dc",
+      "externalId": "cmt-11079460",
+      "title": "어림도 없다 4영철ㄱㄱ",
+      "excerpt": "34영숙은 34영수가 딱 천생연분임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742823&page=1#cmt_11079460",
+      "postedLabel": "12.06 09:43:40",
+      "postedAt": "2026-12-06T09:43:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T00:44:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1448415,7 +1448473,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-06T09:40:48+09:00"
+      "slowAt": "2026-12-06T09:43:49+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1476827,7 +1476885,8 @@
         "6742808",
         "6742814",
         "6742819",
-        "6742821"
+        "6742821",
+        "6742823"
       ]
     },
     "blind": {
