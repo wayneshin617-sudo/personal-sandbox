@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T15:00:50+00:00",
+  "updatedAt": "2026-12-06T15:01:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1494518,6 +1494518,45 @@
       "firstSeenAt": "2026-12-06T15:00:50+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 172247,
+      "source": "dc",
+      "externalId": "cmt-11081751",
+      "title": "뭐 잘못한 사람임?",
+      "excerpt": "어차피 나르는 결혼 하나 안 하나 똑같아 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744016&page=1#cmt_11081751",
+      "postedLabel": "12.07 00:01:26",
+      "postedAt": "2026-12-07T00:01:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T15:01:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 172248,
+      "source": "dc",
+      "externalId": "6744018",
+      "title": "남자가 무심하게 뱉는 말들도 최승자 시처럼 꾹꾹 눌러쓸듯",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744018&page=1",
+      "postedLabel": "00:01",
+      "postedAt": "2026-12-07T00:01:28+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T15:01:58+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1523570,7 +1523609,8 @@
         "6743997",
         "6744002",
         "6744004",
-        "6744008"
+        "6744008",
+        "6744016"
       ]
     },
     "blind": {
