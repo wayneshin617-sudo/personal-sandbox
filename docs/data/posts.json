@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T13:06:44+00:00",
+  "updatedAt": "2026-12-06T13:07:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1486597,6 +1486597,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T13:06:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 171842,
+      "source": "dc",
+      "externalId": "cmt-11081397",
+      "title": "딴사진 가져와",
+      "excerpt": "현숙이가 왜 존예인지 알려줘?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.135",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743629&page=3#cmt_11081397",
+      "postedLabel": "12.06 22:05:10",
+      "postedAt": "2026-12-06T22:05:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:07:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171843,
+      "source": "dc",
+      "externalId": "6743792",
+      "title": "현숙이네 회사는 얼굴보고 뽑나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743792&page=1",
+      "postedLabel": "22:06",
+      "postedAt": "2026-12-06T22:06:43+09:00",
+      "views": 32,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:07:53+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1515540,6 +1515579,7 @@
         "6743697",
         "6743698",
         "6743705",
+        "6743709",
         "6743711",
         "6743716",
         "6743719",
@@ -1515559,7 +1515599,8 @@
         "6743770",
         "6743780",
         "6743781",
-        "6743785"
+        "6743785",
+        "6743789"
       ]
     },
     "blind": {
