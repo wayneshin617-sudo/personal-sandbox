@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T04:36:45+00:00",
+  "updatedAt": "2026-12-06T04:37:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1460694,6 +1460694,84 @@
       "firstSeenAt": "2026-12-06T04:36:45+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 170521,
+      "source": "dc",
+      "externalId": "6743152",
+      "title": "순자는 영수는 왜 또 언팔함?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743152&page=1",
+      "postedLabel": "13:36",
+      "postedAt": "2026-12-06T13:36:37+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T04:37:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170522,
+      "source": "dc",
+      "externalId": "6743153",
+      "title": "소개팅시 질문 모음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.29",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743153&page=1",
+      "postedLabel": "13:36",
+      "postedAt": "2026-12-06T13:36:40+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T04:37:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170523,
+      "source": "dc",
+      "externalId": "cmt-11080103",
+      "title": "두달에 한번 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "영호는 현숙한테 정성들여 브리핑해봤자",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743151&page=1#cmt_11080103",
+      "postedLabel": "12.06 13:37:12",
+      "postedAt": "2026-12-06T13:37:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T04:37:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170524,
+      "source": "blind",
+      "externalId": "cmt-464160930",
+      "title": "본인도 모르는 열등감, 자격지심, 신포도 내려쳐서 먹혔던 이쁜 여자들은 몇 번 만나봤을지라도 이쁘고 똑똑한 여자는 못 만나지 안 통하니까",
+      "excerpt": "영수 저렇게 객관화못하고 남평가하는 심리",
+      "author": "g********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%88%98-%EC%A0%80%EB%A0%87%EA%B2%8C-%EA%B0%9D%EA%B4%80%ED%99%94%EB%AA%BB%ED%95%98%EA%B3%A0-%EB%82%A8%ED%8F%89%EA%B0%80%ED%95%98%EB%8A%94-%EC%8B%AC%EB%A6%AC-5xiub3di#464160930",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T13:37:29+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T04:37:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1460878,7 +1460956,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T13:34:28+09:00"
+      "slowAt": "2026-12-06T13:37:29+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1489359,7 +1489437,8 @@
         "6743145",
         "6743146",
         "6743147",
-        "6743149"
+        "6743149",
+        "6743151"
       ]
     },
     "blind": {
