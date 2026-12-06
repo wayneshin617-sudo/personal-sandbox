@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T11:34:21+00:00",
+  "updatedAt": "2026-12-06T11:35:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1481580,6 +1481580,105 @@
       "firstSeenAt": "2026-12-06T11:34:21+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 171586,
+      "source": "qoo",
+      "externalId": "cmt-4429366022",
+      "title": "은은하이",
+      "excerpt": "현숙 영호 꿀노잼이네",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4428088497#4429366022",
+      "postedLabel": "",
+      "postedAt": "2026-12-06T19:34:22+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T11:35:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171587,
+      "source": "dc",
+      "externalId": "cmt-11081010",
+      "title": "무매력",
+      "excerpt": "영호 설렘",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743665&page=1#cmt_11081010",
+      "postedLabel": "12.06 20:34:25",
+      "postedAt": "2026-12-06T20:34:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T11:35:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171588,
+      "source": "dc",
+      "externalId": "cmt-11081011",
+      "title": "도쿄남 한국에 사냐?? 일본에 사냐??",
+      "excerpt": "영호 설렘",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743665&page=1#cmt_11081011",
+      "postedLabel": "12.06 20:34:36",
+      "postedAt": "2026-12-06T20:34:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T11:35:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171589,
+      "source": "dc",
+      "externalId": "6743667",
+      "title": "순자 돈없어서 일본못간다는건 좀ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.172",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743667&page=1",
+      "postedLabel": "20:34",
+      "postedAt": "2026-12-06T20:34:45+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T11:35:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171590,
+      "source": "blind",
+      "externalId": "cmt-464210782",
+      "title": "이건데 이걸 갈구고 있더고 생각하는 사람들은 대체 어느 세계관에 살고 있는건지..",
+      "excerpt": "순자 영숙 이때 너무 무서움",
+      "author": "영**",
+      "company": "효성중공업",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%88%9C%EC%9E%90-%EC%98%81%EC%88%99-%EC%9D%B4%EB%95%8C-%EB%84%88%EB%AC%B4-%EB%AC%B4%EC%84%9C%EC%9B%80-2bav24sj#464210782",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T20:35:03+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T11:35:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1481764,7 +1481863,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T20:32:02+09:00"
+      "slowAt": "2026-12-06T20:35:03+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1510474,6 +1510573,7 @@
         "6743582",
         "6743586",
         "6743591",
+        "6743592",
         "6743595",
         "6743596",
         "6743598",
@@ -1510493,7 +1510593,8 @@
         "6743653",
         "6743658",
         "6743659",
-        "6743664"
+        "6743664",
+        "6743665"
       ]
     },
     "blind": {
