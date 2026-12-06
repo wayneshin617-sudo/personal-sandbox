@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T09:32:20+00:00",
+  "updatedAt": "2026-12-06T09:33:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1476325,6 +1476325,66 @@
       "firstSeenAt": "2026-12-06T09:32:20+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 171318,
+      "source": "dc",
+      "externalId": "cmt-11080661",
+      "title": "무릎개박살",
+      "excerpt": "여자 뽕은 남자 깔창이랑 똑같은거 아니냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743433&page=2#cmt_11080661",
+      "postedLabel": "12.06 17:37:04",
+      "postedAt": "2026-12-06T17:37:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T09:33:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171319,
+      "source": "dc",
+      "externalId": "cmt-11080716",
+      "title": "초대 못받았지 수준이 안맞으니 ㅋㅋ",
+      "excerpt": "상철 결혼에 순자 경수 결혼식 안갔네",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "125.249",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743343&page=4#cmt_11080716",
+      "postedLabel": "12.06 17:58:45",
+      "postedAt": "2026-12-06T17:58:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T09:33:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171320,
+      "source": "dc",
+      "externalId": "cmt-11080799",
+      "title": "창업아 학생은 쫌..",
+      "excerpt": "지역카페에 서창업 목격기 봤는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743516&page=1#cmt_11080799",
+      "postedLabel": "12.06 18:32:49",
+      "postedAt": "2026-12-06T18:32:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T09:33:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1476509,7 +1476569,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T18:30:02+09:00"
+      "slowAt": "2026-12-06T18:33:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1505144,6 +1505204,7 @@
         "6743428",
         "6743429",
         "6743430",
+        "6743433",
         "6743436",
         "6743438",
         "6743443",
@@ -1505165,7 +1505226,8 @@
         "6743509",
         "6743510",
         "6743512",
-        "6743514"
+        "6743514",
+        "6743516"
       ]
     },
     "blind": {
