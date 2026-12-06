@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T14:29:23+00:00",
+  "updatedAt": "2026-12-06T14:30:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1491755,6 +1491755,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T14:29:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 172106,
+      "source": "dc",
+      "externalId": "cmt-11081521",
+      "title": "순천지 ㅋㅋ",
+      "excerpt": "귀국은 했고 인별보니 혈압은오르고 그러니",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "121.133",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743837&page=3#cmt_11081521",
+      "postedLabel": "12.06 22:32:04",
+      "postedAt": "2026-12-06T22:32:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T14:30:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 172107,
+      "source": "dc",
+      "externalId": "cmt-11081691",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "그 기수 단체샷 딱 이느낌",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "115.138",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743947&page=1#cmt_11081691",
+      "postedLabel": "12.06 23:29:33",
+      "postedAt": "2026-12-06T23:29:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T14:30:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1491939,7 +1491979,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T23:26:44+09:00"
+      "slowAt": "2026-12-06T23:30:05+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1520775,7 +1520815,8 @@
         "6743933",
         "6743937",
         "6743940",
-        "6743941"
+        "6743941",
+        "6743947"
       ]
     },
     "blind": {
