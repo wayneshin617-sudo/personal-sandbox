@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T06:11:46+00:00",
+  "updatedAt": "2026-12-06T06:13:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1465688,6 +1465688,103 @@
       "firstSeenAt": "2026-12-06T06:11:46+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 170775,
+      "source": "dc",
+      "externalId": "cmt-11080243",
+      "title": "옥순이는 너무 연예인 같이 예뻐서 자기랑은 안되겠다 싶어서 접었다는 거 보면 첫인상은 2순위한테 간거 같은데 옥순이 자기 선택하니까 옥순으로 올인한 거 같다",
+      "excerpt": "영수는 옥순 자존감 채워주고 날개를 달아주니",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743189&page=2#cmt_11080243",
+      "postedLabel": "12.06 14:57:13",
+      "postedAt": "2026-12-06T14:57:13+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T06:13:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170776,
+      "source": "dc",
+      "externalId": "6743251",
+      "title": "보험영수 부잣집 아들이잖아",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743251&page=1",
+      "postedLabel": "15:11",
+      "postedAt": "2026-12-06T15:11:33+09:00",
+      "views": 29,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-06T06:13:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170777,
+      "source": "dc",
+      "externalId": "cmt-11080279",
+      "title": "유학보다 키높이 수술을... - dc App",
+      "excerpt": "보험영수 부잣집 아들이잖아",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.221",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743251&page=1#cmt_11080279",
+      "postedLabel": "12.06 15:12:13",
+      "postedAt": "2026-12-06T15:12:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T06:13:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170778,
+      "source": "dc",
+      "externalId": "6743252",
+      "title": "영호가 서울 살았으면 게임 끝",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743252&page=1",
+      "postedLabel": "15:12",
+      "postedAt": "2026-12-06T15:12:26+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T06:13:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170779,
+      "source": "dc",
+      "externalId": "6743253",
+      "title": "군대가 좆같은 이유 중 하나",
+      "excerpt": "",
+      "author": "ㅁㅇㄹ스굉ㄹ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743253&page=1",
+      "postedLabel": "15:12",
+      "postedAt": "2026-12-06T15:12:32+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T06:13:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1465872,7 +1465969,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T15:10:04+09:00"
+      "slowAt": "2026-12-06T15:12:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1494410,7 +1494507,8 @@
         "6743245",
         "6743247",
         "6743248",
-        "6743249"
+        "6743249",
+        "6743251"
       ]
     },
     "blind": {
