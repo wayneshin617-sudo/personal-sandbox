@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T10:41:44+00:00",
+  "updatedAt": "2026-12-06T10:43:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1479031,6 +1479031,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T10:41:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 171456,
+      "source": "dc",
+      "externalId": "6743600",
+      "title": "농식아",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743600&page=1",
+      "postedLabel": "19:41",
+      "postedAt": "2026-12-06T19:41:56+09:00",
+      "views": 13,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T10:43:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171457,
+      "source": "dc",
+      "externalId": "6743601",
+      "title": "항상 느끼지만 여자들 치마 입는거",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.107",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743601&page=1",
+      "postedLabel": "19:42",
+      "postedAt": "2026-12-06T19:42:01+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T10:43:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171458,
+      "source": "blind",
+      "externalId": "/kr/post/%EB%82%A8%EC%B6%9C%EB%93%A4%EC%9D%80-%EA%B0%80%EC%A1%B1%EB%93%A4-%EB%A7%90%EC%A2%80-%EB%93%A4%EC%96%B4%EB%9D%BC-%EC%98%81%EC%B2%A0%EB%8F%99%EC%83%9D%EB%82%98%EB%8C%80%EC%A7%80%EB%A7%88%EB%9D%BC-%EC%83%81%EC%B2%A0%EA%BA%BC%EB%93%9C%EB%9F%AD%EB%8C%80%EC%A7%80%EB%A7%88%EB%9D%BC-0emu78fz",
+      "title": "남출들은 가족들 말좀 들어라. 영철동생\"나대지마라\" 상철\"꺼드럭대지마라\"",
+      "excerpt": "정답지를 줬는데도 말을 안듣노 어휴",
+      "author": "9******",
+      "company": "서울특별시교육청",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%A8%EC%B6%9C%EB%93%A4%EC%9D%80-%EA%B0%80%EC%A1%B1%EB%93%A4-%EB%A7%90%EC%A2%80-%EB%93%A4%EC%96%B4%EB%9D%BC-%EC%98%81%EC%B2%A0%EB%8F%99%EC%83%9D%EB%82%98%EB%8C%80%EC%A7%80%EB%A7%88%EB%9D%BC-%EC%83%81%EC%B2%A0%EA%BA%BC%EB%93%9C%EB%9F%AD%EB%8C%80%EC%A7%80%EB%A7%88%EB%9D%BC-0emu78fz",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T19:42:54+09:00",
+      "views": 0,
+      "recommends": 1,
+      "comments": 0,
+      "firstSeenAt": "2026-12-06T10:43:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171459,
+      "source": "blind",
+      "externalId": "cmt-464202876",
+      "title": "지난번 정숙 포함 3대1 데이트때도 그렇고 순자랑 영숙 이럴 때 죽이 잘 맞는듯ㅋㅋ.",
+      "excerpt": "순자 영숙 이때 너무 무서움",
+      "author": "i*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%88%9C%EC%9E%90-%EC%98%81%EC%88%99-%EC%9D%B4%EB%95%8C-%EB%84%88%EB%AC%B4-%EB%AC%B4%EC%84%9C%EC%9B%80-2bav24sj#464202876",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T19:42:54+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T10:43:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1479142,7 +1479219,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-06T19:40:01+09:00"
+      "slowAt": "2026-12-06T19:42:54+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1507916,7 +1507993,8 @@
         "6743582",
         "6743591",
         "6743595",
-        "6743596"
+        "6743596",
+        "6743598"
       ]
     },
     "blind": {
