@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T11:37:20+00:00",
+  "updatedAt": "2026-12-06T11:38:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1481856,6 +1481856,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T11:37:20+00:00",
       "isSeed": false
+    },
+    {
+      "id": 171600,
+      "source": "dc",
+      "externalId": "6743671",
+      "title": "34 순자는 마지막 데이트 상철이나 선택하지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743671&page=1",
+      "postedLabel": "20:37",
+      "postedAt": "2026-12-06T20:37:16+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-06T11:38:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171601,
+      "source": "dc",
+      "externalId": "cmt-11081021",
+      "title": "소신있게 했다 하자ㅜㅜ - dc App",
+      "excerpt": "34 순자는 마지막 데이트 상철이나 선택하지",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.227",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743671&page=1#cmt_11081021",
+      "postedLabel": "12.06 20:37:50",
+      "postedAt": "2026-12-06T20:37:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T11:38:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1482040,7 +1482079,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T20:35:03+09:00"
+      "slowAt": "2026-12-06T20:38:03+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1510773,7 +1510812,8 @@
         "6743659",
         "6743664",
         "6743665",
-        "6743667"
+        "6743667",
+        "6743671"
       ]
     },
     "blind": {
