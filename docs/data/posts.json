@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T07:49:04+00:00",
+  "updatedAt": "2026-12-06T07:50:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1470688,6 +1470688,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T07:49:04+00:00",
       "isSeed": false
+    },
+    {
+      "id": 171030,
+      "source": "dc",
+      "externalId": "6743366",
+      "title": "옥순이 그래도 영철이한테 가서 다행이아",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743366&page=1",
+      "postedLabel": "16:49",
+      "postedAt": "2026-12-06T16:49:17+09:00",
+      "views": 23,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-06T07:50:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171031,
+      "source": "dc",
+      "externalId": "cmt-11080538",
+      "title": "옥순의 선택을 존중해야지",
+      "excerpt": "옥순이 그래도 영철이한테 가서 다행이아",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743366&page=1#cmt_11080538",
+      "postedLabel": "12.06 16:49:56",
+      "postedAt": "2026-12-06T16:49:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T07:50:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171032,
+      "source": "dc",
+      "externalId": "6743367",
+      "title": "이제 늙은 여자들은 결혼을 못하는 시대임 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743367&page=1",
+      "postedLabel": "16:50",
+      "postedAt": "2026-12-06T16:50:10+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T07:50:41+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1470872,7 +1470930,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T16:47:12+09:00"
+      "slowAt": "2026-12-06T16:50:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1499462,7 +1499520,8 @@
         "6743345",
         "6743350",
         "6743351",
-        "6743358"
+        "6743358",
+        "6743366"
       ]
     },
     "blind": {
