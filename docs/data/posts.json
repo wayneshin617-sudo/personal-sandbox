@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T01:47:10+00:00",
+  "updatedAt": "2026-12-06T01:48:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1451067,6 +1451067,103 @@
       "firstSeenAt": "2026-12-06T01:47:10+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 170029,
+      "source": "dc",
+      "externalId": "cmt-11079483",
+      "title": "영식 순자? 순자 치워ㅠㅠ 벨붕이잖아",
+      "excerpt": "도쿄간잽이 때문에 영식인생망함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742836&page=2#cmt_11079483",
+      "postedLabel": "12.06 09:53:29",
+      "postedAt": "2026-12-06T09:53:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T01:48:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170030,
+      "source": "dc",
+      "externalId": "cmt-11079489",
+      "title": "영식이가 순자를 왜 만나야되노?",
+      "excerpt": "도쿄간잽이 때문에 영식인생망함",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.227",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742836&page=2#cmt_11079489",
+      "postedLabel": "12.06 09:59:15",
+      "postedAt": "2026-12-06T09:59:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T01:48:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170031,
+      "source": "dc",
+      "externalId": "6742914",
+      "title": "영숙 고독정식 먹고 분량실종되서 덜까였다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742914&page=1",
+      "postedLabel": "10:47",
+      "postedAt": "2026-12-06T10:47:04+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T01:48:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170032,
+      "source": "dc",
+      "externalId": "6742915",
+      "title": "취집을 하고 싶었으며 러닝크루 말고 요리를 배웠어야지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742915&page=1",
+      "postedLabel": "10:48",
+      "postedAt": "2026-12-06T10:48:01+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T01:48:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170033,
+      "source": "dc",
+      "externalId": "6742916",
+      "title": "다음주 예고 '차라리 손을 뽀개고 퇴소할걸'",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742916&page=1",
+      "postedLabel": "10:48",
+      "postedAt": "2026-12-06T10:48:01+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T01:48:36+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1451251,7 +1451348,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T10:45:23+09:00"
+      "slowAt": "2026-12-06T10:48:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1479624,7 +1479721,8 @@
         "6742896",
         "6742897",
         "6742904",
-        "6742908"
+        "6742908",
+        "6742913"
       ]
     },
     "blind": {
