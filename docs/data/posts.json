@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T00:45:07+00:00",
+  "updatedAt": "2026-12-06T00:46:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1448400,6 +1448400,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T00:45:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 169892,
+      "source": "dc",
+      "externalId": "cmt-11079463",
+      "title": "그런 듯",
+      "excerpt": "영호186영철180상철180광수170영식176",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742831&page=1#cmt_11079463",
+      "postedLabel": "12.06 09:44:56",
+      "postedAt": "2026-12-06T09:44:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T00:46:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1448584,7 +1448604,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T09:42:49+09:00"
+      "slowAt": "2026-12-06T09:45:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1476924,7 +1476944,8 @@
         "6742814",
         "6742819",
         "6742821",
-        "6742823"
+        "6742823",
+        "6742831"
       ]
     },
     "blind": {
