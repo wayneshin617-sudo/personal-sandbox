@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T10:31:32+00:00",
+  "updatedAt": "2026-12-06T10:32:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1478701,6 +1478701,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T10:31:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 171439,
+      "source": "dc",
+      "externalId": "6743589",
+      "title": "근데 옥순이 영자 무시 했다는게 말이 안되는게",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743589&page=1",
+      "postedLabel": "19:32",
+      "postedAt": "2026-12-06T19:32:14+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T10:32:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1478885,7 +1478904,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T19:29:46+09:00"
+      "slowAt": "2026-12-06T19:32:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1507530,6 +1507549,7 @@
         "6743428",
         "6743429",
         "6743430",
+        "6743432",
         "6743433",
         "6743436",
         "6743438",
