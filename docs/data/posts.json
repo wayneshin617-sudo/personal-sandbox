@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T01:56:16+00:00",
+  "updatedAt": "2026-12-06T01:57:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1451617,6 +1451617,25 @@
       "firstSeenAt": "2026-12-06T01:56:16+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 170057,
+      "source": "dc",
+      "externalId": "6742925",
+      "title": "남자는 왜 등신 같은 애들만 나오고 여자는 약아빠진 나르 꽃뱀들만 나오냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742925&page=1",
+      "postedLabel": "10:56",
+      "postedAt": "2026-12-06T10:56:12+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T01:57:16+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1451801,7 +1451820,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T10:53:58+09:00"
+      "slowAt": "2026-12-06T10:56:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1480180,7 +1480199,8 @@
         "6742908",
         "6742913",
         "6742918",
-        "6742920"
+        "6742920",
+        "6742924"
       ]
     },
     "blind": {
