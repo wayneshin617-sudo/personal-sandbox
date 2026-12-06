@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T06:06:07+00:00",
+  "updatedAt": "2026-12-06T06:07:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1465509,6 +1465509,65 @@
       "comments": 0,
       "firstSeenAt": "2026-12-06T06:06:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170766,
+      "source": "qoo",
+      "externalId": "cmt-4429070901",
+      "title": "@6 @7 ㅇㅎ.......어쩐지 마음이 그렇게 막 엄청 약한건 같진 않은데 유독 영자한테 거절을 제대로 못하길래 대체 왜 저러지 했음",
+      "excerpt": "영철 되게 거절 못하는 성격이다",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4428903394#4429070901",
+      "postedLabel": "",
+      "postedAt": "2026-12-06T14:07:26+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T06:07:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170767,
+      "source": "dc",
+      "externalId": "cmt-11080268",
+      "title": "꺼드럭대다 다놓침",
+      "excerpt": "상철이 옥순이 경쟁상대 없을땐 잡은 물고기 취급하고",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743247&page=1#cmt_11080268",
+      "postedLabel": "12.06 15:05:55",
+      "postedAt": "2026-12-06T15:05:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T06:07:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170768,
+      "source": "dc",
+      "externalId": "6743250",
+      "title": "여자들은 월 300버는 남자 호감이지?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743250&page=1",
+      "postedLabel": "15:07",
+      "postedAt": "2026-12-06T15:07:07+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T06:07:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1465693,7 +1465752,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T15:04:26+09:00"
+      "slowAt": "2026-12-06T15:07:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1494227,7 +1494286,8 @@
         "6743236",
         "6743241",
         "6743244",
-        "6743245"
+        "6743245",
+        "6743247"
       ]
     },
     "blind": {
@@ -1503601,6 +1503661,7 @@
         "/kr/post/%EC%A0%95%EC%88%99-%EA%B4%91%EC%88%98-%EA%B4%80%EA%B3%84%EC%97%90-%EB%AA%B0%EC%9E%85-%E3%84%B4%E3%84%B4-0ov8icj0",
         "/kr/post/%EC%A0%95%EC%88%99-%EA%B4%91%EC%88%98-%EC%96%BC%EA%B5%B4%ED%95%A9-%EB%8C%80%EB%B0%95-%EC%9E%98%EC%96%B4%EC%9A%B8%EB%A6%BC-q3xbq3au",
         "/kr/post/%EC%A0%95%EC%88%99-%EA%B4%91%EC%88%98-%EC%9D%84%EC%9D%98-%EC%97%B0%EC%95%A0-%EB%9A%9D%EB%94%B1-%ED%95%9C%ED%8E%B8%EC%9D%B4%EB%84%A4-xpn6weat",
+        "/kr/post/%EC%A0%95%EC%88%99-%EA%B7%80%EC%97%AC%EC%9A%B4-%ED%8E%B8-%EB%A7%9E%EC%9D%8C-em1e6ocn",
         "/kr/post/%EC%A0%95%EC%88%99-%EA%B7%B8-%EB%8F%8C%EB%8F%8C%EC%8B%B1-%EB%B3%80%ED%98%B8%EC%82%AC-%ED%8F%AC%EC%A7%80%EC%85%98%EC%9E%84-%E3%85%A0-zqgkp5t0",
         "/kr/post/%EC%A0%95%EC%88%99-%EA%B7%BC%EB%8D%B0-%EC%99%9C-%EC%95%88%EC%94%BB%EC%9D%8C-kn5l1aok",
         "/kr/post/%EC%A0%95%EC%88%99-%EA%BC%B4%EB%B0%9B%EC%95%84%EC%84%9C-%EC%9D%BC%EB%B6%80%EB%9F%AC-%EB%B0%98%EB%8C%80%EB%A1%9C-%EB%A7%90%ED%95%98%EB%8A%94%EA%B1%B0%EC%A7%80-%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B-2f4jc3ct",
