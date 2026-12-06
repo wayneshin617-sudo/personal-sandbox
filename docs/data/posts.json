@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T23:49:00+00:00",
+  "updatedAt": "2026-12-06T23:50:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1505299,6 +1505299,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T23:49:00+00:00",
       "isSeed": false
+    },
+    {
+      "id": 172798,
+      "source": "dc",
+      "externalId": "cmt-11082598",
+      "title": "엿들으려고 조용히 불끄고 숨어서 저런거지 ㅋㅋㅋ",
+      "excerpt": "문 뒤에서 저러고 있는 거 새삼 웃기네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744320&page=1#cmt_11082598",
+      "postedLabel": "12.07 08:49:19",
+      "postedAt": "2026-12-07T08:49:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T23:50:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 172799,
+      "source": "dc",
+      "externalId": "cmt-11082599",
+      "title": "참고로 밑에 그리려나 그림 보고 글 적는 거임 마음이 아파서 후기 못 남기겠다나 어쨌다나",
+      "excerpt": "문 뒤에서 저러고 있는 거 새삼 웃기네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744320&page=1#cmt_11082599",
+      "postedLabel": "12.07 08:49:36",
+      "postedAt": "2026-12-07T08:49:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T23:50:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1534502,7 +1534542,8 @@
         "6744308",
         "6744310",
         "6744312",
-        "6744317"
+        "6744317",
+        "6744320"
       ]
     },
     "blind": {
