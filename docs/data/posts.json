@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T13:20:56+00:00",
+  "updatedAt": "2026-12-06T13:21:56+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1487321,6 +1487321,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T13:20:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 171879,
+      "source": "dc",
+      "externalId": "6743817",
+      "title": "옥순 압도적으로 이쁘네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.213",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743817&page=1",
+      "postedLabel": "22:20",
+      "postedAt": "2026-12-06T22:20:43+09:00",
+      "views": 22,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:21:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171880,
+      "source": "dc",
+      "externalId": "6743818",
+      "title": "나솔 나온 사람들이 경순이랑 엮이고 싶겠냐 ??",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.133",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743818&page=1",
+      "postedLabel": "22:21",
+      "postedAt": "2026-12-06T22:21:16+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:21:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171881,
+      "source": "dc",
+      "externalId": "cmt-11081476",
+      "title": "진심 500억 있어도 줘도 안 가짐",
+      "excerpt": "여자들은 송해나가 이쁘다고 생각할수 있는데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "107.151",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743814&page=1#cmt_11081476",
+      "postedLabel": "12.06 22:21:35",
+      "postedAt": "2026-12-06T22:21:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:21:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171882,
+      "source": "blind",
+      "externalId": "cmt-464228668",
+      "title": "근데 사람 죽은 건 촬영 중의 일이었어.. 편집이랑은 상관없었음.",
+      "excerpt": "나솔 남피디 참 악랄하다",
+      "author": "!*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94-%EB%82%A8%ED%94%BC%EB%94%94-%EC%B0%B8-%EC%95%85%EB%9E%84%ED%95%98%EB%8B%A4-2lelzcoj#464228668",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T22:21:39+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:21:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1487505,7 +1487583,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T22:18:24+09:00"
+      "slowAt": "2026-12-06T22:21:39+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1516295,7 +1516373,8 @@
         "6743800",
         "6743802",
         "6743806",
-        "6743813"
+        "6743813",
+        "6743814"
       ]
     },
     "blind": {
