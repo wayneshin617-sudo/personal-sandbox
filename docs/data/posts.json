@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T21:50:13+00:00",
+  "updatedAt": "2026-12-06T21:52:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1503002,6 +1503002,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T21:50:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 172680,
+      "source": "dc",
+      "externalId": "cmt-11082435",
+      "title": "또 전라도야?",
+      "excerpt": "전문대 역대급 아웃풋이네",
+      "author": "송해나",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744100&page=3#cmt_11082435",
+      "postedLabel": "12.07 06:15:17",
+      "postedAt": "2026-12-07T06:15:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T21:52:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 172681,
+      "source": "dc",
+      "externalId": "cmt-11082465",
+      "title": "편의점 먹방전 하루종일 삿포로 맛집투어한건 쏙뺐네 ㅋㅋ",
+      "excerpt": "일본가서 편의점송년회 vs 대부도 굴파티",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744233&page=1#cmt_11082465",
+      "postedLabel": "12.07 06:51:50",
+      "postedAt": "2026-12-07T06:51:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T21:52:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 172682,
+      "source": "blind",
+      "externalId": "cmt-464268289",
+      "title": "넌씨눈 겁나 많넼ㅋㅋㅋ 옥순이 한 짓은 너 못생겨서 챙김 못 받아서 모두가 인지하도록 남자한테 챙겨줘~라고 도장찍은거다 못생긴 사람한테 대놓고 못생겼다고 안하는데 너 못생겼어 라고 말한 거",
+      "excerpt": "옥순이 욕먹는 이유가 도대체 뭐임???",
+      "author": "1******",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C%EC%9D%B4-%EC%9A%95%EB%A8%B9%EB%8A%94-%EC%9D%B4%EC%9C%A0%EA%B0%80-%EB%8F%84%EB%8C%80%EC%B2%B4-%EB%AD%90%EC%9E%84-kmyn2tzq#464268289",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-07T06:51:57+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T21:52:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1503186,7 +1503246,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T06:48:57+09:00"
+      "slowAt": "2026-12-07T06:51:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1532113,6 +1532173,7 @@
         "6744096",
         "6744097",
         "6744099",
+        "6744100",
         "6744101",
         "6744102",
         "6744104",
@@ -1532171,7 +1532232,8 @@
         "6744227",
         "6744228",
         "6744230",
-        "6744231"
+        "6744231",
+        "6744233"
       ]
     },
     "blind": {
