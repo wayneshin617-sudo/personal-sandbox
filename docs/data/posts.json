@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T01:42:47+00:00",
+  "updatedAt": "2026-12-06T01:45:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1450912,6 +1450912,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T01:42:47+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170021,
+      "source": "dc",
+      "externalId": "6742908",
+      "title": "영수욕하고 괴롭히지마라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742908&page=1",
+      "postedLabel": "10:44",
+      "postedAt": "2026-12-06T10:44:05+09:00",
+      "views": 26,
+      "recommends": 2,
+      "comments": 2,
+      "firstSeenAt": "2026-12-06T01:45:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170022,
+      "source": "dc",
+      "externalId": "cmt-11079593",
+      "title": "영숙도 저기 껴야지 - dc App",
+      "excerpt": "영수욕하고 괴롭히지마라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "218.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742908&page=1#cmt_11079593",
+      "postedLabel": "12.06 10:44:26",
+      "postedAt": "2026-12-06T10:44:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T01:45:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170023,
+      "source": "dc",
+      "externalId": "cmt-11079594",
+      "title": "빨때 머노ㅋ",
+      "excerpt": "영수욕하고 괴롭히지마라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742908&page=1#cmt_11079594",
+      "postedLabel": "12.06 10:44:28",
+      "postedAt": "2026-12-06T10:44:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T01:45:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170024,
+      "source": "dc",
+      "externalId": "6742909",
+      "title": "슈데권 쓸테니 명품가방 사달라는년은",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742909&page=1",
+      "postedLabel": "10:44",
+      "postedAt": "2026-12-06T10:44:29+09:00",
+      "views": 10,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T01:45:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170025,
+      "source": "dc",
+      "externalId": "6742910",
+      "title": "과시는 결핍이다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742910&page=1",
+      "postedLabel": "10:45",
+      "postedAt": "2026-12-06T10:45:23+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T01:45:40+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1451096,7 +1451193,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T10:42:30+09:00"
+      "slowAt": "2026-12-06T10:45:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1479468,7 +1479565,8 @@
         "6742892",
         "6742896",
         "6742897",
-        "6742904"
+        "6742904",
+        "6742908"
       ]
     },
     "blind": {
