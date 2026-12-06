@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T02:29:15+00:00",
+  "updatedAt": "2026-12-06T02:30:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1453527,6 +1453527,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T02:29:15+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170155,
+      "source": "dc",
+      "externalId": "cmt-11079683",
+      "title": "밖에 좀 다녀 그럼 보여",
+      "excerpt": "명품인 건 어떻게 알아봤냐니까",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742977&page=1#cmt_11079683",
+      "postedLabel": "12.06 11:29:35",
+      "postedAt": "2026-12-06T11:29:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:30:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170156,
+      "source": "blind",
+      "externalId": "cmt-464146881",
+      "title": "상철이 능력남인 경우 거의 없지않았나... 영철,영호처럼 잘난애들보다 편한 인상이 더 끌리는 건 이해됨",
+      "excerpt": "투표글 옥순이 첫인상 상철 픽한거 진심이다/아니다 투표",
+      "author": "l*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C%EC%9D%B4-%EC%B2%AB%EC%9D%B8%EC%83%81-%EC%83%81%EC%B2%A0-%ED%94%BD%ED%95%9C%EA%B1%B0-%EC%A7%84%EC%8B%AC%EC%9D%B4%EB%8B%A4%EC%95%84%EB%8B%88%EB%8B%A4-jdpurspf#464146881",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T11:29:58+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:30:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1453711,7 +1453751,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T11:26:58+09:00"
+      "slowAt": "2026-12-06T11:29:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1482109,7 +1482149,8 @@
         "6742962",
         "6742963",
         "6742968",
-        "6742972"
+        "6742972",
+        "6742977"
       ]
     },
     "blind": {
