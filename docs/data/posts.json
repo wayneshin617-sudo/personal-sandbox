@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T14:49:03+00:00",
+  "updatedAt": "2026-12-06T14:50:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1493535,6 +1493535,46 @@
       "firstSeenAt": "2026-12-06T14:49:03+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 172197,
+      "source": "dc",
+      "externalId": "cmt-11081607",
+      "title": "짭새들 뇌물도 혼자 다쳐먹으면 탈남",
+      "excerpt": "혼자 다 처먹으려고 하니까 탈이 나는 거임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743867&page=3#cmt_11081607",
+      "postedLabel": "12.06 22:56:14",
+      "postedAt": "2026-12-06T22:56:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T14:50:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 172198,
+      "source": "blind",
+      "externalId": "cmt-464243603",
+      "title": "그냥 햇반에 참치 비벼먹고 살게요",
+      "excerpt": "솔직히 영철 부럽다",
+      "author": "R*****",
+      "company": "삼성전자",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%86%94%EC%A7%81%ED%9E%88-%EC%98%81%EC%B2%A0-%EB%B6%80%EB%9F%BD%EB%8B%A4-rnmjkk3h#464243603",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T23:49:44+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T14:50:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1493719,7 +1493759,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T23:46:32+09:00"
+      "slowAt": "2026-12-06T23:49:44+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1522550,6 +1522590,7 @@
         "6743863",
         "6743864",
         "6743866",
+        "6743867",
         "6743872",
         "6743877",
         "6743878",
