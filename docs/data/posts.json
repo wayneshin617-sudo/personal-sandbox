@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T02:26:17+00:00",
+  "updatedAt": "2026-12-06T02:27:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1453392,6 +1453392,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T02:26:17+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170148,
+      "source": "dc",
+      "externalId": "6742973",
+      "title": "난 명품짭도 구분못함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742973&page=1",
+      "postedLabel": "11:26",
+      "postedAt": "2026-12-06T11:26:41+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:27:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170149,
+      "source": "blind",
+      "externalId": "cmt-464146540",
+      "title": "썸붕 왜 남",
+      "excerpt": "썸붕나니까",
+      "author": "굴러온도로롤",
+      "company": "비공개",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%8D%B8%EB%B6%95%EB%82%98%EB%8B%88%EA%B9%8C-hu5tt0v3#464146540",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T11:26:58+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:27:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1453576,7 +1453615,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T11:23:58+09:00"
+      "slowAt": "2026-12-06T11:26:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1481972,7 +1482011,8 @@
         "6742948",
         "6742954",
         "6742962",
-        "6742963"
+        "6742963",
+        "6742968"
       ]
     },
     "blind": {
