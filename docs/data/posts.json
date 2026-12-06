@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T08:06:07+00:00",
+  "updatedAt": "2026-12-06T08:07:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1471884,6 +1471884,45 @@
       "firstSeenAt": "2026-12-06T08:06:07+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 171091,
+      "source": "dc",
+      "externalId": "cmt-11080589",
+      "title": "성형전이 더 존예인건 뭔경우냐",
+      "excerpt": "막판에 옥순 선택 덕분에 sbs plus 국장님 싱글벙글",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743392&page=1#cmt_11080589",
+      "postedLabel": "12.06 17:05:57",
+      "postedAt": "2026-12-06T17:05:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T08:07:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171092,
+      "source": "dc",
+      "externalId": "6743397",
+      "title": "반박불가) 34정숙은 만찢녀임",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743397&page=1",
+      "postedLabel": "17:06",
+      "postedAt": "2026-12-06T17:06:01+09:00",
+      "views": 5,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T08:07:08+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1472068,7 +1472107,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T17:03:35+09:00"
+      "slowAt": "2026-12-06T17:06:50+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1500667,7 +1500706,8 @@
         "6743380",
         "6743385",
         "6743386",
-        "6743389"
+        "6743389",
+        "6743392"
       ]
     },
     "blind": {
