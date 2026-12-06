@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T01:39:53+00:00",
+  "updatedAt": "2026-12-06T01:41:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1450775,6 +1450775,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T01:39:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170014,
+      "source": "blind",
+      "externalId": "cmt-464140858",
+      "title": "샷다맨 놓친다는거",
+      "excerpt": "영자.. 영자.. 놓친다는 표현이 맞나?",
+      "author": "i********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%9E%90-%EC%98%81%EC%9E%90-%EB%86%93%EC%B9%9C%EB%8B%A4%EB%8A%94-%ED%91%9C%ED%98%84%EC%9D%B4-%EB%A7%9E%EB%82%98-mm3v4lq3#464140858",
+      "postedLabel": "7분",
+      "postedAt": "2026-12-06T10:34:02+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T01:41:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170015,
+      "source": "dc",
+      "externalId": "6742905",
+      "title": "간호사 그리고 실습을 무슨 1000시간 나가더만",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742905&page=1",
+      "postedLabel": "10:39",
+      "postedAt": "2026-12-06T10:39:40+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T01:41:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170016,
+      "source": "dc",
+      "externalId": "cmt-11079585",
+      "title": "빌런의 법칙 우는년이 썅년이다",
+      "excerpt": "꼭 빌런들이 움",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742904&page=1#cmt_11079585",
+      "postedLabel": "12.06 10:40:01",
+      "postedAt": "2026-12-06T10:40:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T01:41:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170017,
+      "source": "dc",
+      "externalId": "6742906",
+      "title": "학원 꽁짜로 다녀놓고 커서 한다는 짓이 명품사는거임 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742906&page=1",
+      "postedLabel": "10:40",
+      "postedAt": "2026-12-06T10:40:42+09:00",
+      "views": 2,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T01:41:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170018,
+      "source": "dc",
+      "externalId": "cmt-11079587",
+      "title": "상대방 이용하기 위해 우는거다",
+      "excerpt": "꼭 빌런들이 움",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742904&page=1#cmt_11079587",
+      "postedLabel": "12.06 10:40:50",
+      "postedAt": "2026-12-06T10:40:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T01:41:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1450886,7 +1450984,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-06T10:38:08+09:00"
+      "slowAt": "2026-12-06T10:41:02+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1479329,7 +1479427,8 @@
         "6742888",
         "6742892",
         "6742896",
-        "6742897"
+        "6742897",
+        "6742904"
       ]
     },
     "blind": {
