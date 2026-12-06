@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T02:52:48+00:00",
+  "updatedAt": "2026-12-06T02:54:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1454740,6 +1454740,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T02:52:48+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170217,
+      "source": "dc",
+      "externalId": "cmt-11079773",
+      "title": "북클럽 신청도 안했던데 무슨 ㅋㅋ 그치만 개추는 누름 ㅋㅋ",
+      "excerpt": "31경순커플 하객 이사람은 꼭 갈듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743012&page=1#cmt_11079773",
+      "postedLabel": "12.06 11:52:54",
+      "postedAt": "2026-12-06T11:52:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:54:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170218,
+      "source": "dc",
+      "externalId": "6743016",
+      "title": "인테리어 졸부? 형제 많은거에서 이미 끝남",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743016&page=1",
+      "postedLabel": "11:53",
+      "postedAt": "2026-12-06T11:53:16+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:54:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170219,
+      "source": "dc",
+      "externalId": "6743017",
+      "title": "보험팔이 가스라이팅 잘할것같음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743017&page=1",
+      "postedLabel": "11:53",
+      "postedAt": "2026-12-06T11:53:34+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:54:06+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1454924,7 +1454982,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T11:51:13+09:00"
+      "slowAt": "2026-12-06T11:53:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1483340,7 +1483398,8 @@
         "6743001",
         "6743003",
         "6743009",
-        "6743010"
+        "6743010",
+        "6743012"
       ]
     },
     "blind": {
