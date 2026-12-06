@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T00:39:07+00:00",
+  "updatedAt": "2026-12-06T00:40:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1448130,6 +1448130,45 @@
       "firstSeenAt": "2026-12-06T00:39:07+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 169878,
+      "source": "dc",
+      "externalId": "6742823",
+      "title": "34영숙은 34영수가 딱 천생연분임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742823&page=1",
+      "postedLabel": "09:39",
+      "postedAt": "2026-12-06T09:39:09+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T00:40:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 169879,
+      "source": "dc",
+      "externalId": "cmt-11079452",
+      "title": "맨날 거울보면서 오버질하는 꼬라지 하고는",
+      "excerpt": "아 씨발 이갤은 하루라도 두씨발년 혐짤을 안보는적이 없네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742819&page=1#cmt_11079452",
+      "postedLabel": "12.06 09:39:28",
+      "postedAt": "2026-12-06T09:39:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T00:40:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1448314,7 +1448353,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T09:36:48+09:00"
+      "slowAt": "2026-12-06T09:39:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1476651,7 +1476690,8 @@
         "6742793",
         "6742798",
         "6742808",
-        "6742814"
+        "6742814",
+        "6742819"
       ]
     },
     "blind": {
