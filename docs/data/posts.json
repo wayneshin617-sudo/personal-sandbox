@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T08:56:57+00:00",
+  "updatedAt": "2026-12-06T08:58:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1474414,6 +1474414,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T08:56:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 171220,
+      "source": "dc",
+      "externalId": "cmt-11080708",
+      "title": "치과의사가 그런데 그 성형이 어려울 수 있다고 함",
+      "excerpt": "영자는 잇몸만 손보면돼",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.85",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743457&page=1#cmt_11080708",
+      "postedLabel": "12.06 17:56:49",
+      "postedAt": "2026-12-06T17:56:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T08:58:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171221,
+      "source": "dc",
+      "externalId": "6743459",
+      "title": "영호가 ㅈㄴ 우월하긴하다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743459&page=1",
+      "postedLabel": "17:57",
+      "postedAt": "2026-12-06T17:57:03+09:00",
+      "views": 16,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T08:58:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171222,
+      "source": "dc",
+      "externalId": "6743460",
+      "title": "동창이 영자 코했다고했잖아",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743460&page=1",
+      "postedLabel": "17:57",
+      "postedAt": "2026-12-06T17:57:17+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T08:58:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171223,
+      "source": "dc",
+      "externalId": "6743461",
+      "title": "영자 눈가로가 길어서 쌍수하면 드라마틱하게",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743461&page=1",
+      "postedLabel": "17:57",
+      "postedAt": "2026-12-06T17:57:28+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T08:58:04+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1503232,7 +1503309,8 @@
         "6743449",
         "6743452",
         "6743454",
-        "6743455"
+        "6743455",
+        "6743457"
       ]
     },
     "blind": {
