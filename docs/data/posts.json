@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T08:32:08+00:00",
+  "updatedAt": "2026-12-06T08:33:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1473431,6 +1473431,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T08:32:08+00:00",
       "isSeed": false
+    },
+    {
+      "id": 171170,
+      "source": "dc",
+      "externalId": "cmt-11080508",
+      "title": "나라도 안간다",
+      "excerpt": "상철 결혼에 순자 경수 결혼식 안갔네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743343&page=2#cmt_11080508",
+      "postedLabel": "12.06 16:41:26",
+      "postedAt": "2026-12-06T16:41:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T08:33:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171171,
+      "source": "dc",
+      "externalId": "cmt-11080526",
+      "title": "영숙 옥순이 안간게 더이상함",
+      "excerpt": "상철 결혼에 순자 경수 결혼식 안갔네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743343&page=2#cmt_11080526",
+      "postedLabel": "12.06 16:46:34",
+      "postedAt": "2026-12-06T16:46:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T08:33:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1473615,7 +1473655,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T17:29:38+09:00"
+      "slowAt": "2026-12-06T17:32:51+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1502209,6 +1502249,7 @@
         "6743335",
         "6743339",
         "6743342",
+        "6743343",
         "6743345",
         "6743350",
         "6743351",
