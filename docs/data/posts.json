@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T02:11:16+00:00",
+  "updatedAt": "2026-12-06T02:12:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1452659,6 +1452659,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T02:11:16+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170110,
+      "source": "dc",
+      "externalId": "6742942",
+      "title": "순자 문신 쉴드치는년들은 대체 뭐임 ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742942&page=1",
+      "postedLabel": "11:11",
+      "postedAt": "2026-12-06T11:11:00+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:12:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170111,
+      "source": "dc",
+      "externalId": "6742943",
+      "title": "이은해만 봐도 흙녀는 걸러야함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742943&page=1",
+      "postedLabel": "11:11",
+      "postedAt": "2026-12-06T11:11:09+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:12:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170112,
+      "source": "dc",
+      "externalId": "cmt-11079629",
+      "title": "자기가 운이 좋아서 학원 공짜로 다닌게 더 큰데 어째 가난에만 꽂혀가지고 가난하고 8자매라고 다 은혜를 베풀지않음 어른들도 애들이 처지가 안좋다하면 무시하는 사람도 많음",
+      "excerpt": "영숙은 중학교때부터 가난팔이로 학원 꽁짜로 다님",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742940&page=1#cmt_11079629",
+      "postedLabel": "12.06 11:11:31",
+      "postedAt": "2026-12-06T11:11:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:12:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1452843,7 +1452901,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T11:08:58+09:00"
+      "slowAt": "2026-12-06T11:11:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1481229,7 +1481287,8 @@
         "6742925",
         "6742926",
         "6742934",
-        "6742939"
+        "6742939",
+        "6742940"
       ]
     },
     "blind": {
