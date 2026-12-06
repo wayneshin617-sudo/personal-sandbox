@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T03:36:45+00:00",
+  "updatedAt": "2026-12-06T03:37:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1456934,6 +1456934,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T03:36:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170329,
+      "source": "dc",
+      "externalId": "cmt-11079736",
+      "title": "나이 마흔에 막내라서 서러웠다고 징징거리는게 상식적으로 이해가 ㅋㅋㅋ - dc App",
+      "excerpt": "난 그래도 영숙 잘풀렸음 좋겠다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742985&page=2#cmt_11079736",
+      "postedLabel": "12.06 11:41:22",
+      "postedAt": "2026-12-06T11:41:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T03:37:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170330,
+      "source": "dc",
+      "externalId": "cmt-11079887",
+      "title": "ㅋㅋㅋㅋㅋ",
+      "excerpt": "옥순은 하는데 해나줌은 못하는것",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743064&page=1#cmt_11079887",
+      "postedLabel": "12.06 12:36:47",
+      "postedAt": "2026-12-06T12:36:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T03:37:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170331,
+      "source": "blind",
+      "externalId": "cmt-464154470",
+      "title": "얼굴만을 왜처보는데. 뭐 얼굴만 둥둥 떠다니냐?",
+      "excerpt": "외모 현숙보다 순자가 더 낫지 않아?",
+      "author": "i********* 작성자",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%99%B8%EB%AA%A8-%ED%98%84%EC%88%99%EB%B3%B4%EB%8B%A4-%EC%88%9C%EC%9E%90%EA%B0%80-%EB%8D%94-%EB%82%AB%EC%A7%80-%EC%95%8A%EC%95%84-5241qlop#464154470",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T12:37:28+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T03:37:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1457118,7 +1457178,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T12:34:29+09:00"
+      "slowAt": "2026-12-06T12:37:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1485539,6 +1485599,7 @@
         "6742981",
         "6742983",
         "6742984",
+        "6742985",
         "6742990",
         "6742991",
         "6742992",
@@ -1485560,7 +1485621,8 @@
         "6743051",
         "6743056",
         "6743058",
-        "6743062"
+        "6743062",
+        "6743064"
       ]
     },
     "blind": {
