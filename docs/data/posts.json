@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T08:46:13+00:00",
+  "updatedAt": "2026-12-06T08:47:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1473865,6 +1473865,45 @@
       "firstSeenAt": "2026-12-06T08:46:13+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 171192,
+      "source": "dc",
+      "externalId": "cmt-11080678",
+      "title": "그냥 원시인같은데",
+      "excerpt": "영자 키도 크네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743443&page=1#cmt_11080678",
+      "postedLabel": "12.06 17:46:08",
+      "postedAt": "2026-12-06T17:46:08+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T08:47:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171193,
+      "source": "dc",
+      "externalId": "6743445",
+      "title": "영자가 이뻤으면 진짜 밸붕인데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743445&page=1",
+      "postedLabel": "17:47",
+      "postedAt": "2026-12-06T17:47:02+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T08:47:20+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1473976,7 +1474015,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-06T17:43:49+09:00"
+      "slowAt": "2026-12-06T17:47:02+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1502649,6 +1502688,7 @@
         "6743347",
         "6743350",
         "6743351",
+        "6743357",
         "6743358",
         "6743366",
         "6743367",
