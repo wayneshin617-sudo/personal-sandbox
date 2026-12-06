@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T11:45:20+00:00",
+  "updatedAt": "2026-12-06T11:47:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1482232,6 +1482232,26 @@
       "firstSeenAt": "2026-12-06T11:45:20+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 171619,
+      "source": "dc",
+      "externalId": "cmt-11081046",
+      "title": "영자 무조건 나온다",
+      "excerpt": "34기 불참자 예상해준다.",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743676&page=1#cmt_11081046",
+      "postedLabel": "12.06 20:46:20",
+      "postedAt": "2026-12-06T20:46:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T11:47:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1482416,7 +1482436,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T20:44:02+09:00"
+      "slowAt": "2026-12-06T20:47:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1511153,7 +1511173,8 @@
         "6743667",
         "6743671",
         "6743673",
-        "6743675"
+        "6743675",
+        "6743676"
       ]
     },
     "blind": {
