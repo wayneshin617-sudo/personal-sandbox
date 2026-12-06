@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T00:15:38+00:00",
+  "updatedAt": "2026-12-06T00:19:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1447297,6 +1447297,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T00:15:38+00:00",
       "isSeed": false
+    },
+    {
+      "id": 169835,
+      "source": "dc",
+      "externalId": "cmt-11079428",
+      "title": "가난하면 안낳는게 맞지",
+      "excerpt": "난 부모 원망할때 진짜 업소녀 느낌 났음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742793&page=1#cmt_11079428",
+      "postedLabel": "12.06 09:17:05",
+      "postedAt": "2026-12-06T09:17:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T00:19:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 169836,
+      "source": "blind",
+      "externalId": "cmt-464133219",
+      "title": "찔리냐?ㅋㅋㅋ 아님 너도 영수처럼 하고다니면서 저게 으아 나는 테토다 남자답다 이염병떨고 다니지?ㅋㅋㅋㅋ",
+      "excerpt": "영수 ㅅㅁㅁ 나 유흥 ㅈㄴ다닐 것 같음....",
+      "author": "l******** 작성자",
+      "company": "국민은행",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%88%98-%E3%85%85%E3%85%81%E3%85%81-%EB%82%98-%EC%9C%A0%ED%9D%A5-%E3%85%88%E3%84%B4%EB%8B%A4%EB%8B%90-%EA%B2%83-%EA%B0%99%EC%9D%8C-t6jfykcd#464133219",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-06T09:17:49+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T00:19:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 169837,
+      "source": "dc",
+      "externalId": "6742795",
+      "title": "한 직장에 1년이상 다녀본적 없는 쓰레기들이 16년차 영숙 까네 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "180.67",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742795&page=1",
+      "postedLabel": "09:18",
+      "postedAt": "2026-12-06T09:18:24+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T00:19:07+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1447481,7 +1447540,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T09:15:20+09:00"
+      "slowAt": "2026-12-06T09:18:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1475814,7 +1475873,8 @@
         "6742775",
         "6742778",
         "6742783",
-        "6742785"
+        "6742785",
+        "6742793"
       ]
     },
     "blind": {
