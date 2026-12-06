@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T23:56:00+00:00",
+  "updatedAt": "2026-12-06T23:57:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1505664,6 +1505664,45 @@
       "firstSeenAt": "2026-12-06T23:56:00+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 172817,
+      "source": "dc",
+      "externalId": "6744338",
+      "title": "럽스타 실수로 유출 어떻게함?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744338&page=1",
+      "postedLabel": "08:55",
+      "postedAt": "2026-12-07T08:55:51+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T23:57:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 172818,
+      "source": "dc",
+      "externalId": "cmt-11082605",
+      "title": "존나 이쁘긴 하네",
+      "excerpt": "마운자로를 조지나 안조지나",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "210.95",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744335&page=1#cmt_11082605",
+      "postedLabel": "12.07 08:56:16",
+      "postedAt": "2026-12-07T08:56:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T23:57:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1505775,7 +1505814,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-07T08:53:43+09:00"
+      "slowAt": "2026-12-07T08:56:43+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1534869,7 +1534908,8 @@
         "6744312",
         "6744317",
         "6744320",
-        "6744326"
+        "6744326",
+        "6744335"
       ]
     },
     "blind": {
