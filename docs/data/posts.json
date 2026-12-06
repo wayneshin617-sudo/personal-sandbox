@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T05:25:05+00:00",
+  "updatedAt": "2026-12-06T05:27:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1463800,6 +1463800,45 @@
       "recommends": 0,
       "comments": null,
       "firstSeenAt": "2026-12-06T05:25:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170679,
+      "source": "dc",
+      "externalId": "6743207",
+      "title": "걍 백날 말해도 모름 J리그 가와사키만 봐도",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "210.106",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743207&page=1",
+      "postedLabel": "14:26",
+      "postedAt": "2026-12-06T14:26:19+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T05:27:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170680,
+      "source": "blind",
+      "externalId": "cmt-464164275",
+      "title": "상위 80%맞음. 10명중 8명 ㅇㅇ",
+      "excerpt": "돌싱앤모쏠 조지같은 애들은",
+      "author": "i******** 작성자",
+      "company": "한국철도공사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%8F%8C%EC%8B%B1%EC%95%A4%EB%AA%A8%EC%8F%A0-%EC%A1%B0%EC%A7%80%EA%B0%99%EC%9D%80-%EC%95%A0%EB%93%A4%EC%9D%80-gp6a2xkr#464164275",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T14:26:50+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T05:27:07+00:00",
       "isSeed": false,
       "kind": "reply"
     }
