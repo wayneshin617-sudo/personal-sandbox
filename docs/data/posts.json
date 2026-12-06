@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T12:45:03+00:00",
+  "updatedAt": "2026-12-06T12:46:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1485563,6 +1485563,84 @@
       "firstSeenAt": "2026-12-06T12:45:03+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 171789,
+      "source": "dc",
+      "externalId": "6743754",
+      "title": "나솔 돌싱 여출 1티어",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743754&page=1",
+      "postedLabel": "21:44",
+      "postedAt": "2026-12-06T21:44:55+09:00",
+      "views": 17,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T12:46:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171790,
+      "source": "dc",
+      "externalId": "6743755",
+      "title": "연애남매나 봐야지 옥순아 순자 그만욕해 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743755&page=1",
+      "postedLabel": "21:45",
+      "postedAt": "2026-12-06T21:45:13+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T12:46:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171791,
+      "source": "dc",
+      "externalId": "cmt-11081291",
+      "title": "한없이 가볍긴 하네, 상황에 따라 조석으로 말 바꾸고 ㅉㅉ",
+      "excerpt": "영철이 진짜 LEGEND네 ㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.85",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743752&page=1#cmt_11081291",
+      "postedLabel": "12.06 21:45:40",
+      "postedAt": "2026-12-06T21:45:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T12:46:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171792,
+      "source": "blind",
+      "externalId": "cmt-464222263",
+      "title": "아직 마흔이 아니시라고?ㄷㄷ",
+      "excerpt": "돌싱앤모솔 현무 얘는",
+      "author": "p*******",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%8F%8C%EC%8B%B1%EC%95%A4%EB%AA%A8%EC%86%94-%ED%98%84%EB%AC%B4-%EC%96%98%EB%8A%94-1itsdd6b#464222263",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T21:45:45+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T12:46:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1485747,7 +1485825,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T21:42:22+09:00"
+      "slowAt": "2026-12-06T21:45:45+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1514510,7 +1514588,8 @@
         "6743735",
         "6743739",
         "6743743",
-        "6743744"
+        "6743744",
+        "6743752"
       ]
     },
     "blind": {
