@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T06:48:53+00:00",
+  "updatedAt": "2026-12-06T06:49:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1467380,6 +1467380,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T06:48:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170861,
+      "source": "dc",
+      "externalId": "cmt-11080363",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "열철은 너무 이랬다저랬다 가벼움",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743276&page=1#cmt_11080363",
+      "postedLabel": "12.06 15:48:56",
+      "postedAt": "2026-12-06T15:48:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T06:49:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170862,
+      "source": "dc",
+      "externalId": "cmt-11080364",
+      "title": "다른 남출도 마찬가지 ㅋ",
+      "excerpt": "열철은 너무 이랬다저랬다 가벼움",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743276&page=1#cmt_11080364",
+      "postedLabel": "12.06 15:49:26",
+      "postedAt": "2026-12-06T15:49:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T06:49:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1467564,7 +1467604,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T15:46:29+09:00"
+      "slowAt": "2026-12-06T15:49:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1496118,7 +1496158,8 @@
         "6743265",
         "6743269",
         "6743270",
-        "6743273"
+        "6743273",
+        "6743276"
       ]
     },
     "blind": {
