@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T12:53:44+00:00",
+  "updatedAt": "2026-12-06T12:54:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1486070,6 +1486070,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T12:53:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 171815,
+      "source": "dc",
+      "externalId": "cmt-11081091",
+      "title": "영자 불쌍해",
+      "excerpt": "(기괴) 스트레스 받을수록 웃는 여자",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743688&page=2#cmt_11081091",
+      "postedLabel": "12.06 20:58:12",
+      "postedAt": "2026-12-06T20:58:12+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T12:54:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171816,
+      "source": "dc",
+      "externalId": "6743771",
+      "title": "이분 왤케 트젠같지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743771&page=1",
+      "postedLabel": "21:53",
+      "postedAt": "2026-12-06T21:53:47+09:00",
+      "views": 18,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T12:54:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171817,
+      "source": "dc",
+      "externalId": "cmt-11081320",
+      "title": "근데 순자 본인이 선택한것도 있어 ㅋㅋ",
+      "excerpt": "영호는 처음부터 인기남이 목표였을지도",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743770&page=1#cmt_11081320",
+      "postedLabel": "12.06 21:53:55",
+      "postedAt": "2026-12-06T21:53:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T12:54:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1515005,6 +1515064,7 @@
         "6743681",
         "6743684",
         "6743687",
+        "6743688",
         "6743690",
         "6743692",
         "6743698",
@@ -1515024,7 +1515084,8 @@
         "6743758",
         "6743761",
         "6743766",
-        "6743768"
+        "6743768",
+        "6743770"
       ]
     },
     "blind": {
