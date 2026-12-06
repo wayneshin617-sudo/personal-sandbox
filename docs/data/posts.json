@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T13:58:35+00:00",
+  "updatedAt": "2026-12-06T13:59:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1489606,6 +1489606,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T13:58:35+00:00",
       "isSeed": false
+    },
+    {
+      "id": 171996,
+      "source": "blind",
+      "externalId": "cmt-464231574",
+      "title": "일안하고 주부하고싶다는 뜻",
+      "excerpt": "사람은 언제까지 열심히 살아야 하긴 죽을때 까지 열심히 살아야지",
+      "author": "잉***",
+      "company": "서울특별시",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%82%AC%EB%9E%8C%EC%9D%80-%EC%96%B8%EC%A0%9C%EA%B9%8C%EC%A7%80-%EC%97%B4%EC%8B%AC%ED%9E%88-%EC%82%B4%EC%95%84%EC%95%BC-%ED%95%98%EA%B8%B4-%EC%A3%BD%EC%9D%84%EB%95%8C-%EA%B9%8C%EC%A7%80-%EC%97%B4%EC%8B%AC%ED%9E%88-%EC%82%B4%EC%95%84%EC%95%BC%EC%A7%80-v3lno8ht#464231574",
+      "postedLabel": "22분",
+      "postedAt": "2026-12-06T22:37:24+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:59:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171997,
+      "source": "blind",
+      "externalId": "cmt-464233611",
+      "title": "취집하고 싶대",
+      "excerpt": "사람은 언제까지 열심히 살아야 하긴 죽을때 까지 열심히 살아야지",
+      "author": "m******",
+      "company": "SK하이닉스",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%82%AC%EB%9E%8C%EC%9D%80-%EC%96%B8%EC%A0%9C%EA%B9%8C%EC%A7%80-%EC%97%B4%EC%8B%AC%ED%9E%88-%EC%82%B4%EC%95%84%EC%95%BC-%ED%95%98%EA%B8%B4-%EC%A3%BD%EC%9D%84%EB%95%8C-%EA%B9%8C%EC%A7%80-%EC%97%B4%EC%8B%AC%ED%9E%88-%EC%82%B4%EC%95%84%EC%95%BC%EC%A7%80-v3lno8ht#464233611",
+      "postedLabel": "11분",
+      "postedAt": "2026-12-06T22:48:24+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:59:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171998,
+      "source": "dc",
+      "externalId": "6743882",
+      "title": "빌런 찌질이끼리 만난걸로 꺼드럭대는구나",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743882&page=1",
+      "postedLabel": "22:58",
+      "postedAt": "2026-12-06T22:58:35+09:00",
+      "views": 14,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:59:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171999,
+      "source": "dc",
+      "externalId": "cmt-11081613",
+      "title": "나솔전체 다 비정상이고 순자경수만 정상이라고??ㅋㅋ 계속 그러고살어 그럼",
+      "excerpt": "정상인들이면 30대이후 인연에 저렇게 집착안해",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743880&page=1#cmt_11081613",
+      "postedLabel": "12.06 22:59:19",
+      "postedAt": "2026-12-06T22:59:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:59:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1518601,7 +1518680,8 @@
         "6743866",
         "6743872",
         "6743877",
-        "6743878"
+        "6743878",
+        "6743880"
       ]
     },
     "blind": {
