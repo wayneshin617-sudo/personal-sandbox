@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T04:03:45+00:00",
+  "updatedAt": "2026-12-06T04:04:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1458906,6 +1458906,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T04:03:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170430,
+      "source": "dc",
+      "externalId": "cmt-11079875",
+      "title": "잘맞을거같애 - dc App",
+      "excerpt": "보험영수 엄청 잘 살듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "218.153",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743032&page=2#cmt_11079875",
+      "postedLabel": "12.06 12:32:15",
+      "postedAt": "2026-12-06T12:32:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T04:04:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170431,
+      "source": "dc",
+      "externalId": "6743115",
+      "title": "송해나 한혜진은 얼굴도 별론데 여성성도 없음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.239",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743115&page=1",
+      "postedLabel": "13:04",
+      "postedAt": "2026-12-06T13:04:03+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T04:04:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170432,
+      "source": "dc",
+      "externalId": "cmt-11079983",
+      "title": "까는게 아니라 오히려 직업적으로 높게 대우해주는건데? 그런좋은직업인데도 그런행동하는게 신기하다는거지",
+      "excerpt": "나솔보면 의사,전문직등이 저렇게 ㅂㅅ일수가있나싶음",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.65",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743111&page=1#cmt_11079983",
+      "postedLabel": "12.06 13:04:06",
+      "postedAt": "2026-12-06T13:04:06+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T04:04:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1459090,7 +1459149,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T13:01:28+09:00"
+      "slowAt": "2026-12-06T13:04:29+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1487530,6 +1487589,7 @@
         "6743028",
         "6743030",
         "6743031",
+        "6743032",
         "6743033",
         "6743034",
         "6743039",
