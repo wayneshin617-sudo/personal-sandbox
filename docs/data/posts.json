@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T05:03:06+00:00",
+  "updatedAt": "2026-12-06T05:04:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1462506,6 +1462506,83 @@
       "firstSeenAt": "2026-12-06T05:03:06+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 170613,
+      "source": "dc",
+      "externalId": "6743180",
+      "title": "나 남잔데 술담배 아예 안한다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "221.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743180&page=1",
+      "postedLabel": "14:02",
+      "postedAt": "2026-12-06T14:02:51+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T05:04:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170614,
+      "source": "dc",
+      "externalId": "6743181",
+      "title": "나에게 있어 송해나란 존재는 말이지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743181&page=1",
+      "postedLabel": "14:03",
+      "postedAt": "2026-12-06T14:03:20+09:00",
+      "views": 1,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-06T05:04:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170615,
+      "source": "dc",
+      "externalId": "6743182",
+      "title": "경수 크리스마스에 밖에 나가기 싫을듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743182&page=1",
+      "postedLabel": "14:03",
+      "postedAt": "2026-12-06T14:03:26+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T05:04:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170616,
+      "source": "dc",
+      "externalId": "cmt-11080163",
+      "title": "걍 들러리지뭐 - dc App",
+      "excerpt": "나에게 있어 송해나란 존재는 말이지",
+      "author": "Hjwjwjjju",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743181&page=1#cmt_11080163",
+      "postedLabel": "12.06 14:03:48",
+      "postedAt": "2026-12-06T14:03:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T05:04:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1462617,7 +1462694,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-06T14:00:49+09:00"
+      "slowAt": "2026-12-06T14:03:49+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1491192,7 +1491269,8 @@
         "6743167",
         "6743169",
         "6743172",
-        "6743176"
+        "6743176",
+        "6743181"
       ]
     },
     "blind": {
