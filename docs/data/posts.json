@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T02:46:15+00:00",
+  "updatedAt": "2026-12-06T02:47:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1454272,6 +1454272,64 @@
       "firstSeenAt": "2026-12-06T02:46:15+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 170193,
+      "source": "dc",
+      "externalId": "6743003",
+      "title": "순경자는 하객 걱정 안해도 돼",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743003&page=1",
+      "postedLabel": "11:46",
+      "postedAt": "2026-12-06T11:46:03+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-06T02:47:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170194,
+      "source": "dc",
+      "externalId": "6743004",
+      "title": "보험팔이 은근히 여자 존나 후리고 다녔을거다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743004&page=1",
+      "postedLabel": "11:46",
+      "postedAt": "2026-12-06T11:46:20+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:47:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170195,
+      "source": "dc",
+      "externalId": "cmt-11079757",
+      "title": "경수도 끼리끼리임",
+      "excerpt": "순경자는 하객 걱정 안해도 돼",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "125.249",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743003&page=1#cmt_11079757",
+      "postedLabel": "12.06 11:46:53",
+      "postedAt": "2026-12-06T11:46:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:47:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1454383,7 +1454441,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-06T11:43:59+09:00"
+      "slowAt": "2026-12-06T11:46:58+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1482867,7 +1482925,8 @@
         "6742991",
         "6742992",
         "6742999",
-        "6743001"
+        "6743001",
+        "6743003"
       ]
     },
     "blind": {
