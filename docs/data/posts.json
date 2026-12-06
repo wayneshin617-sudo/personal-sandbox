@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T05:28:06+00:00",
+  "updatedAt": "2026-12-06T05:29:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1463880,6 +1463880,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T05:28:06+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170683,
+      "source": "dc",
+      "externalId": "cmt-11079880",
+      "title": "커여운 건 인정 ㅋㅋ",
+      "excerpt": "옥순과 정숙의 현대 미술",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743057&page=3#cmt_11079880",
+      "postedLabel": "12.06 12:34:53",
+      "postedAt": "2026-12-06T12:34:53+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T05:29:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1464064,7 +1464084,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T14:25:50+09:00"
+      "slowAt": "2026-12-06T14:28:50+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1492519,6 +1492539,7 @@
         "6743051",
         "6743055",
         "6743056",
+        "6743057",
         "6743058",
         "6743062",
         "6743064",
@@ -1492576,7 +1492597,8 @@
         "6743184",
         "6743189",
         "6743198",
-        "6743202"
+        "6743202",
+        "6743209"
       ]
     },
     "blind": {
