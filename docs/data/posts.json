@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T06:52:03+00:00",
+  "updatedAt": "2026-12-06T06:53:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1467538,6 +1467538,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T06:52:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170869,
+      "source": "dc",
+      "externalId": "cmt-11080240",
+      "title": "이런 상황 백퍼 많이 경험해봤을듯 저러니 옥순한테 개난리치지 ㅋㅋㅋㅋ",
+      "excerpt": "송해나 지남친이 지친구 이쁜애랑 바람났는데 이쁜애가",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743229&page=1#cmt_11080240",
+      "postedLabel": "12.06 14:56:35",
+      "postedAt": "2026-12-06T14:56:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T06:53:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170870,
+      "source": "dc",
+      "externalId": "6743279",
+      "title": "송해나야말로 34옥순을 만만하게봄",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743279&page=1",
+      "postedLabel": "15:52",
+      "postedAt": "2026-12-06T15:52:30+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T06:53:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170871,
+      "source": "dc",
+      "externalId": "6743280",
+      "title": "순위",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743280&page=1",
+      "postedLabel": "15:52",
+      "postedAt": "2026-12-06T15:52:37+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T06:53:07+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1467722,7 +1467780,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T15:49:41+09:00"
+      "slowAt": "2026-12-06T15:52:50+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1496260,6 +1496318,7 @@
         "6743221",
         "6743225",
         "6743227",
+        "6743229",
         "6743231",
         "6743233",
         "6743236",
