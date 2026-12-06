@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T08:19:05+00:00",
+  "updatedAt": "2026-12-06T08:20:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1472707,6 +1472707,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T08:19:05+00:00",
       "isSeed": false
+    },
+    {
+      "id": 171133,
+      "source": "dc",
+      "externalId": "6743417",
+      "title": "광수 왜 갑자기 우는거고 영자는 왜 울고 영철도 왜 울까",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743417&page=1",
+      "postedLabel": "17:19",
+      "postedAt": "2026-12-06T17:19:20+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T08:20:06+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1472891,7 +1472910,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T17:16:34+09:00"
+      "slowAt": "2026-12-06T17:19:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1501499,7 +1501518,8 @@
         "6743406",
         "6743409",
         "6743410",
-        "6743413"
+        "6743413",
+        "6743415"
       ]
     },
     "blind": {
