@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T03:43:44+00:00",
+  "updatedAt": "2026-12-06T03:44:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1457263,6 +1457263,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T03:43:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170346,
+      "source": "qoo",
+      "externalId": "cmt-4428944604",
+      "title": "엄청",
+      "excerpt": "근데 영자가 그렇게 옥순 눈치 줌?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4428113668#4428944604",
+      "postedLabel": "",
+      "postedAt": "2026-12-06T11:44:42+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T03:44:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170347,
+      "source": "dc",
+      "externalId": "cmt-11079763",
+      "title": "유니.클로",
+      "excerpt": "명품은 이거 3개만 알면 끝임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.220",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743001&page=2#cmt_11079763",
+      "postedLabel": "12.06 11:49:23",
+      "postedAt": "2026-12-06T11:49:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T03:44:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170348,
+      "source": "dc",
+      "externalId": "6743079",
+      "title": "나솔갤 상황을 바라보는 해나줌표정 그리고 옥순.....",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743079&page=1",
+      "postedLabel": "12:44",
+      "postedAt": "2026-12-06T12:44:11+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T03:44:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170349,
+      "source": "dc",
+      "externalId": "cmt-11079908",
+      "title": "그래도 영철이 있어서 다행이지 뭐 ㅋ",
+      "excerpt": "영철은 빌런짓을 그렇게 하고도",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743078&page=1#cmt_11079908",
+      "postedLabel": "12.06 12:44:14",
+      "postedAt": "2026-12-06T12:44:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T03:44:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1485893,7 +1485972,8 @@
         "6743062",
         "6743064",
         "6743071",
-        "6743073"
+        "6743073",
+        "6743078"
       ]
     },
     "blind": {
