@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T09:35:20+00:00",
+  "updatedAt": "2026-12-06T09:36:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1476485,6 +1476485,25 @@
       "firstSeenAt": "2026-12-06T09:35:20+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 171326,
+      "source": "dc",
+      "externalId": "6743518",
+      "title": "34기 재미지분순위",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743518&page=1",
+      "postedLabel": "18:35",
+      "postedAt": "2026-12-06T18:35:40+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T09:36:21+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1476669,7 +1476688,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T18:33:02+09:00"
+      "slowAt": "2026-12-06T18:36:03+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1505328,7 +1505347,8 @@
         "6743510",
         "6743512",
         "6743514",
-        "6743516"
+        "6743516",
+        "6743517"
       ]
     },
     "blind": {
