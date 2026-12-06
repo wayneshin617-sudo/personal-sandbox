@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T14:32:38+00:00",
+  "updatedAt": "2026-12-06T14:33:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1491930,6 +1491930,64 @@
       "firstSeenAt": "2026-12-06T14:32:38+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 172115,
+      "source": "dc",
+      "externalId": "cmt-11081533",
+      "title": "키높이 엄청 했을껀대",
+      "excerpt": "남자는 키가 중요한 이유",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "110.47",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743843&page=3#cmt_11081533",
+      "postedLabel": "12.06 22:34:48",
+      "postedAt": "2026-12-06T22:34:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T14:33:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 172116,
+      "source": "dc",
+      "externalId": "6743958",
+      "title": "강제징집이 갈수록 교묘해지네T",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "212.102",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743958&page=1",
+      "postedLabel": "23:32",
+      "postedAt": "2026-12-06T23:32:19+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T14:33:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 172117,
+      "source": "dc",
+      "externalId": "6743960",
+      "title": "순자나 경수나 사실 서로 썩은 동앗줄 잡은게 팩트다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743960&page=1",
+      "postedLabel": "23:33",
+      "postedAt": "2026-12-06T23:33:15+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T14:33:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1492114,7 +1492172,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T23:30:05+09:00"
+      "slowAt": "2026-12-06T23:33:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1520927,6 +1520985,7 @@
         "6743837",
         "6743839",
         "6743840",
+        "6743843",
         "6743847",
         "6743856",
         "6743857",
@@ -1520953,7 +1521012,8 @@
         "6743940",
         "6743941",
         "6743947",
-        "6743948"
+        "6743948",
+        "6743959"
       ]
     },
     "blind": {
