@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T04:25:44+00:00",
+  "updatedAt": "2026-12-06T04:26:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1460256,6 +1460256,46 @@
       "firstSeenAt": "2026-12-06T04:25:44+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 170499,
+      "source": "dc",
+      "externalId": "cmt-11080054",
+      "title": "지랄하네",
+      "excerpt": "솔직히 나솔은 말이야",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743144&page=1#cmt_11080054",
+      "postedLabel": "12.06 13:25:39",
+      "postedAt": "2026-12-06T13:25:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T04:26:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170500,
+      "source": "blind",
+      "externalId": "cmt-464159785",
+      "title": "저게 자기보다 딸리는 여자한테 먹힘 그러니까 영수가 사짜나 닉스면 먹혔음 스펙이 최하위라서 짜장면 먹은거지",
+      "excerpt": "영수 저렇게 객관화못하고 남평가하는 심리",
+      "author": "C*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%88%98-%EC%A0%80%EB%A0%87%EA%B2%8C-%EA%B0%9D%EA%B4%80%ED%99%94%EB%AA%BB%ED%95%98%EA%B3%A0-%EB%82%A8%ED%8F%89%EA%B0%80%ED%95%98%EB%8A%94-%EC%8B%AC%EB%A6%AC-5xiub3di#464159785",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T13:26:28+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T04:26:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1488915,7 +1488955,8 @@
         "6743131",
         "6743132",
         "6743138",
-        "6743141"
+        "6743141",
+        "6743144"
       ]
     },
     "blind": {
