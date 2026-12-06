@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T03:08:21+00:00",
+  "updatedAt": "2026-12-06T03:09:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1455481,6 +1455481,26 @@
       "firstSeenAt": "2026-12-06T03:08:21+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 170255,
+      "source": "dc",
+      "externalId": "cmt-11079815",
+      "title": "그럴수도 있지 뭐 ㅋ",
+      "excerpt": "나솔갤 여출빠는게 병신인 이유",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743034&page=1#cmt_11079815",
+      "postedLabel": "12.06 12:08:20",
+      "postedAt": "2026-12-06T12:08:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T03:09:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1455665,7 +1455685,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T12:06:46+09:00"
+      "slowAt": "2026-12-06T12:09:21+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1484091,7 +1484111,8 @@
         "6743028",
         "6743030",
         "6743031",
-        "6743033"
+        "6743033",
+        "6743034"
       ]
     },
     "blind": {
