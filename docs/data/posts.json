@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T06:36:04+00:00",
+  "updatedAt": "2026-12-06T06:37:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1466946,6 +1466946,65 @@
       "firstSeenAt": "2026-12-06T06:36:04+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 170839,
+      "source": "dc",
+      "externalId": "6743271",
+      "title": "왁싱 <<< 이거 진짜 왜 함?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743271&page=1",
+      "postedLabel": "15:35",
+      "postedAt": "2026-12-06T15:35:59+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T06:37:08+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170840,
+      "source": "dc",
+      "externalId": "cmt-11080332",
+      "title": "그떡대에 짭이면 어떡하냐",
+      "excerpt": "순자는 찐슴인가?? 가짜슴??",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "180.70",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743270&page=1#cmt_11080332",
+      "postedLabel": "12.06 15:36:14",
+      "postedAt": "2026-12-06T15:36:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T06:37:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170841,
+      "source": "blind",
+      "externalId": "cmt-464172394",
+      "title": "걍 광수말고 자기좋다는 남자 만나겠단거아냐? ㅋㅋㅋ 이해는 됨ㅋㅋㅋㅋ 정숙은 눈 높거나 얼빠는 아닌거같음ㅋㅋ",
+      "excerpt": "정숙 자존감 높은거 뭔가 왜케 킹받지 ㅋ...",
+      "author": "l********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%A0%95%EC%88%99-%EC%9E%90%EC%A1%B4%EA%B0%90-%EB%86%92%EC%9D%80%EA%B1%B0-%EB%AD%94%EA%B0%80-%EC%99%9C%EC%BC%80-%ED%82%B9%EB%B0%9B%EC%A7%80-%E3%85%8B-v2mlk7g5#464172394",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T15:36:50+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T06:37:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1467130,7 +1467189,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T15:33:41+09:00"
+      "slowAt": "2026-12-06T15:36:50+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1495680,7 +1495739,8 @@
         "6743261",
         "6743262",
         "6743265",
-        "6743269"
+        "6743269",
+        "6743270"
       ]
     },
     "blind": {
