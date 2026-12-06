@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T07:50:41+00:00",
+  "updatedAt": "2026-12-06T07:52:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1470746,6 +1470746,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T07:50:41+00:00",
       "isSeed": false
+    },
+    {
+      "id": 171033,
+      "source": "dc",
+      "externalId": "cmt-11080542",
+      "title": "이쁘장 하면 할수 있음",
+      "excerpt": "이제 늙은 여자들은 결혼을 못하는 시대임 ㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743367&page=1#cmt_11080542",
+      "postedLabel": "12.06 16:51:04",
+      "postedAt": "2026-12-06T16:51:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T07:52:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171034,
+      "source": "dc",
+      "externalId": "6743368",
+      "title": "내 생각엔 영철이 표정관리 존나 한거다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743368&page=1",
+      "postedLabel": "16:51",
+      "postedAt": "2026-12-06T16:51:50+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T07:52:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171035,
+      "source": "blind",
+      "externalId": "cmt-464181445",
+      "title": "자기객관화 부재,",
+      "excerpt": "정숙도 자존감 낮지",
+      "author": "i*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%A0%95%EC%88%99%EB%8F%84-%EC%9E%90%EC%A1%B4%EA%B0%90-%EB%82%AE%EC%A7%80-04nqgplw#464181445",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T16:51:58+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T07:52:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1470857,7 +1470916,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-06T16:48:46+09:00"
+      "slowAt": "2026-12-06T16:51:58+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1499521,7 +1499580,8 @@
         "6743350",
         "6743351",
         "6743358",
-        "6743366"
+        "6743366",
+        "6743367"
       ]
     },
     "blind": {
