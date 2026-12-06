@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T14:06:20+00:00",
+  "updatedAt": "2026-12-06T14:07:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1490193,6 +1490193,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T14:06:20+00:00",
       "isSeed": false
+    },
+    {
+      "id": 172026,
+      "source": "dc",
+      "externalId": "6743900",
+      "title": "헌팅포차 루저끼리 단체샷☆☆",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743900&page=1",
+      "postedLabel": "23:06",
+      "postedAt": "2026-12-06T23:06:22+09:00",
+      "views": 10,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T14:07:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 172027,
+      "source": "dc",
+      "externalId": "6743901",
+      "title": "나솔 킹카 34영호 뉴스사진 가져옴 vs선장",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743901&page=1",
+      "postedLabel": "23:06",
+      "postedAt": "2026-12-06T23:06:33+09:00",
+      "views": 15,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-06T14:07:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 172028,
+      "source": "dc",
+      "externalId": "cmt-11081633",
+      "title": "사진 이상한거 가져와서 비교한다고 해서 뉴스 사진으로 떼옴",
+      "excerpt": "나솔 킹카 34영호 뉴스사진 가져옴 vs선장",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743901&page=1#cmt_11081633",
+      "postedLabel": "12.06 23:06:53",
+      "postedAt": "2026-12-06T23:06:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T14:07:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1490377,7 +1490435,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T23:03:46+09:00"
+      "slowAt": "2026-12-06T23:07:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1519196,7 +1519254,8 @@
         "6743880",
         "6743882",
         "6743892",
-        "6743898"
+        "6743898",
+        "6743901"
       ]
     },
     "blind": {
