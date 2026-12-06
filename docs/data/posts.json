@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T03:29:45+00:00",
+  "updatedAt": "2026-12-06T03:31:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1456658,6 +1456658,85 @@
       "comments": 0,
       "firstSeenAt": "2026-12-06T03:29:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170315,
+      "source": "dc",
+      "externalId": "cmt-11079831",
+      "title": "내가 지금 주식 -2억 찍고보니까 가방 사는게 제일 나은것 같음.. 뽕빼서 들다가 정가보다 비싸게 파는 물건이 있다?",
+      "excerpt": "난 명품 중에 옷이랑 가방사는게 젤 돈 아깝던데",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "39.121",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742892&page=3#cmt_11079831",
+      "postedLabel": "12.06 12:14:22",
+      "postedAt": "2026-12-06T12:14:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T03:31:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170316,
+      "source": "blind",
+      "externalId": "cmt-464153842",
+      "title": "얼굴도 순자",
+      "excerpt": "외모 현숙보다 순자가 더 낫지 않아?",
+      "author": "i********* 작성자",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%99%B8%EB%AA%A8-%ED%98%84%EC%88%99%EB%B3%B4%EB%8B%A4-%EC%88%9C%EC%9E%90%EA%B0%80-%EB%8D%94-%EB%82%AB%EC%A7%80-%EC%95%8A%EC%95%84-5241qlop#464153842",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T12:31:27+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T03:31:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170317,
+      "source": "blind",
+      "externalId": "cmt-464153772",
+      "title": "슬렌더 좋아하나보지 얼굴은 현숙이 훨씬 예쁘고",
+      "excerpt": "외모 현숙보다 순자가 더 낫지 않아?",
+      "author": "i*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%99%B8%EB%AA%A8-%ED%98%84%EC%88%99%EB%B3%B4%EB%8B%A4-%EC%88%9C%EC%9E%90%EA%B0%80-%EB%8D%94-%EB%82%AB%EC%A7%80-%EC%95%8A%EC%95%84-5241qlop#464153772",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T12:31:28+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T03:31:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170318,
+      "source": "dc",
+      "externalId": "6743059",
+      "title": "찢재명 한준호 평행이론 사기꾼 가짜인생",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743059&page=1",
+      "postedLabel": "12:31",
+      "postedAt": "2026-12-06T12:31:28+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T03:31:45+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1456842,7 +1456921,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T12:28:28+09:00"
+      "slowAt": "2026-12-06T12:31:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1485280,7 +1485359,8 @@
         "6743040",
         "6743043",
         "6743051",
-        "6743056"
+        "6743056",
+        "6743058"
       ]
     },
     "blind": {
