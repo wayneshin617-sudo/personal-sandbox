@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T13:11:10+00:00",
+  "updatedAt": "2026-12-06T13:12:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1486831,6 +1486831,84 @@
       "firstSeenAt": "2026-12-06T13:11:10+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 171854,
+      "source": "dc",
+      "externalId": "cmt-11081222",
+      "title": "부동산 있으면 된거지..무슨말을 듣고 싶은거임??나솔갤에서 ㅋㅋㅋㅋ",
+      "excerpt": "이정도면 노후대비 된거임 ?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743720&page=2#cmt_11081222",
+      "postedLabel": "12.06 21:18:11",
+      "postedAt": "2026-12-06T21:18:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:12:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171855,
+      "source": "dc",
+      "externalId": "6743800",
+      "title": "애나벨 아재 큰딸이랑 둘이 외식 ㅠㅠ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743800&page=1",
+      "postedLabel": "22:10",
+      "postedAt": "2026-12-06T22:10:52+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-06T13:12:08+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171856,
+      "source": "dc",
+      "externalId": "6743801",
+      "title": "순자경수는 방송에서 글케 밀어줘도 왕따ㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743801&page=1",
+      "postedLabel": "22:11",
+      "postedAt": "2026-12-06T22:11:02+09:00",
+      "views": 5,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:12:08+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171857,
+      "source": "dc",
+      "externalId": "cmt-11081436",
+      "title": "지팔지꼰",
+      "excerpt": "애나벨 아재 큰딸이랑 둘이 외식 ㅠㅠ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.172",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743800&page=1#cmt_11081436",
+      "postedLabel": "12.06 22:11:40",
+      "postedAt": "2026-12-06T22:11:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:12:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1487015,7 +1487093,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T22:08:36+09:00"
+      "slowAt": "2026-12-06T22:11:51+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1515779,6 +1515857,7 @@
         "6743716",
         "6743717",
         "6743719",
+        "6743720",
         "6743722",
         "6743727",
         "6743732",
@@ -1515798,7 +1515877,8 @@
         "6743785",
         "6743789",
         "6743792",
-        "6743799"
+        "6743799",
+        "6743800"
       ]
     },
     "blind": {
