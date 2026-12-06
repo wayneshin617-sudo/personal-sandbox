@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T14:07:20+00:00",
+  "updatedAt": "2026-12-06T14:08:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1490251,6 +1490251,83 @@
       "firstSeenAt": "2026-12-06T14:07:20+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 172029,
+      "source": "dc",
+      "externalId": "cmt-11081630",
+      "title": "정말 끼리끼리네",
+      "excerpt": "욕심은 많고 능력은없고 머리는 나쁘고",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "121.133",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743899&page=1#cmt_11081630",
+      "postedLabel": "12.06 23:06:35",
+      "postedAt": "2026-12-06T23:06:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T14:08:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 172030,
+      "source": "dc",
+      "externalId": "6743902",
+      "title": "육회도 먹고싶다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743902&page=1",
+      "postedLabel": "23:07",
+      "postedAt": "2026-12-06T23:07:09+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T14:08:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 172031,
+      "source": "dc",
+      "externalId": "6743903",
+      "title": "헌팅실패하고 밤샌남녀들 국밥팸이네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743903&page=1",
+      "postedLabel": "23:07",
+      "postedAt": "2026-12-06T23:07:20+09:00",
+      "views": 7,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T14:08:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 172032,
+      "source": "dc",
+      "externalId": "6743904",
+      "title": "영호 현숙 현커여부와 상관없이",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743904&page=1",
+      "postedLabel": "23:08",
+      "postedAt": "2026-12-06T23:08:01+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T14:08:28+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1490362,7 +1490439,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-06T23:04:54+09:00"
+      "slowAt": "2026-12-06T23:08:09+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1519255,6 +1519332,7 @@
         "6743882",
         "6743892",
         "6743898",
+        "6743899",
         "6743901"
       ]
     },
