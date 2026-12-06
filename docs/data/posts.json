@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T05:32:06+00:00",
+  "updatedAt": "2026-12-06T05:33:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1463919,6 +1463919,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T05:32:06+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170685,
+      "source": "dc",
+      "externalId": "6743212",
+      "title": "성형 여부는 왜 물어본건지 궁금함",
+      "excerpt": "",
+      "author": "참참못",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743212&page=1",
+      "postedLabel": "14:32",
+      "postedAt": "2026-12-06T14:32:40+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T05:33:06+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1492601,6 +1492620,7 @@
         "6743145",
         "6743146",
         "6743147",
+        "6743148",
         "6743149",
         "6743151",
         "6743154",
@@ -1492617,7 +1492637,8 @@
         "6743189",
         "6743198",
         "6743202",
-        "6743209"
+        "6743209",
+        "6743211"
       ]
     },
     "blind": {
