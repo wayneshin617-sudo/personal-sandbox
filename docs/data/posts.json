@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T00:47:07+00:00",
+  "updatedAt": "2026-12-06T00:48:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1448439,6 +1448439,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T00:47:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 169894,
+      "source": "dc",
+      "externalId": "6742835",
+      "title": "얘 쪽팔려서우짬",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742835&page=1",
+      "postedLabel": "09:47",
+      "postedAt": "2026-12-06T09:47:43+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T00:48:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 169895,
+      "source": "blind",
+      "externalId": "cmt-464136132",
+      "title": "앜ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "블라만남 현실",
+      "author": "B*****",
+      "company": "수도권매립지관리공사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%B8%94%EB%9D%BC%EB%A7%8C%EB%82%A8-%ED%98%84%EC%8B%A4-cgra4lv5#464136132",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T09:47:48+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T00:48:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1476964,7 +1477003,8 @@
         "6742819",
         "6742821",
         "6742823",
-        "6742831"
+        "6742831",
+        "6742834"
       ]
     },
     "blind": {
