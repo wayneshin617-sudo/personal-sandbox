@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T02:44:16+00:00",
+  "updatedAt": "2026-12-06T02:45:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1454155,6 +1454155,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T02:44:16+00:00",
       "isSeed": false
+    },
+    {
+      "id": 170187,
+      "source": "dc",
+      "externalId": "6742997",
+      "title": "공짜로 좋은시절 즐긴건 전남친이었는데 책임은 마지막이?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742997&page=1",
+      "postedLabel": "11:44",
+      "postedAt": "2026-12-06T11:44:04+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:45:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170188,
+      "source": "dc",
+      "externalId": "6742999",
+      "title": "송해나는 옥순이 그냥 싫은거지 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742999&page=1",
+      "postedLabel": "11:44",
+      "postedAt": "2026-12-06T11:44:11+09:00",
+      "views": 7,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-06T02:45:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170189,
+      "source": "dc",
+      "externalId": "6743001",
+      "title": "명품은 이거 3개만 알면 끝임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743001&page=1",
+      "postedLabel": "11:44",
+      "postedAt": "2026-12-06T11:44:22+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:45:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 170190,
+      "source": "dc",
+      "externalId": "cmt-11079749",
+      "title": "이게 팩트 - dc App",
+      "excerpt": "송해나는 옥순이 그냥 싫은거지 ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6742999&page=1#cmt_11079749",
+      "postedLabel": "12.06 11:44:54",
+      "postedAt": "2026-12-06T11:44:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:45:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 170191,
+      "source": "blind",
+      "externalId": "cmt-464148782",
+      "title": "영호 너무 몰릴거같아서 차선인 상철했을 순 있겠지만 뭔 능력을 노리고야 너무 갔음",
+      "excerpt": "투표글 옥순이 첫인상 상철 픽한거 진심이다/아니다 투표",
+      "author": "i*******",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C%EC%9D%B4-%EC%B2%AB%EC%9D%B8%EC%83%81-%EC%83%81%EC%B2%A0-%ED%94%BD%ED%95%9C%EA%B1%B0-%EC%A7%84%EC%8B%AC%EC%9D%B4%EB%8B%A4%EC%95%84%EB%8B%88%EB%8B%A4-jdpurspf#464148782",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T11:44:58+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T02:45:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1454339,7 +1454436,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T11:41:59+09:00"
+      "slowAt": "2026-12-06T11:44:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1482747,7 +1482844,8 @@
         "6742984",
         "6742990",
         "6742991",
-        "6742992"
+        "6742992",
+        "6742999"
       ]
     },
     "blind": {
