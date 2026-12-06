@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T13:19:49+00:00",
+  "updatedAt": "2026-12-06T13:20:56+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1487263,6 +1487263,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T13:19:49+00:00",
       "isSeed": false
+    },
+    {
+      "id": 171876,
+      "source": "dc",
+      "externalId": "cmt-11081466",
+      "title": "ㄹㅇ",
+      "excerpt": "이거 진짜 사실임???",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743813&page=1#cmt_11081466",
+      "postedLabel": "12.06 22:19:45",
+      "postedAt": "2026-12-06T22:19:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:20:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171877,
+      "source": "dc",
+      "externalId": "6743814",
+      "title": "여자들은 송해나가 이쁘다고 생각할수 있는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743814&page=1",
+      "postedLabel": "22:19",
+      "postedAt": "2026-12-06T22:19:51+09:00",
+      "views": 8,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:20:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171878,
+      "source": "dc",
+      "externalId": "6743815",
+      "title": "난 31여출은 다 싫은데 그나마 오늘 결혼식 사진 보니 정숙이는 이뻐짐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.201",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743815&page=1",
+      "postedLabel": "22:20",
+      "postedAt": "2026-12-06T22:20:11+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:20:56+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1516236,7 +1516294,8 @@
         "6743799",
         "6743800",
         "6743802",
-        "6743806"
+        "6743806",
+        "6743813"
       ]
     },
     "blind": {
