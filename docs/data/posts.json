@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T13:24:10+00:00",
+  "updatedAt": "2026-12-06T13:25:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1487554,6 +1487554,65 @@
       "firstSeenAt": "2026-12-06T13:24:10+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 171891,
+      "source": "dc",
+      "externalId": "6743824",
+      "title": "남자들은 화사 송해나 안좋아하는줄 알았는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743824&page=1",
+      "postedLabel": "22:24",
+      "postedAt": "2026-12-06T22:24:13+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-06T13:25:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 171892,
+      "source": "dc",
+      "externalId": "cmt-11081488",
+      "title": "그거 뻥임 ㅇㅅㅇ",
+      "excerpt": "남자들은 화사 송해나 안좋아하는줄 알았는데",
+      "author": "나솔",
+      "company": "",
+      "ip": "118.220",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743824&page=1#cmt_11081488",
+      "postedLabel": "12.06 22:24:40",
+      "postedAt": "2026-12-06T22:24:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:25:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 171893,
+      "source": "blind",
+      "externalId": "cmt-464229269",
+      "title": "읿본여자랑 연애할듯",
+      "excerpt": "영호의고민은이거인듯",
+      "author": "d*********",
+      "company": "한국항공우주연구원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%ED%98%B8%EC%9D%98%EA%B3%A0%EB%AF%BC%EC%9D%80%EC%9D%B4%EA%B1%B0%EC%9D%B8%EB%93%AF-8e2aaz5a#464229269",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-06T22:24:53+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T13:25:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1487738,7 +1487797,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T22:21:39+09:00"
+      "slowAt": "2026-12-06T22:24:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1516531,7 +1516590,8 @@
         "6743813",
         "6743814",
         "6743815",
-        "6743820"
+        "6743820",
+        "6743824"
       ]
     },
     "blind": {
