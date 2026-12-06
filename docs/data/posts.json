@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T12:38:26+00:00",
+  "updatedAt": "2026-12-06T12:39:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1485170,6 +1485170,26 @@
       "firstSeenAt": "2026-12-06T12:38:26+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 171769,
+      "source": "dc",
+      "externalId": "cmt-11081278",
+      "title": "오른쪽에 영자가 있기 때문이 아닐까\\",
+      "excerpt": "34기 영철이형 오른쪽 눈이 무섭네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6743744&page=1#cmt_11081278",
+      "postedLabel": "12.06 21:38:42",
+      "postedAt": "2026-12-06T21:38:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-06T12:39:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1485354,7 +1485374,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-06T21:35:54+09:00"
+      "slowAt": "2026-12-06T21:39:08+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1514116,7 +1514136,8 @@
         "6743733",
         "6743735",
         "6743739",
-        "6743743"
+        "6743743",
+        "6743744"
       ]
     },
     "blind": {
