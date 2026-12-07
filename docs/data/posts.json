@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T05:30:34+00:00",
+  "updatedAt": "2026-12-07T05:33:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1518944,6 +1518944,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T05:30:34+00:00",
       "isSeed": false
+    },
+    {
+      "id": 173500,
+      "source": "dc",
+      "externalId": "cmt-11083096",
+      "title": "맞다 요즘 그러는중 ㅜ",
+      "excerpt": "나는 솔로 갤러리",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.156",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744612&page=4#cmt_11083096",
+      "postedLabel": "12.07 13:53:02",
+      "postedAt": "2026-12-07T13:53:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T05:33:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 173501,
+      "source": "dc",
+      "externalId": "cmt-11083271",
+      "title": "외동이 조아",
+      "excerpt": "예전에는 외동이 이기적이고 형제있는 사람들이",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "115.22",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744817&page=1#cmt_11083271",
+      "postedLabel": "12.07 14:33:14",
+      "postedAt": "2026-12-07T14:33:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T05:33:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1548312,7 +1548352,8 @@
         "6744809",
         "6744812",
         "6744814",
-        "6744816"
+        "6744816",
+        "6744817"
       ]
     },
     "blind": {
