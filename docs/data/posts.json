@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T16:10:56+00:00",
+  "updatedAt": "2026-12-07T16:11:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1563865,6 +1563865,45 @@
       "firstSeenAt": "2026-12-07T16:10:56+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 175800,
+      "source": "dc",
+      "externalId": "cmt-11085298",
+      "title": "안되지",
+      "excerpt": "고소건과 별개로 리섭 저렇게 강하게 나가도 되나",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.60",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746156&page=1#cmt_11085298",
+      "postedLabel": "12.08 01:10:42",
+      "postedAt": "2026-12-08T01:10:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T16:11:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 175801,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%95%84%EC%98%A4%EA%B8%80%EA%B1%B0%EB%A0%A4%ED%82%A4%EB%93%9D%ED%82%A4%EB%93%9D%ED%82%A4%EB%93%9D-0hsecwk8",
+      "title": "아오글거려!!!!키득키득키득",
+      "excerpt": "이맛에보는건가",
+      "author": "i********",
+      "company": "이마트",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%95%84%EC%98%A4%EA%B8%80%EA%B1%B0%EB%A0%A4%ED%82%A4%EB%93%9D%ED%82%A4%EB%93%9D%ED%82%A4%EB%93%9D-0hsecwk8",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T01:11:40+09:00",
+      "views": 2,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-07T16:11:58+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1593670,7 +1593709,8 @@
         "6746145",
         "6746147",
         "6746152",
-        "6746154"
+        "6746154",
+        "6746156"
       ]
     },
     "blind": {
