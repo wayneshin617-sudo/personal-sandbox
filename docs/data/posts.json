@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T17:18:56+00:00",
+  "updatedAt": "2026-12-07T17:19:56+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1569716,6 +1569716,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T17:18:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176101,
+      "source": "qoo",
+      "externalId": "cmt-4430859047",
+      "title": "@1 와...",
+      "excerpt": "솔직히 옥순 영자로 기싸움하는거 같음",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4430852518#4430859047",
+      "postedLabel": "",
+      "postedAt": "2026-12-08T01:18:54+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:19:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176102,
+      "source": "dc",
+      "externalId": "cmt-11085384",
+      "title": "곡성 외지인 존똑",
+      "excerpt": "순자 발목봐라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746177&page=3#cmt_11085384",
+      "postedLabel": "12.08 01:49:25",
+      "postedAt": "2026-12-08T01:49:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:19:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1569900,7 +1569940,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T02:16:32+09:00"
+      "slowAt": "2026-12-08T02:19:37+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1599538,6 +1599578,7 @@
         "6746173",
         "6746174",
         "6746176",
+        "6746177",
         "6746178",
         "6746182",
         "6746183",
@@ -1599576,7 +1599617,8 @@
         "6746342",
         "6746344",
         "6746348",
-        "6746353"
+        "6746353",
+        "6746363"
       ]
     },
     "blind": {
