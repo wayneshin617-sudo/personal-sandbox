@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T00:14:00+00:00",
+  "updatedAt": "2026-12-07T00:15:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1506480,6 +1506480,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T00:14:00+00:00",
       "isSeed": false
+    },
+    {
+      "id": 172859,
+      "source": "qoo",
+      "externalId": "cmt-4429838178",
+      "title": "@9 ㅇㅇ 이거같더라",
+      "excerpt": "광수는 방송욕심있어서 더 튀는 행동 하는거같은데",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4428794997#4429838178",
+      "postedLabel": "",
+      "postedAt": "2026-12-07T08:14:28+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T00:15:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 172860,
+      "source": "dc",
+      "externalId": "6744366",
+      "title": "정숙: 저랑 광수님은 어떤 느낌이죠? 상철 : 임시 짜장 동맹!",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744366&page=1",
+      "postedLabel": "09:14",
+      "postedAt": "2026-12-07T09:14:32+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T00:15:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 172861,
+      "source": "blind",
+      "externalId": "cmt-464278254",
+      "title": "글로 보니까 멋있네 진자",
+      "excerpt": "영식이형 영호형 보면서 입이 무거워야한단 생각을 다시하게 됌",
+      "author": "i*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%8B%9D%EC%9D%B4%ED%98%95-%EC%98%81%ED%98%B8%ED%98%95-%EB%B3%B4%EB%A9%B4%EC%84%9C-%EC%9E%85%EC%9D%B4-%EB%AC%B4%EA%B1%B0%EC%9B%8C%EC%95%BC%ED%95%9C%EB%8B%A8-%EC%83%9D%EA%B0%81%EC%9D%84-%EB%8B%A4%EC%8B%9C%ED%95%98%EA%B2%8C-%EB%90%8C-8dqy57si#464278254",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-07T09:14:43+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T00:15:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1506591,7 +1506650,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-07T09:11:43+09:00"
+      "slowAt": "2026-12-07T09:14:43+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1535692,7 +1535751,8 @@
         "6744343",
         "6744350",
         "6744354",
-        "6744362"
+        "6744362",
+        "6744363"
       ]
     },
     "blind": {
