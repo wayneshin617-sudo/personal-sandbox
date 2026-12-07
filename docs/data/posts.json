@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T04:28:43+00:00",
+  "updatedAt": "2026-12-07T04:29:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1516414,6 +1516414,45 @@
       "firstSeenAt": "2026-12-07T04:28:43+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 173371,
+      "source": "dc",
+      "externalId": "6744764",
+      "title": "토끼와 거북이 시합 시즌2",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744764&page=1",
+      "postedLabel": "13:28",
+      "postedAt": "2026-12-07T13:28:35+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T04:29:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173372,
+      "source": "dc",
+      "externalId": "cmt-11083044",
+      "title": "타운하우스 분양받는 건 어케됨? - dc App",
+      "excerpt": "망도 거지새끼=나이 50살 먹고 양평동 원룸 월세사는 거지",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.145",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744763&page=1#cmt_11083044",
+      "postedLabel": "12.07 13:29:12",
+      "postedAt": "2026-12-07T13:29:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T04:29:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1516598,7 +1516637,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T13:26:26+09:00"
+      "slowAt": "2026-12-07T13:29:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1545748,7 +1545787,8 @@
         "6744744",
         "6744756",
         "6744758",
-        "6744762"
+        "6744762",
+        "6744763"
       ]
     },
     "blind": {
