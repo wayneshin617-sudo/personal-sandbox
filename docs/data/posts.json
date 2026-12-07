@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T08:32:59+00:00",
+  "updatedAt": "2026-12-07T08:33:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1528688,6 +1528688,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T08:32:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 173998,
+      "source": "dc",
+      "externalId": "6745088",
+      "title": "외국 나가서 그나라 국내선 한번이라도 타봐라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745088&page=1",
+      "postedLabel": "17:32",
+      "postedAt": "2026-12-07T17:32:51+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:33:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173999,
+      "source": "dc",
+      "externalId": "cmt-11084035",
+      "title": "오빠 ㅇㅈㄹ",
+      "excerpt": "아련한 추억속의 남자가 되고 싶다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745085&page=1#cmt_11084035",
+      "postedLabel": "12.07 17:33:22",
+      "postedAt": "2026-12-07T17:33:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:33:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1558173,7 +1558212,8 @@
         "6745061",
         "6745062",
         "6745075",
-        "6745078"
+        "6745078",
+        "6745085"
       ]
     },
     "blind": {
