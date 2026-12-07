@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T22:08:40+00:00",
+  "updatedAt": "2026-12-07T22:10:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1577980,6 +1577980,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T22:08:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176522,
+      "source": "qoo",
+      "externalId": "4430923430",
+      "title": "난 이번 기수 여출들 다 좋아",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4430923430",
+      "postedLabel": "07:09",
+      "postedAt": "2026-12-08T07:09:00+09:00",
+      "views": 5,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T22:10:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176523,
+      "source": "dc",
+      "externalId": "6746563",
+      "title": "진심으로 리섭영상 다본건 첨이다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746563&page=1",
+      "postedLabel": "07:10",
+      "postedAt": "2026-12-08T07:10:27+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T22:10:48+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1578091,7 +1578129,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T07:07:13+09:00"
+      "slowAt": "2026-12-08T07:10:32+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1626661,7 +1626699,8 @@
         "4430852518",
         "4430872212",
         "4430874582",
-        "4430904162"
+        "4430904162",
+        "4430923430"
       ]
     },
     "keep": "v2",
