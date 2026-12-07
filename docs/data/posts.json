@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T16:36:02+00:00",
+  "updatedAt": "2026-12-07T16:36:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1566055,6 +1566055,45 @@
       "firstSeenAt": "2026-12-07T16:36:02+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 175913,
+      "source": "dc",
+      "externalId": "6746242",
+      "title": "106.101 임마는 리천지냐 ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746242&page=1",
+      "postedLabel": "01:36",
+      "postedAt": "2026-12-08T01:36:33+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T16:36:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 175914,
+      "source": "dc",
+      "externalId": "cmt-11085359",
+      "title": "채널 경고, 삭제 되면 어캄?",
+      "excerpt": "리섭이 지던 이기던 이득보는싸음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746235&page=1#cmt_11085359",
+      "postedLabel": "12.08 01:36:35",
+      "postedAt": "2026-12-08T01:36:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T16:36:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1566166,7 +1566205,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T01:33:41+09:00"
+      "slowAt": "2026-12-08T01:36:43+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1595880,6 +1595919,7 @@
         "6746202",
         "6746221",
         "6746231",
+        "6746235",
         "6746238"
       ]
     },
@@ -1614604,7 +1614644,8 @@
         "4430772588",
         "4430778458",
         "4430850464",
-        "4430852518"
+        "4430852518",
+        "4430872212"
       ]
     },
     "keep": "v2",
