@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T13:12:31+00:00",
+  "updatedAt": "2026-12-07T13:13:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1546290,6 +1546290,45 @@
       "firstSeenAt": "2026-12-07T13:12:31+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 174897,
+      "source": "dc",
+      "externalId": "6745551",
+      "title": "근데 현숙이 ㄹㅇ 이쁘긴하다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745551&page=1",
+      "postedLabel": "22:12",
+      "postedAt": "2026-12-07T22:12:53+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T13:13:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 174898,
+      "source": "dc",
+      "externalId": "cmt-11084889",
+      "title": "라임이 살아있농 ㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "순천지로 삼행시",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745543&page=1#cmt_11084889",
+      "postedLabel": "12.07 22:13:05",
+      "postedAt": "2026-12-07T22:13:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T13:13:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1546401,7 +1546440,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-07T22:09:55+09:00"
+      "slowAt": "2026-12-07T22:13:15+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1575959,7 +1575998,8 @@
         "6745536",
         "6745539",
         "6745540",
-        "6745542"
+        "6745542",
+        "6745543"
       ]
     },
     "blind": {
