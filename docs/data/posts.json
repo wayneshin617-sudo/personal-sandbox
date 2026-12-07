@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T08:01:13+00:00",
+  "updatedAt": "2026-12-07T08:02:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1526627,6 +1526627,104 @@
       "firstSeenAt": "2026-12-07T08:01:13+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 173892,
+      "source": "blind",
+      "externalId": "cmt-464329921",
+      "title": "이거 둘리에서 나온거 아님? 어디서 나온거 같은데",
+      "excerpt": "34기 상철님",
+      "author": "X*****",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EC%83%81%EC%B2%A0%EB%8B%98-e3fb2o8r#464329921",
+      "postedLabel": "15분",
+      "postedAt": "2026-12-07T16:47:29+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:02:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 173893,
+      "source": "blind",
+      "externalId": "cmt-464331572",
+      "title": "니들이 걔들이랑 뭐가다르냐고 ㅋㅋㅋㅋ 게다가 이 게시판은 여초야 ㅋㅋㅋ",
+      "excerpt": "나솔게녀, 아줌들 한심하다 한심해",
+      "author": "!******** 작성자",
+      "company": "한국수력원자력",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94%EA%B2%8C%EB%85%80-%EC%95%84%EC%A4%8C%EB%93%A4-%ED%95%9C%EC%8B%AC%ED%95%98%EB%8B%A4-%ED%95%9C%EC%8B%AC%ED%95%B4-e4a342yo#464331572",
+      "postedLabel": "2분",
+      "postedAt": "2026-12-07T17:00:28+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:02:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 173894,
+      "source": "dc",
+      "externalId": "6745017",
+      "title": "송해나가 경리나 정혜성보다 많이 떨어지는건 사실임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745017&page=1",
+      "postedLabel": "17:00",
+      "postedAt": "2026-12-07T17:00:58+09:00",
+      "views": 15,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:02:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173895,
+      "source": "dc",
+      "externalId": "cmt-11083848",
+      "title": "수민아. 널 볼 때 마다 유튜버 나는야 수민이가 떠오른다...",
+      "excerpt": "안녕하세요 이현이라구요!!!!!",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "39.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745014&page=1#cmt_11083848",
+      "postedLabel": "12.07 17:01:10",
+      "postedAt": "2026-12-07T17:01:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:02:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 173896,
+      "source": "dc",
+      "externalId": "6745019",
+      "title": "순천지는 인맥에 긁혀서 도배 할 만함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745019&page=1",
+      "postedLabel": "17:02",
+      "postedAt": "2026-12-07T17:02:21+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:02:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1526811,7 +1526909,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T16:59:23+09:00"
+      "slowAt": "2026-12-07T17:02:29+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1556087,7 +1556185,8 @@
         "6744999",
         "6745001",
         "6745004",
-        "6745011"
+        "6745011",
+        "6745014"
       ]
     },
     "blind": {
