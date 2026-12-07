@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T05:00:08+00:00",
+  "updatedAt": "2026-12-07T05:01:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1517508,6 +1517508,65 @@
       "firstSeenAt": "2026-12-07T05:00:08+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 173427,
+      "source": "dc",
+      "externalId": "cmt-11083111",
+      "title": "넌 입에서 걸레 좀 빼",
+      "excerpt": "씨불련들이 동기동기 어쩌라고 씨벌년들아",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.251",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744647&page=3#cmt_11083111",
+      "postedLabel": "12.07 13:59:53",
+      "postedAt": "2026-12-07T13:59:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T05:01:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 173428,
+      "source": "dc",
+      "externalId": "6744797",
+      "title": "이 사람 입만 열면 구라라던데",
+      "excerpt": "",
+      "author": "곤후",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744797&page=1",
+      "postedLabel": "14:00",
+      "postedAt": "2026-12-07T14:00:26+09:00",
+      "views": 17,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-07T05:01:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173429,
+      "source": "dc",
+      "externalId": "cmt-11083115",
+      "title": "자꾸 지난주부터 제작진이 초반에 욕먹었다고 띄워주는거 개역겹더라 ㅋㅋ",
+      "excerpt": "이 사람 입만 열면 구라라던데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744797&page=1#cmt_11083115",
+      "postedLabel": "12.07 14:00:56",
+      "postedAt": "2026-12-07T14:00:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T05:01:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1517692,7 +1517751,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T13:58:31+09:00"
+      "slowAt": "2026-12-07T14:01:11+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1546814,6 +1546873,7 @@
         "6744628",
         "6744636",
         "6744640",
+        "6744647",
         "6744648",
         "6744654",
         "6744655",
@@ -1546858,7 +1546918,8 @@
         "6744780",
         "6744787",
         "6744792",
-        "6744794"
+        "6744794",
+        "6744797"
       ]
     },
     "blind": {
