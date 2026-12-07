@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T15:54:57+00:00",
+  "updatedAt": "2026-12-07T15:55:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1562843,6 +1562843,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T15:54:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 175748,
+      "source": "qoo",
+      "externalId": "cmt-4430774641",
+      "title": "@19 덬이 아니라니까 캡쳐해서 가져온 거 잖아;; 이해력이 많이 부족한가봐 토마토지롱이 뭔지 설명도 계속 못하면서 딴지만 걸고 있네",
+      "excerpt": "난 옥순 다른 걸 다 떠나서 ㅋㅋㅋ(영자무시얘기X)",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4430579121#4430774641",
+      "postedLabel": "",
+      "postedAt": "2026-12-07T23:55:41+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T15:55:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 175749,
+      "source": "qoo",
+      "externalId": "cmt-4430774810",
+      "title": "나도 글케 느낌 팬?들이 생긴건지 지난주 방송후 북적거려서",
+      "excerpt": "옥순수호단 왜 그러는 거야??",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4430667191#4430774810",
+      "postedLabel": "",
+      "postedAt": "2026-12-07T23:55:52+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T15:55:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 175750,
+      "source": "dc",
+      "externalId": "cmt-11085191",
+      "title": "ㅋㅋ",
+      "excerpt": "낼모래가 찐이다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "123.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746002&page=3#cmt_11085191",
+      "postedLabel": "12.08 00:11:03",
+      "postedAt": "2026-12-08T00:11:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T15:55:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1563027,7 +1563087,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T00:52:40+09:00"
+      "slowAt": "2026-12-08T00:55:39+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1592605,6 +1592665,7 @@
         "6745988",
         "6745990",
         "6745992",
+        "6746002",
         "6746003",
         "6746007",
         "6746010",
