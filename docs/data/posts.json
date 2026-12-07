@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T15:44:02+00:00",
+  "updatedAt": "2026-12-07T15:45:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1562218,6 +1562218,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T15:44:02+00:00",
       "isSeed": false
+    },
+    {
+      "id": 175716,
+      "source": "dc",
+      "externalId": "6746117",
+      "title": "순자 속 타들어갈듯",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746117&page=1",
+      "postedLabel": "00:44",
+      "postedAt": "2026-12-08T00:44:16+09:00",
+      "views": 50,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T15:45:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 175717,
+      "source": "dc",
+      "externalId": "6746118",
+      "title": "잠깐만 상철아",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746118&page=1",
+      "postedLabel": "00:45",
+      "postedAt": "2026-12-08T00:45:21+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T15:45:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 175718,
+      "source": "dc",
+      "externalId": "cmt-11085260",
+      "title": "공구템 홍보해야되니까 하긋지",
+      "excerpt": "상철 영숙도 그냥 연장만하고 촬영은 안하는거임",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746115&page=1#cmt_11085260",
+      "postedLabel": "12.08 00:45:26",
+      "postedAt": "2026-12-08T00:45:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T15:45:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1562329,7 +1562387,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T00:42:04+09:00"
+      "slowAt": "2026-12-08T00:45:40+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1591999,7 +1592057,8 @@
         "6746073",
         "6746077",
         "6746079",
-        "6746088"
+        "6746088",
+        "6746115"
       ]
     },
     "blind": {
