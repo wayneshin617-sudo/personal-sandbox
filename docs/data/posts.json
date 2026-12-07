@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T02:13:17+00:00",
+  "updatedAt": "2026-12-07T02:14:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1511883,6 +1511883,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T02:13:17+00:00",
       "isSeed": false
+    },
+    {
+      "id": 173138,
+      "source": "dc",
+      "externalId": "6744582",
+      "title": "근데 대부도간게 왜 조롱당하는겨?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744582&page=1",
+      "postedLabel": "11:13",
+      "postedAt": "2026-12-07T11:13:22+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T02:14:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173139,
+      "source": "dc",
+      "externalId": "6744584",
+      "title": "순자 거짓말 진짜 장난 아니다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744584&page=1",
+      "postedLabel": "11:13",
+      "postedAt": "2026-12-07T11:13:29+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T02:14:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173140,
+      "source": "dc",
+      "externalId": "cmt-11082834",
+      "title": "망상 그만하고 심하면 병원가보길 바람 그런 생각만 하는건 아주 이상한상태임",
+      "excerpt": "비처녀랑 어떻게 결혼하냐 진짜",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "169.211",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744574&page=1#cmt_11082834",
+      "postedLabel": "12.07 11:13:50",
+      "postedAt": "2026-12-07T11:13:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T02:14:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1512067,7 +1512125,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T11:10:52+09:00"
+      "slowAt": "2026-12-07T11:14:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1541149,7 +1541207,8 @@
         "6744554",
         "6744557",
         "6744559",
-        "6744564"
+        "6744564",
+        "6744574"
       ]
     },
     "blind": {
