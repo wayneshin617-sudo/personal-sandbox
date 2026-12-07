@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T09:01:59+00:00",
+  "updatedAt": "2026-12-07T09:02:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1530756,6 +1530756,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T09:01:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 174104,
+      "source": "dc",
+      "externalId": "cmt-11083881",
+      "title": "저건 34정숙",
+      "excerpt": "31옥순 언제 여행유튜브 시작했냐",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745018&page=3#cmt_11083881",
+      "postedLabel": "12.07 17:05:30",
+      "postedAt": "2026-12-07T17:05:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T09:02:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174105,
+      "source": "dc",
+      "externalId": "6745162",
+      "title": "순천지 이제 다음 스텝은 너소고 이거임ㅋㅋ다 체포하겠어ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745162&page=1",
+      "postedLabel": "18:02",
+      "postedAt": "2026-12-07T18:02:12+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T09:02:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 174106,
+      "source": "dc",
+      "externalId": "cmt-11084130",
+      "title": "순천지 탈출은 지능순 ㅋㅋㅋ",
+      "excerpt": "순천지 논리ㅈ되네 나솔을 왜보고 왜 순자욕을 하냬",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745160&page=1#cmt_11084130",
+      "postedLabel": "12.07 18:02:19",
+      "postedAt": "2026-12-07T18:02:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T09:02:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1530940,7 +1530999,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T17:59:43+09:00"
+      "slowAt": "2026-12-07T18:02:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1560261,7 +1560320,8 @@
         "6745135",
         "6745138",
         "6745146",
-        "6745154"
+        "6745154",
+        "6745160"
       ]
     },
     "blind": {
