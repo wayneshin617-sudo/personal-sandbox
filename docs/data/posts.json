@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T23:15:35+00:00",
+  "updatedAt": "2026-12-07T23:17:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1580753,6 +1580753,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T23:15:35+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176665,
+      "source": "qoo",
+      "externalId": "cmt-4430924282",
+      "title": "ㅇㅇ 나쁘지않다고 생각",
+      "excerpt": "난 이번 기수 여출들 다 좋아",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4430923430#4430924282",
+      "postedLabel": "",
+      "postedAt": "2026-12-08T07:16:03+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:17:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176666,
+      "source": "dc",
+      "externalId": "6746659",
+      "title": "저걸 왜찍었겠냐 법적으로 불리하니까 여론전할려는거지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746659&page=1",
+      "postedLabel": "08:16",
+      "postedAt": "2026-12-08T08:16:16+09:00",
+      "views": 16,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-07T23:17:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176667,
+      "source": "dc",
+      "externalId": "cmt-11086068",
+      "title": "김세의도 유튜브 하면 시녀들 댓글달고 후원해줌 ㅋㅋ",
+      "excerpt": "저걸 왜찍었겠냐 법적으로 불리하니까 여론전할려는거지",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746659&page=1#cmt_11086068",
+      "postedLabel": "12.08 08:16:51",
+      "postedAt": "2026-12-08T08:16:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:17:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176668,
+      "source": "dc",
+      "externalId": "6746660",
+      "title": "리섭은 19만원에 대해서 알랑가 ?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746660&page=1",
+      "postedLabel": "08:17",
+      "postedAt": "2026-12-08T08:17:01+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:17:22+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1580864,7 +1580942,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T08:13:37+09:00"
+      "slowAt": "2026-12-08T08:17:04+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1610731,7 +1610809,8 @@
         "6746645",
         "6746648",
         "6746649",
-        "6746650"
+        "6746650",
+        "6746659"
       ]
     },
     "blind": {
