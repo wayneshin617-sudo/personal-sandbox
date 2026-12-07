@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T10:10:27+00:00",
+  "updatedAt": "2026-12-07T10:11:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1535233,6 +1535233,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T10:10:27+00:00",
       "isSeed": false
+    },
+    {
+      "id": 174333,
+      "source": "qoo",
+      "externalId": "cmt-4430404598",
+      "title": "@1 2222",
+      "excerpt": "보험영수랑 순자랑 결혼한거 놀랍긴하다",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4430384878#4430404598",
+      "postedLabel": "",
+      "postedAt": "2026-12-07T18:11:21+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T10:11:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174334,
+      "source": "dc",
+      "externalId": "6745292",
+      "title": "여자가봐도 나이먹고 어울리지도않는 짧치마는 아니다 춤은또뭐고",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745292&page=1",
+      "postedLabel": "19:10",
+      "postedAt": "2026-12-07T19:10:51+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T10:11:28+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1564786,7 +1564825,8 @@
         "6745264",
         "6745268",
         "6745279",
-        "6745285"
+        "6745285",
+        "6745289"
       ]
     },
     "blind": {
