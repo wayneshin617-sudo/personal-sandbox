@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T18:16:09+00:00",
+  "updatedAt": "2026-12-07T18:18:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1572492,6 +1572492,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T18:16:09+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176243,
+      "source": "dc",
+      "externalId": "cmt-11085474",
+      "title": "ㅋㅋ 순천지들 취향은 한결같네",
+      "excerpt": "순천지 년들이빠는 리섭 와꾸 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746358&page=2#cmt_11085474",
+      "postedLabel": "12.08 02:19:30",
+      "postedAt": "2026-12-08T02:19:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:18:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176244,
+      "source": "dc",
+      "externalId": "cmt-11085646",
+      "title": "ㅋㅋㅋㅋㅋㅋ 와 진짜",
+      "excerpt": "순천지 년들이빠는 리섭 와꾸 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "125.249",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746358&page=2#cmt_11085646",
+      "postedLabel": "12.08 02:59:35",
+      "postedAt": "2026-12-08T02:59:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:18:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176245,
+      "source": "dc",
+      "externalId": "6746444",
+      "title": "순천지(220.94)면 리섭 편들어야 하는거 아님?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746444&page=1",
+      "postedLabel": "03:17",
+      "postedAt": "2026-12-08T03:17:19+09:00",
+      "views": 16,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:18:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1572676,7 +1572735,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T03:14:48+09:00"
+      "slowAt": "2026-12-08T03:17:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1602363,6 +1602422,7 @@
         "6746344",
         "6746348",
         "6746353",
+        "6746358",
         "6746363",
         "6746369",
         "6746372",
