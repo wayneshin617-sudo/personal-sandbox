@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T08:02:46+00:00",
+  "updatedAt": "2026-12-07T08:04:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1526725,6 +1526725,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T08:02:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 173897,
+      "source": "dc",
+      "externalId": "6745020",
+      "title": "시발 이젠 폭렬이 욕을 몬 하겠노?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745020&page=1",
+      "postedLabel": "17:03",
+      "postedAt": "2026-12-07T17:03:16+09:00",
+      "views": 10,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:04:18+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173898,
+      "source": "dc",
+      "externalId": "6745021",
+      "title": "옥이 어렸을때 이런교육만 잘 받았더라도",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745021&page=1",
+      "postedLabel": "17:03",
+      "postedAt": "2026-12-07T17:03:43+09:00",
+      "views": 1,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:04:18+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1526836,7 +1526874,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-07T17:00:56+09:00"
+      "slowAt": "2026-12-07T17:04:02+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1556186,7 +1556224,8 @@
         "6745001",
         "6745004",
         "6745011",
-        "6745014"
+        "6745014",
+        "6745018"
       ]
     },
     "blind": {
