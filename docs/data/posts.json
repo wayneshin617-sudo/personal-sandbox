@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T17:05:03+00:00",
+  "updatedAt": "2026-12-07T17:06:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1568503,6 +1568503,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T17:05:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176039,
+      "source": "qoo",
+      "externalId": "cmt-4430848235",
+      "title": "@27 그래 니 글 좀 다시보고 되도록이면 그렇게 살지마",
+      "excerpt": "난 옥순 다른 걸 다 떠나서 ㅋㅋㅋ(영자무시얘기X)",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4430579121#4430848235",
+      "postedLabel": "",
+      "postedAt": "2026-12-08T01:05:34+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:06:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176040,
+      "source": "dc",
+      "externalId": "6746334",
+      "title": "1찍 마이콜과 2찍 리섭의 싸움이라 흥미롭네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746334&page=1",
+      "postedLabel": "02:05",
+      "postedAt": "2026-12-08T02:05:00+09:00",
+      "views": 29,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:06:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176041,
+      "source": "dc",
+      "externalId": "cmt-11085420",
+      "title": "얼굴 공개한 디시충 = 리섭",
+      "excerpt": "나솔 보는 애들 흔한 착각이 우리나라 사람 다 안다고 생각하는데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746331&page=1#cmt_11085420",
+      "postedLabel": "12.08 02:05:22",
+      "postedAt": "2026-12-08T02:05:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:06:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176042,
+      "source": "dc",
+      "externalId": "6746335",
+      "title": "병신 이라고안함ㅋㅋ 잘들어보면 영신이럼ㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746335&page=1",
+      "postedLabel": "02:05",
+      "postedAt": "2026-12-08T02:05:28+09:00",
+      "views": 15,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:06:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176043,
+      "source": "dc",
+      "externalId": "6746336",
+      "title": "리섭 처벌 받는거 기도하면 개추 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746336&page=1",
+      "postedLabel": "02:06",
+      "postedAt": "2026-12-08T02:06:06+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:06:31+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1568614,7 +1568711,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T02:03:20+09:00"
+      "slowAt": "2026-12-08T02:06:12+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1598348,7 +1598445,8 @@
         "6746316",
         "6746319",
         "6746324",
-        "6746325"
+        "6746325",
+        "6746331"
       ]
     },
     "blind": {
