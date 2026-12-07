@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T18:57:32+00:00",
+  "updatedAt": "2026-12-07T18:58:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1573875,6 +1573875,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T18:57:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176314,
+      "source": "dc",
+      "externalId": "cmt-11085773",
+      "title": "34광수일 확률높음ㅋ 단독으로깜ㅋ",
+      "excerpt": "신행가서 놀지도못하고",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746488&page=1#cmt_11085773",
+      "postedLabel": "12.08 03:58:00",
+      "postedAt": "2026-12-08T03:58:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:58:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176315,
+      "source": "dc",
+      "externalId": "6746490",
+      "title": "야 이 영신아!",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.221",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746490&page=1",
+      "postedLabel": "03:58",
+      "postedAt": "2026-12-08T03:58:13+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:58:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1574059,7 +1574098,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T03:54:45+09:00"
+      "slowAt": "2026-12-08T03:58:13+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1603783,7 +1603822,8 @@
         "6746474",
         "6746477",
         "6746481",
-        "6746485"
+        "6746485",
+        "6746488"
       ]
     },
     "blind": {
