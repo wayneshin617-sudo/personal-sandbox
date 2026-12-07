@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T17:35:26+00:00",
+  "updatedAt": "2026-12-07T17:36:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1570751,6 +1570751,65 @@
       "firstSeenAt": "2026-12-07T17:35:26+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 176154,
+      "source": "qoo",
+      "externalId": "cmt-4430871739",
+      "title": "@6 ㄹㅇ 진짜 왜저러냐 본인 인생이 너무 재미없나...",
+      "excerpt": "솔직히 옥순 영자로 기싸움하는거 같음",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4430852518#4430871739",
+      "postedLabel": "",
+      "postedAt": "2026-12-08T01:36:01+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:36:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176155,
+      "source": "dc",
+      "externalId": "6746395",
+      "title": "지금 카리나가 있다면 예전에 배슬기가 있었음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746395&page=1",
+      "postedLabel": "02:35",
+      "postedAt": "2026-12-08T02:35:34+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-07T17:36:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176156,
+      "source": "dc",
+      "externalId": "cmt-11085554",
+      "title": "야 그냥 x맨 나와서 복고댄스 한게 다인데, 무슨 씨발 카리나랑 비교를 하냐 ㅋㅋ",
+      "excerpt": "지금 카리나가 있다면 예전에 배슬기가 있었음",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746395&page=1#cmt_11085554",
+      "postedLabel": "12.08 02:36:02",
+      "postedAt": "2026-12-08T02:36:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:36:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1570862,7 +1570921,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T02:33:05+09:00"
+      "slowAt": "2026-12-08T02:36:10+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1600625,7 +1600684,8 @@
         "6746385",
         "6746386",
         "6746388",
-        "6746394"
+        "6746394",
+        "6746395"
       ]
     },
     "blind": {
