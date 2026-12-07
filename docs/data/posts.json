@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T17:37:33+00:00",
+  "updatedAt": "2026-12-07T17:38:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1570829,6 +1570829,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T17:37:33+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176158,
+      "source": "qoo",
+      "externalId": "cmt-4430872912",
+      "title": "광역도발 성공했네ㅋㅋ 썅내 오진다~~~",
+      "excerpt": "난 옥순 다른 걸 다 떠나서 ㅋㅋㅋ(영자무시얘기X)",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4430579121#4430872912",
+      "postedLabel": "",
+      "postedAt": "2026-12-08T01:37:43+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:38:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176159,
+      "source": "dc",
+      "externalId": "cmt-11085560",
+      "title": "지랄마",
+      "excerpt": "지금 카리나가 있다면 예전에 배슬기가 있었음",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746395&page=1#cmt_11085560",
+      "postedLabel": "12.08 02:37:25",
+      "postedAt": "2026-12-08T02:37:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:38:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1571013,7 +1571053,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T02:35:07+09:00"
+      "slowAt": "2026-12-08T02:38:16+09:00"
     },
     "dc": {
       "doneIds": [
