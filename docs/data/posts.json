@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T01:00:31+00:00",
+  "updatedAt": "2026-12-07T01:01:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1508240,6 +1508240,85 @@
       "firstSeenAt": "2026-12-07T01:00:31+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 172950,
+      "source": "qoo",
+      "externalId": "cmt-4429859141",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋ말안해도 알겠음",
+      "excerpt": "스퀘어 보다가 34상철 닮은 캐릭터 봤어",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4429372509#4429859141",
+      "postedLabel": "",
+      "postedAt": "2026-12-07T09:01:03+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T01:01:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 172951,
+      "source": "dc",
+      "externalId": "cmt-11082704",
+      "title": "귀엽네 이건 못까겠다",
+      "excerpt": "하얏트 결혼식때문에 술땡기는 경수",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744440&page=1#cmt_11082704",
+      "postedLabel": "12.07 10:00:22",
+      "postedAt": "2026-12-07T10:00:22+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T01:01:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 172952,
+      "source": "dc",
+      "externalId": "6744442",
+      "title": "안경 찡긋 거리는거 진짜 싫어",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744442&page=1",
+      "postedLabel": "10:00",
+      "postedAt": "2026-12-07T10:00:41+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T01:01:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 172953,
+      "source": "dc",
+      "externalId": "cmt-11082706",
+      "title": "순자야 굴이나 까 갤창짓 지문찍힌거 다시 업로드해주까?ㅎㅎ",
+      "excerpt": "하얏트 결혼식때문에 술땡기는 경수",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744440&page=1#cmt_11082706",
+      "postedLabel": "12.07 10:01:16",
+      "postedAt": "2026-12-07T10:01:16+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T01:01:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1508424,7 +1508503,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T09:58:12+09:00"
+      "slowAt": "2026-12-07T10:01:12+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1537474,7 +1537553,8 @@
         "6744432",
         "6744435",
         "6744436",
-        "6744439"
+        "6744439",
+        "6744440"
       ]
     },
     "blind": {
