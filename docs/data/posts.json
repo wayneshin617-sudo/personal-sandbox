@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T18:29:44+00:00",
+  "updatedAt": "2026-12-07T18:31:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1573021,6 +1573021,65 @@
       "firstSeenAt": "2026-12-07T18:29:44+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 176270,
+      "source": "dc",
+      "externalId": "cmt-11085730",
+      "title": "근데 죄책감내지, 체면때문 배려해주고있다고 인지할수있지않음?",
+      "excerpt": "영자 입장에서는",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "23.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746456&page=1#cmt_11085730",
+      "postedLabel": "12.08 03:29:34",
+      "postedAt": "2026-12-08T03:29:34+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:31:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176271,
+      "source": "dc",
+      "externalId": "6746457",
+      "title": "리섭수준 = 순천지(220.94)수준인데..뭔 리섭을 까노",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746457&page=1",
+      "postedLabel": "03:30",
+      "postedAt": "2026-12-08T03:30:05+09:00",
+      "views": 15,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:31:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176272,
+      "source": "dc",
+      "externalId": "cmt-11085732",
+      "title": "영자 입장에선 자신의 감정이 우선시 되니까 ㅋㅋ",
+      "excerpt": "영자 입장에서는",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746456&page=1#cmt_11085732",
+      "postedLabel": "12.08 03:30:08",
+      "postedAt": "2026-12-08T03:30:08+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:31:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1573132,7 +1573191,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T03:27:56+09:00"
+      "slowAt": "2026-12-08T03:30:56+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1602917,7 +1602976,8 @@
         "6746445",
         "6746451",
         "6746453",
-        "6746455"
+        "6746455",
+        "6746456"
       ]
     },
     "blind": {
