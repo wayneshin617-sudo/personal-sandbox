@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T10:07:25+00:00",
+  "updatedAt": "2026-12-07T10:08:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1535018,6 +1535018,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T10:07:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 174322,
+      "source": "dc",
+      "externalId": "6745286",
+      "title": "할아버지 할머니들의 손주 며느리상",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745286&page=1",
+      "postedLabel": "19:07",
+      "postedAt": "2026-12-07T19:07:29+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T10:08:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 174323,
+      "source": "dc",
+      "externalId": "cmt-11084277",
+      "title": "째려보지도 않구만 그냥 방청",
+      "excerpt": "영자는 볼수록 참 웃음만 나온다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745285&page=1#cmt_11084277",
+      "postedLabel": "12.07 19:07:45",
+      "postedAt": "2026-12-07T19:07:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T10:08:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174324,
+      "source": "blind",
+      "externalId": "cmt-464346747",
+      "title": "와 이거 옥순 선택하는 사람이 있어..? 대박",
+      "excerpt": "투표글 31옥순 vs 34영숙 투표",
+      "author": "서*******",
+      "company": "이도",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/31%EC%98%A5%EC%88%9C-vs-34%EC%98%81%EC%88%99-bnors1xh#464346747",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-07T19:08:07+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T10:08:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1564570,7 +1564629,8 @@
         "6745261",
         "6745264",
         "6745268",
-        "6745279"
+        "6745279",
+        "6745285"
       ]
     },
     "blind": {
