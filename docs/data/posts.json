@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T18:37:19+00:00",
+  "updatedAt": "2026-12-07T18:38:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1573137,6 +1573137,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T18:37:19+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176276,
+      "source": "dc",
+      "externalId": "6746462",
+      "title": "리섭 존나 쫄리나 보네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746462&page=1",
+      "postedLabel": "03:37",
+      "postedAt": "2026-12-08T03:37:08+09:00",
+      "views": 26,
+      "recommends": 2,
+      "comments": 3,
+      "firstSeenAt": "2026-12-07T18:38:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176277,
+      "source": "dc",
+      "externalId": "cmt-11085740",
+      "title": "응 꼬우면 고소해~ - dc App",
+      "excerpt": "리섭 존나 쫄리나 보네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746462&page=1#cmt_11085740",
+      "postedLabel": "12.08 03:37:29",
+      "postedAt": "2026-12-08T03:37:29+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:38:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176278,
+      "source": "dc",
+      "externalId": "cmt-11085741",
+      "title": "이미 고소했잖아",
+      "excerpt": "리섭 존나 쫄리나 보네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746462&page=1#cmt_11085741",
+      "postedLabel": "12.08 03:37:49",
+      "postedAt": "2026-12-08T03:37:49+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:38:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176279,
+      "source": "dc",
+      "externalId": "cmt-11085742",
+      "title": "영신이라고 한걸 했다고하지 구라를깠냐??사실인데ㅋ 쫄리는건 니인듯ㅋ",
+      "excerpt": "리섭 존나 쫄리나 보네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746462&page=1#cmt_11085742",
+      "postedLabel": "12.08 03:38:22",
+      "postedAt": "2026-12-08T03:38:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:38:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1573321,7 +1573400,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T03:35:27+09:00"
+      "slowAt": "2026-12-08T03:38:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1603034,7 +1603113,8 @@
         "6746451",
         "6746453",
         "6746455",
-        "6746456"
+        "6746456",
+        "6746462"
       ]
     },
     "blind": {
