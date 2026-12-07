@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T05:41:26+00:00",
+  "updatedAt": "2026-12-07T05:42:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1519237,6 +1519237,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T05:41:26+00:00",
       "isSeed": false
+    },
+    {
+      "id": 173515,
+      "source": "dc",
+      "externalId": "cmt-11083318",
+      "title": "55살은 씨발아",
+      "excerpt": "결혼: 여자 나이 vs 외모 뭐냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744831&page=1#cmt_11083318",
+      "postedLabel": "12.07 14:41:15",
+      "postedAt": "2026-12-07T14:41:15+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T05:42:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 173516,
+      "source": "dc",
+      "externalId": "cmt-11083323",
+      "title": "대신 외모가 최상이잖아. 극단적으로 비교해본거임",
+      "excerpt": "결혼: 여자 나이 vs 외모 뭐냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744831&page=1#cmt_11083323",
+      "postedLabel": "12.07 14:41:45",
+      "postedAt": "2026-12-07T14:41:45+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T05:42:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1519421,7 +1519461,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T14:38:54+09:00"
+      "slowAt": "2026-12-07T14:42:17+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1548611,7 +1548651,8 @@
         "6744817",
         "6744825",
         "6744826",
-        "6744828"
+        "6744828",
+        "6744831"
       ]
     },
     "blind": {
