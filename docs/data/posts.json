@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T12:07:54+00:00",
+  "updatedAt": "2026-12-07T12:09:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1541950,6 +1541950,44 @@
       "firstSeenAt": "2026-12-07T12:07:54+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 174676,
+      "source": "qoo",
+      "externalId": "4430582855",
+      "title": "스플스 계정에 순자랑 현숙 쇼츠 봤오? 귀엽다",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4430582855",
+      "postedLabel": "21:08",
+      "postedAt": "2026-12-07T21:08:00+09:00",
+      "views": 2,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T12:09:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 174677,
+      "source": "dc",
+      "externalId": "6745456",
+      "title": "남자입장에선 그냥 괜찮은데요",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745456&page=1",
+      "postedLabel": "21:08",
+      "postedAt": "2026-12-07T21:08:19+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T12:09:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1571558,6 +1571596,7 @@
         "6745371",
         "6745373",
         "6745376",
+        "6745381",
         "6745384",
         "6745385",
         "6745388",
@@ -1590249,7 +1590288,8 @@
         "4430400313",
         "4430412888",
         "4430500656",
-        "4430579121"
+        "4430579121",
+        "4430582855"
       ]
     },
     "keep": "v2",
