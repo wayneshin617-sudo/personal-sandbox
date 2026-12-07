@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T18:08:01+00:00",
+  "updatedAt": "2026-12-07T18:09:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1572259,6 +1572259,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T18:08:01+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176231,
+      "source": "dc",
+      "externalId": "cmt-11085455",
+      "title": "네네 다음 키작남 망상은 디시뿐이죠 ㅋㅋㅋ",
+      "excerpt": "일본의 채수빈은 158키작남 사귐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746341&page=2#cmt_11085455",
+      "postedLabel": "12.08 02:14:03",
+      "postedAt": "2026-12-08T02:14:03+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:09:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176232,
+      "source": "dc",
+      "externalId": "6746435",
+      "title": "근데 상철이 리섭 이겨서 얻는게 뭐야 ㄹㅇ...",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "116.123",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746435&page=1",
+      "postedLabel": "03:07",
+      "postedAt": "2026-12-08T03:07:53+09:00",
+      "views": 8,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-07T18:09:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176233,
+      "source": "dc",
+      "externalId": "6746436",
+      "title": "리섭이가 상철이한테 긁힌게",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746436&page=1",
+      "postedLabel": "03:08",
+      "postedAt": "2026-12-08T03:08:22+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:09:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176234,
+      "source": "dc",
+      "externalId": "6746437",
+      "title": "유명 여배우 배슬기의 인생 연기 ㅎㄷㄷ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746437&page=1",
+      "postedLabel": "03:08",
+      "postedAt": "2026-12-08T03:08:32+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:09:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176235,
+      "source": "dc",
+      "externalId": "cmt-11085677",
+      "title": "정리해 주신 덕에 잘 봤습니다 실시간주식디비 얘기가 요즘 특히 많은 것 같습니다 저는 【텔@Point_DB】 여기 이용 중인데 대출디비 관련은 여기가 낫습니다",
+      "excerpt": "근데 상철이 리섭 이겨서 얻는게 뭐야 ㄹㅇ...",
+      "author": "조용한복권러",
+      "company": "",
+      "ip": "217.60",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746435&page=1#cmt_11085677",
+      "postedLabel": "12.08 03:08:39",
+      "postedAt": "2026-12-08T03:08:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:09:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1572443,7 +1572540,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T03:05:42+09:00"
+      "slowAt": "2026-12-08T03:08:45+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1602148,7 +1602245,8 @@
         "6746419",
         "6746425",
         "6746426",
-        "6746429"
+        "6746429",
+        "6746435"
       ]
     },
     "blind": {
