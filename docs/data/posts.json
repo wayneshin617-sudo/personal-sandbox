@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T00:52:32+00:00",
+  "updatedAt": "2026-12-07T00:53:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1507769,6 +1507769,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T00:52:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 172926,
+      "source": "dc",
+      "externalId": "cmt-11082683",
+      "title": "풍호피눈물흘린다",
+      "excerpt": "옥팔계는 조만간 여기 다시 낄 것 같은데?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744426&page=1#cmt_11082683",
+      "postedLabel": "12.07 09:53:06",
+      "postedAt": "2026-12-07T09:53:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T00:53:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1536995,7 +1537015,8 @@
         "6744411",
         "6744419",
         "6744420",
-        "6744423"
+        "6744423",
+        "6744426"
       ]
     },
     "blind": {
