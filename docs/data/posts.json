@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T23:38:10+00:00",
+  "updatedAt": "2026-12-07T23:39:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1581900,6 +1581900,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T23:38:10+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176724,
+      "source": "dc",
+      "externalId": "cmt-11086049",
+      "title": "뭐 이딴 걸로 토 나오면 병원부터 가 봐 위암일 수도",
+      "excerpt": "나솔갤 애들 그냥 정신병자들 존나 많네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746602&page=2#cmt_11086049",
+      "postedLabel": "12.08 08:01:59",
+      "postedAt": "2026-12-08T08:01:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:39:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176725,
+      "source": "dc",
+      "externalId": "6746703",
+      "title": "대부도 가는 걸로 까이는 것고 다 업보임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746703&page=1",
+      "postedLabel": "08:38",
+      "postedAt": "2026-12-08T08:38:32+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:39:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176726,
+      "source": "blind",
+      "externalId": "/kr/post/%EB%82%98%EC%86%9434%EA%B8%B0-%EB%91%90%EB%AA%85%EB%B9%BC%EA%B3%A0-%EC%A0%84%EB%B6%80-%EB%B9%84%ED%98%B8%EA%B0%90%EC%9D%B8%EA%B2%8C-%EC%8B%A0%EA%B8%B0%ED%95%98%EB%84%A4-hzesinmq",
+      "title": "나솔34기 두명빼고 전부 비호감인게 신기하네",
+      "excerpt": "영호,영식 좋은 가정에서 교육잘받고 잘자란 느낌의 호감형 나머진 정도만 다를뿐이지 비호감 모먼트가 하나씩 있는데 다둥이에서 나오는 결핍때문에 성격이 저렇게 된건가? 특히 영수 ㅈㄴ 쌘척하면서 무례하게 구는데 저런애들 전형적인 남초사회에서 강약약강의 표본이고 광수 정숙나오면 너무 기괴해서 티비 끄고싶...",
+      "author": "쿠***",
+      "company": "동화기업",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%9434%EA%B8%B0-%EB%91%90%EB%AA%85%EB%B9%BC%EA%B3%A0-%EC%A0%84%EB%B6%80-%EB%B9%84%ED%98%B8%EA%B0%90%EC%9D%B8%EA%B2%8C-%EC%8B%A0%EA%B8%B0%ED%95%98%EB%84%A4-hzesinmq",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T08:38:52+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-07T23:39:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1582084,7 +1582142,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T08:35:35+09:00"
+      "slowAt": "2026-12-08T08:38:52+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1611869,6 +1611927,7 @@
         "6746591",
         "6746596",
         "6746598",
+        "6746602",
         "6746603",
         "6746608",
         "6746613",
@@ -1611885,7 +1611944,8 @@
         "6746679",
         "6746684",
         "6746691",
-        "6746695"
+        "6746695",
+        "6746696"
       ]
     },
     "blind": {
