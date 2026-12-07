@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T18:00:58+00:00",
+  "updatedAt": "2026-12-07T18:02:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1571868,6 +1571868,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T18:00:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176211,
+      "source": "dc",
+      "externalId": "6746426",
+      "title": "리섭 vs 상철 생긴것만 보면 누가 이김?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.221",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746426&page=1",
+      "postedLabel": "03:00",
+      "postedAt": "2026-12-08T03:00:52+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-07T18:02:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176212,
+      "source": "dc",
+      "externalId": "cmt-11085654",
+      "title": "마이콜은 키 크다 ㅋㅋㅋㅋ 거기서 부터 리섭은 남성성 좆박지 ㅋㅋ",
+      "excerpt": "리섭 vs 상철 생긴것만 보면 누가 이김?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746426&page=1#cmt_11085654",
+      "postedLabel": "12.08 03:01:24",
+      "postedAt": "2026-12-08T03:01:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:02:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176213,
+      "source": "dc",
+      "externalId": "6746427",
+      "title": "이제서 영상푸는이유가 있것지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746427&page=1",
+      "postedLabel": "03:01",
+      "postedAt": "2026-12-08T03:01:32+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:02:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1601752,7 +1601810,8 @@
         "6746405",
         "6746408",
         "6746415",
-        "6746419"
+        "6746419",
+        "6746426"
       ]
     },
     "blind": {
