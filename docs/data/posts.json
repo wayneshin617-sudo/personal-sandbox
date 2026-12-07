@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T05:04:08+00:00",
+  "updatedAt": "2026-12-07T05:05:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1517925,6 +1517925,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T05:04:08+00:00",
       "isSeed": false
+    },
+    {
+      "id": 173448,
+      "source": "dc",
+      "externalId": "6744801",
+      "title": "송해나 수요일 방송 사과 부분 배당 떳다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744801&page=1",
+      "postedLabel": "14:04",
+      "postedAt": "2026-12-07T14:04:16+09:00",
+      "views": 28,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-07T05:05:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173449,
+      "source": "dc",
+      "externalId": "6744802",
+      "title": "아맞네..!ㅎㅎㅎ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744802&page=1",
+      "postedLabel": "14:05",
+      "postedAt": "2026-12-07T14:05:12+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T05:05:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173450,
+      "source": "dc",
+      "externalId": "cmt-11083126",
+      "title": "컵라면이나 마저 먹어",
+      "excerpt": "송해나 수요일 방송 사과 부분 배당 떳다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744801&page=1#cmt_11083126",
+      "postedLabel": "12.07 14:05:21",
+      "postedAt": "2026-12-07T14:05:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T05:05:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1518036,7 +1518094,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-07T14:02:31+09:00"
+      "slowAt": "2026-12-07T14:05:23+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1547277,7 +1547335,8 @@
         "6744787",
         "6744792",
         "6744794",
-        "6744797"
+        "6744797",
+        "6744801"
       ]
     },
     "blind": {
