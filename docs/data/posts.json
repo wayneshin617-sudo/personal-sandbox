@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T15:06:54+00:00",
+  "updatedAt": "2026-12-07T15:08:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1560403,6 +1560403,44 @@
       "firstSeenAt": "2026-12-07T15:06:54+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 175623,
+      "source": "dc",
+      "externalId": "6746038",
+      "title": "예고여출 캡처 여깄다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746038&page=1",
+      "postedLabel": "00:07",
+      "postedAt": "2026-12-08T00:07:28+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T15:08:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 175624,
+      "source": "dc",
+      "externalId": "6746039",
+      "title": "1호가 승무원 선호한다고 하지않았나",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746039&page=1",
+      "postedLabel": "00:07",
+      "postedAt": "2026-12-08T00:07:35+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T15:08:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1590165,7 +1590203,8 @@
         "6746028",
         "6746030",
         "6746032",
-        "6746034"
+        "6746034",
+        "6746037"
       ]
     },
     "blind": {
