@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T09:19:48+00:00",
+  "updatedAt": "2026-12-07T09:21:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1532220,6 +1532220,122 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T09:19:48+00:00",
       "isSeed": false
+    },
+    {
+      "id": 174179,
+      "source": "dc",
+      "externalId": "cmt-11084054",
+      "title": "엄 - dc App",
+      "excerpt": "남매 아니라고 !!ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "author": "조아마심",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745058&page=3#cmt_11084054",
+      "postedLabel": "12.07 17:36:37",
+      "postedAt": "2026-12-07T17:36:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T09:21:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174180,
+      "source": "blind",
+      "externalId": "cmt-464338465",
+      "title": "인스타 ㅋㅋㅋㅋㅋㅋㅋ 그분 실제로 보면 화떡녀임",
+      "excerpt": "영자 헤메코 하면 이래 된다는데",
+      "author": "서*******",
+      "company": "이도",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%9E%90-%ED%97%A4%EB%A9%94%EC%BD%94-%ED%95%98%EB%A9%B4-%EC%9D%B4%EB%9E%98-%EB%90%9C%EB%8B%A4%EB%8A%94%EB%8D%B0-sz1ko10q#464338465",
+      "postedLabel": "21분",
+      "postedAt": "2026-12-07T17:59:53+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T09:21:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174181,
+      "source": "dc",
+      "externalId": "6745209",
+      "title": "31정희 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745209&page=1",
+      "postedLabel": "18:19",
+      "postedAt": "2026-12-07T18:19:37+09:00",
+      "views": 14,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T09:21:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 174182,
+      "source": "dc",
+      "externalId": "6745210",
+      "title": "34기 솔로리액션은 예고 일찍주네 ㅎㅎ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.85",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745210&page=1",
+      "postedLabel": "18:19",
+      "postedAt": "2026-12-07T18:19:58+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T09:21:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 174183,
+      "source": "dc",
+      "externalId": "6745211",
+      "title": "31여출중에 응삼이가 있어?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745211&page=1",
+      "postedLabel": "18:20",
+      "postedAt": "2026-12-07T18:20:08+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T09:21:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 174184,
+      "source": "dc",
+      "externalId": "6745212",
+      "title": "솔로리액션 순자 현숙나오는데????",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "14.42",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745212&page=1",
+      "postedLabel": "18:20",
+      "postedAt": "2026-12-07T18:20:25+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T09:21:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1532404,7 +1532520,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T18:18:12+09:00"
+      "slowAt": "2026-12-07T18:20:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1561737,7 +1561853,8 @@
         "6745181",
         "6745186",
         "6745197",
-        "6745200"
+        "6745200",
+        "6745208"
       ]
     },
     "blind": {
