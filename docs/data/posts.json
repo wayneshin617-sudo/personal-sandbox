@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T00:24:00+00:00",
+  "updatedAt": "2026-12-07T00:26:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1506806,6 +1506806,44 @@
       "recommends": 2,
       "comments": null,
       "firstSeenAt": "2026-12-07T00:24:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 172876,
+      "source": "dc",
+      "externalId": "6744381",
+      "title": "상철이랑 친한게낫겠네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744381&page=1",
+      "postedLabel": "09:25",
+      "postedAt": "2026-12-07T09:25:00+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T00:26:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 172877,
+      "source": "dc",
+      "externalId": "6744382",
+      "title": "틱녀가 또 내현나르짓 하면 제대로 보내버리려고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744382&page=1",
+      "postedLabel": "09:25",
+      "postedAt": "2026-12-07T09:25:07+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T00:26:00+00:00",
       "isSeed": false
     }
   ],
