@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T17:03:38+00:00",
+  "updatedAt": "2026-12-07T17:05:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1568406,6 +1568406,103 @@
       "firstSeenAt": "2026-12-07T17:03:38+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 176034,
+      "source": "dc",
+      "externalId": "cmt-11085414",
+      "title": "지능이지 모ㅋ",
+      "excerpt": "리섭 이해 안가는 점",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.51",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746325&page=1#cmt_11085414",
+      "postedLabel": "12.08 02:03:28",
+      "postedAt": "2026-12-08T02:03:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:05:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176035,
+      "source": "dc",
+      "externalId": "6746331",
+      "title": "나솔 보는 애들 흔한 착각이 우리나라 사람 다 안다고 생각하는데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746331&page=1",
+      "postedLabel": "02:04",
+      "postedAt": "2026-12-08T02:04:05+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:05:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176036,
+      "source": "dc",
+      "externalId": "cmt-11085418",
+      "title": "돌려서 재고소를 하면 컨텐츠 개꿀에 위험성은 적음",
+      "excerpt": "리섭 이해 안가는 점",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "138.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746325&page=1#cmt_11085418",
+      "postedLabel": "12.08 02:04:13",
+      "postedAt": "2026-12-08T02:04:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:05:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176037,
+      "source": "dc",
+      "externalId": "6746332",
+      "title": "리섭이 순까라서 순까는 너무 좋노",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746332&page=1",
+      "postedLabel": "02:04",
+      "postedAt": "2026-12-08T02:04:38+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:05:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176038,
+      "source": "dc",
+      "externalId": "6746333",
+      "title": "근데 리섭님이 오해하는게 하나있긴함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "149.102",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746333&page=1",
+      "postedLabel": "02:04",
+      "postedAt": "2026-12-08T02:04:40+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:05:03+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1568590,7 +1568687,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T02:01:55+09:00"
+      "slowAt": "2026-12-08T02:04:45+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1598250,7 +1598347,8 @@
         "6746308",
         "6746316",
         "6746319",
-        "6746324"
+        "6746324",
+        "6746325"
       ]
     },
     "blind": {
