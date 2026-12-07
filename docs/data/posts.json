@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T18:52:53+00:00",
+  "updatedAt": "2026-12-07T18:55:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1573779,6 +1573779,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T18:52:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176309,
+      "source": "dc",
+      "externalId": "cmt-11085573",
+      "title": "경찰이 그렇게 한가하냐고....",
+      "excerpt": "'X신 변호사' ---> 이건 모욕죄 될것같다함",
+      "author": "ㅋㅋ",
+      "company": "",
+      "ip": "222.100",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746305&page=3#cmt_11085573",
+      "postedLabel": "12.08 02:41:28",
+      "postedAt": "2026-12-08T02:41:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:55:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176310,
+      "source": "dc",
+      "externalId": "6746486",
+      "title": "Ai로 다 대체해야됨 ㅋㅋㅋ 쳇지피티가 더 잘씀",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746486&page=1",
+      "postedLabel": "03:54",
+      "postedAt": "2026-12-08T03:54:12+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:55:03+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1573963,7 +1574002,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T03:51:23+09:00"
+      "slowAt": "2026-12-08T03:54:45+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1603632,6 +1603671,7 @@
         "6746293",
         "6746296",
         "6746303",
+        "6746305",
         "6746306",
         "6746308",
         "6746316",
@@ -1603685,7 +1603725,8 @@
         "6746470",
         "6746474",
         "6746477",
-        "6746481"
+        "6746481",
+        "6746485"
       ]
     },
     "blind": {
