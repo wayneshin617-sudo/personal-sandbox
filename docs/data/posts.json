@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T08:50:59+00:00",
+  "updatedAt": "2026-12-07T08:51:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1529979,6 +1529979,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T08:50:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 174064,
+      "source": "blind",
+      "externalId": "cmt-464337167",
+      "title": "얘는 뭐 화장을 유튜브로만 배웠나 ㅋㅋ",
+      "excerpt": "영자 헤메코 하면 이래 된다는데",
+      "author": "i*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%9E%90-%ED%97%A4%EB%A9%94%EC%BD%94-%ED%95%98%EB%A9%B4-%EC%9D%B4%EB%9E%98-%EB%90%9C%EB%8B%A4%EB%8A%94%EB%8D%B0-sz1ko10q#464337167",
+      "postedLabel": "3분",
+      "postedAt": "2026-12-07T17:48:43+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:51:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174065,
+      "source": "dc",
+      "externalId": "6745133",
+      "title": "결혼 생각 있으면 나솔 모임 가는거 맞지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "222.112",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745133&page=1",
+      "postedLabel": "17:51",
+      "postedAt": "2026-12-07T17:51:15+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:51:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 174066,
+      "source": "dc",
+      "externalId": "6745134",
+      "title": "짤 누가 만들었는지 눈썰미 좋은데?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745134&page=1",
+      "postedLabel": "17:51",
+      "postedAt": "2026-12-07T17:51:34+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:51:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1559449,6 +1559507,7 @@
         "6744991",
         "6744992",
         "6744994",
+        "6744995",
         "6744999",
         "6745001",
         "6745004",
@@ -1559475,7 +1559534,8 @@
         "6745095",
         "6745102",
         "6745119",
-        "6745125"
+        "6745125",
+        "6745129"
       ]
     },
     "blind": {
