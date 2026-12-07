@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T10:04:24+00:00",
+  "updatedAt": "2026-12-07T10:05:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1534843,6 +1534843,46 @@
       "firstSeenAt": "2026-12-07T10:04:24+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 174313,
+      "source": "dc",
+      "externalId": "cmt-11084271",
+      "title": "남자가 지능이 더 낮고 나대는걸 좋아해서",
+      "excerpt": "왜 어그로끄는 남자는 많은데 어그로끄는 여자는 없음?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745279&page=1#cmt_11084271",
+      "postedLabel": "12.07 19:04:13",
+      "postedAt": "2026-12-07T19:04:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T10:05:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174314,
+      "source": "blind",
+      "externalId": "cmt-464346294",
+      "title": "글고 옆에서 데프콘 이이경 문제있나요? 뭐가? 이러는데도 ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "해나도 지금까지 해온게 있어서 욕 안먹는거지",
+      "author": "서*******",
+      "company": "이도",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%95%B4%EB%82%98%EB%8F%84-%EC%A7%80%EA%B8%88%EA%B9%8C%EC%A7%80-%ED%95%B4%EC%98%A8%EA%B2%8C-%EC%9E%88%EC%96%B4%EC%84%9C-%EC%9A%95-%EC%95%88%EB%A8%B9%EB%8A%94%EA%B1%B0%EC%A7%80-ujuqxyyg#464346294",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-07T19:05:06+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T10:05:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1564392,7 +1564432,8 @@
         "6745259",
         "6745261",
         "6745264",
-        "6745268"
+        "6745268",
+        "6745279"
       ]
     },
     "blind": {
