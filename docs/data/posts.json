@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T11:50:06+00:00",
+  "updatedAt": "2026-12-07T11:51:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1540735,6 +1540735,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T11:50:06+00:00",
       "isSeed": false
+    },
+    {
+      "id": 174614,
+      "source": "dc",
+      "externalId": "6745430",
+      "title": "순자 줌마끼 싹 사라졌네 뭘한거지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745430&page=1",
+      "postedLabel": "20:50",
+      "postedAt": "2026-12-07T20:50:19+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T11:51:18+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 174615,
+      "source": "dc",
+      "externalId": "cmt-11084588",
+      "title": "???? 아예모르겠다",
+      "excerpt": "영자 이뻐진거 내가 다 기분좋냐..",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "121.125",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745425&page=1#cmt_11084588",
+      "postedLabel": "12.07 20:50:44",
+      "postedAt": "2026-12-07T20:50:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T11:51:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1540919,7 +1540958,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T20:47:41+09:00"
+      "slowAt": "2026-12-07T20:50:59+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1570334,6 +1570373,7 @@
         "6745359",
         "6745361",
         "6745363",
+        "6745364",
         "6745369",
         "6745376",
         "6745384",
