@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T08:58:59+00:00",
+  "updatedAt": "2026-12-07T08:59:57+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1530463,6 +1530463,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T08:58:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 174089,
+      "source": "qoo",
+      "externalId": "4430391739",
+      "title": "정숙 이해 안가",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4430391739",
+      "postedLabel": "17:59",
+      "postedAt": "2026-12-07T17:59:00+09:00",
+      "views": 2,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:59:57+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 174090,
+      "source": "dc",
+      "externalId": "6745154",
+      "title": "미리보는 경순자 결혼생활",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745154&page=1",
+      "postedLabel": "17:59",
+      "postedAt": "2026-12-07T17:59:15+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:59:57+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 174091,
+      "source": "dc",
+      "externalId": "6745155",
+      "title": "팔계랑 광수는 ㅈㄴ 천생연분인데??이정도면",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745155&page=1",
+      "postedLabel": "17:59",
+      "postedAt": "2026-12-07T17:59:18+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:59:57+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 174092,
+      "source": "blind",
+      "externalId": "cmt-464338448",
+      "title": "이게 맞네 ㅈㄴ쎄게 생겻는데 조용하면 이미지대로 안놀고 가식이라고 하는 것 처럼",
+      "excerpt": "내생각에 옥순이 욕먹는 이유는",
+      "author": "l*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%B4%EC%83%9D%EA%B0%81%EC%97%90-%EC%98%A5%EC%88%9C%EC%9D%B4-%EC%9A%95%EB%A8%B9%EB%8A%94-%EC%9D%B4%EC%9C%A0%EB%8A%94-0z20pxp8#464338448",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-07T17:59:43+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:59:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1530647,7 +1530724,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T17:56:42+09:00"
+      "slowAt": "2026-12-07T17:59:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1578609,7 +1578686,8 @@
         "4430085791",
         "4430167382",
         "4430181766",
-        "4430384878"
+        "4430384878",
+        "4430391739"
       ]
     },
     "keep": "v2",
