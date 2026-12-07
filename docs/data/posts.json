@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T08:11:59+00:00",
+  "updatedAt": "2026-12-07T08:12:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1527406,6 +1527406,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T08:11:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 173932,
+      "source": "dc",
+      "externalId": "6745042",
+      "title": "88전용노래 각설이타령 얼씨구 들어간다 작년에",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745042&page=1",
+      "postedLabel": "17:11",
+      "postedAt": "2026-12-07T17:11:44+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:12:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173933,
+      "source": "dc",
+      "externalId": "6745043",
+      "title": "악마를 보았다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745043&page=1",
+      "postedLabel": "17:11",
+      "postedAt": "2026-12-07T17:11:56+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:12:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173934,
+      "source": "dc",
+      "externalId": "cmt-11083930",
+      "title": "이크 겨울에 왠 물마담? ㄷㄷ",
+      "excerpt": "요새 갤질이 제일 잼나",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745039&page=1#cmt_11083930",
+      "postedLabel": "12.07 17:12:39",
+      "postedAt": "2026-12-07T17:12:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:12:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1556874,7 +1556932,8 @@
         "6745021",
         "6745029",
         "6745032",
-        "6745035"
+        "6745035",
+        "6745039"
       ]
     },
     "blind": {
