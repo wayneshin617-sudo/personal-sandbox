@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T12:33:21+00:00",
+  "updatedAt": "2026-12-07T12:35:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1543337,6 +1543337,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T12:33:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 174747,
+      "source": "dc",
+      "externalId": "6745497",
+      "title": "내딸은 전성기나이 1020때 존나꾸미는연습 강화시켜서 시집빨리보내야지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745497&page=1",
+      "postedLabel": "21:34",
+      "postedAt": "2026-12-07T21:34:07+09:00",
+      "views": 7,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T12:35:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 174748,
+      "source": "dc",
+      "externalId": "cmt-11084716",
+      "title": "나이들면 남자도 가방 신경쓰든데 - dc App",
+      "excerpt": "명품백 끽해봤자 몇천아님?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745496&page=1#cmt_11084716",
+      "postedLabel": "12.07 21:34:24",
+      "postedAt": "2026-12-07T21:34:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T12:35:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1543521,7 +1543560,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T21:31:20+09:00"
+      "slowAt": "2026-12-07T21:34:42+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1572983,7 +1573022,8 @@
         "6745470",
         "6745477",
         "6745488",
-        "6745491"
+        "6745491",
+        "6745496"
       ]
     },
     "blind": {
