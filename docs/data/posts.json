@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T04:40:43+00:00",
+  "updatedAt": "2026-12-07T04:42:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1516843,6 +1516843,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T04:40:43+00:00",
       "isSeed": false
+    },
+    {
+      "id": 173393,
+      "source": "qoo",
+      "externalId": "4430085791",
+      "title": "정숙도 좀 이해 안 간다...",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4430085791",
+      "postedLabel": "13:41",
+      "postedAt": "2026-12-07T13:41:00+09:00",
+      "views": 6,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T04:42:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173394,
+      "source": "dc",
+      "externalId": "cmt-11083077",
+      "title": "아직도 살아 있냐? ㅋㅋ 나솔 출연자들 나올때마다 열등감 느끼는 병신새끼야 ㅋㅋㅋ 이번 기수 끝나가는데, 다음 기수는 누구 보고 열등감 느껴서 디시질 하냐? ㅋㅋ 니 애미가 쳐먹은 미역국이 아깝다 ㅋㅋ 자살좀 해라 ㅋㅋㅋ",
+      "excerpt": "50살 먹은 망도가 사는 양평동 원룸 월세집 공개",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744779&page=1#cmt_11083077",
+      "postedLabel": "12.07 13:42:19",
+      "postedAt": "2026-12-07T13:42:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T04:42:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1546186,7 +1546225,8 @@
         "6744770",
         "6744772",
         "6744775",
-        "6744778"
+        "6744778",
+        "6744779"
       ]
     },
     "blind": {
@@ -1564807,7 +1564847,8 @@
         "4429774659",
         "4429879268",
         "4430012792",
-        "4430056366"
+        "4430056366",
+        "4430085791"
       ]
     },
     "keep": "v2",
