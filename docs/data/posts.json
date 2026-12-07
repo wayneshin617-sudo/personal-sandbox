@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T23:48:12+00:00",
+  "updatedAt": "2026-12-07T23:49:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1582442,6 +1582442,104 @@
       "firstSeenAt": "2026-12-07T23:48:12+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 176752,
+      "source": "dc",
+      "externalId": "6746723",
+      "title": "순천지들 분위기가 이상하지 않아? 옥순이가 바보도 아니고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746723&page=1",
+      "postedLabel": "08:48",
+      "postedAt": "2026-12-08T08:48:31+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:49:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176753,
+      "source": "dc",
+      "externalId": "cmt-11086139",
+      "title": "방송 이미지상 선택했다는 소리 아니야 ㅋㅋㅋ",
+      "excerpt": "이게 대체 무슨 논리야 ㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746721&page=1#cmt_11086139",
+      "postedLabel": "12.08 08:48:39",
+      "postedAt": "2026-12-08T08:48:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:49:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176754,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%8B%9C%EC%95%A0%ED%8B%80-%EC%83%81%EC%B2%A0-%EC%95%84%EC%A0%80%EC%94%A8-%EA%B7%80%EC%97%BD%EC%A7%80%EC%95%8A%EC%95%84-5fzflseg",
+      "title": "시애틀 상철 아저씨 귀엽지않아",
+      "excerpt": "어제방송은 또 괜찮드라",
+      "author": "p*****",
+      "company": "대한항공",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%8B%9C%EC%95%A0%ED%8B%80-%EC%83%81%EC%B2%A0-%EC%95%84%EC%A0%80%EC%94%A8-%EA%B7%80%EC%97%BD%EC%A7%80%EC%95%8A%EC%95%84-5fzflseg",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T08:48:54+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-07T23:49:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176755,
+      "source": "blind",
+      "externalId": "cmt-464426230",
+      "title": "니플엔 다 이상한 애들만 뽑냐",
+      "excerpt": "옥순 싫어하는 여자들",
+      "author": "i*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C-%EC%8B%AB%EC%96%B4%ED%95%98%EB%8A%94-%EC%97%AC%EC%9E%90%EB%93%A4-pvmer2p1#464426230",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T08:48:54+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:49:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176756,
+      "source": "dc",
+      "externalId": "cmt-11086140",
+      "title": "논리적인데 니가 멍청해서 못알아듣는거지 ㅂㅅ아",
+      "excerpt": "이게 대체 무슨 논리야 ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746721&page=1#cmt_11086140",
+      "postedLabel": "12.08 08:48:55",
+      "postedAt": "2026-12-08T08:48:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:49:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1582626,7 +1582724,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T08:45:37+09:00"
+      "slowAt": "2026-12-08T08:48:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1612432,7 +1612530,8 @@
         "6746696",
         "6746707",
         "6746709",
-        "6746717"
+        "6746717",
+        "6746721"
       ]
     },
     "blind": {
