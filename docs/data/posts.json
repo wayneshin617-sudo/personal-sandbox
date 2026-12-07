@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T23:13:55+00:00",
+  "updatedAt": "2026-12-07T23:15:35+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1580656,6 +1580656,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T23:13:55+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176660,
+      "source": "blind",
+      "externalId": "cmt-464422437",
+      "title": "응 마음대로 생각해",
+      "excerpt": "옥순 싫어하는 여자들",
+      "author": "n********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C-%EC%8B%AB%EC%96%B4%ED%95%98%EB%8A%94-%EC%97%AC%EC%9E%90%EB%93%A4-pvmer2p1#464422437",
+      "postedLabel": "3분",
+      "postedAt": "2026-12-08T08:12:16+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:15:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176661,
+      "source": "dc",
+      "externalId": "6746656",
+      "title": "희대의 명작 배슬기 주연의 <야관문:욕망의 꽃> ㅎㄷㄷ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746656&page=1",
+      "postedLabel": "08:14",
+      "postedAt": "2026-12-08T08:14:17+09:00",
+      "views": 11,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:15:35+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176662,
+      "source": "dc",
+      "externalId": "cmt-11086062",
+      "title": "ㅋㅋㅋㅋ ㅂㅅ",
+      "excerpt": "유명 여배우와 결혼했다고 말하는 리섭 ㅎㄷㄷ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746650&page=1#cmt_11086062",
+      "postedLabel": "12.08 08:14:23",
+      "postedAt": "2026-12-08T08:14:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:15:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176663,
+      "source": "dc",
+      "externalId": "6746657",
+      "title": "변호사 연봉 중위값 3600만원",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746657&page=1",
+      "postedLabel": "08:14",
+      "postedAt": "2026-12-08T08:14:26+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:15:35+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176664,
+      "source": "dc",
+      "externalId": "6746658",
+      "title": "지랄ㅋㅋㅋ 변호사 올려치기 ㅈㄴ웃기네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746658&page=1",
+      "postedLabel": "08:14",
+      "postedAt": "2026-12-08T08:14:43+09:00",
+      "views": 11,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:15:35+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1580840,7 +1580937,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T08:11:58+09:00"
+      "slowAt": "2026-12-08T08:15:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1610633,7 +1610730,8 @@
         "6746634",
         "6746645",
         "6746648",
-        "6746649"
+        "6746649",
+        "6746650"
       ]
     },
     "blind": {
