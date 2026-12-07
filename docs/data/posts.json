@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T23:47:03+00:00",
+  "updatedAt": "2026-12-07T23:48:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1582383,6 +1582383,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T23:47:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176749,
+      "source": "dc",
+      "externalId": "cmt-11086130",
+      "title": "그게 지금 옥천지들 하는 짓 아님? 순자가 고소 안하는걸 다행으로 생각해",
+      "excerpt": "판례 검색 좀 해봐라 전과자라고 소문내도 명예훼손임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746717&page=1#cmt_11086130",
+      "postedLabel": "12.08 08:47:28",
+      "postedAt": "2026-12-08T08:47:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:48:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176750,
+      "source": "dc",
+      "externalId": "6746721",
+      "title": "이게 대체 무슨 논리야 ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "180.226",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746721&page=1",
+      "postedLabel": "08:47",
+      "postedAt": "2026-12-08T08:47:42+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:48:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176751,
+      "source": "blind",
+      "externalId": "cmt-464426116",
+      "title": "다른 게시판 가라고",
+      "excerpt": "투표글 이게 과한 건지, 과하다고 느낀 사람이 이상한 건지 판단 좀 투표",
+      "author": "i*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9D%B4%EA%B2%8C-%EA%B3%BC%ED%95%9C-%EA%B1%B4%EC%A7%80-%EA%B3%BC%ED%95%98%EB%8B%A4%EA%B3%A0-%EB%8A%90%EB%82%80-%EC%82%AC%EB%9E%8C%EC%9D%B4-%EC%9D%B4%EC%83%81%ED%95%9C-%EA%B1%B4%EC%A7%80-%ED%8C%90%EB%8B%A8-%EC%A2%80-1m8nmyxx#464426116",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T08:47:54+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:48:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1612372,7 +1612431,8 @@
         "6746695",
         "6746696",
         "6746707",
-        "6746709"
+        "6746709",
+        "6746717"
       ]
     },
     "blind": {
