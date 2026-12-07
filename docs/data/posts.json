@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T07:08:09+00:00",
+  "updatedAt": "2026-12-07T07:09:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1523703,6 +1523703,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T07:08:09+00:00",
       "isSeed": false
+    },
+    {
+      "id": 173743,
+      "source": "dc",
+      "externalId": "cmt-11083447",
+      "title": "영철보다 더 좋은 남자 많으니 밖에서 좋은 인연만났으면...",
+      "excerpt": "영자 예쁜데?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744863&page=2#cmt_11083447",
+      "postedLabel": "12.07 15:17:38",
+      "postedAt": "2026-12-07T15:17:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T07:09:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 173744,
+      "source": "dc",
+      "externalId": "cmt-11083471",
+      "title": "삼백안도 있노",
+      "excerpt": "영자 예쁜데?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744863&page=2#cmt_11083471",
+      "postedLabel": "12.07 15:22:43",
+      "postedAt": "2026-12-07T15:22:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T07:09:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 173745,
+      "source": "dc",
+      "externalId": "6744945",
+      "title": "브래드피트 30살 연하 여친",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744945&page=1",
+      "postedLabel": "16:07",
+      "postedAt": "2026-12-07T16:07:59+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T07:09:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173746,
+      "source": "dc",
+      "externalId": "cmt-11083649",
+      "title": "이미 사전인터뷰에서도 3번이랬으니 쌔할건 없지않나??",
+      "excerpt": "야야옥순이 쎄하긴함",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.35",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744941&page=1#cmt_11083649",
+      "postedLabel": "12.07 16:08:30",
+      "postedAt": "2026-12-07T16:08:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T07:09:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 173747,
+      "source": "dc",
+      "externalId": "6744946",
+      "title": "따먹고싶다는 표정 존나가득하게 계속 쳐다보노 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "116.37",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744946&page=1",
+      "postedLabel": "16:08",
+      "postedAt": "2026-12-07T16:08:41+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T07:09:13+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1523887,7 +1523985,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T16:05:47+09:00"
+      "slowAt": "2026-12-07T16:08:56+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1553129,7 +1553227,8 @@
         "6744930",
         "6744934",
         "6744937",
-        "6744940"
+        "6744940",
+        "6744941"
       ]
     },
     "blind": {
