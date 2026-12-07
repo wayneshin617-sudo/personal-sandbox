@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T18:51:42+00:00",
+  "updatedAt": "2026-12-07T18:52:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1573721,6 +1573721,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T18:51:42+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176306,
+      "source": "dc",
+      "externalId": "6746482",
+      "title": "피융신 피융 피융",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746482&page=1",
+      "postedLabel": "03:51",
+      "postedAt": "2026-12-08T03:51:28+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:52:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176307,
+      "source": "dc",
+      "externalId": "cmt-11085766",
+      "title": "순자도 영숙 깠잖아 그냥 쌤쌤해",
+      "excerpt": "지랄을하네 중립",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746481&page=1#cmt_11085766",
+      "postedLabel": "12.08 03:51:29",
+      "postedAt": "2026-12-08T03:51:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:52:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176308,
+      "source": "dc",
+      "externalId": "6746484",
+      "title": "촌장 유니버스에는 많이 출연할수록 독임",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "82.26",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746484&page=1",
+      "postedLabel": "03:52",
+      "postedAt": "2026-12-08T03:52:32+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:52:53+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1573832,7 +1573890,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T03:49:12+09:00"
+      "slowAt": "2026-12-08T03:52:34+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1603626,7 +1603684,8 @@
         "6746465",
         "6746470",
         "6746474",
-        "6746477"
+        "6746477",
+        "6746481"
       ]
     },
     "blind": {
