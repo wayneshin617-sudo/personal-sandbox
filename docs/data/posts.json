@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T17:47:46+00:00",
+  "updatedAt": "2026-12-07T17:48:47+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1571281,6 +1571281,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T17:47:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176181,
+      "source": "dc",
+      "externalId": "6746409",
+      "title": "리섭은 ‘배슬기‘의 명예는 안중에도 없긴 함",
+      "excerpt": "",
+      "author": "히까츄",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746409&page=1",
+      "postedLabel": "02:47",
+      "postedAt": "2026-12-08T02:47:32+09:00",
+      "views": 20,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:48:47+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176182,
+      "source": "dc",
+      "externalId": "cmt-11085594",
+      "title": "사건반장을 조스로보냐??이딴거안해줌",
+      "excerpt": "누가 사건반장에 제보좀ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746408&page=1#cmt_11085594",
+      "postedLabel": "12.08 02:47:47",
+      "postedAt": "2026-12-08T02:47:47+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:48:47+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176183,
+      "source": "dc",
+      "externalId": "cmt-11085600",
+      "title": "거기 별거별거 다나온다 ㅋㅋ 기대해봐",
+      "excerpt": "누가 사건반장에 제보좀ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746408&page=1#cmt_11085600",
+      "postedLabel": "12.08 02:48:24",
+      "postedAt": "2026-12-08T02:48:24+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:48:47+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1571392,7 +1571451,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T02:45:22+09:00"
+      "slowAt": "2026-12-08T02:48:29+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1601160,7 +1601219,8 @@
         "6746395",
         "6746397",
         "6746399",
-        "6746405"
+        "6746405",
+        "6746408"
       ]
     },
     "blind": {
