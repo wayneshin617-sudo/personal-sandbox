@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T05:08:43+00:00",
+  "updatedAt": "2026-12-07T05:10:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1518101,6 +1518101,64 @@
       "firstSeenAt": "2026-12-07T05:08:43+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 173457,
+      "source": "blind",
+      "externalId": "/kr/post/%EB%8B%88%EB%84%A4%EA%B0%80-%EB%AC%B4%EC%8A%A8-%EC%B6%9C%EC%97%B0%EC%9E%90%EB%93%A4%EC%9D%B4%EB%83%90-6i0my2ro",
+      "title": "니네가 무슨 출연자들이냐",
+      "excerpt": "오지라퍼좀 그만하고 감정이입좀 그만해라 사회에서도 누구 평가하고 다니냐?",
+      "author": "s******",
+      "company": "SK쉴더스",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%8B%88%EB%84%A4%EA%B0%80-%EB%AC%B4%EC%8A%A8-%EC%B6%9C%EC%97%B0%EC%9E%90%EB%93%A4%EC%9D%B4%EB%83%90-6i0my2ro",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-07T14:09:41+09:00",
+      "views": 5,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-07T05:10:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173458,
+      "source": "dc",
+      "externalId": "6744808",
+      "title": "망도 미담에 발작하는 234 난자3호냐?",
+      "excerpt": "",
+      "author": "나솔갤",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744808&page=1",
+      "postedLabel": "14:09",
+      "postedAt": "2026-12-07T14:09:44+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-07T05:10:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173459,
+      "source": "dc",
+      "externalId": "cmt-11083138",
+      "title": "난자3호 ㅋㅋㅋㅋㅋㅋㅋ남자3호 - dc App",
+      "excerpt": "망도 미담에 발작하는 234 난자3호냐?",
+      "author": "나솔갤",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744808&page=1#cmt_11083138",
+      "postedLabel": "12.07 14:10:05",
+      "postedAt": "2026-12-07T14:10:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T05:10:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1547457,7 +1547515,8 @@
         "6744797",
         "6744801",
         "6744802",
-        "6744805"
+        "6744805",
+        "6744808"
       ]
     },
     "blind": {
