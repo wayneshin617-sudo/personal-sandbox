@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T08:37:59+00:00",
+  "updatedAt": "2026-12-07T08:38:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1528863,6 +1528863,25 @@
       "firstSeenAt": "2026-12-07T08:37:59+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 174007,
+      "source": "dc",
+      "externalId": "6745097",
+      "title": "키스 얼마나 하기싫었으면 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745097&page=1",
+      "postedLabel": "17:38",
+      "postedAt": "2026-12-07T17:38:28+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:38:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1529047,7 +1529066,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T17:35:42+09:00"
+      "slowAt": "2026-12-07T17:38:42+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1558351,7 +1558370,8 @@
         "6745078",
         "6745085",
         "6745087",
-        "6745091"
+        "6745091",
+        "6745095"
       ]
     },
     "blind": {
