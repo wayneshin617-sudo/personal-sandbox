@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T09:55:22+00:00",
+  "updatedAt": "2026-12-07T09:56:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1534261,6 +1534261,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T09:55:22+00:00",
       "isSeed": false
+    },
+    {
+      "id": 174283,
+      "source": "dc",
+      "externalId": "cmt-11084250",
+      "title": "근데 왜 33기만 포차가 아니었지? 33기만 협찬 받았었나?",
+      "excerpt": "34순자 현숙 떴다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745256&page=1#cmt_11084250",
+      "postedLabel": "12.07 18:55:43",
+      "postedAt": "2026-12-07T18:55:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T09:56:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1563803,7 +1563823,8 @@
         "6745247",
         "6745249",
         "6745252",
-        "6745254"
+        "6745254",
+        "6745256"
       ]
     },
     "blind": {
