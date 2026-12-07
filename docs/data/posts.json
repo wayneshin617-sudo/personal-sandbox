@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T22:35:33+00:00",
+  "updatedAt": "2026-12-07T22:36:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1578989,6 +1578989,64 @@
       "firstSeenAt": "2026-12-07T22:35:33+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 176574,
+      "source": "dc",
+      "externalId": "6746596",
+      "title": "저 영상을 안올렸으면 좀 애매한데 저걸올려서 걍빼박이네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746596&page=1",
+      "postedLabel": "07:35",
+      "postedAt": "2026-12-08T07:35:37+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-07T22:36:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176575,
+      "source": "dc",
+      "externalId": "6746597",
+      "title": "리섭과 과거 친분 유튜버들 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746597&page=1",
+      "postedLabel": "07:35",
+      "postedAt": "2026-12-08T07:35:48+09:00",
+      "views": 13,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T22:36:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176576,
+      "source": "dc",
+      "externalId": "cmt-11086007",
+      "title": "지가 말하는게 곧 정답이라고 믿고 사는 새끼임 ㅋㅋㅋ",
+      "excerpt": "저 영상을 안올렸으면 좀 애매한데 저걸올려서 걍빼박이네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746596&page=1#cmt_11086007",
+      "postedLabel": "12.08 07:36:09",
+      "postedAt": "2026-12-08T07:36:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T22:36:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1608951,7 +1609009,8 @@
         "6746579",
         "6746583",
         "6746588",
-        "6746591"
+        "6746591",
+        "6746596"
       ]
     },
     "blind": {
