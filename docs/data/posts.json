@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T17:12:14+00:00",
+  "updatedAt": "2026-12-07T17:13:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1569090,6 +1569090,103 @@
       "firstSeenAt": "2026-12-07T17:12:14+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 176069,
+      "source": "qoo",
+      "externalId": "cmt-4430854496",
+      "title": "@19 옥순현숙 까는글 같다 느꼈는데 ㄹㅇ 지금 다시보니 한명빼고 다 돌려까네",
+      "excerpt": "34기 출연자 총평",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4430500656#4430854496",
+      "postedLabel": "",
+      "postedAt": "2026-12-08T01:13:07+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:13:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176070,
+      "source": "dc",
+      "externalId": "6746347",
+      "title": "리섭포함 나솔리뷰어들이 다 순천지래 시발ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746347&page=1",
+      "postedLabel": "02:12",
+      "postedAt": "2026-12-08T02:12:24+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:13:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176071,
+      "source": "dc",
+      "externalId": "6746348",
+      "title": "리섭님은 무조건 이겨야함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "135.136",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746348&page=1",
+      "postedLabel": "02:12",
+      "postedAt": "2026-12-08T02:12:24+09:00",
+      "views": 12,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-07T17:13:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176072,
+      "source": "dc",
+      "externalId": "6746349",
+      "title": "리섭은 그냥 가로세로연구소의 나솔 버젼이야 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746349&page=1",
+      "postedLabel": "02:12",
+      "postedAt": "2026-12-08T02:12:53+09:00",
+      "views": 11,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:13:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176073,
+      "source": "dc",
+      "externalId": "cmt-11085453",
+      "title": "저딴고소로 안진다ㅋ",
+      "excerpt": "리섭님은 무조건 이겨야함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746348&page=1#cmt_11085453",
+      "postedLabel": "12.08 02:13:03",
+      "postedAt": "2026-12-08T02:13:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:13:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1569274,7 +1569371,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T02:10:23+09:00"
+      "slowAt": "2026-12-08T02:13:21+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1598905,6 +1599002,7 @@
         "6746152",
         "6746154",
         "6746156",
+        "6746161",
         "6746162",
         "6746166",
         "6746174",
@@ -1598944,7 +1599042,8 @@
         "6746339",
         "6746341",
         "6746342",
-        "6746344"
+        "6746344",
+        "6746348"
       ]
     },
     "blind": {
