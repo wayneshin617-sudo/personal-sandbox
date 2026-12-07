@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T17:29:20+00:00",
+  "updatedAt": "2026-12-07T17:30:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1570377,6 +1570377,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T17:29:20+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176135,
+      "source": "dc",
+      "externalId": "6746389",
+      "title": "상철햄 도박수 보소 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "135.136",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746389&page=1",
+      "postedLabel": "02:29",
+      "postedAt": "2026-12-08T02:29:08+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:30:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176136,
+      "source": "dc",
+      "externalId": "cmt-11085512",
+      "title": "신행비 아깝겠다 ㅋㅋㅋ 눈에 들어오겠냐고",
+      "excerpt": "신혼 여행중에 고소장 작성 할거 생각하면",
+      "author": "ㅋㅋ",
+      "company": "",
+      "ip": "222.100",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746384&page=1#cmt_11085512",
+      "postedLabel": "12.08 02:29:22",
+      "postedAt": "2026-12-08T02:29:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T17:30:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1570488,7 +1570527,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T02:27:00+09:00"
+      "slowAt": "2026-12-08T02:30:03+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1600173,6 +1600212,7 @@
         "6746073",
         "6746077",
         "6746079",
+        "6746085",
         "6746088",
         "6746112",
         "6746115",
@@ -1600243,7 +1600283,8 @@
         "6746363",
         "6746369",
         "6746372",
-        "6746382"
+        "6746382",
+        "6746384"
       ]
     },
     "blind": {
