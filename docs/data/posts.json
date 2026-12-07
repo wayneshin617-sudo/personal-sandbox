@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T16:55:08+00:00",
+  "updatedAt": "2026-12-07T16:56:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1567883,6 +1567883,63 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T16:55:08+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176007,
+      "source": "dc",
+      "externalId": "6746306",
+      "title": "리섭은 나는솔로 때문에 나락 한번 갈듯 (반박불가)",
+      "excerpt": "",
+      "author": "히까츄",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746306&page=1",
+      "postedLabel": "01:55",
+      "postedAt": "2026-12-08T01:55:00+09:00",
+      "views": 28,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T16:56:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176008,
+      "source": "dc",
+      "externalId": "6746307",
+      "title": "그냥 야차룰 뜨면 안되냐 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746307&page=1",
+      "postedLabel": "01:55",
+      "postedAt": "2026-12-08T01:55:03+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T16:56:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176009,
+      "source": "dc",
+      "externalId": "6746308",
+      "title": "리섭 왜 이렇게 자신만만 한걸까?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746308&page=1",
+      "postedLabel": "01:55",
+      "postedAt": "2026-12-08T01:55:58+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T16:56:37+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1568067,7 +1568124,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T01:53:20+09:00"
+      "slowAt": "2026-12-08T01:56:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1597721,7 +1597778,8 @@
         "6746274",
         "6746283",
         "6746293",
-        "6746296"
+        "6746296",
+        "6746303"
       ]
     },
     "blind": {
