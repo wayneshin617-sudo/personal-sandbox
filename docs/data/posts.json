@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T08:04:18+00:00",
+  "updatedAt": "2026-12-07T08:05:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1526763,6 +1526763,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T08:04:18+00:00",
       "isSeed": false
+    },
+    {
+      "id": 173899,
+      "source": "qoo",
+      "externalId": "cmt-4430257752",
+      "title": "@6 어우 동현이 냄새;",
+      "excerpt": "욕하고 글삭튀했네",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4430181766#4430257752",
+      "postedLabel": "",
+      "postedAt": "2026-12-07T16:05:13+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:05:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 173900,
+      "source": "dc",
+      "externalId": "cmt-11083874",
+      "title": "누추하게 자라느라 못받았대 ㅜ",
+      "excerpt": "옥이 어렸을때 이런교육만 잘 받았더라도",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745021&page=1#cmt_11083874",
+      "postedLabel": "12.07 17:04:13",
+      "postedAt": "2026-12-07T17:04:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:05:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 173901,
+      "source": "dc",
+      "externalId": "6745023",
+      "title": "고양이를 키우기로 한 거 자체가",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745023&page=1",
+      "postedLabel": "17:04",
+      "postedAt": "2026-12-07T17:04:28+09:00",
+      "views": 12,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:05:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173902,
+      "source": "dc",
+      "externalId": "6745024",
+      "title": "폭렬아 이현이는 어때 나솔갤 퀸인데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745024&page=1",
+      "postedLabel": "17:05",
+      "postedAt": "2026-12-07T17:05:06+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:05:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173903,
+      "source": "dc",
+      "externalId": "6745025",
+      "title": "늙은여자와 사귀면 전남친들의 모든 장점을 이겨야함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745025&page=1",
+      "postedLabel": "17:05",
+      "postedAt": "2026-12-07T17:05:25+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:05:52+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1526947,7 +1527044,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T17:02:29+09:00"
+      "slowAt": "2026-12-07T17:05:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1556225,7 +1556322,8 @@
         "6745004",
         "6745011",
         "6745014",
-        "6745018"
+        "6745018",
+        "6745021"
       ]
     },
     "blind": {
