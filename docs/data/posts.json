@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T22:27:33+00:00",
+  "updatedAt": "2026-12-07T22:28:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1578659,6 +1578659,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T22:27:33+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176557,
+      "source": "dc",
+      "externalId": "6746585",
+      "title": "캐치캐치 vs 어른이 되었나요",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746585&page=1",
+      "postedLabel": "07:27",
+      "postedAt": "2026-12-08T07:27:25+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T22:28:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176558,
+      "source": "dc",
+      "externalId": "6746586",
+      "title": "저게 송치뜨면 tv 자체를없애야지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746586&page=1",
+      "postedLabel": "07:27",
+      "postedAt": "2026-12-08T07:27:47+09:00",
+      "views": 9,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T22:28:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176559,
+      "source": "dc",
+      "externalId": "cmt-11085984",
+      "title": "여기 디시에 리섭충들 존나 많다 ㅋㅋ",
+      "excerpt": "구독자수를 자신의 영향력으로 착각하다가 여럿 골로 갔지 ㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746583&page=1#cmt_11085984",
+      "postedLabel": "12.08 07:28:15",
+      "postedAt": "2026-12-08T07:28:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T22:28:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176560,
+      "source": "blind",
+      "externalId": "cmt-464418803",
+      "title": "잘생겨야 나가는거 아닌가요?",
+      "excerpt": "요새 부쩍",
+      "author": "곰***** 작성자",
+      "company": "부광약품",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9A%94%EC%83%88-%EB%B6%80%EC%A9%8D-ipnxpceb#464418803",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T07:28:24+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T22:28:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176561,
+      "source": "blind",
+      "externalId": "cmt-464418778",
+      "title": "아뇨ㅜㅜ",
+      "excerpt": "요새 부쩍",
+      "author": "곰***** 작성자",
+      "company": "부광약품",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9A%94%EC%83%88-%EB%B6%80%EC%A9%8D-ipnxpceb#464418778",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T07:28:25+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T22:28:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1578843,7 +1578941,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T07:25:06+09:00"
+      "slowAt": "2026-12-08T07:28:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1608616,7 +1608714,8 @@
         "6746566",
         "6746570",
         "6746571",
-        "6746579"
+        "6746579",
+        "6746583"
       ]
     },
     "blind": {
