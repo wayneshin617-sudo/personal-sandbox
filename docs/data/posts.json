@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T06:59:46+00:00",
+  "updatedAt": "2026-12-07T07:00:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1523275,6 +1523275,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T06:59:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 173721,
+      "source": "dc",
+      "externalId": "cmt-11083606",
+      "title": "안춥나 - dc App",
+      "excerpt": "코트가 개웃음벨이다 ㄹㅇ ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744853&page=2#cmt_11083606",
+      "postedLabel": "12.07 15:58:51",
+      "postedAt": "2026-12-07T15:58:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T07:00:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 173722,
+      "source": "dc",
+      "externalId": "6744933",
+      "title": "송해나 말이 맞는 이유",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744933&page=1",
+      "postedLabel": "16:00",
+      "postedAt": "2026-12-07T16:00:20+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T07:00:50+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1552679,6 +1552718,7 @@
         "6744845",
         "6744848",
         "6744849",
+        "6744853",
         "6744855",
         "6744863",
         "6744868",
@@ -1552694,7 +1552734,8 @@
         "6744909",
         "6744912",
         "6744915",
-        "6744927"
+        "6744927",
+        "6744930"
       ]
     },
     "blind": {
