@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T01:47:53+00:00",
+  "updatedAt": "2026-12-07T01:49:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1510740,6 +1510740,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T01:47:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 173079,
+      "source": "dc",
+      "externalId": "6744542",
+      "title": "순자 있는 톡방 없는 톡방 두 개임?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744542&page=1",
+      "postedLabel": "10:47",
+      "postedAt": "2026-12-07T10:47:51+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T01:49:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173080,
+      "source": "dc",
+      "externalId": "cmt-11082795",
+      "title": "퐁호가 너랑 재회하지 않을 건 느끼지 못했나봐?",
+      "excerpt": "옥팔계 감 다 뒤짐 ㅎ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "89.187",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744540&page=1#cmt_11082795",
+      "postedLabel": "12.07 10:48:32",
+      "postedAt": "2026-12-07T10:48:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T01:49:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1510924,7 +1510963,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T10:46:03+09:00"
+      "slowAt": "2026-12-07T10:49:05+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1539993,7 +1540032,8 @@
         "6744513",
         "6744522",
         "6744533",
-        "6744536"
+        "6744536",
+        "6744540"
       ]
     },
     "blind": {
