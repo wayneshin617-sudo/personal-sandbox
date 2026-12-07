@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T15:22:28+00:00",
+  "updatedAt": "2026-12-07T15:24:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1561164,6 +1561164,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T15:22:28+00:00",
       "isSeed": false
+    },
+    {
+      "id": 175662,
+      "source": "qoo",
+      "externalId": "cmt-4430736117",
+      "title": "@15 토마토지롱이 대화하다가 “난 토마토지롱ㅜㅜ” 이렇게 맥락에 안 맞는 말 하는 사차원인 사람한테 하는건데 옥순이랑 전혀 딴판이잖아 덬이 쓴 글이 더 토마토지롱같음",
+      "excerpt": "난 옥순 다른 걸 다 떠나서 ㅋㅋㅋ(영자무시얘기X)",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4430579121#4430736117",
+      "postedLabel": "",
+      "postedAt": "2026-12-07T23:22:39+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T15:24:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 175663,
+      "source": "qoo",
+      "externalId": "cmt-4430736890",
+      "title": "난 출연진들 은근히 아닌척 조롱하거나 욕하는 글이 더 보기 싫을때가 많아서..뭐 쉴드나 반박댓들 달려도 그러려니 하게 되는듯 어쨌든 이러나저러나 출연진들 욕으로 도배되는 것보단 나으니 ㅠ 차라리 그게 나솔방하기 좋음",
+      "excerpt": "옥순수호단 왜 그러는 거야??",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4430667191#4430736890",
+      "postedLabel": "",
+      "postedAt": "2026-12-07T23:23:22+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T15:24:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 175664,
+      "source": "dc",
+      "externalId": "6746072",
+      "title": "못알아듣는 또라이들이않냐 계약연장은",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746072&page=1",
+      "postedLabel": "00:23",
+      "postedAt": "2026-12-08T00:23:06+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T15:24:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 175665,
+      "source": "dc",
+      "externalId": "6746073",
+      "title": "연장은 촬영을 말하는건데 안하면 위약금 내야하는거 아님?",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746073&page=1",
+      "postedLabel": "00:23",
+      "postedAt": "2026-12-08T00:23:09+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T15:24:07+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1561348,7 +1561426,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T00:19:56+09:00"
+      "slowAt": "2026-12-08T00:23:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1590937,7 +1591015,8 @@
         "6746056",
         "6746059",
         "6746062",
-        "6746065"
+        "6746065",
+        "6746067"
       ]
     },
     "blind": {
