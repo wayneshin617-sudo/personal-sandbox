@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T01:43:25+00:00",
+  "updatedAt": "2026-12-07T01:44:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1510586,6 +1510586,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T01:43:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 173071,
+      "source": "dc",
+      "externalId": "6744535",
+      "title": "옥순님은 왜 안갔을까~~~???",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.201",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744535&page=1",
+      "postedLabel": "10:43",
+      "postedAt": "2026-12-07T10:43:54+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T01:44:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173072,
+      "source": "dc",
+      "externalId": "cmt-11082781",
+      "title": "미인이네 ㅋㅋ",
+      "excerpt": "34영자 새로운 사진",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744533&page=1#cmt_11082781",
+      "postedLabel": "12.07 10:44:31",
+      "postedAt": "2026-12-07T10:44:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T01:44:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1510697,7 +1510736,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-07T10:41:38+09:00"
+      "slowAt": "2026-12-07T10:44:35+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1539837,7 +1539876,8 @@
         "6744508",
         "6744509",
         "6744513",
-        "6744522"
+        "6744522",
+        "6744533"
       ]
     },
     "blind": {
