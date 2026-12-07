@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T13:23:27+00:00",
+  "updatedAt": "2026-12-07T13:24:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1547038,6 +1547038,85 @@
       "comments": 0,
       "firstSeenAt": "2026-12-07T13:23:27+00:00",
       "isSeed": false
+    },
+    {
+      "id": 174935,
+      "source": "qoo",
+      "externalId": "cmt-4430599036",
+      "title": "옥순까고싶은건 잘알겠다",
+      "excerpt": "34기 출연자 총평",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4430500656#4430599036",
+      "postedLabel": "",
+      "postedAt": "2026-12-07T21:23:45+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T13:24:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174936,
+      "source": "dc",
+      "externalId": "cmt-11084708",
+      "title": "여적여피하려면 칭칭감싸야댐",
+      "excerpt": "현숙은 이런 스탈 입어야 함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745477&page=2#cmt_11084708",
+      "postedLabel": "12.07 21:30:04",
+      "postedAt": "2026-12-07T21:30:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T13:24:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174937,
+      "source": "qoo",
+      "externalId": "4430667191",
+      "title": "옥순수호단 왜 그러는 거야??",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4430667191",
+      "postedLabel": "22:24",
+      "postedAt": "2026-12-07T22:24:00+09:00",
+      "views": 4,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T13:24:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 174938,
+      "source": "blind",
+      "externalId": "cmt-464377534",
+      "title": "실제로 둘이 비교하면 키 비율 까지하면 송해나가 훨 이쁠듯?",
+      "excerpt": "투표글 누가더이뻐 투표",
+      "author": "!*********",
+      "company": "의사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%88%84%EA%B0%80%EB%8D%94%EC%9D%B4%EB%BB%90-ck72ytqz#464377534",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-07T22:24:19+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T13:24:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1547222,7 +1547301,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T22:21:01+09:00"
+      "slowAt": "2026-12-07T22:24:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1578970,6 +1579049,7 @@
         "/kr/post/%EB%88%84%EA%B0%80%EB%8D%94%EC%98%88%EC%81%A8-3ptr8ogm",
         "/kr/post/%EB%88%84%EA%B0%80%EB%8D%94%EC%9D%B4%EB%BB%90-21v3cr6t",
         "/kr/post/%EB%88%84%EA%B0%80%EB%8D%94%EC%9D%B4%EB%BB%90-3twdn2ro",
+        "/kr/post/%EB%88%84%EA%B0%80%EB%8D%94%EC%9D%B4%EB%BB%90-ck72ytqz",
         "/kr/post/%EB%88%84%EA%B0%80%EB%8D%94%EC%9D%B4%EB%BB%90-nr8wdldv",
         "/kr/post/%EB%88%84%EA%B0%80%EB%8D%94%EC%9D%B4%EB%BB%90-qrpo3n0m",
         "/kr/post/%EB%88%84%EA%B0%80%EB%8D%94%EC%9D%B4%EB%BF%8C%EB%83%90-zmk6b7jl",
@@ -1595397,7 +1595477,8 @@
         "4430579121",
         "4430582855",
         "4430618391",
-        "4430620250"
+        "4430620250",
+        "4430667191"
       ]
     },
     "keep": "v2",
