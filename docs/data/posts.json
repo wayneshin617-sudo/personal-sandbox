@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T13:14:41+00:00",
+  "updatedAt": "2026-12-07T13:15:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1546406,6 +1546406,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T13:14:41+00:00",
       "isSeed": false
+    },
+    {
+      "id": 174903,
+      "source": "qoo",
+      "externalId": "cmt-4430590088",
+      "title": "걍 옥순현숙까려고 쓴글ㅋㅋㅋ 나머지 출연자들은 이용당함",
+      "excerpt": "34기 출연자 총평",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4430500656#4430590088",
+      "postedLabel": "",
+      "postedAt": "2026-12-07T21:15:34+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T13:15:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174904,
+      "source": "dc",
+      "externalId": "cmt-11084895",
+      "title": "모임에 존나 나가고 싶지만 못나가서 서글픈 심정 ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "나솔모임에 나가느니 자신한테 취한게 나은듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745554&page=1#cmt_11084895",
+      "postedLabel": "12.07 22:14:31",
+      "postedAt": "2026-12-07T22:14:31+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T13:15:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174905,
+      "source": "dc",
+      "externalId": "cmt-11084898",
+      "title": "아님 저아재는 나솔개저씨들하고 자기하고 급이다르다고 생각함 미킴 이런종자들하고 근데맞는말이긴함",
+      "excerpt": "나솔모임에 나가느니 자신한테 취한게 나은듯",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745554&page=1#cmt_11084898",
+      "postedLabel": "12.07 22:15:37",
+      "postedAt": "2026-12-07T22:15:37+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T13:15:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1576077,7 +1576137,8 @@
         "6745540",
         "6745542",
         "6745543",
-        "6745547"
+        "6745547",
+        "6745554"
       ]
     },
     "blind": {
