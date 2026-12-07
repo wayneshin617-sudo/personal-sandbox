@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-06T23:59:59+00:00",
+  "updatedAt": "2026-12-07T00:01:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1505779,6 +1505779,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-06T23:59:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 172823,
+      "source": "dc",
+      "externalId": "6744345",
+      "title": "가겠다는 일본여행도 못가고",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744345&page=1",
+      "postedLabel": "09:00",
+      "postedAt": "2026-12-07T09:00:12+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T00:01:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1505963,7 +1505982,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T08:57:43+09:00"
+      "slowAt": "2026-12-07T09:00:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1534985,7 +1535004,8 @@
         "6744317",
         "6744320",
         "6744326",
-        "6744335"
+        "6744335",
+        "6744343"
       ]
     },
     "blind": {
