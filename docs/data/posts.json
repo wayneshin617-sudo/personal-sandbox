@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T10:25:36+00:00",
+  "updatedAt": "2026-12-07T10:26:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1536269,6 +1536269,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T10:25:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 174386,
+      "source": "qoo",
+      "externalId": "cmt-4430419193",
+      "title": "뭐야 초면인데???? 얘들 몇기임??",
+      "excerpt": "나는솔로 역대급 귀여웠던 출연자(반박 안받음)",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4430412888#4430419193",
+      "postedLabel": "",
+      "postedAt": "2026-12-07T18:25:38+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T10:26:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174387,
+      "source": "blind",
+      "externalId": "cmt-464348019",
+      "title": "ㅋㅋㅋ그러는넌?",
+      "excerpt": "나솔게녀, 아줌들 한심하다 한심해",
+      "author": "i********",
+      "company": "삼성물산",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94%EA%B2%8C%EB%85%80-%EC%95%84%EC%A4%8C%EB%93%A4-%ED%95%9C%EC%8B%AC%ED%95%98%EB%8B%A4-%ED%95%9C%EC%8B%AC%ED%95%B4-e4a342yo#464348019",
+      "postedLabel": "9분",
+      "postedAt": "2026-12-07T19:17:18+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T10:26:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174388,
+      "source": "dc",
+      "externalId": "6745322",
+      "title": "리액션 인기녀 2명이면 남출도 인기남들일듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745322&page=1",
+      "postedLabel": "19:25",
+      "postedAt": "2026-12-07T19:25:33+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-07T10:26:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 174389,
+      "source": "dc",
+      "externalId": "cmt-11084332",
+      "title": "광수는 제작진이 싫어해 대놓고 나오고 싶어해서",
+      "excerpt": "리액션 인기녀 2명이면 남출도 인기남들일듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745322&page=1#cmt_11084332",
+      "postedLabel": "12.07 19:26:15",
+      "postedAt": "2026-12-07T19:26:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T10:26:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1565833,7 +1565912,8 @@
         "6745306",
         "6745308",
         "6745310",
-        "6745317"
+        "6745317",
+        "6745322"
       ]
     },
     "blind": {
