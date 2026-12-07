@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T08:35:58+00:00",
+  "updatedAt": "2026-12-07T08:36:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1528766,6 +1528766,64 @@
       "firstSeenAt": "2026-12-07T08:35:58+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 174002,
+      "source": "dc",
+      "externalId": "6745091",
+      "title": "헐 또 성형했네 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "195.154",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745091&page=1",
+      "postedLabel": "17:35",
+      "postedAt": "2026-12-07T17:35:43+09:00",
+      "views": 25,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-07T08:36:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 174003,
+      "source": "dc",
+      "externalId": "cmt-11084051",
+      "title": "둘이 진짜 잘어울려 - dc App",
+      "excerpt": "헐 또 성형했네 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745091&page=1#cmt_11084051",
+      "postedLabel": "12.07 17:36:21",
+      "postedAt": "2026-12-07T17:36:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:36:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174004,
+      "source": "dc",
+      "externalId": "6745092",
+      "title": "보험영수 결혼식에 서로 안친한 사람들도 존재하네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "183.100",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745092&page=1",
+      "postedLabel": "17:36",
+      "postedAt": "2026-12-07T17:36:31+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:36:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1558253,7 +1558311,8 @@
         "6745075",
         "6745078",
         "6745085",
-        "6745087"
+        "6745087",
+        "6745091"
       ]
     },
     "blind": {
