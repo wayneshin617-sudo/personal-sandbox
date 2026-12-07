@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T12:00:06+00:00",
+  "updatedAt": "2026-12-07T12:01:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1541342,6 +1541342,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T12:00:06+00:00",
       "isSeed": false
+    },
+    {
+      "id": 174645,
+      "source": "dc",
+      "externalId": "cmt-11084514",
+      "title": "518도 가짜 유공자로 혈세 빨아먹기",
+      "excerpt": "전라도 새끼들은 과거 숨기기 바쁨",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745371&page=2#cmt_11084514",
+      "postedLabel": "12.07 20:25:54",
+      "postedAt": "2026-12-07T20:25:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T12:01:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174646,
+      "source": "dc",
+      "externalId": "cmt-11084619",
+      "title": "동문이라서 닮아진건데 까지말죠",
+      "excerpt": "34현숙 욕존나 먹는데 나이값 못하고 코디 구리다고",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745440&page=1#cmt_11084619",
+      "postedLabel": "12.07 21:00:40",
+      "postedAt": "2026-12-07T21:00:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T12:01:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1541526,7 +1541566,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T20:57:39+09:00"
+      "slowAt": "2026-12-07T21:00:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1570946,6 +1570986,7 @@
         "6745367",
         "6745368",
         "6745369",
+        "6745371",
         "6745376",
         "6745384",
         "6745385",
@@ -1570967,7 +1571008,8 @@
         "6745433",
         "6745435",
         "6745437",
-        "6745439"
+        "6745439",
+        "6745440"
       ]
     },
     "blind": {
