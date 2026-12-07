@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T04:06:44+00:00",
+  "updatedAt": "2026-12-07T04:07:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1515555,6 +1515555,44 @@
       "firstSeenAt": "2026-12-07T04:06:44+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 173327,
+      "source": "dc",
+      "externalId": "6744731",
+      "title": "슬픈건 이제 8번남았다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "116.46",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744731&page=1",
+      "postedLabel": "13:06",
+      "postedAt": "2026-12-07T13:06:54+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T04:07:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173328,
+      "source": "dc",
+      "externalId": "6744734",
+      "title": "오이지 순자가 34기였다면 34기도 더글로리 되었음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744734&page=1",
+      "postedLabel": "13:07",
+      "postedAt": "2026-12-07T13:07:15+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T04:07:44+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1515666,7 +1515704,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-07T13:04:27+09:00"
+      "slowAt": "2026-12-07T13:07:27+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1544871,7 +1544909,8 @@
         "6744699",
         "6744719",
         "6744720",
-        "6744729"
+        "6744729",
+        "6744730"
       ]
     },
     "blind": {
