@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T08:52:59+00:00",
+  "updatedAt": "2026-12-07T08:53:57+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1530075,6 +1530075,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T08:52:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 174069,
+      "source": "dc",
+      "externalId": "cmt-11083818",
+      "title": "순자보단 영자",
+      "excerpt": "34옥순은 타 기수였음 순자였음",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745001&page=3#cmt_11083818",
+      "postedLabel": "12.07 16:57:01",
+      "postedAt": "2026-12-07T16:57:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:53:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174070,
+      "source": "dc",
+      "externalId": "cmt-11083981",
+      "title": "현숙 쓰레기만들어버림 ㅋㅋㅋ 자기 분석이 맞다고 끝까지 우겨야하니깐 멀쩡한 사람이 븅신 되던지 말던지 상관없음 악마야?",
+      "excerpt": "심리대화 아재 구취함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744789&page=7#cmt_11083981",
+      "postedLabel": "12.07 17:22:55",
+      "postedAt": "2026-12-07T17:22:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:53:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174071,
+      "source": "qoo",
+      "externalId": "4430384878",
+      "title": "보험영수랑 순자랑 결혼한거 놀랍긴하다",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4430384878",
+      "postedLabel": "17:53",
+      "postedAt": "2026-12-07T17:53:00+09:00",
+      "views": 4,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T08:53:57+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1530259,7 +1530318,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T17:50:43+09:00"
+      "slowAt": "2026-12-07T17:53:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1559574,7 +1559633,8 @@
         "6745102",
         "6745119",
         "6745125",
-        "6745129"
+        "6745129",
+        "6745135"
       ]
     },
     "blind": {
@@ -1578216,7 +1578276,8 @@
         "4430056366",
         "4430085791",
         "4430167382",
-        "4430181766"
+        "4430181766",
+        "4430384878"
       ]
     },
     "keep": "v2",
