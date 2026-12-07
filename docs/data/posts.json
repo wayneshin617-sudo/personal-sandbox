@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T06:08:22+00:00",
+  "updatedAt": "2026-12-07T06:09:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1520534,6 +1520534,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T06:08:22+00:00",
       "isSeed": false
+    },
+    {
+      "id": 173581,
+      "source": "dc",
+      "externalId": "6744863",
+      "title": "영자 예쁜데?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744863&page=1",
+      "postedLabel": "15:08",
+      "postedAt": "2026-12-07T15:08:25+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T06:09:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173582,
+      "source": "blind",
+      "externalId": "cmt-464317899",
+      "title": "gg",
+      "excerpt": "해나언니 욕하지마러",
+      "author": "뻥**",
+      "company": "충북대학교병원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%95%B4%EB%82%98%EC%96%B8%EB%8B%88-%EC%9A%95%ED%95%98%EC%A7%80%EB%A7%88%EB%9F%AC-t7y6hcud#464317899",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-07T15:09:11+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T06:09:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
