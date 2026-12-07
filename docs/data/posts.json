@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T15:57:58+00:00",
+  "updatedAt": "2026-12-07T15:58:57+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1563021,6 +1563021,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T15:57:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 175757,
+      "source": "dc",
+      "externalId": "cmt-11085253",
+      "title": "맨날 집이랑 동네만 나오니까 볼게 없어.",
+      "excerpt": "지볶행이 나은거 같은데",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.65",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746020&page=3#cmt_11085253",
+      "postedLabel": "12.08 00:34:18",
+      "postedAt": "2026-12-08T00:34:18+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T15:58:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 175758,
+      "source": "dc",
+      "externalId": "6746137",
+      "title": "타는듯한 목마름이 무슨 뜻이야?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746137&page=1",
+      "postedLabel": "00:58",
+      "postedAt": "2026-12-08T00:58:20+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T15:58:57+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1563205,7 +1563244,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T00:55:39+09:00"
+      "slowAt": "2026-12-08T00:58:39+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1592789,6 +1592828,7 @@
         "6746010",
         "6746011",
         "6746015",
+        "6746020",
         "6746023",
         "6746028",
         "6746030",
