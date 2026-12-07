@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T05:18:35+00:00",
+  "updatedAt": "2026-12-07T05:19:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1518335,6 +1518335,65 @@
       "firstSeenAt": "2026-12-07T05:18:35+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 173469,
+      "source": "dc",
+      "externalId": "cmt-11082940",
+      "title": "당연히 몇번 만나보고 접었을듯 최커는 되도",
+      "excerpt": "근데 이 형 현커는 아니겠지?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744666&page=3#cmt_11082940",
+      "postedLabel": "12.07 12:28:06",
+      "postedAt": "2026-12-07T12:28:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T05:19:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 173470,
+      "source": "dc",
+      "externalId": "6744813",
+      "title": "저팔계 인스타사진 믿는 흑우없제",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744813&page=1",
+      "postedLabel": "14:18",
+      "postedAt": "2026-12-07T14:18:25+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T05:19:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173471,
+      "source": "dc",
+      "externalId": "cmt-11083189",
+      "title": "무당장사 힘들면 쿠팡이라도 뛰어",
+      "excerpt": "김수현 사주 맞혀서 난리났던 곳, 새 예언 있음",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744812&page=1#cmt_11083189",
+      "postedLabel": "12.07 14:19:20",
+      "postedAt": "2026-12-07T14:19:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T05:19:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1518519,7 +1518578,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T14:16:11+09:00"
+      "slowAt": "2026-12-07T14:19:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1547649,6 +1547708,7 @@
         "6744658",
         "6744660",
         "6744661",
+        "6744666",
         "6744668",
         "6744669",
         "6744673",
@@ -1547677,6 +1547737,7 @@
         "6744745",
         "6744746",
         "6744751",
+        "6744752",
         "6744756",
         "6744758",
         "6744762",
@@ -1547696,7 +1547757,8 @@
         "6744802",
         "6744805",
         "6744808",
-        "6744809"
+        "6744809",
+        "6744812"
       ]
     },
     "blind": {
