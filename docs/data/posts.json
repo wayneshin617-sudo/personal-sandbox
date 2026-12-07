@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T18:43:23+00:00",
+  "updatedAt": "2026-12-07T18:44:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1573429,6 +1573429,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T18:43:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176291,
+      "source": "dc",
+      "externalId": "cmt-11085607",
+      "title": "근데 요새 모욕죄 컷트 개높아 광역고소로 꿀빠는 애들이 너무 많아서 ㅋㅋㅋㅋ",
+      "excerpt": "100퍼 무조건 마이콜이 이긴다",
+      "author": "ㅋㅋ",
+      "company": "",
+      "ip": "222.100",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746405&page=2#cmt_11085607",
+      "postedLabel": "12.08 02:50:46",
+      "postedAt": "2026-12-08T02:50:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:44:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176292,
+      "source": "dc",
+      "externalId": "6746473",
+      "title": "하고많은 회사이름중에 ㅇ신인걸 탓해ㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746473&page=1",
+      "postedLabel": "03:43",
+      "postedAt": "2026-12-08T03:43:22+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:44:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176293,
+      "source": "dc",
+      "externalId": "6746474",
+      "title": "첨부터 끝까지 0표받는 출연자있음?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746474&page=1",
+      "postedLabel": "03:44",
+      "postedAt": "2026-12-08T03:44:00+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-07T18:44:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176294,
+      "source": "dc",
+      "externalId": "cmt-11085758",
+      "title": "곰보영수",
+      "excerpt": "첨부터 끝까지 0표받는 출연자있음?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746474&page=1#cmt_11085758",
+      "postedLabel": "12.08 03:44:22",
+      "postedAt": "2026-12-08T03:44:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:44:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176295,
+      "source": "dc",
+      "externalId": "6746475",
+      "title": "근데 입장발표 안함??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746475&page=1",
+      "postedLabel": "03:44",
+      "postedAt": "2026-12-08T03:44:24+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T18:44:55+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1573613,7 +1573710,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T03:41:34+09:00"
+      "slowAt": "2026-12-08T03:44:37+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1603331,7 +1603428,8 @@
         "6746456",
         "6746462",
         "6746465",
-        "6746470"
+        "6746470",
+        "6746474"
       ]
     },
     "blind": {
