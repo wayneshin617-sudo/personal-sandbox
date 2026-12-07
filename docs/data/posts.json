@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T23:30:26+00:00",
+  "updatedAt": "2026-12-07T23:31:35+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1581535,6 +1581535,65 @@
       "firstSeenAt": "2026-12-07T23:30:26+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 176705,
+      "source": "dc",
+      "externalId": "6746684",
+      "title": "상철이에게 보낼 글, 댓글들 캡쳐 하는 것도 노무 힘들다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746684&page=1",
+      "postedLabel": "08:30",
+      "postedAt": "2026-12-08T08:30:18+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": 2,
+      "firstSeenAt": "2026-12-07T23:31:35+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176706,
+      "source": "dc",
+      "externalId": "cmt-11086103",
+      "title": "니 애미 창년?",
+      "excerpt": "상철이에게 보낼 글, 댓글들 캡쳐 하는 것도 노무 힘들다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746684&page=1#cmt_11086103",
+      "postedLabel": "12.08 08:30:36",
+      "postedAt": "2026-12-08T08:30:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:31:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176707,
+      "source": "dc",
+      "externalId": "cmt-11086104",
+      "title": "백날해봐라ㅋㅋㅋ",
+      "excerpt": "상철이에게 보낼 글, 댓글들 캡쳐 하는 것도 노무 힘들다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746684&page=1#cmt_11086104",
+      "postedLabel": "12.08 08:31:06",
+      "postedAt": "2026-12-08T08:31:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:31:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1611517,7 +1611576,8 @@
         "6746650",
         "6746659",
         "6746671",
-        "6746679"
+        "6746679",
+        "6746684"
       ]
     },
     "blind": {
