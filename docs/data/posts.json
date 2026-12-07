@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T10:06:24+00:00",
+  "updatedAt": "2026-12-07T10:07:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1534959,6 +1534959,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T10:06:24+00:00",
       "isSeed": false
+    },
+    {
+      "id": 174319,
+      "source": "dc",
+      "externalId": "cmt-11084144",
+      "title": "정답",
+      "excerpt": "얘네 다 좋은 집안에서 곱게 자라서 잡초같은 31경순자 못당함",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "218.153",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745175&page=3#cmt_11084144",
+      "postedLabel": "12.07 18:14:22",
+      "postedAt": "2026-12-07T18:14:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T10:07:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174320,
+      "source": "dc",
+      "externalId": "cmt-11084148",
+      "title": "영자는 빼라",
+      "excerpt": "얘네 다 좋은 집안에서 곱게 자라서 잡초같은 31경순자 못당함",
+      "author": "ㅕㅕ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745175&page=3#cmt_11084148",
+      "postedLabel": "12.07 18:19:01",
+      "postedAt": "2026-12-07T18:19:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T10:07:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 174321,
+      "source": "dc",
+      "externalId": "6745285",
+      "title": "영자는 볼수록 참 웃음만 나온다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "110.70",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6745285&page=1",
+      "postedLabel": "19:06",
+      "postedAt": "2026-12-07T19:06:40+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T10:07:25+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1535143,7 +1535202,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T19:04:06+09:00"
+      "slowAt": "2026-12-07T19:07:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1564488,6 +1564547,7 @@
         "6745164",
         "6745169",
         "6745171",
+        "6745175",
         "6745181",
         "6745186",
         "6745197",
