@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T02:47:20+00:00",
+  "updatedAt": "2026-12-07T02:48:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1513174,6 +1513174,45 @@
       "firstSeenAt": "2026-12-07T02:47:20+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 173204,
+      "source": "dc",
+      "externalId": "6744627",
+      "title": "저 언니 가족 내력 답게 지가 하는 짓을 남한테 뒤집어 씌우기 좋아하네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744627&page=1",
+      "postedLabel": "11:47",
+      "postedAt": "2026-12-07T11:47:30+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T02:48:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173205,
+      "source": "dc",
+      "externalId": "cmt-11082882",
+      "title": "그리고 주말에 다시 부활",
+      "excerpt": "이틀 후에 일어나는 일",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744626&page=1#cmt_11082882",
+      "postedLabel": "12.07 11:47:49",
+      "postedAt": "2026-12-07T11:47:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T02:48:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1542460,7 +1542499,8 @@
         "6744605",
         "6744607",
         "6744615",
-        "6744621"
+        "6744621",
+        "6744626"
       ]
     },
     "blind": {
