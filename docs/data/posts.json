@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T23:34:53+00:00",
+  "updatedAt": "2026-12-07T23:35:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1581728,6 +1581728,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T23:34:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176715,
+      "source": "dc",
+      "externalId": "6746692",
+      "title": "여기 글리젠 많이 없네. 실제로 활동하는 사람 적은거네..",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.173",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746692&page=1",
+      "postedLabel": "08:35",
+      "postedAt": "2026-12-08T08:35:11+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T23:35:53+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1581912,7 +1581931,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T08:32:17+09:00"
+      "slowAt": "2026-12-08T08:35:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1611711,7 +1611730,8 @@
         "6746659",
         "6746671",
         "6746679",
-        "6746684"
+        "6746684",
+        "6746691"
       ]
     },
     "blind": {
