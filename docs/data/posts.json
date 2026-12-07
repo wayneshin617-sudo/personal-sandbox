@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-07T07:45:37+00:00",
+  "updatedAt": "2026-12-07T07:47:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1525417,6 +1525417,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-07T07:45:37+00:00",
       "isSeed": false
+    },
+    {
+      "id": 173830,
+      "source": "dc",
+      "externalId": "6744985",
+      "title": "34기는 진작 애네들로 갔어야 jpg",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744985&page=1",
+      "postedLabel": "16:45",
+      "postedAt": "2026-12-07T16:45:59+09:00",
+      "views": 25,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T07:47:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173831,
+      "source": "dc",
+      "externalId": "6744986",
+      "title": "혹시 팔계 회사 짤림?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744986&page=1",
+      "postedLabel": "16:46",
+      "postedAt": "2026-12-07T16:46:00+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T07:47:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 173832,
+      "source": "dc",
+      "externalId": "cmt-11083773",
+      "title": "쌍둥이노 ㅋㅋ",
+      "excerpt": "34옥순은 피곤하게 생김 ㅜ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744984&page=1#cmt_11083773",
+      "postedLabel": "12.07 16:46:28",
+      "postedAt": "2026-12-07T16:46:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T07:47:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 173833,
+      "source": "dc",
+      "externalId": "6744987",
+      "title": "과하게 웃는 애들 조심해라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6744987&page=1",
+      "postedLabel": "16:46",
+      "postedAt": "2026-12-07T16:46:51+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-07T07:47:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1525601,7 +1525678,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-07T16:43:48+09:00"
+      "slowAt": "2026-12-07T16:46:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1554864,7 +1554941,8 @@
         "6744975",
         "6744977",
         "6744979",
-        "6744982"
+        "6744982",
+        "6744984"
       ]
     },
     "blind": {
