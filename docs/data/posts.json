@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T11:11:21+00:00",
+  "updatedAt": "2026-12-08T11:12:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1629391,6 +1629391,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T11:11:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 179161,
+      "source": "dc",
+      "externalId": "cmt-11087772",
+      "title": "오예 이거지ㅋㅋㅋ",
+      "excerpt": "나솔리액션 영수 영숙도 나오네 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747983&page=5#cmt_11087772",
+      "postedLabel": "12.08 18:13:55",
+      "postedAt": "2026-12-08T18:13:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T11:12:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179162,
+      "source": "dc",
+      "externalId": "6748231",
+      "title": "이삭토스트 이순채 얼굴 관심도 안가는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748231&page=1",
+      "postedLabel": "20:11",
+      "postedAt": "2026-12-08T20:11:09+09:00",
+      "views": 23,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T11:12:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179163,
+      "source": "dc",
+      "externalId": "cmt-11088046",
+      "title": "예고 보니 이번엔 힘들어",
+      "excerpt": "1호 출연할때마다 좆같은 이유",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748230&page=1#cmt_11088046",
+      "postedLabel": "12.08 20:12:16",
+      "postedAt": "2026-12-08T20:12:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T11:12:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1629575,7 +1629634,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T20:09:41+09:00"
+      "slowAt": "2026-12-08T20:12:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1659871,7 +1659930,8 @@
         "6748215",
         "6748221",
         "6748222",
-        "6748225"
+        "6748225",
+        "6748230"
       ]
     },
     "blind": {
