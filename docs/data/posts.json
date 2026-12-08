@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T07:31:11+00:00",
+  "updatedAt": "2026-12-08T07:32:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1616553,6 +1616553,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T07:31:11+00:00",
       "isSeed": false
+    },
+    {
+      "id": 178502,
+      "source": "dc",
+      "externalId": "cmt-11087470",
+      "title": "엄마 소개?ㄷㄷ",
+      "excerpt": "배슬기의 유일한 히트작은 이거뿐이라고 ㅋㅋㅋ",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747771&page=1#cmt_11087470",
+      "postedLabel": "12.08 16:31:49",
+      "postedAt": "2026-12-08T16:31:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T07:32:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178503,
+      "source": "dc",
+      "externalId": "6747780",
+      "title": "설거지론은 치명적이다 ㅎㄷㄷ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747780&page=1",
+      "postedLabel": "16:32",
+      "postedAt": "2026-12-08T16:32:02+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T07:32:22+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1616737,7 +1616776,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T16:28:44+09:00"
+      "slowAt": "2026-12-08T16:32:04+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1646841,6 +1646880,7 @@
         "6747625",
         "6747626",
         "6747627",
+        "6747628",
         "6747630",
         "6747638",
         "6747639",
