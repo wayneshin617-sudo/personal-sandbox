@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T00:25:07+00:00",
+  "updatedAt": "2026-12-08T00:26:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1584681,6 +1584681,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T00:25:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176867,
+      "source": "qoo",
+      "externalId": "4430973350",
+      "title": "저번주에 정숙이 현숙이랑 옥순한테 광수 얘기하는 장면 내 최애 장면ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4430973350",
+      "postedLabel": "09:25",
+      "postedAt": "2026-12-08T09:25:00+09:00",
+      "views": 1,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T00:26:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176868,
+      "source": "dc",
+      "externalId": "6746795",
+      "title": "영자 비호감인거 별개로 독서왕 영철이 자꾸 뒤흔들었잖아.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.173",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746795&page=1",
+      "postedLabel": "09:25",
+      "postedAt": "2026-12-08T09:25:13+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T00:26:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176869,
+      "source": "dc",
+      "externalId": "6746796",
+      "title": "정희 영숙 옥순 모두 사과문 내렸더라.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746796&page=1",
+      "postedLabel": "09:25",
+      "postedAt": "2026-12-08T09:25:21+09:00",
+      "views": 10,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T00:26:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176870,
+      "source": "dc",
+      "externalId": "cmt-11086244",
+      "title": "맞지.. 순자 진짜 나쁜 사람이야 쟤들이 뭘 그리 잘못했냐",
+      "excerpt": "정희 영숙 옥순 모두 사과문 내렸더라.",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.251",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746796&page=1#cmt_11086244",
+      "postedLabel": "12.08 09:25:48",
+      "postedAt": "2026-12-08T09:25:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T00:26:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1584792,7 +1584869,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T09:22:41+09:00"
+      "slowAt": "2026-12-08T09:25:56+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1614670,6 +1614747,7 @@
         "6746659",
         "6746661",
         "6746671",
+        "6746678",
         "6746679",
         "6746684",
         "6746691",
@@ -1614693,7 +1614771,8 @@
         "6746777",
         "6746781",
         "6746784",
-        "6746789"
+        "6746789",
+        "6746796"
       ]
     },
     "blind": {
@@ -1633434,7 +1633513,8 @@
         "4430874582",
         "4430904162",
         "4430923430",
-        "4430968358"
+        "4430968358",
+        "4430973350"
       ]
     },
     "keep": "v2",
