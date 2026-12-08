@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T13:18:13+00:00",
+  "updatedAt": "2026-12-08T13:19:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1634546,6 +1634546,102 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T13:18:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 179426,
+      "source": "dc",
+      "externalId": "6748475",
+      "title": "팩트) 다들 라방때 반응 벙찌긴함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748475&page=1",
+      "postedLabel": "22:18",
+      "postedAt": "2026-12-08T22:18:26+09:00",
+      "views": 10,
+      "recommends": 3,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T13:19:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179427,
+      "source": "dc",
+      "externalId": "6748476",
+      "title": "병풍보단 비주류가 낫잖아",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748476&page=1",
+      "postedLabel": "22:18",
+      "postedAt": "2026-12-08T22:18:28+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T13:19:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179428,
+      "source": "dc",
+      "externalId": "cmt-11088462",
+      "title": "ㅇㅈ ㅋㅋㅋ",
+      "excerpt": "팩트) 다들 라방때 반응 벙찌긴함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748475&page=1#cmt_11088462",
+      "postedLabel": "12.08 22:18:35",
+      "postedAt": "2026-12-08T22:18:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T13:19:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179429,
+      "source": "blind",
+      "externalId": "/kr/post/%ED%95%A0-%EC%9D%B4%EC%95%BC%EA%B8%B0-%EC%9E%88%EB%8A%94%EB%8D%B0-wgfnau3z",
+      "title": "할 이야기 있는데",
+      "excerpt": "진짜 할 여성 분! 저는 30초~",
+      "author": "i*********",
+      "company": "현대자동차",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%95%A0-%EC%9D%B4%EC%95%BC%EA%B8%B0-%EC%9E%88%EB%8A%94%EB%8D%B0-wgfnau3z",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T22:18:55+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-08T13:19:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179430,
+      "source": "blind",
+      "externalId": "/kr/post/%ED%82%A4%ED%81%B0-%EC%8D%B8%EB%85%80%E2%80%A6-gh5gozmw",
+      "title": "키큰 썸녀…",
+      "excerpt": "사실 내가 많이 작긴한데, 같이 일하는 썸녀 키가 평균보다 큼. 얼굴보고있을땐 모르다가 일어서면 확 체감됌. 상관없다는데 계속 신경쓰이네 알고지낸지 1년 됐고, 최근에 가볍게 썸타기 시작했는데 전에는 안보이다가 이성으로 느끼니까 나도모르게 가까이 안가게되고 그러네… 이거 걍 경험상 어떤거같은지 조언 좀. 주변에서는 되려 좋은거 아니냐는데 마음이 복잡하네. 옆에 섰을때 위축될거같다.",
+      "author": "파****",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%82%A4%ED%81%B0-%EC%8D%B8%EB%85%80%E2%80%A6-gh5gozmw",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T22:18:56+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-08T13:19:13+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1634730,7 +1634826,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T22:15:48+09:00"
+      "slowAt": "2026-12-08T22:18:56+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1665103,7 +1665199,8 @@
         "6748452",
         "6748463",
         "6748469",
-        "6748474"
+        "6748474",
+        "6748475"
       ]
     },
     "blind": {
