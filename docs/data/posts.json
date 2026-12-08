@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T08:04:58+00:00",
+  "updatedAt": "2026-12-08T08:06:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1618502,6 +1618502,85 @@
       "firstSeenAt": "2026-12-08T08:04:58+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 178602,
+      "source": "dc",
+      "externalId": "6747845",
+      "title": "리섭 영상 다보고온 후기",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747845&page=1",
+      "postedLabel": "17:04",
+      "postedAt": "2026-12-08T17:04:42+09:00",
+      "views": 39,
+      "recommends": 6,
+      "comments": 3,
+      "firstSeenAt": "2026-12-08T08:06:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178603,
+      "source": "dc",
+      "externalId": "cmt-11087569",
+      "title": "ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "리섭 영상 다보고온 후기",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747845&page=1#cmt_11087569",
+      "postedLabel": "12.08 17:04:52",
+      "postedAt": "2026-12-08T17:04:52+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T08:06:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178604,
+      "source": "dc",
+      "externalId": "cmt-11087571",
+      "title": "리섭화이팅 너무조아",
+      "excerpt": "리섭 영상 다보고온 후기",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747845&page=1#cmt_11087571",
+      "postedLabel": "12.08 17:05:02",
+      "postedAt": "2026-12-08T17:05:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T08:06:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178605,
+      "source": "dc",
+      "externalId": "cmt-11087572",
+      "title": "난 그냥 고졸 유튜버가 전문직 알파남한테 열폭하는걸로 보이던데",
+      "excerpt": "리섭 영상 다보고온 후기",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747845&page=1#cmt_11087572",
+      "postedLabel": "12.08 17:05:42",
+      "postedAt": "2026-12-08T17:05:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T08:06:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1618686,7 +1618765,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T17:02:30+09:00"
+      "slowAt": "2026-12-08T17:05:55+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1648836,7 +1648915,8 @@
         "6747832",
         "6747833",
         "6747838",
-        "6747843"
+        "6747843",
+        "6747845"
       ]
     },
     "blind": {
