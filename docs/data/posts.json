@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T10:53:06+00:00",
+  "updatedAt": "2026-12-08T10:54:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1627981,6 +1627981,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T10:53:06+00:00",
       "isSeed": false
+    },
+    {
+      "id": 179089,
+      "source": "dc",
+      "externalId": "cmt-11087970",
+      "title": "나오겠지 옥순하고 현커 발표할꺼야",
+      "excerpt": "내일라방에 영철나오려나？",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748189&page=1#cmt_11087970",
+      "postedLabel": "12.08 19:53:04",
+      "postedAt": "2026-12-08T19:53:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:54:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179090,
+      "source": "dc",
+      "externalId": "6748191",
+      "title": "송해나가 34옥순보다 훨 나은데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.136",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748191&page=1",
+      "postedLabel": "19:53",
+      "postedAt": "2026-12-08T19:53:09+09:00",
+      "views": 19,
+      "recommends": 6,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:54:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179091,
+      "source": "blind",
+      "externalId": "cmt-464503699",
+      "title": "치열 나쁘면 바로 아웃.",
+      "excerpt": "영수 영숙",
+      "author": "j*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%88%98-%EC%98%81%EC%88%99-fvmpbq6e#464503699",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T19:53:49+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:54:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1658445,7 +1658504,8 @@
         "6748167",
         "6748168",
         "6748172",
-        "6748174"
+        "6748174",
+        "6748189"
       ]
     },
     "blind": {
