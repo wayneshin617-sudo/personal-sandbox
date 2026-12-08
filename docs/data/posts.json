@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T16:47:43+00:00",
+  "updatedAt": "2026-12-08T16:49:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1647835,6 +1647835,44 @@
       "firstSeenAt": "2026-12-08T16:47:43+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 180108,
+      "source": "dc",
+      "externalId": "6748890",
+      "title": "상철이 짜치는점",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.246",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748890&page=1",
+      "postedLabel": "01:48",
+      "postedAt": "2026-12-09T01:48:41+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T16:49:49+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180109,
+      "source": "dc",
+      "externalId": "6748891",
+      "title": "방송서 리섭이 월세 218만원 내고 사는집 다 나왔어",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748891&page=1",
+      "postedLabel": "01:48",
+      "postedAt": "2026-12-09T01:48:47+09:00",
+      "views": 14,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T16:49:49+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1678544,7 +1678582,8 @@
         "6748863",
         "6748873",
         "6748877",
-        "6748881"
+        "6748881",
+        "6748888"
       ]
     },
     "blind": {
