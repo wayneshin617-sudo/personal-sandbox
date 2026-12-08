@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T13:43:59+00:00",
+  "updatedAt": "2026-12-08T13:45:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1635985,6 +1635985,65 @@
       "firstSeenAt": "2026-12-08T13:43:59+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 179500,
+      "source": "dc",
+      "externalId": "cmt-11088317",
+      "title": "그게 높으면 해당 영상이 많은 사람들에게 자동추천됨 - dc App",
+      "excerpt": "잘모르는데 하이프인가 그거 높으면 좋은거임??",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748386&page=3#cmt_11088317",
+      "postedLabel": "12.08 21:46:16",
+      "postedAt": "2026-12-08T21:46:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T13:45:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179501,
+      "source": "dc",
+      "externalId": "6748518",
+      "title": "리섭 벌금 많이 나올듯.jpg",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "104.28",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748518&page=1",
+      "postedLabel": "22:43",
+      "postedAt": "2026-12-08T22:43:50+09:00",
+      "views": 21,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T13:45:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179502,
+      "source": "dc",
+      "externalId": "cmt-11088610",
+      "title": "ㅇ",
+      "excerpt": "리섭 벌금 많이 나올듯.jpg",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "104.28",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748518&page=1#cmt_11088610",
+      "postedLabel": "12.08 22:44:01",
+      "postedAt": "2026-12-08T22:44:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T13:45:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1636096,7 +1636155,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T22:41:38+09:00"
+      "slowAt": "2026-12-08T22:44:46+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1666540,6 +1666599,7 @@
         "6748382",
         "6748384",
         "6748385",
+        "6748386",
         "6748388",
         "6748393",
         "6748398",
@@ -1666566,7 +1666626,8 @@
         "6748500",
         "6748505",
         "6748510",
-        "6748515"
+        "6748515",
+        "6748518"
       ]
     },
     "blind": {
