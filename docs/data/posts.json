@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T05:44:43+00:00",
+  "updatedAt": "2026-12-08T05:45:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1609171,6 +1609171,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T05:44:43+00:00",
       "isSeed": false
+    },
+    {
+      "id": 178123,
+      "source": "dc",
+      "externalId": "6747538",
+      "title": "순천지의 든든한 지원군이 리섭이란 소식 듣고 왔습니다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747538&page=1",
+      "postedLabel": "14:44",
+      "postedAt": "2026-12-08T14:44:33+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T05:45:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178124,
+      "source": "dc",
+      "externalId": "cmt-11087167",
+      "title": "상철 응원의 의미로 열심히 신고넣는중",
+      "excerpt": "이거 해내면 변호사 goat 인정한다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.51",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747537&page=1#cmt_11087167",
+      "postedLabel": "12.08 14:44:59",
+      "postedAt": "2026-12-08T14:44:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T05:45:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178125,
+      "source": "dc",
+      "externalId": "6747539",
+      "title": "더글로리 일동 어제까지만해도 잔치분위기였는데 ㅜㅜ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747539&page=1",
+      "postedLabel": "14:45",
+      "postedAt": "2026-12-08T14:45:22+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T05:45:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178126,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%9D%B4-%EC%82%AC%EC%A7%84%EB%B0%9B%EA%B3%A0-%EB%82%98%EA%B0%93%EB%8A%94%EB%8D%B0-zpiwirku",
+      "title": "이 사진받고 나갓는데",
+      "excerpt": "이 사진 소시 효연인데 만났는데 효연있으면 프사기 맞아 아니야?",
+      "author": "j*****",
+      "company": "시큐아이",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9D%B4-%EC%82%AC%EC%A7%84%EB%B0%9B%EA%B3%A0-%EB%82%98%EA%B0%93%EB%8A%94%EB%8D%B0-zpiwirku",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T14:45:24+09:00",
+      "views": 53,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-08T05:45:42+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1609282,7 +1609359,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T14:42:25+09:00"
+      "slowAt": "2026-12-08T14:45:24+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1639412,7 +1639489,8 @@
         "6747523",
         "6747524",
         "6747528",
-        "6747533"
+        "6747533",
+        "6747537"
       ]
     },
     "blind": {
