@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T12:34:29+00:00",
+  "updatedAt": "2026-12-08T12:35:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1632516,6 +1632516,44 @@
       "firstSeenAt": "2026-12-08T12:34:29+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 179321,
+      "source": "dc",
+      "externalId": "6748368",
+      "title": "만나서 대화로 풀자고 한 사람이 약속 당일에 파토내냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748368&page=1",
+      "postedLabel": "21:34",
+      "postedAt": "2026-12-08T21:34:25+09:00",
+      "views": 20,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:35:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179322,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%9D%B4%EC%B1%84%EC%98%81-%EA%B2%80%EC%8A%A4-%EB%AF%B8%EC%B3%90%EB%94%B0-%E3%84%B7%E3%84%B7-nlq0sdku",
+      "title": "이채영 검스 미쳐따 ㄷㄷ",
+      "excerpt": "😵",
+      "author": "i********",
+      "company": "SK하이닉스",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9D%B4%EC%B1%84%EC%98%81-%EA%B2%80%EC%8A%A4-%EB%AF%B8%EC%B3%90%EB%94%B0-%E3%84%B7%E3%84%B7-nlq0sdku",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T21:35:41+09:00",
+      "views": 3,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-08T12:35:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1632700,7 +1632738,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T21:33:06+09:00"
+      "slowAt": "2026-12-08T21:35:41+09:00"
     },
     "dc": {
       "doneIds": [
