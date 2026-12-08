@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T04:38:22+00:00",
+  "updatedAt": "2026-12-08T04:39:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1604631,6 +1604631,64 @@
       "firstSeenAt": "2026-12-08T04:38:22+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 177890,
+      "source": "qoo",
+      "externalId": "cmt-4431145697",
+      "title": "옥순영철은 최커는 아니지만 왠지 현커일수도 ㅋㅋ",
+      "excerpt": "이번주 마지막이지? 최커 몇커플 생각해?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4431087432#4431145697",
+      "postedLabel": "",
+      "postedAt": "2026-12-08T12:39:12+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T04:39:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177891,
+      "source": "dc",
+      "externalId": "6747384",
+      "title": "리섭 개멍청한게 상철만 까면 모를까 신부랑 가족들까지 건드네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747384&page=1",
+      "postedLabel": "13:38",
+      "postedAt": "2026-12-08T13:38:15+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T04:39:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 177892,
+      "source": "dc",
+      "externalId": "6747385",
+      "title": "1찍한테 소신있어서좋다니 역시 찢갈이들답네ㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747385&page=1",
+      "postedLabel": "13:38",
+      "postedAt": "2026-12-08T13:38:55+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T04:39:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1604815,7 +1604873,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T13:35:55+09:00"
+      "slowAt": "2026-12-08T13:39:15+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1634822,7 +1634880,8 @@
         "6747352",
         "6747354",
         "6747358",
-        "6747377"
+        "6747377",
+        "6747382"
       ]
     },
     "blind": {
