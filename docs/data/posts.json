@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T01:35:50+00:00",
+  "updatedAt": "2026-12-08T01:36:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1589200,6 +1589200,65 @@
       "firstSeenAt": "2026-12-08T01:35:50+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 177098,
+      "source": "dc",
+      "externalId": "6746915",
+      "title": "순천지들이 무뇌인게 리섭 고소영상 댓글",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746915&page=1",
+      "postedLabel": "10:36",
+      "postedAt": "2026-12-08T10:36:01+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T01:36:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 177099,
+      "source": "dc",
+      "externalId": "cmt-11086435",
+      "title": "정신과한두번갓다오면댐 와이프랑동행하면 사안이 심각해짐 코드잘받아오고",
+      "excerpt": "대상철 큰 그림이 있었구나 외쳐!!! 대상철.jpg",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746907&page=1#cmt_11086435",
+      "postedLabel": "12.08 10:36:26",
+      "postedAt": "2026-12-08T10:36:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T01:36:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177100,
+      "source": "blind",
+      "externalId": "cmt-464438085",
+      "title": "성형 넘 마니 했오ㅜ",
+      "excerpt": "이거 리프팅 부작용??",
+      "author": "U*****",
+      "company": "농심",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9D%B4%EA%B1%B0-%EB%A6%AC%ED%94%84%ED%8C%85-%EB%B6%80%EC%9E%91%EC%9A%A9-dxc6l254#464438085",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T10:36:34+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T01:36:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1589384,7 +1589443,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T10:33:32+09:00"
+      "slowAt": "2026-12-08T10:36:34+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1619253,7 +1619312,8 @@
         "6746879",
         "6746890",
         "6746897",
-        "6746901"
+        "6746901",
+        "6746907"
       ]
     },
     "blind": {
