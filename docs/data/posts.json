@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T09:59:09+00:00",
+  "updatedAt": "2026-12-08T10:01:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1624423,6 +1624423,121 @@
       "firstSeenAt": "2026-12-08T09:59:09+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 178907,
+      "source": "dc",
+      "externalId": "6748090",
+      "title": "흙철냥이",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748090&page=1",
+      "postedLabel": "18:59",
+      "postedAt": "2026-12-08T18:59:02+09:00",
+      "views": 15,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:01:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178908,
+      "source": "dc",
+      "externalId": "6748091",
+      "title": "영호 현숙 현커일것같은게",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "116.127",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748091&page=1",
+      "postedLabel": "18:59",
+      "postedAt": "2026-12-08T18:59:24+09:00",
+      "views": 35,
+      "recommends": 3,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T10:01:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178909,
+      "source": "dc",
+      "externalId": "6748092",
+      "title": "원조 흙철이는 나솔 안나온 여자랑 결혼함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748092&page=1",
+      "postedLabel": "18:59",
+      "postedAt": "2026-12-08T18:59:52+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:01:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178910,
+      "source": "dc",
+      "externalId": "6748093",
+      "title": "올짜장 영수는 피디픽인듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748093&page=1",
+      "postedLabel": "19:00",
+      "postedAt": "2026-12-08T19:00:01+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:01:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178911,
+      "source": "dc",
+      "externalId": "cmt-11087867",
+      "title": "ㅋㅋㅋ인간지표",
+      "excerpt": "영호 현숙 현커일것같은게",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748091&page=1#cmt_11087867",
+      "postedLabel": "12.08 19:00:07",
+      "postedAt": "2026-12-08T19:00:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:01:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178912,
+      "source": "dc",
+      "externalId": "6748094",
+      "title": "갤은 망해도 남매는 우리의 기억속에 저장",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748094&page=1",
+      "postedLabel": "19:00",
+      "postedAt": "2026-12-08T19:00:27+09:00",
+      "views": 5,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:01:01+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1624607,7 +1624722,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T18:57:14+09:00"
+      "slowAt": "2026-12-08T19:00:44+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1654840,7 +1654955,8 @@
         "6748057",
         "6748065",
         "6748080",
-        "6748084"
+        "6748084",
+        "6748091"
       ]
     },
     "blind": {
