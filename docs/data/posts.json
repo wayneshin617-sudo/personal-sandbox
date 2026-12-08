@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T09:11:29+00:00",
+  "updatedAt": "2026-12-08T09:12:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1621632,6 +1621632,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T09:11:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 178763,
+      "source": "dc",
+      "externalId": "cmt-11087625",
+      "title": "여태껏 찍소리 없다가 저것도 엄청 뜸들이고 머갈 굴리다 올린건데 쎈척 오짐",
+      "excerpt": "리섭처럼 저렇게 오바해서 조롱하는거는",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747862&page=3#cmt_11087625",
+      "postedLabel": "12.08 17:14:10",
+      "postedAt": "2026-12-08T17:14:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T09:12:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178764,
+      "source": "dc",
+      "externalId": "6747983",
+      "title": "나솔리액션 영수 영숙도 나오네 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.46",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747983&page=1",
+      "postedLabel": "18:12",
+      "postedAt": "2026-12-08T18:12:08+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T09:12:28+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1621816,7 +1621855,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T18:08:56+09:00"
+      "slowAt": "2026-12-08T18:12:10+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1652015,7 +1652054,8 @@
         "6747959",
         "6747964",
         "6747973",
-        "6747974"
+        "6747974",
+        "6747981"
       ]
     },
     "blind": {
