@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T11:05:52+00:00",
+  "updatedAt": "2026-12-08T11:07:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1628981,6 +1628981,102 @@
       "firstSeenAt": "2026-12-08T11:05:52+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 179140,
+      "source": "dc",
+      "externalId": "6748219",
+      "title": "34옥순빠들은 송해나한테 사과해라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.29",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748219&page=1",
+      "postedLabel": "20:05",
+      "postedAt": "2026-12-08T20:05:40+09:00",
+      "views": 16,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T11:07:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179141,
+      "source": "dc",
+      "externalId": "6748220",
+      "title": "리섭 어그로력 미쳤노 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748220&page=1",
+      "postedLabel": "20:05",
+      "postedAt": "2026-12-08T20:05:53+09:00",
+      "views": 15,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T11:07:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179142,
+      "source": "dc",
+      "externalId": "6748221",
+      "title": "남자1호가 인성이 좋은가?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748221&page=1",
+      "postedLabel": "20:05",
+      "postedAt": "2026-12-08T20:05:54+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T11:07:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179143,
+      "source": "dc",
+      "externalId": "6748222",
+      "title": "1호 키가 188임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748222&page=1",
+      "postedLabel": "20:06",
+      "postedAt": "2026-12-08T20:06:19+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T11:07:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179144,
+      "source": "dc",
+      "externalId": "cmt-11088022",
+      "title": "짝때도 나왔어???",
+      "excerpt": "남자1호가 인성이 좋은가?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748221&page=1#cmt_11088022",
+      "postedLabel": "12.08 20:06:41",
+      "postedAt": "2026-12-08T20:06:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T11:07:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1629165,7 +1629261,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T20:04:11+09:00"
+      "slowAt": "2026-12-08T20:06:56+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1659433,6 +1659529,7 @@
         "6748107",
         "6748110",
         "6748111",
+        "6748115",
         "6748118",
         "6748119",
         "6748121",
@@ -1659456,7 +1659553,8 @@
         "6748200",
         "6748203",
         "6748212",
-        "6748215"
+        "6748215",
+        "6748221"
       ]
     },
     "blind": {
