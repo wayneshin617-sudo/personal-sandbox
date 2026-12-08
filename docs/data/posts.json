@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T12:46:30+00:00",
+  "updatedAt": "2026-12-08T12:48:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1633060,6 +1633060,83 @@
       "firstSeenAt": "2026-12-08T12:46:30+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 179349,
+      "source": "dc",
+      "externalId": "6748391",
+      "title": "지금 갤에 누추한 돼지 있다 ㅋㅋ 댓글에 욕박는다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748391&page=1",
+      "postedLabel": "21:46",
+      "postedAt": "2026-12-08T21:46:19+09:00",
+      "views": 8,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:48:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179350,
+      "source": "dc",
+      "externalId": "6748392",
+      "title": "지금 하이프 1위는 뭐임?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748392&page=1",
+      "postedLabel": "21:46",
+      "postedAt": "2026-12-08T21:46:20+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:48:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179351,
+      "source": "dc",
+      "externalId": "6748393",
+      "title": "순자가 단단히 오해한거구나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748393&page=1",
+      "postedLabel": "21:47",
+      "postedAt": "2026-12-08T21:47:25+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:48:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179352,
+      "source": "dc",
+      "externalId": "cmt-11088329",
+      "title": "천명 넘게 하이프 했더라 ㅎㅎ - dc App",
+      "excerpt": "리섭 동영상 100만 찍게 도와줘",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748388&page=1#cmt_11088329",
+      "postedLabel": "12.08 21:47:28",
+      "postedAt": "2026-12-08T21:47:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:48:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1633244,7 +1633321,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T21:44:43+09:00"
+      "slowAt": "2026-12-08T21:47:42+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1663574,6 +1663651,7 @@
         "6748275",
         "6748278",
         "6748280",
+        "6748290",
         "6748294",
         "6748297",
         "6748299",
@@ -1663593,7 +1663671,8 @@
         "6748366",
         "6748374",
         "6748380",
-        "6748385"
+        "6748385",
+        "6748388"
       ]
     },
     "blind": {
