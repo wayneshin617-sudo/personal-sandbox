@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T01:56:48+00:00",
+  "updatedAt": "2026-12-08T01:58:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1590571,6 +1590571,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T01:56:48+00:00",
       "isSeed": false
+    },
+    {
+      "id": 177168,
+      "source": "dc",
+      "externalId": "cmt-11086364",
+      "title": "센터에 앉은 게 그렇게 불편하게 느껴지는 것도 신기",
+      "excerpt": "라방 센터를 제작진이 정해준거다?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746851&page=2#cmt_11086364",
+      "postedLabel": "12.08 10:02:14",
+      "postedAt": "2026-12-08T10:02:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T01:58:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177169,
+      "source": "dc",
+      "externalId": "6746955",
+      "title": "영호까지 나서니까 순자 눈뒤집혀서 참을인 짤방 올려도",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.72",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746955&page=1",
+      "postedLabel": "10:57",
+      "postedAt": "2026-12-08T10:57:01+09:00",
+      "views": 11,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T01:58:18+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 177170,
+      "source": "dc",
+      "externalId": "6746956",
+      "title": "리섭보다가 박위보니까",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746956&page=1",
+      "postedLabel": "10:57",
+      "postedAt": "2026-12-08T10:57:12+09:00",
+      "views": 21,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T01:58:18+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1590755,7 +1590813,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T10:55:02+09:00"
+      "slowAt": "2026-12-08T10:58:01+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1620619,6 +1620677,7 @@
         "6746842",
         "6746846",
         "6746847",
+        "6746851",
         "6746853",
         "6746862",
         "6746867",
