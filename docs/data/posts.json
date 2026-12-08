@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T07:56:05+00:00",
+  "updatedAt": "2026-12-08T07:57:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1617905,6 +1617905,64 @@
       "firstSeenAt": "2026-12-08T07:56:05+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 178571,
+      "source": "dc",
+      "externalId": "6747816",
+      "title": "엊그제 일욜에도 동사나사 외치더니",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747816&page=1",
+      "postedLabel": "16:56",
+      "postedAt": "2026-12-08T16:56:35+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T07:57:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178572,
+      "source": "dc",
+      "externalId": "cmt-11087532",
+      "title": "헐 그럼 취소 ㅣㅋㅋㅋㅋㅋㅋ개짜치네",
+      "excerpt": "상철이 그래도 높게 사는 점",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747813&page=1#cmt_11087532",
+      "postedLabel": "12.08 16:56:44",
+      "postedAt": "2026-12-08T16:56:44+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T07:57:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178573,
+      "source": "dc",
+      "externalId": "6747819",
+      "title": "영숙이 사회생활 어떻게 했는지 뻔히 보이지않냐 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747819&page=1",
+      "postedLabel": "16:56",
+      "postedAt": "2026-12-08T16:56:58+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T07:57:16+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1648231,7 +1648289,8 @@
         "6747796",
         "6747799",
         "6747801",
-        "6747802"
+        "6747802",
+        "6747813"
       ]
     },
     "blind": {
