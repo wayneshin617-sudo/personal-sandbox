@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T04:18:20+00:00",
+  "updatedAt": "2026-12-08T04:19:29+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1603340,6 +1603340,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T04:18:20+00:00",
       "isSeed": false
+    },
+    {
+      "id": 177824,
+      "source": "dc",
+      "externalId": "cmt-11086802",
+      "title": "고소걱정되면 블라인드 ㄱ",
+      "excerpt": "이딴 글도 고소된다고? 하는것도 다 고소됨",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747180&page=3#cmt_11086802",
+      "postedLabel": "12.08 12:47:45",
+      "postedAt": "2026-12-08T12:47:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T04:19:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177825,
+      "source": "dc",
+      "externalId": "6747345",
+      "title": "영호 순자 존예된거보고 후회안할까???",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "203.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747345&page=1",
+      "postedLabel": "13:19",
+      "postedAt": "2026-12-08T13:19:07+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T04:19:29+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1603524,7 +1603563,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T13:15:54+09:00"
+      "slowAt": "2026-12-08T13:19:12+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1633493,6 +1633532,7 @@
         "6747170",
         "6747174",
         "6747179",
+        "6747180",
         "6747185",
         "6747188",
         "6747190",
@@ -1633518,7 +1633558,8 @@
         "6747320",
         "6747327",
         "6747329",
-        "6747330"
+        "6747330",
+        "6747333"
       ]
     },
     "blind": {
@@ -1644418,6 +1644459,7 @@
         "/kr/post/1%EA%B8%B0-%EC%98%81%ED%98%B8-%EB%91%90%ED%94%BC%EB%AC%B8%EC%8B%A0-%EC%A7%80%EB%AA%BB%EB%AF%B8-%E3%85%A0%E3%85%A0-n4hqv5dw",
         "/kr/post/1%EA%B8%B0-%EC%98%81%ED%98%B8-%EB%B2%8C%EC%8D%A8-%EC%8B%A0%EB%82%AC%EB%84%A4-wvykzlsh",
         "/kr/post/1%EA%B8%B0-%EC%98%81%ED%98%B8-%EC%9D%B8%EC%8A%A4%ED%83%80%EB%B3%B4%EB%8B%88-%EC%97%B0%EC%95%A0%EA%B0%95%EC%9D%98%EB%A5%BC-%ED%95%98%EB%84%A4-sks37ha2",
+        "/kr/post/1%EA%B8%B0-%EC%A0%95%EC%8B%9D%EC%9D%80-%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EB%B0%98%EB%8F%84%EC%B2%B4%EC%98%80%EC%96%B4-%EA%B7%BC%ED%99%A9%EC%95%84%EB%8A%94%EB%B6%84-m8756y4r",
         "/kr/post/1%EB%85%84%EB%A7%8C%EC%97%90-%EB%82%98%EC%8F%A0%EB%B4%84-34%EA%B8%B0-%EA%B0%90%EC%83%81%ED%8F%89-rt03i8l0",
         "/kr/post/1%EB%93%B1%EC%8B%A0%EB%9E%91%EA%B0%90-%EC%98%81%ED%98%B8-6bhe7uni",
         "/kr/post/1%EC%98%81%ED%98%B8%EA%B0%80-%EC%8A%A4%ED%86%A0%ED%82%B9%ED%96%88%EB%8B%A4%EB%8A%94%EA%B1%B0%EC%95%BC-%EC%9E%A5%EB%AF%B8%EA%B0%80-%ED%96%88%EB%8B%A4%EB%8A%94%EA%B1%B0%EC%95%BC-ngtk6dap",
