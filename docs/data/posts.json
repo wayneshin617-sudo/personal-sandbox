@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T14:04:51+00:00",
+  "updatedAt": "2026-12-08T14:05:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1637021,6 +1637021,64 @@
       "firstSeenAt": "2026-12-08T14:04:51+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 179553,
+      "source": "dc",
+      "externalId": "6748545",
+      "title": "야부리 얘도 통찰력 좆밥이네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.51",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748545&page=1",
+      "postedLabel": "23:05",
+      "postedAt": "2026-12-08T23:05:00+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T14:05:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179554,
+      "source": "dc",
+      "externalId": "6748546",
+      "title": "리섭 결혼 조금만 늦게하지 순자 아쉽겠다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748546&page=1",
+      "postedLabel": "23:05",
+      "postedAt": "2026-12-08T23:05:14+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T14:05:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179555,
+      "source": "dc",
+      "externalId": "cmt-11088665",
+      "title": "채널 삭제 뜨면 상철 압승인데 뭔 씹소린지ㅋㅋ",
+      "excerpt": "야부리 얘도 통찰력 좆밥이네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.51",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748545&page=1#cmt_11088665",
+      "postedLabel": "12.08 23:05:22",
+      "postedAt": "2026-12-08T23:05:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T14:05:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1637205,7 +1637263,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T23:02:22+09:00"
+      "slowAt": "2026-12-08T23:05:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1667622,7 +1667680,8 @@
         "6748530",
         "6748533",
         "6748537",
-        "6748543"
+        "6748543",
+        "6748545"
       ]
     },
     "blind": {
