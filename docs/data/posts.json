@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T13:49:12+00:00",
+  "updatedAt": "2026-12-08T13:50:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1636336,6 +1636336,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T13:49:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 179518,
+      "source": "dc",
+      "externalId": "cmt-11088632",
+      "title": "요즘 변호사 안그래도 어렵다던데 ㅋㅋㅋㅋㅋ ㅈ망했네 어쩔",
+      "excerpt": "남자 직업만 보고 결혼했는데 돈을 못벌어오면 사기결혼임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748523&page=1#cmt_11088632",
+      "postedLabel": "12.08 22:49:04",
+      "postedAt": "2026-12-08T22:49:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T13:50:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179519,
+      "source": "dc",
+      "externalId": "6748529",
+      "title": "순자와 경수 오늘",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748529&page=1",
+      "postedLabel": "22:49",
+      "postedAt": "2026-12-08T22:49:07+09:00",
+      "views": 16,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T13:50:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179520,
+      "source": "dc",
+      "externalId": "6748530",
+      "title": "저건 뭔 기괴한 도배냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748530&page=1",
+      "postedLabel": "22:49",
+      "postedAt": "2026-12-08T22:49:33+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T13:50:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179521,
+      "source": "dc",
+      "externalId": "6748531",
+      "title": "서울 주요 부동산 아파트하락률 체크해보죠?",
+      "excerpt": "",
+      "author": "리코타",
+      "company": "",
+      "ip": "39.125",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748531&page=1",
+      "postedLabel": "22:49",
+      "postedAt": "2026-12-08T22:49:45+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T13:50:12+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1636520,7 +1636597,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T22:46:49+09:00"
+      "slowAt": "2026-12-08T22:49:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1666924,7 +1667001,8 @@
         "6748515",
         "6748518",
         "6748519",
-        "6748522"
+        "6748522",
+        "6748523"
       ]
     },
     "blind": {
