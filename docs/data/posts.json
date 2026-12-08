@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T11:19:32+00:00",
+  "updatedAt": "2026-12-08T11:20:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1629761,6 +1629761,63 @@
       "firstSeenAt": "2026-12-08T11:19:32+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 179180,
+      "source": "dc",
+      "externalId": "6748244",
+      "title": "풀업좀 해본사람들은 영호>영수인거 알텐데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748244&page=1",
+      "postedLabel": "20:19",
+      "postedAt": "2026-12-08T20:19:58+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T11:20:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179181,
+      "source": "dc",
+      "externalId": "6748245",
+      "title": "벙식이는 공뭔 때려친거임?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748245&page=1",
+      "postedLabel": "20:20",
+      "postedAt": "2026-12-08T20:20:17+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T11:20:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179182,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%83%81%EC%B2%A0-%EC%98%81%EC%88%99-uxt3c3ws",
+      "title": "상철 영숙",
+      "excerpt": "아쉬운거 보인다",
+      "author": "**",
+      "company": "NAVER",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%83%81%EC%B2%A0-%EC%98%81%EC%88%99-uxt3c3ws",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T20:20:36+09:00",
+      "views": 1,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-08T11:20:55+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1629945,7 +1630002,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T20:17:53+09:00"
+      "slowAt": "2026-12-08T20:20:36+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1660223,6 +1660280,7 @@
         "6748129",
         "6748130",
         "6748132",
+        "6748135",
         "6748141",
         "6748146",
         "6748151",
