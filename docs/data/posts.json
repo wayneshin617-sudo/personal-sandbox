@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T17:03:18+00:00",
+  "updatedAt": "2026-12-08T17:05:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1648763,6 +1648763,46 @@
       "recommends": 1,
       "comments": null,
       "firstSeenAt": "2026-12-08T17:03:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 180155,
+      "source": "dc",
+      "externalId": "cmt-11089121",
+      "title": "이런건 대체 어케 찾는거임?",
+      "excerpt": "리섭 얼굴 이거잖아",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748830&page=2#cmt_11089121",
+      "postedLabel": "12.09 01:10:05",
+      "postedAt": "2026-12-09T01:10:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T17:05:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 180156,
+      "source": "dc",
+      "externalId": "cmt-11089179",
+      "title": "ㅋㅋㄱㄲㅋㅋ",
+      "excerpt": "리섭 얼굴 이거잖아",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "116.122",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748830&page=2#cmt_11089179",
+      "postedLabel": "12.09 01:40:59",
+      "postedAt": "2026-12-09T01:40:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T17:05:39+00:00",
       "isSeed": false,
       "kind": "reply"
     }
