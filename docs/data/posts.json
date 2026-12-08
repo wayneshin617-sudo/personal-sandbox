@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T06:54:53+00:00",
+  "updatedAt": "2026-12-08T06:56:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1613936,6 +1613936,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T06:54:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 178367,
+      "source": "qoo",
+      "externalId": "cmt-4431281404",
+      "title": "@3 아 그러네 여기도 진짜 두분 다 너무 이뻤는데 6영숙 첫등장 나 아직도 잊지못해",
+      "excerpt": "한기수에 퀸이 2명이상 일때가 있었던가",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4431089263#4431281404",
+      "postedLabel": "",
+      "postedAt": "2026-12-08T14:54:56+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:56:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178368,
+      "source": "dc",
+      "externalId": "6747679",
+      "title": "리섭 저새끼 존나 방송감 쩌네ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.95",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747679&page=1",
+      "postedLabel": "15:54",
+      "postedAt": "2026-12-08T15:54:49+09:00",
+      "views": 20,
+      "recommends": 4,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T06:56:26+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178369,
+      "source": "dc",
+      "externalId": "6747680",
+      "title": "ㅇ신 변호사님 비주류 판단력낮음 사실적시 명예훼손",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747680&page=1",
+      "postedLabel": "15:55",
+      "postedAt": "2026-12-08T15:55:17+09:00",
+      "views": 5,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:56:26+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178370,
+      "source": "dc",
+      "externalId": "6747681",
+      "title": "시간 참 잘간다 내일이 벌써 막방이여",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747681&page=1",
+      "postedLabel": "15:55",
+      "postedAt": "2026-12-08T15:55:27+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:56:26+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178371,
+      "source": "dc",
+      "externalId": "cmt-11087379",
+      "title": "하나도 지루하지 않게 돌려까기 신공이었음ㅋㅋ 연예인 꼬실만함",
+      "excerpt": "리섭 저새끼 존나 방송감 쩌네ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747679&page=1#cmt_11087379",
+      "postedLabel": "12.08 15:56:07",
+      "postedAt": "2026-12-08T15:56:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:56:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1614120,7 +1614217,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T15:53:06+09:00"
+      "slowAt": "2026-12-08T15:56:08+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1644225,7 +1644322,8 @@
         "6747659",
         "6747660",
         "6747664",
-        "6747668"
+        "6747668",
+        "6747679"
       ]
     },
     "blind": {
