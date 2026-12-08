@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T20:20:43+00:00",
+  "updatedAt": "2026-12-08T20:24:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1653699,6 +1653699,45 @@
       "firstSeenAt": "2026-12-08T20:20:43+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 180406,
+      "source": "dc",
+      "externalId": "6749002",
+      "title": "영수영숙 커플이냐 ㄷㄷㄷ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749002&page=1",
+      "postedLabel": "05:22",
+      "postedAt": "2026-12-09T05:22:46+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T20:24:08+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180407,
+      "source": "dc",
+      "externalId": "cmt-11089530",
+      "title": "제발 둘이 결혼해서 백년해로해라",
+      "excerpt": "영수영숙 커플이냐 ㄷㄷㄷ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749002&page=1#cmt_11089530",
+      "postedLabel": "12.09 05:23:15",
+      "postedAt": "2026-12-09T05:23:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T20:24:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1653883,7 +1653922,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T05:20:26+09:00"
+      "slowAt": "2026-12-09T05:23:51+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1684471,7 +1684510,8 @@
         "6748993",
         "6748994",
         "6748998",
-        "6748999"
+        "6748999",
+        "6749002"
       ]
     },
     "blind": {
