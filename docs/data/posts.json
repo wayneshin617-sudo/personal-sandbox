@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T12:01:59+00:00",
+  "updatedAt": "2026-12-08T12:02:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1631109,6 +1631109,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T12:01:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 179249,
+      "source": "dc",
+      "externalId": "cmt-11088030",
+      "title": "아직 몰라",
+      "excerpt": "영호 현커 아니네 ㅋㅋㅋㅋ",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "211.108",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748212&page=2#cmt_11088030",
+      "postedLabel": "12.08 20:08:29",
+      "postedAt": "2026-12-08T20:08:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:02:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1631293,7 +1631313,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T20:59:39+09:00"
+      "slowAt": "2026-12-08T21:02:40+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1661620,7 +1661640,8 @@
         "6748297",
         "6748299",
         "6748302",
-        "6748308"
+        "6748308",
+        "6748309"
       ]
     },
     "blind": {
