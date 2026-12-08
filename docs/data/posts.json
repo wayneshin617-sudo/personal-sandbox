@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T01:18:37+00:00",
+  "updatedAt": "2026-12-08T01:19:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1587860,6 +1587860,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T01:18:37+00:00",
       "isSeed": false
+    },
+    {
+      "id": 177030,
+      "source": "blind",
+      "externalId": "cmt-464434886",
+      "title": "보보떼🤮🤮🤮",
+      "excerpt": "시애틀 상철 아저씨 귀엽지않아",
+      "author": "i*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%8B%9C%EC%95%A0%ED%8B%80-%EC%83%81%EC%B2%A0-%EC%95%84%EC%A0%80%EC%94%A8-%EA%B7%80%EC%97%BD%EC%A7%80%EC%95%8A%EC%95%84-5fzflseg#464434886",
+      "postedLabel": "12분",
+      "postedAt": "2026-12-08T10:07:23+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T01:19:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177031,
+      "source": "dc",
+      "externalId": "cmt-11086400",
+      "title": "옥팔계 주변에 사람이 안모이고 항공 업계에서 퇴출 당한 이유가 있지 ㅋㅋ",
+      "excerpt": "상철 중심으로 모이는게 똑똑하긴 한거야 ㅇㅇ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746890&page=1#cmt_11086400",
+      "postedLabel": "12.08 10:18:23",
+      "postedAt": "2026-12-08T10:18:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T01:19:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177032,
+      "source": "dc",
+      "externalId": "6746892",
+      "title": "리섭이 34옥순 오바하면서 까는거 봐라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746892&page=1",
+      "postedLabel": "10:18",
+      "postedAt": "2026-12-08T10:18:38+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T01:19:41+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1617902,7 +1617961,8 @@
         "6746867",
         "6746869",
         "6746870",
-        "6746879"
+        "6746879",
+        "6746890"
       ]
     },
     "blind": {
