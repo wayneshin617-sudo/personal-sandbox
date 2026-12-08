@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T15:13:13+00:00",
+  "updatedAt": "2026-12-08T15:14:24+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1641744,6 +1641744,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T15:13:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 179796,
+      "source": "dc",
+      "externalId": "cmt-11088936",
+      "title": "리섭도 거지인데 미쳤냐",
+      "excerpt": "리섭은 북토크랑 팝업 좀 샤라웃 해주고 진작 가지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.246",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748704&page=1#cmt_11088936",
+      "postedLabel": "12.09 00:13:16",
+      "postedAt": "2026-12-09T00:13:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T15:14:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179797,
+      "source": "dc",
+      "externalId": "6748707",
+      "title": "리섭 상철저격 영상 간단 요약",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748707&page=1",
+      "postedLabel": "00:13",
+      "postedAt": "2026-12-09T00:13:21+09:00",
+      "views": 18,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T15:14:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179798,
+      "source": "dc",
+      "externalId": "6748708",
+      "title": "어떤 계기가 트리거가 되서 미방을 풀든 녹취를 풀든 했으면 좋겠노 ㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.157",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748708&page=1",
+      "postedLabel": "00:13",
+      "postedAt": "2026-12-09T00:13:26+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T15:14:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179799,
+      "source": "dc",
+      "externalId": "6748710",
+      "title": "사실 팔계 예언이 다 맞긴 했잖아",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748710&page=1",
+      "postedLabel": "00:13",
+      "postedAt": "2026-12-09T00:13:58+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T15:14:24+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1672390,7 +1672467,8 @@
         "6748656",
         "6748671",
         "6748682",
-        "6748690"
+        "6748690",
+        "6748704"
       ]
     },
     "blind": {
