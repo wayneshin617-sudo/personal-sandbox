@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T14:42:00+00:00",
+  "updatedAt": "2026-12-08T14:43:09+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1639413,6 +1639413,65 @@
       "firstSeenAt": "2026-12-08T14:42:00+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 179676,
+      "source": "dc",
+      "externalId": "cmt-11088845",
+      "title": "채널 삭제 가즈아",
+      "excerpt": "만약 마이콜이 이번에 승소한다면",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748623&page=1#cmt_11088845",
+      "postedLabel": "12.08 23:42:37",
+      "postedAt": "2026-12-08T23:42:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T14:43:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179677,
+      "source": "dc",
+      "externalId": "6748624",
+      "title": "18장이라는데 대충적은거면 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748624&page=1",
+      "postedLabel": "23:42",
+      "postedAt": "2026-12-08T23:42:39+09:00",
+      "views": 6,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T14:43:09+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179678,
+      "source": "blind",
+      "externalId": "cmt-464541627",
+      "title": "벙식이 마이 컸네",
+      "excerpt": "투표글 한명 사귀기 투표",
+      "author": "i*********",
+      "company": "COUPANG",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%95%9C%EB%AA%85-%EC%82%AC%EA%B7%80%EA%B8%B0-c0cgncak#464541627",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T23:42:53+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T14:43:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1639597,7 +1639656,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T23:39:32+09:00"
+      "slowAt": "2026-12-08T23:42:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1670042,7 +1670101,8 @@
         "6748602",
         "6748610",
         "6748611",
-        "6748619"
+        "6748619",
+        "6748623"
       ]
     },
     "blind": {
