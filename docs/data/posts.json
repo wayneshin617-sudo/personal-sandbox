@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T02:29:16+00:00",
+  "updatedAt": "2026-12-08T02:30:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1593218,6 +1593218,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T02:29:16+00:00",
       "isSeed": false
+    },
+    {
+      "id": 177304,
+      "source": "qoo",
+      "externalId": "cmt-4431028209",
+      "title": "@3 ㅇㅇ 스불재긴 해 나도 걍 '피부 관리'의 영역으로 안되는 문제라는 걸 말하고 싶었을 뿐....",
+      "excerpt": "영수 피부관리 얘기 몇 번 본 거 같은데 그거 관리로 안됨",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4430968358#4431028209",
+      "postedLabel": "",
+      "postedAt": "2026-12-08T10:30:05+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T02:30:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177305,
+      "source": "dc",
+      "externalId": "cmt-11086583",
+      "title": "주류가 되고싶은 꿈은 이룬듯",
+      "excerpt": "X신 변호사의 판단이 궁금함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747026&page=1#cmt_11086583",
+      "postedLabel": "12.08 11:29:12",
+      "postedAt": "2026-12-08T11:29:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T02:30:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177306,
+      "source": "dc",
+      "externalId": "6747030",
+      "title": "조롱영상 만들어서 올린것도 추가해서 고소하면 되겠네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747030&page=1",
+      "postedLabel": "11:29",
+      "postedAt": "2026-12-08T11:29:50+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T02:30:19+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1593329,7 +1593388,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T11:27:02+09:00"
+      "slowAt": "2026-12-08T11:30:01+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1623305,7 +1623364,8 @@
         "6747004",
         "6747006",
         "6747012",
-        "6747021"
+        "6747021",
+        "6747026"
       ]
     },
     "blind": {
