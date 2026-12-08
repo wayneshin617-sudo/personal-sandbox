@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T15:02:03+00:00",
+  "updatedAt": "2026-12-08T15:03:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1640930,6 +1640930,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T15:02:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 179754,
+      "source": "blind",
+      "externalId": "cmt-464469840",
+      "title": "ㅇㅇ 나 송해나가 그 말 할 때 역시 여자라 캐치 잘한다 생각하고 넘겼는데, 다음날 나솔게 들어왔더니 그걸로 게시판 불타고 있어서 당황함.",
+      "excerpt": "송해나가 옥순을 질투했니 못생긴 영자포지션이라서 감정이입해서 그렇다느니",
+      "author": "!*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%86%A1%ED%95%B4%EB%82%98%EA%B0%80-%EC%98%A5%EC%88%9C%EC%9D%84-%EC%A7%88%ED%88%AC%ED%96%88%EB%8B%88-%EB%AA%BB%EC%83%9D%EA%B8%B4-%EC%98%81%EC%9E%90%ED%8F%AC%EC%A7%80%EC%85%98%EC%9D%B4%EB%9D%BC%EC%84%9C-%EA%B0%90%EC%A0%95%EC%9D%B4%EC%9E%85%ED%95%B4%EC%84%9C-%EA%B7%B8%EB%A0%87%EB%8B%A4%EB%8A%90%EB%8B%88-5pvjg0m3#464469840",
+      "postedLabel": "어제",
+      "postedAt": "2026-12-08T00:02:46+09:00",
+      "views": null,
+      "recommends": 39,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T15:03:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179755,
+      "source": "dc",
+      "externalId": "6748676",
+      "title": "여러 출연자들이 고통받고 있다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.157",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748676&page=1",
+      "postedLabel": "00:02",
+      "postedAt": "2026-12-09T00:02:00+09:00",
+      "views": 14,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T15:03:13+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1641114,7 +1641153,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T23:59:36+09:00"
+      "slowAt": "2026-12-09T00:02:56+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1671571,7 +1671610,8 @@
         "6748644",
         "6748651",
         "6748655",
-        "6748656"
+        "6748656",
+        "6748671"
       ]
     },
     "blind": {
