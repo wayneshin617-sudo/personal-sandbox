@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T00:39:38+00:00",
+  "updatedAt": "2026-12-08T00:41:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1585420,6 +1585420,85 @@
       "firstSeenAt": "2026-12-08T00:39:38+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 176905,
+      "source": "dc",
+      "externalId": "cmt-11086222",
+      "title": "평리재 한번 해봐라",
+      "excerpt": "결혼운이랑 배우자 결은 어디서 봄?",
+      "author": "ㄷㄷ",
+      "company": "",
+      "ip": "82.26",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746607&page=4#cmt_11086222",
+      "postedLabel": "12.08 09:19:16",
+      "postedAt": "2026-12-08T09:19:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T00:41:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176906,
+      "source": "dc",
+      "externalId": "6746820",
+      "title": "팔이안대고잇혀질만하면",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746820&page=1",
+      "postedLabel": "09:39",
+      "postedAt": "2026-12-08T09:39:46+09:00",
+      "views": 7,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T00:41:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176907,
+      "source": "dc",
+      "externalId": "cmt-11086302",
+      "title": "그런거 금지 시키면 나솔 공개처형장에 나올 일반인 출연자 없다 ㅋㅋ",
+      "excerpt": "공구는 그닥 나쁘게 생각안하는게",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746819&page=1#cmt_11086302",
+      "postedLabel": "12.08 09:40:02",
+      "postedAt": "2026-12-08T09:40:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T00:41:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176908,
+      "source": "blind",
+      "externalId": "cmt-464431974",
+      "title": "사회성 없고 자기가 우위에 있는걸 속으로 즐기고 아닌척 하는 말이라 재수없는거 나도 같이 있을때 나보다 인기없는 여자애 무시당해도 굳이 그렇게 티 안 내고 같이 말 섞이게 함 그게 민망하고 그 여자애가 안쓰러웠으면 내가 챙겨주거나 같이 어우러지레끔 대화하는게 맞지",
+      "excerpt": "34기 옥순",
+      "author": "l*********",
+      "company": "메가스터디교육",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EC%98%A5%EC%88%9C-cpyazbpn#464431974",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T09:40:58+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T00:41:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1585604,7 +1585683,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T09:37:41+09:00"
+      "slowAt": "2026-12-08T09:40:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1615392,6 +1615471,7 @@
         "6746598",
         "6746602",
         "6746603",
+        "6746607",
         "6746608",
         "6746613",
         "6746618",
@@ -1615441,7 +1615521,8 @@
         "6746802",
         "6746811",
         "6746817",
-        "6746818"
+        "6746818",
+        "6746819"
       ]
     },
     "blind": {
