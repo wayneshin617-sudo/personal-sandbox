@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T06:31:33+00:00",
+  "updatedAt": "2026-12-08T06:32:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1612139,6 +1612139,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T06:31:33+00:00",
       "isSeed": false
+    },
+    {
+      "id": 178275,
+      "source": "blind",
+      "externalId": "cmt-464470557",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋ 와 글 잘쓰네",
+      "excerpt": "34기 최종선택",
+      "author": "I*********",
+      "company": "부산교통공사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EC%B5%9C%EC%A2%85%EC%84%A0%ED%83%9D-gpps01m0#464470557",
+      "postedLabel": "14분",
+      "postedAt": "2026-12-08T15:18:41+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:32:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178276,
+      "source": "dc",
+      "externalId": "cmt-11087292",
+      "title": "마누라조롱은?",
+      "excerpt": "리섭 고소한거는 너무 감정적인 선택",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747626&page=1#cmt_11087292",
+      "postedLabel": "12.08 15:31:21",
+      "postedAt": "2026-12-08T15:31:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:32:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178277,
+      "source": "dc",
+      "externalId": "6747627",
+      "title": "그래도 순자님은 행복의 역치가 낮으신 긍정적인 사람입니다.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.201",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747627&page=1",
+      "postedLabel": "15:31",
+      "postedAt": "2026-12-08T15:31:22+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:32:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178278,
+      "source": "dc",
+      "externalId": "6747630",
+      "title": "리섭도 상철 상대로 스스로 실수한 부분이 많은데",
+      "excerpt": "",
+      "author": "곤후",
+      "company": "",
+      "ip": "211.62",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747630&page=1",
+      "postedLabel": "15:32",
+      "postedAt": "2026-12-08T15:32:11+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:32:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178279,
+      "source": "blind",
+      "externalId": "/kr/post/34%EA%B8%B0-%EB%A7%89%EB%B0%94%EC%A7%80%EA%B9%8C%EC%A7%80-%EB%B3%B4%EB%A9%B4%EC%84%9C-aol4erff",
+      "title": "34기 막바지까지 보면서",
+      "excerpt": "가장 별로였던 기수 남자가 누구야?? 나는 진짜 개인적으로 18광수 or 1영호",
+      "author": "j********",
+      "company": "유엔에이엔지니어링",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EB%A7%89%EB%B0%94%EC%A7%80%EA%B9%8C%EC%A7%80-%EB%B3%B4%EB%A9%B4%EC%84%9C-aol4erff",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T15:32:41+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-08T06:32:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1612323,7 +1612420,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T15:29:49+09:00"
+      "slowAt": "2026-12-08T15:32:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1642385,6 +1642482,7 @@
         "6747497",
         "6747504",
         "6747505",
+        "6747507",
         "6747511",
         "6747514",
         "6747515",
@@ -1642411,7 +1642509,8 @@
         "6747609",
         "6747611",
         "6747614",
-        "6747625"
+        "6747625",
+        "6747626"
       ]
     },
     "blind": {
