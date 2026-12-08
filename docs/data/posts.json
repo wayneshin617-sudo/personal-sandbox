@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T15:22:10+00:00",
+  "updatedAt": "2026-12-08T15:23:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1642360,6 +1642360,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T15:22:10+00:00",
       "isSeed": false
+    },
+    {
+      "id": 179828,
+      "source": "dc",
+      "externalId": "cmt-11088492",
+      "title": "자기가 다 거짓말한건데 뭘 고소해??",
+      "excerpt": "상철이는 순자처럼 좀 쿨해져야해",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748483&page=5#cmt_11088492",
+      "postedLabel": "12.08 22:26:24",
+      "postedAt": "2026-12-08T22:26:24+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T15:23:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179829,
+      "source": "dc",
+      "externalId": "6748734",
+      "title": "부동산투자 시 실패하지 않을 금액대별 환금성 좋은 단지",
+      "excerpt": "",
+      "author": "리코더",
+      "company": "",
+      "ip": "39.125",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748734&page=1",
+      "postedLabel": "00:22",
+      "postedAt": "2026-12-09T00:22:05+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T15:23:20+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1642544,7 +1642583,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T00:19:41+09:00"
+      "slowAt": "2026-12-09T00:23:03+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1672951,6 +1672990,7 @@
         "6748474",
         "6748475",
         "6748477",
+        "6748483",
         "6748484",
         "6748485",
         "6748486",
