@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T15:35:39+00:00",
+  "updatedAt": "2026-12-08T15:36:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1643691,6 +1643691,65 @@
       "firstSeenAt": "2026-12-08T15:35:39+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 179896,
+      "source": "dc",
+      "externalId": "6748769",
+      "title": "리섭이랑 상철이 둘 다 윈윈인듯?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748769&page=1",
+      "postedLabel": "00:35",
+      "postedAt": "2026-12-09T00:35:43+09:00",
+      "views": 12,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T15:36:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179897,
+      "source": "dc",
+      "externalId": "cmt-11089016",
+      "title": "나솔리뷰 조회수 20만따리던데 천만원도 크지",
+      "excerpt": "리섭이랑 상철이 둘 다 윈윈인듯?",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748769&page=1#cmt_11089016",
+      "postedLabel": "12.09 00:36:20",
+      "postedAt": "2026-12-09T00:36:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T15:36:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179898,
+      "source": "blind",
+      "externalId": "cmt-464549984",
+      "title": "채순이도 옴 단체사진 찍을때 있더라 ㅋ 늦게온듯",
+      "excerpt": "다람쥐 순자는 왜 결혼 안함?",
+      "author": "!********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%8B%A4%EB%9E%8C%EC%A5%90-%EC%88%9C%EC%9E%90%EB%8A%94-%EC%99%9C-%EA%B2%B0%ED%98%BC-%EC%95%88%ED%95%A8-colv1l8h#464549984",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-09T00:36:34+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T15:36:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1643875,7 +1643934,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T00:33:10+09:00"
+      "slowAt": "2026-12-09T00:36:34+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1674351,7 +1674410,8 @@
         "6748747",
         "6748752",
         "6748760",
-        "6748762"
+        "6748762",
+        "6748769"
       ]
     },
     "blind": {
