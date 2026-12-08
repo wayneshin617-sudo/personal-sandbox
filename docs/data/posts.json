@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T08:58:31+00:00",
+  "updatedAt": "2026-12-08T08:59:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1621111,6 +1621111,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T08:58:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 178736,
+      "source": "dc",
+      "externalId": "cmt-11087559",
+      "title": "쟤 글 쓴거 보면 감 안 옴? 심신미약자 같음 많이 모자른것 같은데 ㅋㅋㅋㅋ 뭘 또 처벌이래",
+      "excerpt": "마이콜 진짜 못생겼다고 한 사람 신고함?",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747830&page=3#cmt_11087559",
+      "postedLabel": "12.08 17:01:55",
+      "postedAt": "2026-12-08T17:01:55+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T08:59:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178737,
+      "source": "dc",
+      "externalId": "6747957",
+      "title": "로톡에서 고객이랑 기싸움하는 변호사ㄷㄷㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747957&page=1",
+      "postedLabel": "17:59",
+      "postedAt": "2026-12-08T17:59:00+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T08:59:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178738,
+      "source": "dc",
+      "externalId": "6747959",
+      "title": "나솔출연자 홍보 필요하면 그새끼 건들면 됨 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747959&page=1",
+      "postedLabel": "17:59",
+      "postedAt": "2026-12-08T17:59:12+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T08:59:31+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1621295,7 +1621353,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T17:55:57+09:00"
+      "slowAt": "2026-12-08T17:59:13+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1651452,6 +1651510,7 @@
         "6747813",
         "6747819",
         "6747828",
+        "6747830",
         "6747831",
         "6747832",
         "6747833",
