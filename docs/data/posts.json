@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T14:53:12+00:00",
+  "updatedAt": "2026-12-08T14:54:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1640189,6 +1640189,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T14:53:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 179716,
+      "source": "dc",
+      "externalId": "cmt-11088881",
+      "title": "내일이면 10위도가능할거같네ㅋ",
+      "excerpt": "하이프순위 31위 ㄷㄷ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748651&page=1#cmt_11088881",
+      "postedLabel": "12.08 23:53:04",
+      "postedAt": "2026-12-08T23:53:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T14:54:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179717,
+      "source": "dc",
+      "externalId": "6748653",
+      "title": "국민정서 <<< 이거 무시못함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.157",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748653&page=1",
+      "postedLabel": "23:53",
+      "postedAt": "2026-12-08T23:53:27+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T14:54:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179718,
+      "source": "dc",
+      "externalId": "6748654",
+      "title": "1호 경리한테 디엠보낼 정도면 눈 존나 높다는건데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748654&page=1",
+      "postedLabel": "23:54",
+      "postedAt": "2026-12-08T23:54:00+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T14:54:22+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1670824,7 +1670882,8 @@
         "6748629",
         "6748633",
         "6748640",
-        "6748644"
+        "6748644",
+        "6748651"
       ]
     },
     "blind": {
