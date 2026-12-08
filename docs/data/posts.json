@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T00:56:17+00:00",
+  "updatedAt": "2026-12-08T00:57:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1586538,6 +1586538,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T00:56:17+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176962,
+      "source": "dc",
+      "externalId": "6746848",
+      "title": "\"저기 유튜버님? 그만 하실래요? 좀?? 좆됐잖아요!!! 아 배아퍼\"",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746848&page=1",
+      "postedLabel": "09:56",
+      "postedAt": "2026-12-08T09:56:24+09:00",
+      "views": 5,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T00:57:19+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176963,
+      "source": "dc",
+      "externalId": "6746849",
+      "title": "광수랑 영수 는 욕 먹은거 존나 억울할꺼 같애",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746849&page=1",
+      "postedLabel": "09:56",
+      "postedAt": "2026-12-08T09:56:39+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T00:57:19+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1586722,7 +1586760,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T09:53:59+09:00"
+      "slowAt": "2026-12-08T09:57:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1616566,7 +1616604,8 @@
         "6746826",
         "6746829",
         "6746830",
-        "6746841"
+        "6746841",
+        "6746846"
       ]
     },
     "blind": {
