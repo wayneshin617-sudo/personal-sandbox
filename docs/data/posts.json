@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T10:09:02+00:00",
+  "updatedAt": "2026-12-08T10:10:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1625202,6 +1625202,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T10:09:02+00:00",
       "isSeed": false
+    },
+    {
+      "id": 178947,
+      "source": "dc",
+      "externalId": "cmt-11087764",
+      "title": "성형전 와꾸 보고도 그소리가 나오나",
+      "excerpt": "50대 한준호 잘생기긴했네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747979&page=3#cmt_11087764",
+      "postedLabel": "12.08 18:11:35",
+      "postedAt": "2026-12-08T18:11:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:10:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178948,
+      "source": "dc",
+      "externalId": "cmt-11087766",
+      "title": "얼굴은 ㅇㅈ - dc App",
+      "excerpt": "50대 한준호 잘생기긴했네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.56",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747979&page=3#cmt_11087766",
+      "postedLabel": "12.08 18:12:13",
+      "postedAt": "2026-12-08T18:12:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:10:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178949,
+      "source": "dc",
+      "externalId": "cmt-11087887",
+      "title": "문해력이나 키우세요",
+      "excerpt": "간잽이 자꾸 받아주고 왕자님~ 해주면 버릇 잘못 든다",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748110&page=1#cmt_11087887",
+      "postedLabel": "12.08 19:08:47",
+      "postedAt": "2026-12-08T19:08:47+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:10:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178950,
+      "source": "qoo",
+      "externalId": "4431571811",
+      "title": "근데 나솔 실시간으로 본적 없어서 궁금한데 티비에서 생방을 함???",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4431571811",
+      "postedLabel": "19:09",
+      "postedAt": "2026-12-08T19:09:00+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:10:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1625386,7 +1625465,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T19:06:45+09:00"
+      "slowAt": "2026-12-08T19:09:44+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1655604,6 +1655683,7 @@
         "6747973",
         "6747974",
         "6747977",
+        "6747979",
         "6747981",
         "6747983",
         "6747984",
@@ -1655628,6 +1655708,7 @@
         "6748102",
         "6748105",
         "6748107",
+        "6748110",
         "6748111"
       ]
     },
@@ -1674443,7 +1674524,8 @@
         "4431521737",
         "4431522762",
         "4431552650",
-        "4431568987"
+        "4431568987",
+        "4431571811"
       ]
     },
     "keep": "v2",
