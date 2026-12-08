@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T12:52:34+00:00",
+  "updatedAt": "2026-12-08T12:54:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1633310,6 +1633310,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T12:52:34+00:00",
       "isSeed": false
+    },
+    {
+      "id": 179362,
+      "source": "dc",
+      "externalId": "cmt-11087984",
+      "title": "그동안 정들어서 못헤어지는거아님？",
+      "excerpt": "영철 옥순 현커된건 맞는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748193&page=4#cmt_11087984",
+      "postedLabel": "12.08 19:57:19",
+      "postedAt": "2026-12-08T19:57:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:54:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179363,
+      "source": "blind",
+      "externalId": "cmt-464516034",
+      "title": "어디서 자랑했어? ㅈㄴ 드러워",
+      "excerpt": "계결 1호남 상대여출 누굴까",
+      "author": "d*******",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B3%84%EA%B2%B0-1%ED%98%B8%EB%82%A8-%EC%83%81%EB%8C%80%EC%97%AC%EC%B6%9C-%EB%88%84%EA%B5%B4%EA%B9%8C-icd6t2yu#464516034",
+      "postedLabel": "36분",
+      "postedAt": "2026-12-08T21:17:47+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:54:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179364,
+      "source": "dc",
+      "externalId": "6748406",
+      "title": "근데 리섭좆되도 이미 소원이룬거같은데??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748406&page=1",
+      "postedLabel": "21:52",
+      "postedAt": "2026-12-08T21:52:46+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:54:05+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1633494,7 +1633553,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T21:50:44+09:00"
+      "slowAt": "2026-12-08T21:53:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1663788,6 +1663847,7 @@
         "6748188",
         "6748189",
         "6748191",
+        "6748193",
         "6748194",
         "6748195",
         "6748197",
@@ -1663848,7 +1663908,8 @@
         "6748385",
         "6748388",
         "6748393",
-        "6748398"
+        "6748398",
+        "6748400"
       ]
     },
     "blind": {
