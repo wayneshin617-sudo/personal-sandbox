@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T01:02:26+00:00",
+  "updatedAt": "2026-12-08T01:03:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1586827,6 +1586827,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T01:02:26+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176977,
+      "source": "dc",
+      "externalId": "cmt-11086366",
+      "title": "성격장애가 정신질횐보다 치료가 더 어렵지 그냥 멀리 하는게 최선임",
+      "excerpt": "그냥 나르시시스트에 대해 검색하면 다 이해가 됨",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746853&page=1#cmt_11086366",
+      "postedLabel": "12.08 10:02:57",
+      "postedAt": "2026-12-08T10:02:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T01:03:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176978,
+      "source": "blind",
+      "externalId": "cmt-464434344",
+      "title": "슈데 다녀와서는 현숙이었다며 고를 정도 됐으면 말도 했어야한다 아냐?",
+      "excerpt": "근데 영호도 4일차에는 답을 줬어야 하는 거 아님?",
+      "author": "|******** 작성자",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B7%BC%EB%8D%B0-%EC%98%81%ED%98%B8%EB%8F%84-4%EC%9D%BC%EC%B0%A8%EC%97%90%EB%8A%94-%EB%8B%B5%EC%9D%84-%EC%A4%AC%EC%96%B4%EC%95%BC-%ED%95%98%EB%8A%94-%EA%B1%B0-%EC%95%84%EB%8B%98-73ith8ja#464434344",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T10:03:11+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T01:03:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1587011,7 +1587051,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T10:00:08+09:00"
+      "slowAt": "2026-12-08T10:03:11+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1616858,7 +1616898,8 @@
         "6746830",
         "6746841",
         "6746846",
-        "6746847"
+        "6746847",
+        "6746853"
       ]
     },
     "blind": {
