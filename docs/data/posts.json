@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T11:16:48+00:00",
+  "updatedAt": "2026-12-08T11:18:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1629645,6 +1629645,63 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T11:16:48+00:00",
       "isSeed": false
+    },
+    {
+      "id": 179174,
+      "source": "dc",
+      "externalId": "6748239",
+      "title": "앞으로 마이콜회사 큰일났네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748239&page=1",
+      "postedLabel": "20:16",
+      "postedAt": "2026-12-08T20:16:38+09:00",
+      "views": 22,
+      "recommends": 4,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T11:18:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179175,
+      "source": "dc",
+      "externalId": "6748240",
+      "title": "순자는 분명히 만나서 많이대화하고 풀자고 그랬어",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748240&page=1",
+      "postedLabel": "20:17",
+      "postedAt": "2026-12-08T20:17:16+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T11:18:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179176,
+      "source": "dc",
+      "externalId": "6748241",
+      "title": "1호 결혼한다고 하지않음?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748241&page=1",
+      "postedLabel": "20:17",
+      "postedAt": "2026-12-08T20:17:41+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T11:18:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1629829,7 +1629886,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T20:15:09+09:00"
+      "slowAt": "2026-12-08T20:17:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1660127,7 +1660184,8 @@
         "6748222",
         "6748225",
         "6748230",
-        "6748233"
+        "6748233",
+        "6748234"
       ]
     },
     "blind": {
