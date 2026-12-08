@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T03:24:19+00:00",
+  "updatedAt": "2026-12-08T03:25:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1598777,6 +1598777,103 @@
       "firstSeenAt": "2026-12-08T03:24:19+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 177589,
+      "source": "qoo",
+      "externalId": "cmt-4431084686",
+      "title": "@2 으 이감성은 뭐야 영호욕 먹을것같은데",
+      "excerpt": "옥순 영자 아직도 이야기중인데ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4431064748#4431084686",
+      "postedLabel": "",
+      "postedAt": "2026-12-08T11:24:24+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T03:25:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177590,
+      "source": "dc",
+      "externalId": "cmt-11086674",
+      "title": "인원미달이지 평일 하루 저녁에 하는걸 뭔 광고 촬영이야",
+      "excerpt": "북클럽 폐강 사유는 현대백화점 탓이래",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747023&page=3#cmt_11086674",
+      "postedLabel": "12.08 11:58:45",
+      "postedAt": "2026-12-08T11:58:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T03:25:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177591,
+      "source": "dc",
+      "externalId": "6747195",
+      "title": "괜히 벌집 쑤셔가지곸ㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "205.147",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747195&page=1",
+      "postedLabel": "12:24",
+      "postedAt": "2026-12-08T12:24:33+09:00",
+      "views": 8,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T03:25:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 177592,
+      "source": "dc",
+      "externalId": "6747196",
+      "title": "파묘가 아니라 영상을 더 풀어야지 ㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.157",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747196&page=1",
+      "postedLabel": "12:25",
+      "postedAt": "2026-12-08T12:25:10+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T03:25:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 177593,
+      "source": "dc",
+      "externalId": "6747197",
+      "title": "누누이 얘기하지만 나르랑 수싸움에서 이길 방법은 없다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747197&page=1",
+      "postedLabel": "12:25",
+      "postedAt": "2026-12-08T12:25:14+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T03:25:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1598961,7 +1599058,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T12:22:01+09:00"
+      "slowAt": "2026-12-08T12:25:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1628886,6 +1628983,7 @@
         "6747012",
         "6747018",
         "6747021",
+        "6747023",
         "6747026",
         "6747033",
         "6747040",
