@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T09:49:26+00:00",
+  "updatedAt": "2026-12-08T09:51:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1623884,6 +1623884,102 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T09:49:26+00:00",
       "isSeed": false
+    },
+    {
+      "id": 178879,
+      "source": "dc",
+      "externalId": "cmt-11087851",
+      "title": "문신줌 옷이저게뭐냐",
+      "excerpt": "영식영숙은 확실히 현커 아니네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748057&page=1#cmt_11087851",
+      "postedLabel": "12.08 18:49:11",
+      "postedAt": "2026-12-08T18:49:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T09:51:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178880,
+      "source": "dc",
+      "externalId": "6748061",
+      "title": "영철이 현여친봄 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748061&page=1",
+      "postedLabel": "18:49",
+      "postedAt": "2026-12-08T18:49:42+09:00",
+      "views": 31,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T09:51:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178881,
+      "source": "dc",
+      "externalId": "6748062",
+      "title": "영호는 솔리 불참하고 라방 나오는걸로 합의",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.139",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748062&page=1",
+      "postedLabel": "18:49",
+      "postedAt": "2026-12-08T18:49:58+09:00",
+      "views": 21,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T09:51:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178882,
+      "source": "dc",
+      "externalId": "6748063",
+      "title": "애초에 변호사가 연애프로 왜나감? 거기사람한테 소개받고 결혼?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748063&page=1",
+      "postedLabel": "18:50",
+      "postedAt": "2026-12-08T18:50:05+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T09:51:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178883,
+      "source": "dc",
+      "externalId": "6748065",
+      "title": "옷입은것도 딱 지같이입었네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748065&page=1",
+      "postedLabel": "18:50",
+      "postedAt": "2026-12-08T18:50:37+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T09:51:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1624068,7 +1624164,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T18:47:31+09:00"
+      "slowAt": "2026-12-08T18:50:45+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1654296,7 +1654392,8 @@
         "6748031",
         "6748035",
         "6748041",
-        "6748047"
+        "6748047",
+        "6748057"
       ]
     },
     "blind": {
