@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T16:28:04+00:00",
+  "updatedAt": "2026-12-08T16:29:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1647070,6 +1647070,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T16:28:04+00:00",
       "isSeed": false
+    },
+    {
+      "id": 180069,
+      "source": "dc",
+      "externalId": "cmt-11089054",
+      "title": "너나 닥쳐 ㅈㄴ 하석진인데 왜 저럼",
+      "excerpt": "어떤새끼가 자꾸 광수놈보고 하석진이라고 하냐 ㅅㅂ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.167",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748589&page=5#cmt_11089054",
+      "postedLabel": "12.09 00:50:54",
+      "postedAt": "2026-12-09T00:50:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T16:29:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 180070,
+      "source": "dc",
+      "externalId": "6748863",
+      "title": "반박불가) 리섭 닮은 꼴 120%",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748863&page=1",
+      "postedLabel": "01:28",
+      "postedAt": "2026-12-09T01:28:44+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T16:29:04+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1647254,7 +1647293,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T01:25:41+09:00"
+      "slowAt": "2026-12-09T01:28:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1677707,6 +1677746,7 @@
         "6748580",
         "6748584",
         "6748587",
+        "6748589",
         "6748591",
         "6748597",
         "6748602",
