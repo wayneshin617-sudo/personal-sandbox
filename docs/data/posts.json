@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T06:20:42+00:00",
+  "updatedAt": "2026-12-08T06:21:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1611291,6 +1611291,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T06:20:42+00:00",
       "isSeed": false
+    },
+    {
+      "id": 178232,
+      "source": "dc",
+      "externalId": "cmt-11087271",
+      "title": "욕 마니 드러서 섭외",
+      "excerpt": "남피디가 상철, 남자1호 좋아하나봐.",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.247",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747611&page=1#cmt_11087271",
+      "postedLabel": "12.08 15:20:42",
+      "postedAt": "2026-12-08T15:20:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:21:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178233,
+      "source": "dc",
+      "externalId": "6747615",
+      "title": "오늘따라 더글로리단이 조용하네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747615&page=1",
+      "postedLabel": "15:20",
+      "postedAt": "2026-12-08T15:20:48+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:21:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178234,
+      "source": "dc",
+      "externalId": "6747616",
+      "title": "망도가 양평동 원룸서 라이브방송 하는거봐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747616&page=1",
+      "postedLabel": "15:21",
+      "postedAt": "2026-12-08T15:21:02+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:21:43+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1611402,7 +1611460,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T15:18:24+09:00"
+      "slowAt": "2026-12-08T15:21:24+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1641555,7 +1641613,8 @@
         "6747584",
         "6747593",
         "6747602",
-        "6747609"
+        "6747609",
+        "6747611"
       ]
     },
     "blind": {
