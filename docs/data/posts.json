@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T20:36:12+00:00",
+  "updatedAt": "2026-12-08T20:37:54+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1653837,6 +1653837,26 @@
       "firstSeenAt": "2026-12-08T20:36:12+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 180413,
+      "source": "dc",
+      "externalId": "cmt-11089499",
+      "title": "비주류냥이",
+      "excerpt": "변호냥이",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748996&page=1#cmt_11089499",
+      "postedLabel": "12.09 04:44:25",
+      "postedAt": "2026-12-09T04:44:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T20:37:54+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1654021,7 +1654041,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T05:34:10+09:00"
+      "slowAt": "2026-12-09T05:37:37+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1684608,6 +1684628,7 @@
         "6748992",
         "6748993",
         "6748994",
+        "6748996",
         "6748998",
         "6748999",
         "6749002"
