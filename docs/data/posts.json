@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T15:51:13+00:00",
+  "updatedAt": "2026-12-08T15:53:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1644940,6 +1644940,102 @@
       "firstSeenAt": "2026-12-08T15:51:13+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 179960,
+      "source": "dc",
+      "externalId": "6748803",
+      "title": "이 짤 보니까 갑자기 현타 존나 오네ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "14.33",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748803&page=1",
+      "postedLabel": "00:50",
+      "postedAt": "2026-12-09T00:50:59+09:00",
+      "views": 28,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T15:53:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179961,
+      "source": "dc",
+      "externalId": "6748804",
+      "title": "상철햄은 주인공이 되고 싶어해",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748804&page=1",
+      "postedLabel": "00:51",
+      "postedAt": "2026-12-09T00:51:13+09:00",
+      "views": 19,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T15:53:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179962,
+      "source": "dc",
+      "externalId": "6748807",
+      "title": "존나 선넘고 고로시까지해놓고 그냥리뷰도못함?ㅇㅈㄹ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748807&page=1",
+      "postedLabel": "00:51",
+      "postedAt": "2026-12-09T00:51:51+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T15:53:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179963,
+      "source": "dc",
+      "externalId": "cmt-11089062",
+      "title": "너무 저능해서 반박할의욕조차 잃어버림 캡쳐해서 글씀 ㅋㅋㅋ 정박아년 ㅋㅋㅋ",
+      "excerpt": "이 짤 보니까 갑자기 현타 존나 오네ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748803&page=1#cmt_11089062",
+      "postedLabel": "12.09 00:52:09",
+      "postedAt": "2026-12-09T00:52:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T15:53:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179964,
+      "source": "dc",
+      "externalId": "6748808",
+      "title": "먹이를 주지마라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.159",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748808&page=1",
+      "postedLabel": "00:52",
+      "postedAt": "2026-12-09T00:52:17+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T15:53:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1645124,7 +1645220,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T00:49:15+09:00"
+      "slowAt": "2026-12-09T00:52:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1675616,7 +1675712,9 @@
         "6748788",
         "6748792",
         "6748794",
-        "6748795"
+        "6748795",
+        "6748803",
+        "6748806"
       ]
     },
     "blind": {
