@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T04:11:42+00:00",
+  "updatedAt": "2026-12-08T04:12:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1602877,6 +1602877,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T04:11:42+00:00",
       "isSeed": false
+    },
+    {
+      "id": 177800,
+      "source": "dc",
+      "externalId": "cmt-11086871",
+      "title": "토할뻔",
+      "excerpt": "마치 곽튜브보다 좀더잘생겼다 이거랑같은느낌??ㅋㅋ",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "110.14",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747319&page=1#cmt_11086871",
+      "postedLabel": "12.08 13:11:45",
+      "postedAt": "2026-12-08T13:11:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T04:12:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177801,
+      "source": "dc",
+      "externalId": "6747323",
+      "title": "순천지 씹년들 리섭이 결혼하자고하면 바로 벌리는년들 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747323&page=1",
+      "postedLabel": "13:11",
+      "postedAt": "2026-12-08T13:11:46+09:00",
+      "views": 9,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T04:12:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 177802,
+      "source": "dc",
+      "externalId": "cmt-11086873",
+      "title": "참고로 이번 기수 영숙에 관해서 한번도 언급한적이 없음. 저게 처음임. 이번 기수는 현숙, 영자, 영철에 관해 몇번 글을 작성했었지.",
+      "excerpt": "이 아이피도 제정신은 아닌 것 같네.",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.173",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747320&page=1#cmt_11086873",
+      "postedLabel": "12.08 13:12:04",
+      "postedAt": "2026-12-08T13:12:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T04:12:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177803,
+      "source": "dc",
+      "externalId": "6747324",
+      "title": "한국 어르신들 선진국 해외여행 특",
+      "excerpt": "",
+      "author": "ㅁㅇㄹ스굉ㄹ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747324&page=1",
+      "postedLabel": "13:12",
+      "postedAt": "2026-12-08T13:12:12+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T04:12:52+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1603061,7 +1603139,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T13:09:15+09:00"
+      "slowAt": "2026-12-08T13:12:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1633050,7 +1633128,8 @@
         "6747300",
         "6747308",
         "6747314",
-        "6747319"
+        "6747319",
+        "6747320"
       ]
     },
     "blind": {
