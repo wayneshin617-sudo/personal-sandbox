@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T13:33:46+00:00",
+  "updatedAt": "2026-12-08T13:34:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1635479,6 +1635479,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T13:33:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 179474,
+      "source": "dc",
+      "externalId": "cmt-11088539",
+      "title": "디즈니 곱추는 착해ㅜ 왜그래 너",
+      "excerpt": "생긴건 무슨 노트르담의 꼽추같이 생겨 가지고",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748500&page=1#cmt_11088539",
+      "postedLabel": "12.08 22:33:41",
+      "postedAt": "2026-12-08T22:33:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T13:34:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179475,
+      "source": "blind",
+      "externalId": "/kr/post/34-%EC%98%81%EC%8B%9D%EC%9D%B4%ED%98%95-%EB%B3%B4%EB%A9%B4-%EC%8B%A0%EA%B8%B0%ED%95%B4-tvbywzy8",
+      "title": "34 영식이형 보면 신기해",
+      "excerpt": "강남, 스카이, 대기업, 안정형성격 외모가 호불호 있을수도 있는데 절대 불쾌한 관상도 아니라 블라기준 신급인데 이상하게 인기가없단말이지",
+      "author": "y*****",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34-%EC%98%81%EC%8B%9D%EC%9D%B4%ED%98%95-%EB%B3%B4%EB%A9%B4-%EC%8B%A0%EA%B8%B0%ED%95%B4-tvbywzy8",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T22:34:28+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-08T13:34:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1635663,7 +1635702,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T22:31:23+09:00"
+      "slowAt": "2026-12-08T22:34:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1665990,6 +1666029,7 @@
         "6748261",
         "6748265",
         "6748267",
+        "6748268",
         "6748270",
         "6748272",
         "6748273",
@@ -1666051,7 +1666091,8 @@
         "6748485",
         "6748488",
         "6748494",
-        "6748495"
+        "6748495",
+        "6748500"
       ]
     },
     "blind": {
