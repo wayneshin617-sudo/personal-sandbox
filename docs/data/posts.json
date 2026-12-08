@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T04:00:43+00:00",
+  "updatedAt": "2026-12-08T04:01:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1601635,6 +1601635,84 @@
       "firstSeenAt": "2026-12-08T04:00:43+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 177736,
+      "source": "dc",
+      "externalId": "cmt-11086283",
+      "title": "얘는 눈이 관자놀이에 붙었노",
+      "excerpt": "리섭은 또 벌금 내야 되니까 많이 봐달라는거지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746747&page=8#cmt_11086283",
+      "postedLabel": "12.08 09:36:18",
+      "postedAt": "2026-12-08T09:36:18+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T04:01:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177737,
+      "source": "dc",
+      "externalId": "6747285",
+      "title": "보보떼 자전거 왜 역주행하냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.172",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747285&page=1",
+      "postedLabel": "13:00",
+      "postedAt": "2026-12-08T13:00:58+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T04:01:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 177738,
+      "source": "dc",
+      "externalId": "6747286",
+      "title": "남까는 렉카질 하면서 돈버는 인생이 변호사보고 비주류?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747286&page=1",
+      "postedLabel": "13:01",
+      "postedAt": "2026-12-08T13:01:07+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T04:01:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 177739,
+      "source": "dc",
+      "externalId": "cmt-11086840",
+      "title": "즙짜려다 똥나오겠네 ㅆㅂㄴ ㅋㅋㅋ",
+      "excerpt": "상철이는 요시!외쳤을듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "186.247",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747279&page=1#cmt_11086840",
+      "postedLabel": "12.08 13:01:25",
+      "postedAt": "2026-12-08T13:01:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T04:01:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1601746,7 +1601824,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T12:58:06+09:00"
+      "slowAt": "2026-12-08T13:01:26+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1631651,6 +1631729,7 @@
         "6746736",
         "6746739",
         "6746741",
+        "6746747",
         "6746748",
         "6746757",
         "6746760",
@@ -1631796,7 +1631875,8 @@
         "6747258",
         "6747264",
         "6747273",
-        "6747277"
+        "6747277",
+        "6747279"
       ]
     },
     "blind": {
