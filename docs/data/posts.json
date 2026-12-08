@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T09:07:06+00:00",
+  "updatedAt": "2026-12-08T09:08:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1621459,6 +1621459,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T09:07:06+00:00",
       "isSeed": false
+    },
+    {
+      "id": 178754,
+      "source": "dc",
+      "externalId": "6747974",
+      "title": "순자님 이 말은 진심일까요?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.201",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747974&page=1",
+      "postedLabel": "18:06",
+      "postedAt": "2026-12-08T18:06:53+09:00",
+      "views": 10,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T09:08:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178755,
+      "source": "dc",
+      "externalId": "6747975",
+      "title": "리섭같은 렉카들은 조지긴 해야함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747975&page=1",
+      "postedLabel": "18:07",
+      "postedAt": "2026-12-08T18:07:18+09:00",
+      "views": 8,
+      "recommends": 4,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T09:08:12+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1651812,6 +1651850,7 @@
         "6747845",
         "6747846",
         "6747847",
+        "6747850",
         "6747853",
         "6747859",
         "6747862",
@@ -1651837,7 +1651876,8 @@
         "6747948",
         "6747951",
         "6747959",
-        "6747964"
+        "6747964",
+        "6747973"
       ]
     },
     "blind": {
