@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T06:10:43+00:00",
+  "updatedAt": "2026-12-08T06:11:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1610572,6 +1610572,123 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T06:10:43+00:00",
       "isSeed": false
+    },
+    {
+      "id": 178195,
+      "source": "dc",
+      "externalId": "cmt-11087192",
+      "title": "맞음",
+      "excerpt": "1호몸 실화냐",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "125.249",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747322&page=5#cmt_11087192",
+      "postedLabel": "12.08 14:47:55",
+      "postedAt": "2026-12-08T14:47:55+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:11:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178196,
+      "source": "dc",
+      "externalId": "6747591",
+      "title": "정숙 중립잘지키고 그나마 멀쩡해보이는 여출이었는데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.157",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747591&page=1",
+      "postedLabel": "15:10",
+      "postedAt": "2026-12-08T15:10:29+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:11:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178197,
+      "source": "dc",
+      "externalId": "6747592",
+      "title": "비주류 단어로 고소한게 짜치긴하나보네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747592&page=1",
+      "postedLabel": "15:10",
+      "postedAt": "2026-12-08T15:10:52+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:11:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178198,
+      "source": "dc",
+      "externalId": "cmt-11087252",
+      "title": "1호 혼자 팔로한거지",
+      "excerpt": "1호할배 인스타에 경리있네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "222.109",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747584&page=1#cmt_11087252",
+      "postedLabel": "12.08 15:11:00",
+      "postedAt": "2026-12-08T15:11:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:11:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178199,
+      "source": "dc",
+      "externalId": "6747594",
+      "title": "망도 거지새끼가 사는 양평동 원룸",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747594&page=1",
+      "postedLabel": "15:11",
+      "postedAt": "2026-12-08T15:11:06+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:11:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178200,
+      "source": "blind",
+      "externalId": "cmt-464469542",
+      "title": "기골이 장백해",
+      "excerpt": "전두지휘 왤케 계속 생각나냐",
+      "author": "S*******",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%A0%84%EB%91%90%EC%A7%80%ED%9C%98-%EC%99%A4%EC%BC%80-%EA%B3%84%EC%86%8D-%EC%83%9D%EA%B0%81%EB%82%98%EB%83%90-hi5siijq#464469542",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T15:11:25+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T06:11:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1610756,7 +1610873,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T15:08:24+09:00"
+      "slowAt": "2026-12-08T15:11:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1640830,7 +1640947,8 @@
         "6747564",
         "6747569",
         "6747575",
-        "6747577"
+        "6747577",
+        "6747584"
       ]
     },
     "blind": {
