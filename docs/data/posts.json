@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T02:57:19+00:00",
+  "updatedAt": "2026-12-08T02:58:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1596005,6 +1596005,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T02:57:19+00:00",
       "isSeed": false
+    },
+    {
+      "id": 177447,
+      "source": "dc",
+      "externalId": "6747117",
+      "title": "이슈터질때마다 옥천지 한줌단인거 뽀록남",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747117&page=1",
+      "postedLabel": "11:57",
+      "postedAt": "2026-12-08T11:57:30+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T02:58:19+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 177448,
+      "source": "dc",
+      "externalId": "6747118",
+      "title": "라섭은 무조건 이기는 게임임",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747118&page=1",
+      "postedLabel": "11:58",
+      "postedAt": "2026-12-08T11:58:00+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T02:58:19+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1596189,7 +1596227,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T11:55:02+09:00"
+      "slowAt": "2026-12-08T11:58:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1626117,7 +1626155,8 @@
         "6747089",
         "6747095",
         "6747100",
-        "6747102"
+        "6747102",
+        "6747115"
       ]
     },
     "blind": {
