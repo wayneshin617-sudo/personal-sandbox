@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T18:35:03+00:00",
+  "updatedAt": "2026-12-08T18:37:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1652345,6 +1652345,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T18:35:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 180337,
+      "source": "dc",
+      "externalId": "cmt-11089454",
+      "title": "상철이 낫지",
+      "excerpt": "리섭이 아무리 와꾸로 까여도",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748972&page=1#cmt_11089454",
+      "postedLabel": "12.09 03:36:48",
+      "postedAt": "2026-12-09T03:36:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T18:37:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1652529,7 +1652549,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T03:33:44+09:00"
+      "slowAt": "2026-12-09T03:36:51+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1683098,7 +1683118,8 @@
         "6748950",
         "6748956",
         "6748965",
-        "6748971"
+        "6748971",
+        "6748972"
       ]
     },
     "blind": {
