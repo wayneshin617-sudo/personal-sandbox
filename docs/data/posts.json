@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T16:50:49+00:00",
+  "updatedAt": "2026-12-08T16:51:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1647912,6 +1647912,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T16:50:49+00:00",
       "isSeed": false
+    },
+    {
+      "id": 180112,
+      "source": "dc",
+      "externalId": "cmt-11089098",
+      "title": "34기",
+      "excerpt": "30기까진 봤는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748805&page=2#cmt_11089098",
+      "postedLabel": "12.09 00:59:19",
+      "postedAt": "2026-12-09T00:59:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T16:51:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 180113,
+      "source": "dc",
+      "externalId": "cmt-11089206",
+      "title": "지금은 위례 사는걸로 아는데",
+      "excerpt": "방송서 리섭이 월세 218만원 내고 사는집 다 나왔어",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748891&page=1#cmt_11089206",
+      "postedLabel": "12.09 01:50:50",
+      "postedAt": "2026-12-09T01:50:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T16:51:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1648023,7 +1648063,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-09T01:48:28+09:00"
+      "slowAt": "2026-12-09T01:51:36+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1678604,6 +1678644,7 @@
         "6748795",
         "6748799",
         "6748803",
+        "6748805",
         "6748806",
         "6748814",
         "6748815",
@@ -1678623,7 +1678664,8 @@
         "6748873",
         "6748877",
         "6748881",
-        "6748888"
+        "6748888",
+        "6748891"
       ]
     },
     "blind": {
