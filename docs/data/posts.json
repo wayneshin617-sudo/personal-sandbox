@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T13:29:38+00:00",
+  "updatedAt": "2026-12-08T13:30:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1635245,6 +1635245,84 @@
       "firstSeenAt": "2026-12-08T13:29:38+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 179462,
+      "source": "dc",
+      "externalId": "6748495",
+      "title": "헐 상철이 고소",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748495&page=1",
+      "postedLabel": "22:29",
+      "postedAt": "2026-12-08T22:29:22+09:00",
+      "views": 35,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T13:30:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179463,
+      "source": "blind",
+      "externalId": "cmt-464528477",
+      "title": "왜 영철이 아니고 영자임? 진짜 궁금해서",
+      "excerpt": "근데 옥순이 영자 무시한 거 맞지 않음?",
+      "author": "p*******",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B7%BC%EB%8D%B0-%EC%98%A5%EC%88%9C%EC%9D%B4-%EC%98%81%EC%9E%90-%EB%AC%B4%EC%8B%9C%ED%95%9C-%EA%B1%B0-%EB%A7%9E%EC%A7%80-%EC%95%8A%EC%9D%8C-6s363d7q#464528477",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-08T22:29:23+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T13:30:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179464,
+      "source": "dc",
+      "externalId": "6748496",
+      "title": "애낳아도 영상 박제됐을거아님? 애가 불쌍하다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748496&page=1",
+      "postedLabel": "22:29",
+      "postedAt": "2026-12-08T22:29:29+09:00",
+      "views": 9,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T13:30:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179465,
+      "source": "dc",
+      "externalId": "cmt-11088510",
+      "title": "왜 고소??",
+      "excerpt": "헐 상철이 고소",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748495&page=1#cmt_11088510",
+      "postedLabel": "12.08 22:30:06",
+      "postedAt": "2026-12-08T22:30:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T13:30:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1665815,7 +1665893,8 @@
         "6748484",
         "6748485",
         "6748488",
-        "6748494"
+        "6748494",
+        "6748495"
       ]
     },
     "blind": {
