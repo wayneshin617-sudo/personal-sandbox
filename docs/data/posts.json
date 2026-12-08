@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T00:00:05+00:00",
+  "updatedAt": "2026-12-08T00:01:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1583164,6 +1583164,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T00:00:05+00:00",
       "isSeed": false
+    },
+    {
+      "id": 176789,
+      "source": "dc",
+      "externalId": "6746744",
+      "title": "내가 고소 당해본적 있는데 일부러 악에 받쳐 더 저러는거임",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746744&page=1",
+      "postedLabel": "09:00",
+      "postedAt": "2026-12-08T09:00:13+09:00",
+      "views": 14,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T00:01:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176790,
+      "source": "dc",
+      "externalId": "cmt-11086173",
+      "title": "절대 안나옴 ㅋㅋ",
+      "excerpt": "이기세면 사건반장나온다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746741&page=1#cmt_11086173",
+      "postedLabel": "12.08 09:00:32",
+      "postedAt": "2026-12-08T09:00:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T00:01:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 176791,
+      "source": "dc",
+      "externalId": "6746745",
+      "title": "지금 순천지둘 바짝 쫄아 보이는거 나뿐이냐?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746745&page=1",
+      "postedLabel": "09:00",
+      "postedAt": "2026-12-08T09:00:43+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T00:01:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 176792,
+      "source": "dc",
+      "externalId": "6746746",
+      "title": "국선변호사 맞아?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746746&page=1",
+      "postedLabel": "09:00",
+      "postedAt": "2026-12-08T09:00:50+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T00:01:13+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1613162,7 +1613239,8 @@
         "6746724",
         "6746725",
         "6746731",
-        "6746736"
+        "6746736",
+        "6746741"
       ]
     },
     "blind": {
