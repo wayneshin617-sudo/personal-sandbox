@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T12:54:05+00:00",
+  "updatedAt": "2026-12-08T12:55:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1633369,6 +1633369,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T12:54:05+00:00",
       "isSeed": false
+    },
+    {
+      "id": 179365,
+      "source": "dc",
+      "externalId": "6748407",
+      "title": "일반인들은 하이프가뭔지도모르는데 바이럴 존나티나게하네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748407&page=1",
+      "postedLabel": "21:53",
+      "postedAt": "2026-12-08T21:53:55+09:00",
+      "views": 13,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:55:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179366,
+      "source": "dc",
+      "externalId": "6748408",
+      "title": "기사 타이틀이 존나 파괴적임 ㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748408&page=1",
+      "postedLabel": "21:54",
+      "postedAt": "2026-12-08T21:54:17+09:00",
+      "views": 22,
+      "recommends": 3,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T12:55:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179367,
+      "source": "dc",
+      "externalId": "cmt-11088379",
+      "title": "ㅋㅋㅋㅋ",
+      "excerpt": "기사 타이틀이 존나 파괴적임 ㅋㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748408&page=1#cmt_11088379",
+      "postedLabel": "12.08 21:54:27",
+      "postedAt": "2026-12-08T21:54:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:55:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179368,
+      "source": "dc",
+      "externalId": "6748409",
+      "title": "나 하나만이라도 눌러야겠지...?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.51",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748409&page=1",
+      "postedLabel": "21:55",
+      "postedAt": "2026-12-08T21:55:08+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:55:37+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1633480,7 +1633557,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T21:52:16+09:00"
+      "slowAt": "2026-12-08T21:55:17+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1663909,7 +1663986,8 @@
         "6748388",
         "6748393",
         "6748398",
-        "6748400"
+        "6748400",
+        "6748408"
       ]
     },
     "blind": {
