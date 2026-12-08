@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T22:28:36+00:00",
+  "updatedAt": "2026-12-08T22:30:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1655017,6 +1655017,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T22:28:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 180473,
+      "source": "dc",
+      "externalId": "cmt-11089626",
+      "title": "쎄하다",
+      "excerpt": "리섭 존잘이라 순자도 리섭 닮았다하면 기분 좋을듯",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749035&page=1#cmt_11089626",
+      "postedLabel": "12.09 07:30:00",
+      "postedAt": "2026-12-09T07:30:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T22:30:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1655128,7 +1655148,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-09T07:27:19+09:00"
+      "slowAt": "2026-12-09T07:30:19+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1685802,7 +1685822,8 @@
         "6749017",
         "6749019",
         "6749024",
-        "6749028"
+        "6749028",
+        "6749035"
       ]
     },
     "blind": {
