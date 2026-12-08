@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T11:29:14+00:00",
+  "updatedAt": "2026-12-08T11:32:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1630113,6 +1630113,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T11:29:14+00:00",
       "isSeed": false
+    },
+    {
+      "id": 179198,
+      "source": "dc",
+      "externalId": "cmt-11088088",
+      "title": "미친새끼더라",
+      "excerpt": "임마 뭐냐 ㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.227",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748158&page=2#cmt_11088088",
+      "postedLabel": "12.08 20:31:13",
+      "postedAt": "2026-12-08T20:31:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T11:32:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179199,
+      "source": "dc",
+      "externalId": "6748261",
+      "title": "현숙-영호 현커 아닐 확률이 높겠네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.203",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748261&page=1",
+      "postedLabel": "20:31",
+      "postedAt": "2026-12-08T20:31:56+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T11:32:22+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1630297,7 +1630336,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T20:28:57+09:00"
+      "slowAt": "2026-12-08T20:32:04+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1660606,7 +1660645,8 @@
         "6748247",
         "6748249",
         "6748254",
-        "6748255"
+        "6748255",
+        "6748256"
       ]
     },
     "blind": {
