@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T13:30:41+00:00",
+  "updatedAt": "2026-12-08T13:31:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1635323,6 +1635323,65 @@
       "firstSeenAt": "2026-12-08T13:30:41+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 179466,
+      "source": "dc",
+      "externalId": "cmt-11088253",
+      "title": "그게 현실이면 살기싫을듯",
+      "excerpt": "디시를 보지말고 유튭, 인스타를 봐 ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748365&page=3#cmt_11088253",
+      "postedLabel": "12.08 21:36:20",
+      "postedAt": "2026-12-08T21:36:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T13:31:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179467,
+      "source": "dc",
+      "externalId": "cmt-11088299",
+      "title": "유튭 인스타 보면 글로리팸 전국민 왕따던데 - dc App",
+      "excerpt": "디시를 보지말고 유튭, 인스타를 봐 ㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748365&page=3#cmt_11088299",
+      "postedLabel": "12.08 21:43:55",
+      "postedAt": "2026-12-08T21:43:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T13:31:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179468,
+      "source": "dc",
+      "externalId": "6748498",
+      "title": "내가 ㄹㅅ이면 결혼식 전날 공개했을텐데 많이봐줬네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748498&page=1",
+      "postedLabel": "22:30",
+      "postedAt": "2026-12-08T22:30:55+09:00",
+      "views": 8,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T13:31:41+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1635507,7 +1635566,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T22:28:18+09:00"
+      "slowAt": "2026-12-08T22:31:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1665868,6 +1665927,7 @@
         "6748357",
         "6748359",
         "6748362",
+        "6748365",
         "6748366",
         "6748374",
         "6748380",
