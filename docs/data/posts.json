@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T03:58:23+00:00",
+  "updatedAt": "2026-12-08T03:59:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1601499,6 +1601499,102 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T03:58:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 177729,
+      "source": "dc",
+      "externalId": "cmt-11086582",
+      "title": "여기 못 끼지 - dc App",
+      "excerpt": "좆소녀랑 좆문대 안경사는 여기 못끼는게 맞지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "122.46",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746958&page=5#cmt_11086582",
+      "postedLabel": "12.08 11:29:05",
+      "postedAt": "2026-12-08T11:29:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T03:59:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177730,
+      "source": "dc",
+      "externalId": "6747280",
+      "title": "진짜 인상은 과학이야",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.72",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747280&page=1",
+      "postedLabel": "12:58",
+      "postedAt": "2026-12-08T12:58:09+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T03:59:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 177731,
+      "source": "dc",
+      "externalId": "6747281",
+      "title": "리섭보다 낫게생겼다는글에 1분만에 추천8개 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747281&page=1",
+      "postedLabel": "12:58",
+      "postedAt": "2026-12-08T12:58:13+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T03:59:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 177732,
+      "source": "dc",
+      "externalId": "6747282",
+      "title": "1찍 응원한다 이지랄글보니까 수준알만하다ㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747282&page=1",
+      "postedLabel": "12:58",
+      "postedAt": "2026-12-08T12:58:33+09:00",
+      "views": 5,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T03:59:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 177733,
+      "source": "dc",
+      "externalId": "6747283",
+      "title": "계결 보보떼가 반지 목에건게 웃겨?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.172",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747283&page=1",
+      "postedLabel": "12:58",
+      "postedAt": "2026-12-08T12:58:44+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T03:59:33+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1601683,7 +1601779,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T12:55:57+09:00"
+      "slowAt": "2026-12-08T12:59:17+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1631589,6 +1631685,7 @@
         "6746948",
         "6746949",
         "6746954",
+        "6746958",
         "6746960",
         "6746965",
         "6746966",
