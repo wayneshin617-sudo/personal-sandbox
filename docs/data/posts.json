@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T01:28:43+00:00",
+  "updatedAt": "2026-12-08T01:29:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1588652,6 +1588652,45 @@
       "firstSeenAt": "2026-12-08T01:28:43+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 177070,
+      "source": "dc",
+      "externalId": "cmt-11086331",
+      "title": "기업다 죽이고 지하상가 중국빵 사먹으라는거지? 대형빵집 계속 없애려하던데 이제 기업빵까지",
+      "excerpt": "[기사] 연세우유 생크림빵 '식중독균'검출",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.226",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746803&page=2#cmt_11086331",
+      "postedLabel": "12.08 09:48:17",
+      "postedAt": "2026-12-08T09:48:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T01:29:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177071,
+      "source": "dc",
+      "externalId": "6746903",
+      "title": "렉카도 직업의 자유 표현의 자유임",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746903&page=1",
+      "postedLabel": "10:29",
+      "postedAt": "2026-12-08T10:29:12+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T01:29:44+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1588763,7 +1588802,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-08T10:26:26+09:00"
+      "slowAt": "2026-12-08T10:29:27+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1618684,6 +1618723,7 @@
         "6746799",
         "6746801",
         "6746802",
+        "6746803",
         "6746811",
         "6746817",
         "6746818",
