@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T10:15:02+00:00",
+  "updatedAt": "2026-12-08T10:16:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1625551,6 +1625551,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T10:15:02+00:00",
       "isSeed": false
+    },
+    {
+      "id": 178965,
+      "source": "dc",
+      "externalId": "6748130",
+      "title": "남자1호가 이렇게 말할정도면 여자가 얼마나 싫은거냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748130&page=1",
+      "postedLabel": "19:14",
+      "postedAt": "2026-12-08T19:14:53+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:16:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178966,
+      "source": "dc",
+      "externalId": "cmt-11087906",
+      "title": "이런 애들.대응 하면 피곤 ㅋ그냥 망도랑 경수 소송건 알면 참조",
+      "excerpt": "가방끈 짧은것들 '비주류' 키워드 쓴 이유를 모르네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748123&page=1#cmt_11087906",
+      "postedLabel": "12.08 19:15:36",
+      "postedAt": "2026-12-08T19:15:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:16:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1625735,7 +1625774,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T19:12:44+09:00"
+      "slowAt": "2026-12-08T19:15:45+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1655983,7 +1656022,8 @@
         "6748111",
         "6748118",
         "6748119",
-        "6748121"
+        "6748121",
+        "6748123"
       ]
     },
     "blind": {
