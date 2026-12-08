@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T18:46:25+00:00",
+  "updatedAt": "2026-12-08T18:47:30+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1652599,6 +1652599,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T18:46:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 180350,
+      "source": "dc",
+      "externalId": "6748980",
+      "title": "리우도 고졸인생 살겠네 ㅎㄷㄷ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748980&page=1",
+      "postedLabel": "03:46",
+      "postedAt": "2026-12-09T03:46:12+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T18:47:30+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180351,
+      "source": "dc",
+      "externalId": "cmt-11089461",
+      "title": "니 현재 인생하고 리섭 비교해보면 ㅋㅋ",
+      "excerpt": "리우도 고졸인생 살겠네 ㅎㄷㄷ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748980&page=1#cmt_11089461",
+      "postedLabel": "12.09 03:47:00",
+      "postedAt": "2026-12-09T03:47:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T18:47:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 180352,
+      "source": "dc",
+      "externalId": "6748981",
+      "title": "학부모 입장에서는 고소 남발하는 대졸 학부모보다는",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748981&page=1",
+      "postedLabel": "03:47",
+      "postedAt": "2026-12-09T03:47:05+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T18:47:30+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180353,
+      "source": "dc",
+      "externalId": "6748982",
+      "title": "눈으로 미국 여행하는 기분이었는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748982&page=1",
+      "postedLabel": "03:47",
+      "postedAt": "2026-12-09T03:47:08+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T18:47:30+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1652710,7 +1652787,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-09T03:44:03+09:00"
+      "slowAt": "2026-12-09T03:47:13+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1683355,7 +1683432,8 @@
         "6748971",
         "6748972",
         "6748973",
-        "6748975"
+        "6748975",
+        "6748980"
       ]
     },
     "blind": {
