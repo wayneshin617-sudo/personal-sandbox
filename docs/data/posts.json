@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T17:09:45+00:00",
+  "updatedAt": "2026-12-08T17:12:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1648824,6 +1648824,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T17:09:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 180158,
+      "source": "dc",
+      "externalId": "6748904",
+      "title": "리섭이가 빡칠만 했네",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748904&page=1",
+      "postedLabel": "02:11",
+      "postedAt": "2026-12-09T02:11:21+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T17:12:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180159,
+      "source": "dc",
+      "externalId": "cmt-11089272",
+      "title": "ㅇㅇ당시 방송에선 뭐 펜트하우스라고 소개됐었는데 빌라 맞음",
+      "excerpt": "리섭이 전에 살던 도곡동 파크힐 빌라같은데?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748903&page=1#cmt_11089272",
+      "postedLabel": "12.09 02:11:50",
+      "postedAt": "2026-12-09T02:11:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T17:12:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 180160,
+      "source": "dc",
+      "externalId": "6748905",
+      "title": "신성일이랑 베드신 찍었던 배슬기 근황 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748905&page=1",
+      "postedLabel": "02:12",
+      "postedAt": "2026-12-09T02:12:11+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T17:12:43+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1649008,7 +1649066,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T02:09:28+09:00"
+      "slowAt": "2026-12-09T02:12:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1679411,6 +1679469,7 @@
         "6748452",
         "6748455",
         "6748457",
+        "6748462",
         "6748463",
         "6748465",
         "6748469",
@@ -1679546,7 +1679605,8 @@
         "6748894",
         "6748895",
         "6748900",
-        "6748902"
+        "6748902",
+        "6748903"
       ]
     },
     "blind": {
