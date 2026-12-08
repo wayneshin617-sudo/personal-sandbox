@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T12:55:37+00:00",
+  "updatedAt": "2026-12-08T12:57:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1633446,6 +1633446,121 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T12:55:37+00:00",
       "isSeed": false
+    },
+    {
+      "id": 179369,
+      "source": "dc",
+      "externalId": "6748410",
+      "title": "진짜 비주류 단어 하나로 고소한거임?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748410&page=1",
+      "postedLabel": "21:55",
+      "postedAt": "2026-12-08T21:55:23+09:00",
+      "views": 12,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:57:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179370,
+      "source": "dc",
+      "externalId": "cmt-11088388",
+      "title": "'신고하기' 꼭 눌러야겠지?",
+      "excerpt": "나 하나만이라도 눌러야겠지...?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.51",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748409&page=1#cmt_11088388",
+      "postedLabel": "12.08 21:55:31",
+      "postedAt": "2026-12-08T21:55:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:57:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179371,
+      "source": "dc",
+      "externalId": "6748411",
+      "title": "\"비주류 멤버라는 표현에 긁혀\"",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748411&page=1",
+      "postedLabel": "21:55",
+      "postedAt": "2026-12-08T21:55:40+09:00",
+      "views": 10,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:57:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179372,
+      "source": "dc",
+      "externalId": "6748413",
+      "title": "리섭님 하이프 했어요",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "221.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748413&page=1",
+      "postedLabel": "21:55",
+      "postedAt": "2026-12-08T21:55:47+09:00",
+      "views": 12,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:57:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179373,
+      "source": "dc",
+      "externalId": "6748414",
+      "title": "34기 이제 보는데 영철=31영숙 영숙=31옥순",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748414&page=1",
+      "postedLabel": "21:56",
+      "postedAt": "2026-12-08T21:56:29+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:57:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179374,
+      "source": "dc",
+      "externalId": "6748416",
+      "title": "결혼예약 예고편 엄지손가락보면 여자손치고 굵직해",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748416&page=1",
+      "postedLabel": "21:56",
+      "postedAt": "2026-12-08T21:56:43+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T12:57:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1633630,7 +1633745,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T21:53:47+09:00"
+      "slowAt": "2026-12-08T21:56:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1663987,7 +1664102,8 @@
         "6748393",
         "6748398",
         "6748400",
-        "6748408"
+        "6748408",
+        "6748409"
       ]
     },
     "blind": {
