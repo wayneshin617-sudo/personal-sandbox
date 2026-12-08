@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T15:18:46+00:00",
+  "updatedAt": "2026-12-08T15:19:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1642187,6 +1642187,63 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T15:18:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 179819,
+      "source": "dc",
+      "externalId": "6748728",
+      "title": "진짜 억울했으면 나솔을 고소했지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.146",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748728&page=1",
+      "postedLabel": "00:18",
+      "postedAt": "2026-12-09T00:18:39+09:00",
+      "views": 11,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T15:19:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179820,
+      "source": "dc",
+      "externalId": "6748729",
+      "title": "진짜 리섭한테 오히려 넙죽절해야되는거 아님??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748729&page=1",
+      "postedLabel": "00:18",
+      "postedAt": "2026-12-09T00:18:48+09:00",
+      "views": 14,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T15:19:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179821,
+      "source": "blind",
+      "externalId": "/kr/post/%EB%82%98%EC%8F%A0%EB%A7%90%EA%B3%A0-%EB%B3%B4%EB%8A%94-%EA%B1%B0-%EC%9E%88%EC%96%B4-vkstizvk",
+      "title": "나쏠말고 보는 거 있어..?",
+      "excerpt": "대탈출도 수요일에 해서 다른 요일 예능 추천좀 (나쏠말고는 인간미 없어서 딴 연프는 안봐)",
+      "author": "워***",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%8F%A0%EB%A7%90%EA%B3%A0-%EB%B3%B4%EB%8A%94-%EA%B1%B0-%EC%9E%88%EC%96%B4-vkstizvk",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-09T00:19:41+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-08T15:19:58+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1642371,7 +1642428,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T00:16:18+09:00"
+      "slowAt": "2026-12-09T00:19:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1672837,7 +1672894,8 @@
         "6748690",
         "6748704",
         "6748707",
-        "6748716"
+        "6748716",
+        "6748727"
       ]
     },
     "blind": {
