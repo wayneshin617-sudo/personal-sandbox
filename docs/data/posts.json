@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T05:43:42+00:00",
+  "updatedAt": "2026-12-08T05:44:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1609094,6 +1609094,83 @@
       "firstSeenAt": "2026-12-08T05:43:42+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 178119,
+      "source": "dc",
+      "externalId": "cmt-11087162",
+      "title": "이미틀렸어",
+      "excerpt": "옥팔계 블라인드 좀 못하게해",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747533&page=1#cmt_11087162",
+      "postedLabel": "12.08 14:44:02",
+      "postedAt": "2026-12-08T14:44:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T05:44:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 178120,
+      "source": "dc",
+      "externalId": "6747535",
+      "title": "220.94 원룸 월세사는 망도 바퀴벌레 거지새끼야 뒤지라고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747535&page=1",
+      "postedLabel": "14:44",
+      "postedAt": "2026-12-08T14:44:05+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T05:44:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178121,
+      "source": "dc",
+      "externalId": "6747536",
+      "title": "리섭이라서 이런 반향이 일어나는 이유",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747536&page=1",
+      "postedLabel": "14:44",
+      "postedAt": "2026-12-08T14:44:16+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T05:44:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178122,
+      "source": "dc",
+      "externalId": "6747537",
+      "title": "이거 해내면 변호사 goat 인정한다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.51",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747537&page=1",
+      "postedLabel": "14:44",
+      "postedAt": "2026-12-08T14:44:21+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T05:44:43+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1609278,7 +1609355,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T14:41:24+09:00"
+      "slowAt": "2026-12-08T14:44:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1639305,6 +1639382,7 @@
         "6747395",
         "6747397",
         "6747398",
+        "6747401",
         "6747402",
         "6747404",
         "6747408",
@@ -1639333,7 +1639411,8 @@
         "6747515",
         "6747523",
         "6747524",
-        "6747528"
+        "6747528",
+        "6747533"
       ]
     },
     "blind": {
