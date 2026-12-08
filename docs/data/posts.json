@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T05:04:47+00:00",
+  "updatedAt": "2026-12-08T05:06:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1606524,6 +1606524,104 @@
       "firstSeenAt": "2026-12-08T05:04:47+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 177987,
+      "source": "dc",
+      "externalId": "cmt-11086715",
+      "title": "순자 입꼬리 좀 올라갔나?",
+      "excerpt": "인스타 떴는데 현숙 존예 맞냐??....",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747140&page=5#cmt_11086715",
+      "postedLabel": "12.08 12:09:30",
+      "postedAt": "2026-12-08T12:09:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T05:06:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177988,
+      "source": "dc",
+      "externalId": "cmt-11086833",
+      "title": "방송에서도 순자가 이뻤는데 데프콘이 엄청 띄워줌",
+      "excerpt": "인스타 떴는데 현숙 존예 맞냐??....",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747140&page=5#cmt_11086833",
+      "postedLabel": "12.08 12:59:08",
+      "postedAt": "2026-12-08T12:59:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T05:06:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177989,
+      "source": "dc",
+      "externalId": "6747440",
+      "title": "마콜이 비주류에 긁힌 이유",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747440&page=1",
+      "postedLabel": "14:04",
+      "postedAt": "2026-12-08T14:04:35+09:00",
+      "views": 31,
+      "recommends": 6,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T05:06:26+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 177990,
+      "source": "dc",
+      "externalId": "cmt-11087029",
+      "title": "칼이나 총이나 뭐",
+      "excerpt": "헤어지자는 말에 미국 남성이 샷건 난사로 22살 한인 여성 살해.(재미교포)",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747432&page=1#cmt_11087029",
+      "postedLabel": "12.08 14:05:17",
+      "postedAt": "2026-12-08T14:05:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T05:06:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177991,
+      "source": "dc",
+      "externalId": "6747441",
+      "title": "솔리 현숙 순자 복장",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747441&page=1",
+      "postedLabel": "14:05",
+      "postedAt": "2026-12-08T14:05:31+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T05:06:26+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1606708,7 +1606806,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T14:02:52+09:00"
+      "slowAt": "2026-12-08T14:06:10+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1636671,6 +1636769,7 @@
         "6747133",
         "6747135",
         "6747139",
+        "6747140",
         "6747143",
         "6747147",
         "6747150",
@@ -1636734,7 +1636833,8 @@
         "6747416",
         "6747418",
         "6747427",
-        "6747429"
+        "6747429",
+        "6747432"
       ]
     },
     "blind": {
