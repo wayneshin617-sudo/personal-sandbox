@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T08:17:56+00:00",
+  "updatedAt": "2026-12-08T08:19:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1619164,6 +1619164,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T08:17:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 178636,
+      "source": "dc",
+      "externalId": "6747879",
+      "title": "뭔 고소가 축복이야ㅋㅋㅋㅋ 전과쌓일수록 가중처벌받는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747879&page=1",
+      "postedLabel": "17:18",
+      "postedAt": "2026-12-08T17:18:03+09:00",
+      "views": 16,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T08:19:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178637,
+      "source": "dc",
+      "externalId": "6747880",
+      "title": "패션 좀 알 아는 갤러?? 이거 답변 좀..",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747880&page=1",
+      "postedLabel": "17:18",
+      "postedAt": "2026-12-08T17:18:05+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T08:19:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178638,
+      "source": "dc",
+      "externalId": "cmt-11087638",
+      "title": "악업이 쌓이는거",
+      "excerpt": "뭔 고소가 축복이야ㅋㅋㅋㅋ 전과쌓일수록 가중처벌받는데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747879&page=1#cmt_11087638",
+      "postedLabel": "12.08 17:18:58",
+      "postedAt": "2026-12-08T17:18:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T08:19:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1619348,7 +1619406,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T17:15:58+09:00"
+      "slowAt": "2026-12-08T17:19:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1649508,7 +1649566,8 @@
         "6747859",
         "6747862",
         "6747868",
-        "6747870"
+        "6747870",
+        "6747879"
       ]
     },
     "blind": {
