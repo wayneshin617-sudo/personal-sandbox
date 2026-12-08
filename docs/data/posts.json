@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T10:54:06+00:00",
+  "updatedAt": "2026-12-08T10:55:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1628040,6 +1628040,104 @@
       "firstSeenAt": "2026-12-08T10:54:06+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 179092,
+      "source": "qoo",
+      "externalId": "cmt-4431551719",
+      "title": "지워진거면 더 무서워 같은사람 맞다는거잖아 ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "근데 옥순수호단 토마토지롱 1덬댓글 지워진거 내가 신고해서 그럴수도?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4431521737#4431551719",
+      "postedLabel": "",
+      "postedAt": "2026-12-08T18:54:25+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:55:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179093,
+      "source": "dc",
+      "externalId": "6748193",
+      "title": "영철 옥순 현커된건 맞는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748193&page=1",
+      "postedLabel": "19:53",
+      "postedAt": "2026-12-08T19:53:51+09:00",
+      "views": 16,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:55:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179094,
+      "source": "dc",
+      "externalId": "6748194",
+      "title": "영호현숙 현커면 진짜 지독한 놈들이지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748194&page=1",
+      "postedLabel": "19:53",
+      "postedAt": "2026-12-08T19:53:56+09:00",
+      "views": 18,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:55:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 179095,
+      "source": "dc",
+      "externalId": "cmt-11087973",
+      "title": "아줌마들 갑자기 송해나빙의 뭐임?? 현실은 영자 1, 2, 3이면서",
+      "excerpt": "송해나가 34옥순보다 훨 나은데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.250",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748191&page=1#cmt_11087973",
+      "postedLabel": "12.08 19:54:32",
+      "postedAt": "2026-12-08T19:54:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:55:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 179096,
+      "source": "blind",
+      "externalId": "cmt-464503733",
+      "title": "나도 근데 몰라 왜흔들어?",
+      "excerpt": "???? 공기밥 흔드는거 처음 보나....",
+      "author": "i*******",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B3%B5%EA%B8%B0%EB%B0%A5-%ED%9D%94%EB%93%9C%EB%8A%94%EA%B1%B0-%EC%B2%98%EC%9D%8C-%EB%B3%B4%EB%82%98-1pxqhc1s#464503733",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-08T19:54:48+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T10:55:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1628224,7 +1628322,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T19:51:49+09:00"
+      "slowAt": "2026-12-08T19:54:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1658505,7 +1658603,8 @@
         "6748168",
         "6748172",
         "6748174",
-        "6748189"
+        "6748189",
+        "6748191"
       ]
     },
     "blind": {
