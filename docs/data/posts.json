@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T23:51:29+00:00",
+  "updatedAt": "2026-12-08T23:53:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1656155,6 +1656155,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T23:51:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 180531,
+      "source": "dc",
+      "externalId": "cmt-11089709",
+      "title": "누가 보면 리섭이 존나 착하게 산줄 안듯 ㅋㅋㅋ",
+      "excerpt": "이래서 착하게 살아야하는 거임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749070&page=1#cmt_11089709",
+      "postedLabel": "12.09 08:52:45",
+      "postedAt": "2026-12-09T08:52:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T23:53:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 180532,
+      "source": "dc",
+      "externalId": "cmt-11089710",
+      "title": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6748970",
+      "excerpt": "이래서 착하게 살아야하는 거임",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "1.248",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749070&page=1#cmt_11089710",
+      "postedLabel": "12.09 08:52:47",
+      "postedAt": "2026-12-09T08:52:47+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T23:53:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 180533,
+      "source": "dc",
+      "externalId": "cmt-11089711",
+      "title": "이렇게 살라는거냐?",
+      "excerpt": "이래서 착하게 살아야하는 거임",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "1.248",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749070&page=1#cmt_11089711",
+      "postedLabel": "12.09 08:52:59",
+      "postedAt": "2026-12-09T08:52:59+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T23:53:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1656339,7 +1656399,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T08:49:57+09:00"
+      "slowAt": "2026-12-09T08:53:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1686954,7 +1687014,8 @@
         "6749051",
         "6749053",
         "6749059",
-        "6749067"
+        "6749067",
+        "6749070"
       ]
     },
     "blind": {
