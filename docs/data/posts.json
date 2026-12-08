@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T07:07:20+00:00",
+  "updatedAt": "2026-12-08T07:09:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1614830,6 +1614830,44 @@
       "firstSeenAt": "2026-12-08T07:07:20+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 178413,
+      "source": "dc",
+      "externalId": "6747712",
+      "title": "리섭 입장에서는 잃을게 없는 싸움임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.95",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747712&page=1",
+      "postedLabel": "16:09",
+      "postedAt": "2026-12-08T16:09:00+09:00",
+      "views": 10,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T07:09:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178414,
+      "source": "dc",
+      "externalId": "6747713",
+      "title": "리섭은 저렇게 해서 돈이라도 벌지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.222",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747713&page=1",
+      "postedLabel": "16:09",
+      "postedAt": "2026-12-08T16:09:11+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T07:09:37+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1615014,7 +1615052,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T16:05:48+09:00"
+      "slowAt": "2026-12-08T16:09:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1645128,7 +1645166,8 @@
         "6747687",
         "6747705",
         "6747708",
-        "6747710"
+        "6747710",
+        "6747711"
       ]
     },
     "blind": {
