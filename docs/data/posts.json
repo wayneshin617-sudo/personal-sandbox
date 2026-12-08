@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T05:48:42+00:00",
+  "updatedAt": "2026-12-08T05:49:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1609480,6 +1609480,45 @@
       "firstSeenAt": "2026-12-08T05:48:42+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 178139,
+      "source": "dc",
+      "externalId": "6747549",
+      "title": "남자새끼가 엥 이지랄하면 패죽이고싶음..",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747549&page=1",
+      "postedLabel": "14:48",
+      "postedAt": "2026-12-08T14:48:40+09:00",
+      "views": 11,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T05:49:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 178140,
+      "source": "dc",
+      "externalId": "cmt-11087205",
+      "title": "엥",
+      "excerpt": "남자새끼가 엥 이지랄하면 패죽이고싶음..",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747549&page=1#cmt_11087205",
+      "postedLabel": "12.08 14:49:16",
+      "postedAt": "2026-12-08T14:49:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T05:49:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1639725,7 +1639764,8 @@
         "6747533",
         "6747537",
         "6747540",
-        "6747546"
+        "6747546",
+        "6747549"
       ]
     },
     "blind": {
