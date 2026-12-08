@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-08T03:46:27+00:00",
+  "updatedAt": "2026-12-08T03:47:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1600681,6 +1600681,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-08T03:46:27+00:00",
       "isSeed": false
+    },
+    {
+      "id": 177687,
+      "source": "dc",
+      "externalId": "cmt-11086502",
+      "title": "순자는 순위에도 없었어",
+      "excerpt": "경수는 자기소개 이후 영숙/순자빼고는 다 시큰둥해진거",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746928&page=6#cmt_11086502",
+      "postedLabel": "12.08 10:56:41",
+      "postedAt": "2026-12-08T10:56:41+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T03:47:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177688,
+      "source": "dc",
+      "externalId": "cmt-11086504",
+      "title": "ㅇㅇ 근데 경수가 염두해둔 여자들 전부 다 자기소개 이후 경수한테 시들해진거때문에 그나마 지한테 관심갖는 순자 영숙 가지고 저울질 한거지 뭐",
+      "excerpt": "경수는 자기소개 이후 영숙/순자빼고는 다 시큰둥해진거",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.72",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6746928&page=6#cmt_11086504",
+      "postedLabel": "12.08 10:57:45",
+      "postedAt": "2026-12-08T10:57:45+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T03:47:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 177689,
+      "source": "dc",
+      "externalId": "6747258",
+      "title": "리섭 자기보다 돈많고 예쁜 배우와이프랑 결혼",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.88",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747258&page=1",
+      "postedLabel": "12:46",
+      "postedAt": "2026-12-08T12:46:41+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-08T03:47:49+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 177690,
+      "source": "dc",
+      "externalId": "6747259",
+      "title": "미방이든 녹취든 지금 풀면 화제성 원탑일텐데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.157",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747259&page=1",
+      "postedLabel": "12:46",
+      "postedAt": "2026-12-08T12:46:54+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T03:47:49+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 177691,
+      "source": "dc",
+      "externalId": "6747260",
+      "title": "솔직한 심정",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6747260&page=1",
+      "postedLabel": "12:47",
+      "postedAt": "2026-12-08T12:47:12+09:00",
+      "views": 26,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-08T03:47:49+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1600865,7 +1600962,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-08T12:44:46+09:00"
+      "slowAt": "2026-12-08T12:47:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1630762,6 +1630859,7 @@
         "6746918",
         "6746924",
         "6746925",
+        "6746928",
         "6746930",
         "6746933",
         "6746942",
@@ -1630834,7 +1630932,8 @@
         "6747218",
         "6747227",
         "6747244",
-        "6747250"
+        "6747250",
+        "6747258"
       ]
     },
     "blind": {
