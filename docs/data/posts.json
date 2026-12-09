@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T05:47:53+00:00",
+  "updatedAt": "2026-12-09T05:48:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1677433,6 +1677433,63 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T05:47:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 181623,
+      "source": "dc",
+      "externalId": "6749735",
+      "title": "아우디 현숙은 뭔가 예쁘다고 해야할거같은 게 있음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749735&page=1",
+      "postedLabel": "14:47",
+      "postedAt": "2026-12-09T14:47:41+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T05:48:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 181624,
+      "source": "dc",
+      "externalId": "6749736",
+      "title": "34기 현숙 예쁜건 모르겠는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749736&page=1",
+      "postedLabel": "14:47",
+      "postedAt": "2026-12-09T14:47:51+09:00",
+      "views": 15,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T05:48:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 181625,
+      "source": "dc",
+      "externalId": "6749737",
+      "title": "마트 아줌년들 왜케 싸가지없음?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "116.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749737&page=1",
+      "postedLabel": "14:47",
+      "postedAt": "2026-12-09T14:47:53+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T05:48:53+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1677617,7 +1677674,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T14:45:35+09:00"
+      "slowAt": "2026-12-09T14:48:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1708453,7 +1708510,8 @@
         "6749715",
         "6749717",
         "6749724",
-        "6749728"
+        "6749728",
+        "6749731"
       ]
     },
     "blind": {
