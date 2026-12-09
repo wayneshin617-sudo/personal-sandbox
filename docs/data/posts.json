@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T01:31:07+00:00",
+  "updatedAt": "2026-12-09T01:32:09+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1658938,6 +1658938,26 @@
       "firstSeenAt": "2026-12-09T01:31:07+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 180674,
+      "source": "dc",
+      "externalId": "cmt-11089910",
+      "title": "재롱둥이는 정숙같은 사람 한테 쓰는겁니다",
+      "excerpt": "영철이 솔리 못나올만 하네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749169&page=1#cmt_11089910",
+      "postedLabel": "12.09 10:31:27",
+      "postedAt": "2026-12-09T10:31:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T01:32:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1659122,7 +1659142,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T10:28:45+09:00"
+      "slowAt": "2026-12-09T10:31:52+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1689764,7 +1689784,8 @@
         "6749145",
         "6749152",
         "6749158",
-        "6749162"
+        "6749162",
+        "6749169"
       ]
     },
     "blind": {
