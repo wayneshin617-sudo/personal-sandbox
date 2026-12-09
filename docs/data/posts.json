@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T20:02:53+00:00",
+  "updatedAt": "2026-12-09T20:04:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2043699,6 +2043699,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T20:02:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 200709,
+      "source": "dc",
+      "externalId": "cmt-11095668",
+      "title": "ㄹㅇㄹㅇ",
+      "excerpt": "영철이 현숙이 아니었으면 괜찮게 보였을 듯",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763397&page=3#cmt_11095668",
+      "postedLabel": "12.10 04:22:44",
+      "postedAt": "2026-12-10T04:22:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T20:04:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200710,
+      "source": "dc",
+      "externalId": "6763538",
+      "title": "솔리는 앵간하면 다 노잼인듯",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "14.33",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763538&page=1",
+      "postedLabel": "05:02",
+      "postedAt": "2026-12-10T05:02:42+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T20:04:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 200711,
+      "source": "dc",
+      "externalId": "6763539",
+      "title": "나는 솔로 항상 보면서 느끼지만",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "183.100",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763539&page=1",
+      "postedLabel": "05:02",
+      "postedAt": "2026-12-10T05:02:49+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T20:04:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 200712,
+      "source": "dc",
+      "externalId": "6763540",
+      "title": "영자 엄마 카톡은 독이 어니라 득이었음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763540&page=1",
+      "postedLabel": "05:03",
+      "postedAt": "2026-12-10T05:03:03+09:00",
+      "views": 16,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T20:04:20+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2043883,7 +2043960,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-10T05:01:13+09:00"
+      "slowAt": "2026-12-10T05:04:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2075958,6 +2076035,7 @@
         "6763058",
         "6763060",
         "6763064",
+        "6763067",
         "6763071",
         "6763072",
         "6763074",
@@ -2076080,6 +2076158,7 @@
         "6763389",
         "6763390",
         "6763393",
+        "6763397",
         "6763401",
         "6763406",
         "6763407",
