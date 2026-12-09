@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T03:39:03+00:00",
+  "updatedAt": "2026-12-09T03:40:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1667281,6 +1667281,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T03:39:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 181103,
+      "source": "qoo",
+      "externalId": "cmt-4432176513",
+      "title": "인재는 인재다 영철 ㅋㅋ",
+      "excerpt": "오늘꺼도 재밌겠닼ㅋㅋㅋ(예고 짤)",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4432158783#4432176513",
+      "postedLabel": "",
+      "postedAt": "2026-12-09T11:39:05+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T03:40:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 181104,
+      "source": "dc",
+      "externalId": "cmt-11090118",
+      "title": "저게 뭐야ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "영철 진짜 애쓴다 ㅋㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749292&page=3#cmt_11090118",
+      "postedLabel": "12.09 11:46:57",
+      "postedAt": "2026-12-09T11:46:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T03:40:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 181105,
+      "source": "dc",
+      "externalId": "cmt-11090288",
+      "title": "와 진짜 잘생겼다 외모로는 못까겠네",
+      "excerpt": "저렇게 비방 목적으로 라방 지속하다간 구속 가능성도 있음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749450&page=1#cmt_11090288",
+      "postedLabel": "12.09 12:39:11",
+      "postedAt": "2026-12-09T12:39:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T03:40:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 181106,
+      "source": "dc",
+      "externalId": "6749451",
+      "title": "솔리 게시글만 봐도 현커 있음 ㅇㅇ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.119",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749451&page=1",
+      "postedLabel": "12:39",
+      "postedAt": "2026-12-09T12:39:45+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T03:40:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1698167,6 +1698246,7 @@
         "6749287",
         "6749289",
         "6749290",
+        "6749292",
         "6749296",
         "6749303",
         "6749308",
@@ -1698195,7 +1698275,8 @@
         "6749437",
         "6749440",
         "6749442",
-        "6749448"
+        "6749448",
+        "6749450"
       ]
     },
     "blind": {
