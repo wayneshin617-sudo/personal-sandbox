@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T21:58:02+00:00",
+  "updatedAt": "2026-12-09T21:59:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2048778,6 +2048778,84 @@
       "firstSeenAt": "2026-12-09T21:58:02+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 200968,
+      "source": "dc",
+      "externalId": "cmt-11095999",
+      "title": "그얘긴 안햇음",
+      "excerpt": "영철 공무원 그만둔건지는 안나옴??",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763649&page=1#cmt_11095999",
+      "postedLabel": "12.10 06:57:59",
+      "postedAt": "2026-12-10T06:57:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T21:59:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200969,
+      "source": "dc",
+      "externalId": "cmt-11096000",
+      "title": "직장 얘기는 하나도 안함.",
+      "excerpt": "영철 공무원 그만둔건지는 안나옴??",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763649&page=1#cmt_11096000",
+      "postedLabel": "12.10 06:58:25",
+      "postedAt": "2026-12-10T06:58:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T21:59:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200970,
+      "source": "dc",
+      "externalId": "6763650",
+      "title": "시작부터 광수 존나 우노 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763650&page=1",
+      "postedLabel": "06:58",
+      "postedAt": "2026-12-10T06:58:49+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T21:59:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 200971,
+      "source": "dc",
+      "externalId": "6763651",
+      "title": "이정도면 대존잘이지 뭘 더 바라냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "180.67",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763651&page=1",
+      "postedLabel": "06:58",
+      "postedAt": "2026-12-10T06:58:50+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T21:59:12+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2048962,7 +2049040,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-10T06:55:35+09:00"
+      "slowAt": "2026-12-10T06:58:55+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2081261,7 +2081339,8 @@
         "6763637",
         "6763638",
         "6763640",
-        "6763648"
+        "6763648",
+        "6763649"
       ]
     },
     "blind": {
