@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T07:57:38+00:00",
+  "updatedAt": "2026-12-09T07:58:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1687913,6 +1687913,84 @@
       "firstSeenAt": "2026-12-09T07:57:38+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 182161,
+      "source": "dc",
+      "externalId": "6750057",
+      "title": "다른 변호사가 본 현 상황",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "122.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750057&page=1",
+      "postedLabel": "16:57",
+      "postedAt": "2026-12-09T16:57:41+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T07:58:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182162,
+      "source": "dc",
+      "externalId": "cmt-11090971",
+      "title": "내가 1000배는 더 예쁘네 ㅋㅋㅋ - dc App",
+      "excerpt": "전라도 ㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷ",
+      "author": "마키마쨩",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750056&page=1#cmt_11090971",
+      "postedLabel": "12.09 16:58:17",
+      "postedAt": "2026-12-09T16:58:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T07:58:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182163,
+      "source": "dc",
+      "externalId": "6750058",
+      "title": "\"비주류\" 하나만 있는게 아님",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750058&page=1",
+      "postedLabel": "16:58",
+      "postedAt": "2026-12-09T16:58:23+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T07:58:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182164,
+      "source": "blind",
+      "externalId": "cmt-464631905",
+      "title": "왜그래",
+      "excerpt": "다들 상처 받을 준비해 yo~",
+      "author": "시***",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%8B%A4%EB%93%A4-%EC%83%81%EC%B2%98-%EB%B0%9B%EC%9D%84-%EC%A4%80%EB%B9%84%ED%95%B4-yo-v6ybj0o1#464631905",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-09T16:58:33+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T07:58:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1688097,7 +1688175,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T16:55:07+09:00"
+      "slowAt": "2026-12-09T16:58:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1719027,7 +1719105,8 @@
         "6750036",
         "6750042",
         "6750052",
-        "6750053"
+        "6750053",
+        "6750056"
       ]
     },
     "blind": {
