@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T00:55:06+00:00",
+  "updatedAt": "2026-12-09T00:56:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1657546,6 +1657546,65 @@
       "firstSeenAt": "2026-12-09T00:55:06+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 180602,
+      "source": "dc",
+      "externalId": "6749114",
+      "title": "신행 망친 마이콜은 개추눌러",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749114&page=1",
+      "postedLabel": "09:54",
+      "postedAt": "2026-12-09T09:54:59+09:00",
+      "views": 14,
+      "recommends": 6,
+      "comments": 2,
+      "firstSeenAt": "2026-12-09T00:56:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180603,
+      "source": "dc",
+      "externalId": "cmt-11089838",
+      "title": "니 면상이나 까고 말해",
+      "excerpt": "신행 망친 마이콜은 개추눌러",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.251",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749114&page=1#cmt_11089838",
+      "postedLabel": "12.09 09:55:28",
+      "postedAt": "2026-12-09T09:55:28+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T00:56:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 180604,
+      "source": "dc",
+      "externalId": "cmt-11089841",
+      "title": "박주민 어서오고",
+      "excerpt": "신행 망친 마이콜은 개추눌러",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749114&page=1#cmt_11089841",
+      "postedLabel": "12.09 09:56:30",
+      "postedAt": "2026-12-09T09:56:30+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T00:56:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1657730,7 +1657789,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T09:53:06+09:00"
+      "slowAt": "2026-12-09T09:56:30+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1688361,7 +1688420,8 @@
         "6749103",
         "6749105",
         "6749108",
-        "6749112"
+        "6749112",
+        "6749114"
       ]
     },
     "blind": {
