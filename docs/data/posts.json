@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T04:14:57+00:00",
+  "updatedAt": "2026-12-09T04:17:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1669512,6 +1669512,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T04:14:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 181217,
+      "source": "dc",
+      "externalId": "6749516",
+      "title": "남 얘기 엿듣는걸 좋게 본 사람",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749516&page=1",
+      "postedLabel": "13:15",
+      "postedAt": "2026-12-09T13:15:59+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T04:17:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 181218,
+      "source": "dc",
+      "externalId": "cmt-11090373",
+      "title": "영자가 순자만큼 표독하고 악독하진 않지",
+      "excerpt": "31기 순자는 34기 성공한 영자판이지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749512&page=1#cmt_11090373",
+      "postedLabel": "12.09 13:16:21",
+      "postedAt": "2026-12-09T13:16:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T04:17:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1700447,7 +1700486,8 @@
         "6749495",
         "6749501",
         "6749505",
-        "6749509"
+        "6749509",
+        "6749512"
       ]
     },
     "blind": {
