@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T08:36:23+00:00",
+  "updatedAt": "2026-12-09T08:38:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1690215,6 +1690215,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T08:36:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 182280,
+      "source": "dc",
+      "externalId": "6750146",
+      "title": "오늘 라방은 현커여부말곤 볼거 없을듯 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.85",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750146&page=1",
+      "postedLabel": "17:36",
+      "postedAt": "2026-12-09T17:36:53+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:38:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182281,
+      "source": "dc",
+      "externalId": "6750147",
+      "title": "여긴 신기한게 어떤 시간에 와도 통피 천지임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.150",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750147&page=1",
+      "postedLabel": "17:37",
+      "postedAt": "2026-12-09T17:37:21+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:38:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182282,
+      "source": "blind",
+      "externalId": "cmt-464636781",
+      "title": "곽튭이 낫지 않나,,순수 못생김은 곽튭도 인정인데 인상으로 보면 유흥끼가 좀 적어",
+      "excerpt": "광수 곽튜브 닮지 않았어?",
+      "author": "l*********",
+      "company": "COUPANG",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B4%91%EC%88%98-%EA%B3%BD%ED%8A%9C%EB%B8%8C-%EB%8B%AE%EC%A7%80-%EC%95%8A%EC%95%98%EC%96%B4-3ieg4c7h#464636781",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-09T17:37:54+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:38:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1690399,7 +1690457,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T17:34:23+09:00"
+      "slowAt": "2026-12-09T17:37:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1721350,7 +1721408,8 @@
         "6750114",
         "6750123",
         "6750124",
-        "6750137"
+        "6750137",
+        "6750145"
       ]
     },
     "blind": {
