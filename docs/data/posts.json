@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T09:34:39+00:00",
+  "updatedAt": "2026-12-09T09:35:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1694420,6 +1694420,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T09:34:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 182495,
+      "source": "dc",
+      "externalId": "cmt-11091189",
+      "title": "여론 최악이던것 잊혀지려할때 마이콜이 텨나와서 쐐기 박아버림 - dc App",
+      "excerpt": "여론은 리섭이가 압승이네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750141&page=3#cmt_11091189",
+      "postedLabel": "12.09 17:36:56",
+      "postedAt": "2026-12-09T17:36:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T09:35:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182496,
+      "source": "dc",
+      "externalId": "6750263",
+      "title": "도대체 흙철이가 뭘 잘못한거냐?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "222.98",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750263&page=1",
+      "postedLabel": "18:34",
+      "postedAt": "2026-12-09T18:34:40+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T09:35:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182497,
+      "source": "dc",
+      "externalId": "cmt-11091406",
+      "title": "조선인들이 인민재판하는데 배까고 드러누워야지 살려달라고",
+      "excerpt": "근데 31정희 사과문보면",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750262&page=1#cmt_11091406",
+      "postedLabel": "12.09 18:35:14",
+      "postedAt": "2026-12-09T18:35:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T09:35:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1725569,6 +1725628,7 @@
         "6750123",
         "6750124",
         "6750137",
+        "6750141",
         "6750145",
         "6750152",
         "6750155",
@@ -1725588,7 +1725648,8 @@
         "6750250",
         "6750252",
         "6750256",
-        "6750258"
+        "6750258",
+        "6750262"
       ]
     },
     "blind": {
