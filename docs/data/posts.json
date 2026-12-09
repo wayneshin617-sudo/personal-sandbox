@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T19:46:40+00:00",
+  "updatedAt": "2026-12-09T19:48:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2042040,6 +2042040,103 @@
       "firstSeenAt": "2026-12-09T19:46:40+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 200625,
+      "source": "dc",
+      "externalId": "6763518",
+      "title": "난 영철 가벼워서 싫었는데 어제거 보니까 착하네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763518&page=1",
+      "postedLabel": "04:47",
+      "postedAt": "2026-12-10T04:47:02+09:00",
+      "views": 6,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:48:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 200626,
+      "source": "dc",
+      "externalId": "cmt-11095766",
+      "title": "머리 잡아주는 손이 남자네 - dc App",
+      "excerpt": "34영숙 문신 수준 봐라 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763515&page=1#cmt_11095766",
+      "postedLabel": "12.10 04:47:06",
+      "postedAt": "2026-12-10T04:47:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:48:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200627,
+      "source": "dc",
+      "externalId": "6763519",
+      "title": "영숙 어머니 돌아가셨다는거 듣고 떠오른 장면",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "110.70",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763519&page=1",
+      "postedLabel": "04:47",
+      "postedAt": "2026-12-10T04:47:15+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:48:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 200628,
+      "source": "dc",
+      "externalId": "cmt-11095767",
+      "title": "저축 안해요 - dc App",
+      "excerpt": "34영숙 문신 수준 봐라 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763515&page=1#cmt_11095767",
+      "postedLabel": "12.10 04:47:16",
+      "postedAt": "2026-12-10T04:47:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:48:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200629,
+      "source": "dc",
+      "externalId": "6763520",
+      "title": "상철이 부자되기 전에도 이런성격이었을ㅋ가",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763520&page=1",
+      "postedLabel": "04:47",
+      "postedAt": "2026-12-10T04:47:29+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:48:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2042224,7 +2042321,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-10T04:44:57+09:00"
+      "slowAt": "2026-12-10T04:47:40+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2074393,6 +2074490,7 @@
         "6763326",
         "6763327",
         "6763328",
+        "6763332",
         "6763333",
         "6763334",
         "6763335",
@@ -2074443,7 +2074541,8 @@
         "6763495",
         "6763504",
         "6763506",
-        "6763514"
+        "6763514",
+        "6763515"
       ]
     },
     "blind": {
