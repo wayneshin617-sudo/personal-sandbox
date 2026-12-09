@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T08:24:13+00:00",
+  "updatedAt": "2026-12-09T08:25:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1689654,6 +1689654,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T08:24:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 182251,
+      "source": "dc",
+      "externalId": "6750123",
+      "title": "31정희가 그나마 이미지 떡상했네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.227",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750123&page=1",
+      "postedLabel": "17:23",
+      "postedAt": "2026-12-09T17:23:56+09:00",
+      "views": 16,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-09T08:25:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182252,
+      "source": "dc",
+      "externalId": "cmt-11091135",
+      "title": "경수 탐 안내서 순자가 사면해줌",
+      "excerpt": "31정희가 그나마 이미지 떡상했네",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750123&page=1#cmt_11091135",
+      "postedLabel": "12.09 17:25:02",
+      "postedAt": "2026-12-09T17:25:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:25:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182253,
+      "source": "dc",
+      "externalId": "6750124",
+      "title": "더글로리단 절대 쉴드못치는점",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750124&page=1",
+      "postedLabel": "17:25",
+      "postedAt": "2026-12-09T17:25:17+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:25:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182254,
+      "source": "blind",
+      "externalId": "cmt-464635255",
+      "title": "누가 더 나은지 생각하기 싫어😞",
+      "excerpt": "광수 곽튜브 닮지 않았어?",
+      "author": "l*******",
+      "company": "에스에스지닷컴",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B4%91%EC%88%98-%EA%B3%BD%ED%8A%9C%EB%B8%8C-%EB%8B%AE%EC%A7%80-%EC%95%8A%EC%95%98%EC%96%B4-3ieg4c7h#464635255",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-09T17:25:37+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:25:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182255,
+      "source": "dc",
+      "externalId": "cmt-11091143",
+      "title": "더글로리단에서 유일한 사람새끼 였지",
+      "excerpt": "31정희가 그나마 이미지 떡상했네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "121.168",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750123&page=1#cmt_11091143",
+      "postedLabel": "12.09 17:25:40",
+      "postedAt": "2026-12-09T17:25:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:25:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1689765,7 +1689863,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-09T17:22:10+09:00"
+      "slowAt": "2026-12-09T17:25:37+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1720785,7 +1720883,8 @@
         "6750099",
         "6750106",
         "6750112",
-        "6750114"
+        "6750114",
+        "6750123"
       ]
     },
     "blind": {
