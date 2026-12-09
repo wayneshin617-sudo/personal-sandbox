@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T02:21:45+00:00",
+  "updatedAt": "2026-12-09T02:23:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1662294,6 +1662294,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T02:21:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 180846,
+      "source": "dc",
+      "externalId": "cmt-11090045",
+      "title": "외모로는 못까겠노",
+      "excerpt": "와꾸 발랜스는 옥팔계랑 마이콜이 잘 맞음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749158&page=2#cmt_11090045",
+      "postedLabel": "12.09 11:19:12",
+      "postedAt": "2026-12-09T11:19:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:23:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 180847,
+      "source": "dc",
+      "externalId": "cmt-11090051",
+      "title": "안 사귀는데 카톡은 왜 하고 안 사귀는데 밥은 왜 몇번이냐 처먹냐",
+      "excerpt": "영자 연애해봤다는 말 안믿긴다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749255&page=1#cmt_11090051",
+      "postedLabel": "12.09 11:22:50",
+      "postedAt": "2026-12-09T11:22:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:23:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1662405,7 +1662445,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-09T11:19:58+09:00"
+      "slowAt": "2026-12-09T11:22:58+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1693153,7 +1693193,8 @@
         "6749243",
         "6749245",
         "6749247",
-        "6749249"
+        "6749249",
+        "6749255"
       ]
     },
     "blind": {
