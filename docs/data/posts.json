@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T06:14:53+00:00",
+  "updatedAt": "2026-12-09T06:15:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1680210,6 +1680210,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T06:14:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 181766,
+      "source": "dc",
+      "externalId": "cmt-11090693",
+      "title": "칼국수는 빼줘 ㅠㅠ - dc App",
+      "excerpt": "<속보> 뉴진스 4인체제 확정...jpg",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.221",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749657&page=3#cmt_11090693",
+      "postedLabel": "12.09 15:13:14",
+      "postedAt": "2026-12-09T15:13:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T06:15:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 181767,
+      "source": "dc",
+      "externalId": "6749823",
+      "title": "나도 주류하고 싶어",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "210.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749823&page=1",
+      "postedLabel": "15:14",
+      "postedAt": "2026-12-09T15:14:37+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T06:15:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 181768,
+      "source": "dc",
+      "externalId": "6749824",
+      "title": "이글 뭐냐? 상철인스타 안지우는댓글?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749824&page=1",
+      "postedLabel": "15:15",
+      "postedAt": "2026-12-09T15:15:09+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T06:15:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 181769,
+      "source": "dc",
+      "externalId": "6749825",
+      "title": "자꾸 패션 광고하는데 시청자가 봤을때는 이런느낌",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.206",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749825&page=1",
+      "postedLabel": "15:15",
+      "postedAt": "2026-12-09T15:15:27+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T06:15:53+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1680394,7 +1680471,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T15:12:35+09:00"
+      "slowAt": "2026-12-09T15:15:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1711220,6 +1711297,7 @@
         "6749651",
         "6749654",
         "6749655",
+        "6749657",
         "6749660",
         "6749662",
         "6749667",
