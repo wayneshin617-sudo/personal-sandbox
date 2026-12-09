@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T06:17:53+00:00",
+  "updatedAt": "2026-12-09T06:18:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1680442,6 +1680442,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T06:17:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 181778,
+      "source": "dc",
+      "externalId": "cmt-11090584",
+      "title": "꿈깨",
+      "excerpt": "갠적으로 이분에게 거는 기대가 크다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749663&page=4#cmt_11090584",
+      "postedLabel": "12.09 14:39:21",
+      "postedAt": "2026-12-09T14:39:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T06:18:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 181779,
+      "source": "dc",
+      "externalId": "6749834",
+      "title": "경수가 순자를 놔줄수 없는 이유",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749834&page=1",
+      "postedLabel": "15:17",
+      "postedAt": "2026-12-09T15:17:56+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T06:18:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 181780,
+      "source": "dc",
+      "externalId": "6749835",
+      "title": "주말에 내려가서 밥이나 차려 결혼은 무슨",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749835&page=1",
+      "postedLabel": "15:18",
+      "postedAt": "2026-12-09T15:18:05+09:00",
+      "views": 1,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-09T06:18:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 181781,
+      "source": "dc",
+      "externalId": "6749836",
+      "title": "변호사 쓸 일 있으면 무적권 서울대 판사출신으로 써야겠다는 생각이",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749836&page=1",
+      "postedLabel": "15:18",
+      "postedAt": "2026-12-09T15:18:25+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T06:18:53+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1680626,7 +1680703,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T15:15:35+09:00"
+      "slowAt": "2026-12-09T15:18:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1711455,6 +1711532,7 @@
         "6749657",
         "6749660",
         "6749662",
+        "6749663",
         "6749667",
         "6749669",
         "6749670",
@@ -1711492,7 +1711570,8 @@
         "6749802",
         "6749811",
         "6749822",
-        "6749825"
+        "6749825",
+        "6749835"
       ]
     },
     "blind": {
