@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T09:53:58+00:00",
+  "updatedAt": "2026-12-09T09:55:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1695316,6 +1695316,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T09:53:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 182541,
+      "source": "dc",
+      "externalId": "cmt-11091251",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "옥뚜니두 하고시픈거 다 해",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "125.240",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750191&page=2#cmt_11091251",
+      "postedLabel": "12.09 18:03:24",
+      "postedAt": "2026-12-09T18:03:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T09:55:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182542,
+      "source": "dc",
+      "externalId": "6750297",
+      "title": "34영식 이 분 닮았음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750297&page=1",
+      "postedLabel": "18:54",
+      "postedAt": "2026-12-09T18:54:51+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T09:55:12+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1695500,7 +1695539,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T18:51:29+09:00"
+      "slowAt": "2026-12-09T18:54:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1726479,6 +1726518,7 @@
         "6750172",
         "6750178",
         "6750186",
+        "6750191",
         "6750199",
         "6750204",
         "6750216",
