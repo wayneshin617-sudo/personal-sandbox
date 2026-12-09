@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T07:22:32+00:00",
+  "updatedAt": "2026-12-09T07:23:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1684739,6 +1684739,102 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T07:22:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 181999,
+      "source": "dc",
+      "externalId": "cmt-11090870",
+      "title": "대다나다",
+      "excerpt": "순자 전라도에서 경상도로 이주한 홍어인가보지",
+      "author": "나갤러4",
+      "company": "",
+      "ip": "125.249",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749854&page=2#cmt_11090870",
+      "postedLabel": "12.09 16:17:16",
+      "postedAt": "2026-12-09T16:17:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T07:23:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182000,
+      "source": "dc",
+      "externalId": "6749988",
+      "title": "순천지 씹년들은 날조 아니면 반박을 못함ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749988&page=1",
+      "postedLabel": "16:22",
+      "postedAt": "2026-12-09T16:22:19+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T07:23:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182001,
+      "source": "dc",
+      "externalId": "6749989",
+      "title": "쥐우성 이새기 ㄹㅇ 냄비네 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749989&page=1",
+      "postedLabel": "16:22",
+      "postedAt": "2026-12-09T16:22:40+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T07:23:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182002,
+      "source": "dc",
+      "externalId": "6749990",
+      "title": "여론바꿔보려고 몇개월을 서너명이 디시에서 앵무새마냥",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749990&page=1",
+      "postedLabel": "16:22",
+      "postedAt": "2026-12-09T16:22:43+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T07:23:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182003,
+      "source": "dc",
+      "externalId": "6749991",
+      "title": "남매 미",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749991&page=1",
+      "postedLabel": "16:23",
+      "postedAt": "2026-12-09T16:23:03+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T07:23:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1684923,7 +1685019,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T16:19:50+09:00"
+      "slowAt": "2026-12-09T16:23:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1715763,6 +1715859,7 @@
         "6749669",
         "6749670",
         "6749676",
+        "6749680",
         "6749681",
         "6749682",
         "6749683",
