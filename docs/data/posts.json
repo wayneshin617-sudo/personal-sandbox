@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T09:04:44+00:00",
+  "updatedAt": "2026-12-09T09:05:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1692236,6 +1692236,64 @@
       "firstSeenAt": "2026-12-09T09:04:44+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 182384,
+      "source": "dc",
+      "externalId": "6750215",
+      "title": "돼지련 공구해야되는데 큰일남ㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750215&page=1",
+      "postedLabel": "18:04",
+      "postedAt": "2026-12-09T18:04:27+09:00",
+      "views": 9,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T09:05:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182385,
+      "source": "dc",
+      "externalId": "6750216",
+      "title": "계약결혼은 엔딩곡 좋은데 나솔은 엄정화 배반의 장미는",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750216&page=1",
+      "postedLabel": "18:05",
+      "postedAt": "2026-12-09T18:05:00+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-09T09:05:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182386,
+      "source": "dc",
+      "externalId": "cmt-11091254",
+      "title": "늙크크 감성이야",
+      "excerpt": "계약결혼은 엔딩곡 좋은데 나솔은 엄정화 배반의 장미는",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "134.82",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750216&page=1#cmt_11091254",
+      "postedLabel": "12.09 18:05:33",
+      "postedAt": "2026-12-09T18:05:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T09:05:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1723387,7 +1723445,8 @@
         "6750171",
         "6750186",
         "6750199",
-        "6750204"
+        "6750204",
+        "6750216"
       ]
     },
     "blind": {
