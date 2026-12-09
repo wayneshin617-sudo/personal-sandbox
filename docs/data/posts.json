@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T09:47:14+00:00",
+  "updatedAt": "2026-12-09T09:48:24+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1695025,6 +1695025,85 @@
       "firstSeenAt": "2026-12-09T09:47:14+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 182526,
+      "source": "dc",
+      "externalId": "cmt-11091242",
+      "title": "욕먹을까봐 순자 선택했잖아",
+      "excerpt": "경수 얘도 혼좀 나야돼",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.246",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750172&page=2#cmt_11091242",
+      "postedLabel": "12.09 17:57:43",
+      "postedAt": "2026-12-09T17:57:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T09:48:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182527,
+      "source": "dc",
+      "externalId": "cmt-11091467",
+      "title": "ㅈㄴ대박터졌노",
+      "excerpt": "리섭의 한달 수익을 지피티한테 물어봄",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750284&page=1#cmt_11091467",
+      "postedLabel": "12.09 18:47:20",
+      "postedAt": "2026-12-09T18:47:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T09:48:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182528,
+      "source": "dc",
+      "externalId": "6750285",
+      "title": "리섭한테 도대체 누가 발리냐 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750285&page=1",
+      "postedLabel": "18:47",
+      "postedAt": "2026-12-09T18:47:40+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T09:48:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182529,
+      "source": "blind",
+      "externalId": "cmt-464644491",
+      "title": "1조 자산가 영자 vs 1조 빚쟁이 장원영 이래도 장원영을 선택하는게 남자라는 동물임",
+      "excerpt": "영자가 한의사 말고 의사였으면",
+      "author": "영**",
+      "company": "효성중공업",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%9E%90%EA%B0%80-%ED%95%9C%EC%9D%98%EC%82%AC-%EB%A7%90%EA%B3%A0-%EC%9D%98%EC%82%AC%EC%98%80%EC%9C%BC%EB%A9%B4-zpgm2pgj#464644491",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-09T18:48:06+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T09:48:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1695209,7 +1695288,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T18:44:36+09:00"
+      "slowAt": "2026-12-09T18:48:06+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1726185,6 +1726264,7 @@
         "6750161",
         "6750165",
         "6750171",
+        "6750172",
         "6750186",
         "6750199",
         "6750204",
@@ -1726204,7 +1726284,8 @@
         "6750264",
         "6750266",
         "6750269",
-        "6750280"
+        "6750280",
+        "6750284"
       ]
     },
     "blind": {
