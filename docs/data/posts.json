@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T10:51:18+00:00",
+  "updatedAt": "2026-12-09T10:52:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1699451,6 +1699451,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T10:51:18+00:00",
       "isSeed": false
+    },
+    {
+      "id": 182753,
+      "source": "qoo",
+      "externalId": "cmt-4432588775",
+      "title": "@7 ..?? 누가 시비를 걸어??",
+      "excerpt": "솔로리액션 34기 4명",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4432274308#4432588775",
+      "postedLabel": "",
+      "postedAt": "2026-12-09T18:51:44+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:52:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182754,
+      "source": "dc",
+      "externalId": "cmt-11091772",
+      "title": "어플에 105kg 뚱녀라고 방만들어도 쪽지 폭주하는거 모르냐 ㅋ",
+      "excerpt": "20대 남자들아 니네 40대 여자가 사귀자고 하면 사귐???",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.195",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750419&page=1#cmt_11091772",
+      "postedLabel": "12.09 19:51:58",
+      "postedAt": "2026-12-09T19:51:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:52:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1699635,7 +1699675,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T19:48:41+09:00"
+      "slowAt": "2026-12-09T19:52:00+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1730674,7 +1730714,8 @@
         "6750408",
         "6750410",
         "6750411",
-        "6750414"
+        "6750414",
+        "6750419"
       ]
     },
     "blind": {
