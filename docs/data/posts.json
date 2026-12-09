@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T19:57:27+00:00",
+  "updatedAt": "2026-12-09T19:58:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2043443,6 +2043443,65 @@
       "firstSeenAt": "2026-12-09T19:57:27+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 200696,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%98%81%EC%88%99-%EB%AA%A8%EC%B9%9C%EC%83%81-%EC%96%98%EA%B8%B0%EB%93%A3%EA%B3%A0-%EC%B6%9C%EC%97%B0%EC%9E%90%EB%93%A4-%EC%B0%A9%EC%9E%A5%EC%9D%84-%EB%B4%A4%EB%8A%94%EB%8D%B0-bs1f8k0b",
+      "title": "영숙 모친상 얘기듣고 출연자들 착장을 봤는데",
+      "excerpt": "물론 일주일전에 돌아가신거긴하지만 현숙 빼곤 다 올화이트착장이네 특히 영자는 ,,,, 그에비해 남출은 다 채도낮은 무채색 계열로 입옸네",
+      "author": "a********",
+      "company": "가톨릭중앙의료원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%88%99-%EB%AA%A8%EC%B9%9C%EC%83%81-%EC%96%98%EA%B8%B0%EB%93%A3%EA%B3%A0-%EC%B6%9C%EC%97%B0%EC%9E%90%EB%93%A4-%EC%B0%A9%EC%9E%A5%EC%9D%84-%EB%B4%A4%EB%8A%94%EB%8D%B0-bs1f8k0b",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-10T04:57:28+09:00",
+      "views": 9,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-09T19:58:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 200697,
+      "source": "dc",
+      "externalId": "cmt-11095794",
+      "title": "ㅇㅈ",
+      "excerpt": "나솔 보면서 드는생각",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.114",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763533&page=1#cmt_11095794",
+      "postedLabel": "12.10 04:58:27",
+      "postedAt": "2026-12-10T04:58:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:58:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200698,
+      "source": "blind",
+      "externalId": "cmt-464717516",
+      "title": "성격 이상하고 특이한둣",
+      "excerpt": "영자 심각하네 ㅋㅋ",
+      "author": "a********",
+      "company": "가톨릭중앙의료원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%9E%90-%EC%8B%AC%EA%B0%81%ED%95%98%EB%84%A4-%E3%85%8B%E3%85%8B-cnoc3szd#464717516",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-10T04:58:28+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:58:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2043627,7 +2043686,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-10T04:55:48+09:00"
+      "slowAt": "2026-12-10T04:58:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2075856,7 +2075915,8 @@
         "6763519",
         "6763524",
         "6763526",
-        "6763532"
+        "6763532",
+        "6763533"
       ]
     },
     "blind": {
