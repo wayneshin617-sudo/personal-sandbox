@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T22:14:12+00:00",
+  "updatedAt": "2026-12-09T22:15:54+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2049594,6 +2049594,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T22:14:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 201010,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%98%81%EC%9E%90-%EB%9D%BC%EB%B0%A9-%EC%96%B4%EB%95%A0%EC%9D%8C-ak8pgso7",
+      "title": "영자 라방 어땠음?",
+      "excerpt": "욕 글은 봤는데 무슨일 있었어",
+      "author": "N*****",
+      "company": "한국수자원공사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%9E%90-%EB%9D%BC%EB%B0%A9-%EC%96%B4%EB%95%A0%EC%9D%8C-ak8pgso7",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-10T07:14:38+09:00",
+      "views": 7,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-09T22:15:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 201011,
+      "source": "dc",
+      "externalId": "cmt-11096040",
+      "title": "원래 알파남,알파녀들은 그런거임.",
+      "excerpt": "현숙도 말이 앞뒤가 안맞음",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763673&page=1#cmt_11096040",
+      "postedLabel": "12.10 07:14:56",
+      "postedAt": "2026-12-10T07:14:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T22:15:54+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2049778,7 +2049817,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-10T07:12:14+09:00"
+      "slowAt": "2026-12-10T07:15:38+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2082081,7 +2082120,8 @@
         "6763648",
         "6763649",
         "6763651",
-        "6763669"
+        "6763669",
+        "6763673"
       ]
     },
     "blind": {
