@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T08:03:37+00:00",
+  "updatedAt": "2026-12-09T08:04:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1688477,6 +1688477,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T08:03:37+00:00",
       "isSeed": false
+    },
+    {
+      "id": 182190,
+      "source": "dc",
+      "externalId": "cmt-11090926",
+      "title": "악마순천지들 또 시작이노 ㄷㄷ 더글로리는 순천지아님? 개소름",
+      "excerpt": "ㅇ신 변호사 0원 전화상담도 막아놨네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749952&page=3#cmt_11090926",
+      "postedLabel": "12.09 16:39:27",
+      "postedAt": "2026-12-09T16:39:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:04:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182191,
+      "source": "dc",
+      "externalId": "cmt-11090986",
+      "title": "사진하고 안맞는말 아니냐",
+      "excerpt": "벌금형이라도 나오면 미국 일본갈때 입국거부나온다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750068&page=1#cmt_11090986",
+      "postedLabel": "12.09 17:03:26",
+      "postedAt": "2026-12-09T17:03:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:04:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182192,
+      "source": "dc",
+      "externalId": "6750075",
+      "title": "리섭이 과연 이진호될지 가세연될지 기대되노",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750075&page=1",
+      "postedLabel": "17:04",
+      "postedAt": "2026-12-09T17:04:04+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:04:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182193,
+      "source": "blind",
+      "externalId": "/kr/post/%EA%B4%91%EC%88%98-%EA%B3%BD%ED%8A%9C%EB%B8%8C-%EB%8B%AE%EC%A7%80-%EC%95%8A%EC%95%98%EC%96%B4-3ieg4c7h",
+      "title": "광수 곽튜브 닮지 않았어?",
+      "excerpt": "그래도 영수처럼 직장이 딸리는건 아니니까 어찌저찌 곽튜브처럼 결혼은 가능할수도… ㅜ",
+      "author": "i*********",
+      "company": "비공개",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B4%91%EC%88%98-%EA%B3%BD%ED%8A%9C%EB%B8%8C-%EB%8B%AE%EC%A7%80-%EC%95%8A%EC%95%98%EC%96%B4-3ieg4c7h",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-09T17:04:32+09:00",
+      "views": 2,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-09T08:04:50+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1688661,7 +1688739,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T17:01:06+09:00"
+      "slowAt": "2026-12-09T17:04:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1719577,6 +1719655,7 @@
         "6749948",
         "6749949",
         "6749951",
+        "6749952",
         "6749954",
         "6749956",
         "6749957",
@@ -1719595,7 +1719674,8 @@
         "6750052",
         "6750053",
         "6750056",
-        "6750058"
+        "6750058",
+        "6750068"
       ]
     },
     "blind": {
