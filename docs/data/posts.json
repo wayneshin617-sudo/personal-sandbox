@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T02:18:44+00:00",
+  "updatedAt": "2026-12-09T02:20:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1662063,6 +1662063,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T02:18:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 180834,
+      "source": "dc",
+      "externalId": "6749250",
+      "title": "리섭 관심주지 마라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749250&page=1",
+      "postedLabel": "11:18",
+      "postedAt": "2026-12-09T11:18:31+09:00",
+      "views": 12,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:20:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180835,
+      "source": "dc",
+      "externalId": "cmt-11090044",
+      "title": "쟤는 렉카들 중에서도 악성이니까 싫어하지 ㅋㅋ 그리고 여기에 싫어하는 애들만 있는거 아니다 ㅋㅋ 글들 봐라 ㅋㅋ 리섭 빨아주는 새끼들 존나 많다 ㅋ",
+      "excerpt": "념글 뭐냐 여기 디시 맞음??? 진짜 처음으로 개념글 다운 개념글을 보네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749247&page=1#cmt_11090044",
+      "postedLabel": "12.09 11:18:45",
+      "postedAt": "2026-12-09T11:18:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:20:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 180836,
+      "source": "dc",
+      "externalId": "6749251",
+      "title": "영철이 쉴드는 이제 포기 끝났다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749251&page=1",
+      "postedLabel": "11:18",
+      "postedAt": "2026-12-09T11:18:55+09:00",
+      "views": 24,
+      "recommends": 4,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:20:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180837,
+      "source": "dc",
+      "externalId": "cmt-11090046",
+      "title": "ㄹㅇㅋㅋ",
+      "excerpt": "난 리섭도 마이콜도 싫은데 둘이 싸우니깐 좋네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749152&page=2#cmt_11090046",
+      "postedLabel": "12.09 11:19:23",
+      "postedAt": "2026-12-09T11:19:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:20:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 180838,
+      "source": "qoo",
+      "externalId": "4432158783",
+      "title": "오늘꺼도 재밌겠닼ㅋㅋㅋ(예고 짤)",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4432158783",
+      "postedLabel": "11:20",
+      "postedAt": "2026-12-09T11:20:00+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:20:13+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1662174,7 +1662271,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-09T11:16:55+09:00"
+      "slowAt": "2026-12-09T11:19:58+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1692920,7 +1693017,8 @@
         "6749239",
         "6749242",
         "6749243",
-        "6749245"
+        "6749245",
+        "6749247"
       ]
     },
     "blind": {
@@ -1711773,7 +1711871,8 @@
         "4431571811",
         "4431754660",
         "4431776623",
-        "4431951661"
+        "4431951661",
+        "4432158783"
       ]
     },
     "keep": "v2",
