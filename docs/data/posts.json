@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T10:26:45+00:00",
+  "updatedAt": "2026-12-09T10:27:54+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1697286,6 +1697286,63 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T10:26:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 182642,
+      "source": "dc",
+      "externalId": "6750359",
+      "title": "순자 매너없네",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750359&page=1",
+      "postedLabel": "19:26",
+      "postedAt": "2026-12-09T19:26:32+09:00",
+      "views": 29,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:27:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182643,
+      "source": "dc",
+      "externalId": "6750360",
+      "title": "신행을 경주로 간거 맞아?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750360&page=1",
+      "postedLabel": "19:26",
+      "postedAt": "2026-12-09T19:26:58+09:00",
+      "views": 8,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:27:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182644,
+      "source": "dc",
+      "externalId": "6750361",
+      "title": "원래 라방 안 보는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750361&page=1",
+      "postedLabel": "19:27",
+      "postedAt": "2026-12-09T19:27:34+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:27:54+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1728489,7 +1728546,8 @@
         "6750333",
         "6750336",
         "6750338",
-        "6750350"
+        "6750350",
+        "6750352"
       ]
     },
     "blind": {
