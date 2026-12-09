@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T11:14:45+00:00",
+  "updatedAt": "2026-12-09T11:15:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1700720,6 +1700720,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T11:14:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 182818,
+      "source": "dc",
+      "externalId": "6750463",
+      "title": "탁형은 영식이한테 일본앞잡이 간신등등",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750463&page=1",
+      "postedLabel": "20:14",
+      "postedAt": "2026-12-09T20:14:30+09:00",
+      "views": 11,
+      "recommends": 3,
+      "comments": 1,
+      "firstSeenAt": "2026-12-09T11:15:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182819,
+      "source": "dc",
+      "externalId": "6750465",
+      "title": "솔로리액션에 영철이와 영자도 나왔어야..",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "116.48",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750465&page=1",
+      "postedLabel": "20:15",
+      "postedAt": "2026-12-09T20:15:14+09:00",
+      "views": 1,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T11:15:45+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1700904,7 +1700942,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T20:12:07+09:00"
+      "slowAt": "2026-12-09T20:15:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1731955,7 +1731993,8 @@
         "6750434",
         "6750443",
         "6750444",
-        "6750452"
+        "6750452",
+        "6750464"
       ]
     },
     "blind": {
