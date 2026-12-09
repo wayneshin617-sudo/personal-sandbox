@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T20:23:56+00:00",
+  "updatedAt": "2026-12-09T20:26:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2044718,6 +2044718,84 @@
       "firstSeenAt": "2026-12-09T20:23:56+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 200761,
+      "source": "dc",
+      "externalId": "cmt-11095685",
+      "title": "무서워",
+      "excerpt": "오늘자 레전드 방송.",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.219",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763468&page=2#cmt_11095685",
+      "postedLabel": "12.10 04:26:23",
+      "postedAt": "2026-12-10T04:26:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T20:26:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200762,
+      "source": "dc",
+      "externalId": "cmt-11095696",
+      "title": "손만 잡을게. 영자 믿지?",
+      "excerpt": "오늘자 레전드 방송.",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "39.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763468&page=2#cmt_11095696",
+      "postedLabel": "12.10 04:28:27",
+      "postedAt": "2026-12-10T04:28:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T20:26:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200763,
+      "source": "dc",
+      "externalId": "6763564",
+      "title": "오늘 상철이가 광수보다 더 마시멜로같았음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.240",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763564&page=1",
+      "postedLabel": "05:24",
+      "postedAt": "2026-12-10T05:24:22+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T20:26:08+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 200764,
+      "source": "dc",
+      "externalId": "6763565",
+      "title": "라방 34영숙 권선징악 엔딩이라 개좋았음 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763565&page=1",
+      "postedLabel": "05:25",
+      "postedAt": "2026-12-10T05:25:27+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T20:26:08+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2044902,7 +2044980,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-10T05:21:18+09:00"
+      "slowAt": "2026-12-10T05:25:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2077125,6 +2077203,7 @@
         "6763455",
         "6763459",
         "6763463",
+        "6763468",
         "6763470",
         "6763471",
         "6763475",
