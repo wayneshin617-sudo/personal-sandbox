@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T03:06:23+00:00",
+  "updatedAt": "2026-12-09T03:07:24+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1665185,6 +1665185,102 @@
       "firstSeenAt": "2026-12-09T03:06:23+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 180995,
+      "source": "dc",
+      "externalId": "6749372",
+      "title": "89년생맞아 1889년생 아님?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749372&page=1",
+      "postedLabel": "12:06",
+      "postedAt": "2026-12-09T12:06:17+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T03:07:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180996,
+      "source": "dc",
+      "externalId": "6749373",
+      "title": "리섭 채널 신고하고 옴",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749373&page=1",
+      "postedLabel": "12:06",
+      "postedAt": "2026-12-09T12:06:21+09:00",
+      "views": 14,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-09T03:07:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180997,
+      "source": "dc",
+      "externalId": "6749374",
+      "title": "배슬기는 대체 왜 ㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749374&page=1",
+      "postedLabel": "12:06",
+      "postedAt": "2026-12-09T12:06:25+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T03:07:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180998,
+      "source": "dc",
+      "externalId": "cmt-11090177",
+      "title": "난 리섭응원해 하이프쏘러간다",
+      "excerpt": "리섭 채널 신고하고 옴",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749373&page=1#cmt_11090177",
+      "postedLabel": "12.09 12:06:52",
+      "postedAt": "2026-12-09T12:06:52+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T03:07:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 180999,
+      "source": "dc",
+      "externalId": "6749375",
+      "title": "리섭 방송 봤는데 뭔소리하는지 모르겠네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749375&page=1",
+      "postedLabel": "12:06",
+      "postedAt": "2026-12-09T12:06:55+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T03:07:24+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1665369,7 +1665465,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T12:03:41+09:00"
+      "slowAt": "2026-12-09T12:07:05+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1696074,7 +1696170,8 @@
         "6749343",
         "6749362",
         "6749363",
-        "6749371"
+        "6749371",
+        "6749373"
       ]
     },
     "blind": {
