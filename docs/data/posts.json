@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T06:49:31+00:00",
+  "updatedAt": "2026-12-09T06:50:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1682961,6 +1682961,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T06:49:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 181908,
+      "source": "dc",
+      "externalId": "cmt-11090686",
+      "title": "와 주름 ㅠㅠ - dc App",
+      "excerpt": "순자년 이런 사진 보면 자괴감 안드나?",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "211.221",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749740&page=4#cmt_11090686",
+      "postedLabel": "12.09 15:11:25",
+      "postedAt": "2026-12-09T15:11:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T06:50:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 181909,
+      "source": "dc",
+      "externalId": "6749935",
+      "title": "리섭 영상댓글ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749935&page=1",
+      "postedLabel": "15:49",
+      "postedAt": "2026-12-09T15:49:27+09:00",
+      "views": 19,
+      "recommends": 4,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T06:50:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 181910,
+      "source": "blind",
+      "externalId": "cmt-464622964",
+      "title": "오늘은 진짜!!! 본방이닷!",
+      "excerpt": "오늘 최종결정하는날인가?",
+      "author": "의*****",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A4%EB%8A%98-%EC%B5%9C%EC%A2%85%EA%B2%B0%EC%A0%95%ED%95%98%EB%8A%94%EB%82%A0%EC%9D%B8%EA%B0%80-momela7k#464622964",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-09T15:50:38+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T06:50:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1683145,7 +1683204,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T15:47:50+09:00"
+      "slowAt": "2026-12-09T15:50:38+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1714036,7 +1714095,8 @@
         "6749905",
         "6749906",
         "6749907",
-        "6749918"
+        "6749918",
+        "6749934"
       ]
     },
     "blind": {
