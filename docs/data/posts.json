@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T08:06:10+00:00",
+  "updatedAt": "2026-12-09T08:07:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1688612,6 +1688612,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T08:06:10+00:00",
       "isSeed": false
+    },
+    {
+      "id": 182197,
+      "source": "dc",
+      "externalId": "cmt-11090989",
+      "title": "ㅇㄱㄹㅇ",
+      "excerpt": "갤 존나 재밌는점 리섭보고 악플러라고 손가락질하면서",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750079&page=1#cmt_11090989",
+      "postedLabel": "12.09 17:06:06",
+      "postedAt": "2026-12-09T17:06:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:07:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182198,
+      "source": "dc",
+      "externalId": "6750080",
+      "title": "누가봐도 리섭이 유리한데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750080&page=1",
+      "postedLabel": "17:06",
+      "postedAt": "2026-12-09T17:06:44+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:07:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182199,
+      "source": "dc",
+      "externalId": "6750081",
+      "title": "듄 대박이네 집에서 봤는데도 ㄷㄷ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750081&page=1",
+      "postedLabel": "17:06",
+      "postedAt": "2026-12-09T17:06:48+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:07:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182200,
+      "source": "dc",
+      "externalId": "6750082",
+      "title": "리섭아들 학교가면 너네 아빠 리섭이라며? ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750082&page=1",
+      "postedLabel": "17:06",
+      "postedAt": "2026-12-09T17:06:59+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:07:23+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1688796,7 +1688873,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T17:04:32+09:00"
+      "slowAt": "2026-12-09T17:07:05+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1719732,7 +1719809,8 @@
         "6750053",
         "6750056",
         "6750058",
-        "6750068"
+        "6750068",
+        "6750079"
       ]
     },
     "blind": {
