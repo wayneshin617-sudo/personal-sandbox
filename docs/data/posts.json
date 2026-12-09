@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T19:08:58+00:00",
+  "updatedAt": "2026-12-09T19:10:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2037831,6 +2037831,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T19:08:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 200410,
+      "source": "dc",
+      "externalId": "cmt-11095153",
+      "title": "사무직이면 모를까 생산직이면 정말 돈만 보는 여자한텐 이길듯",
+      "excerpt": "상철이는 자기가 영철보다 낫다고 생각하는게 웃음벨이네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763106&page=6#cmt_11095153",
+      "postedLabel": "12.10 03:12:46",
+      "postedAt": "2026-12-10T03:12:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:10:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200411,
+      "source": "dc",
+      "externalId": "cmt-11095445",
+      "title": "결혼할 나이에 해외 거주자 어떻게 만나노??",
+      "excerpt": "현숙 영호는 서로한테 애매한 끌림인거임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763107&page=6#cmt_11095445",
+      "postedLabel": "12.10 03:50:25",
+      "postedAt": "2026-12-10T03:50:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:10:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200412,
+      "source": "dc",
+      "externalId": "6763412",
+      "title": "나솔갤 뚱녀년들 정숙이 존나 띄우는거 보소 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763412&page=1",
+      "postedLabel": "04:08",
+      "postedAt": "2026-12-10T04:08:48+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:10:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 200413,
+      "source": "dc",
+      "externalId": "cmt-11095591",
+      "title": "옥순이정도는 나가서 만날수 있거든",
+      "excerpt": "막판에 영자 너무 들이대서 영철이 옥순이 선택 못한듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763411&page=1#cmt_11095591",
+      "postedLabel": "12.10 04:09:49",
+      "postedAt": "2026-12-10T04:09:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:10:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2038015,7 +2038094,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-10T04:06:48+09:00"
+      "slowAt": "2026-12-10T04:10:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2070102,6 +2070181,8 @@
         "6763099",
         "6763100",
         "6763102",
+        "6763106",
+        "6763107",
         "6763108",
         "6763121",
         "6763123",
@@ -2070199,7 +2070280,8 @@
         "6763401",
         "6763406",
         "6763407",
-        "6763408"
+        "6763408",
+        "6763411"
       ]
     },
     "blind": {
