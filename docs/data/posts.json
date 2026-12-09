@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T20:31:39+00:00",
+  "updatedAt": "2026-12-09T20:33:30+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2044912,6 +2044912,63 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T20:31:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 200771,
+      "source": "qoo",
+      "externalId": "4432988720",
+      "title": "영식 인스타 내놔",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4432988720",
+      "postedLabel": "05:31",
+      "postedAt": "2026-12-10T05:31:00+09:00",
+      "views": 5,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T20:33:30+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 200772,
+      "source": "dc",
+      "externalId": "6763571",
+      "title": "상철이 제일 별로였네 ㅎㅎ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "146.168",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763571&page=1",
+      "postedLabel": "05:31",
+      "postedAt": "2026-12-10T05:31:38+09:00",
+      "views": 22,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T20:33:30+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 200773,
+      "source": "dc",
+      "externalId": "6763573",
+      "title": "영자같이 생긴 여자들 마니 화났내 ㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.236",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763573&page=1",
+      "postedLabel": "05:32",
+      "postedAt": "2026-12-10T05:32:38+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T20:33:30+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2045096,7 +2045153,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-10T05:29:29+09:00"
+      "slowAt": "2026-12-10T05:33:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2098748,7 +2098805,8 @@
         "4432974034",
         "4432974469",
         "4432975600",
-        "4432981626"
+        "4432981626",
+        "4432988720"
       ]
     },
     "keep": "v2",
