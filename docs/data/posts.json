@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T06:39:39+00:00",
+  "updatedAt": "2026-12-09T06:41:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1682226,6 +1682226,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T06:39:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 181870,
+      "source": "qoo",
+      "externalId": "cmt-4432346320",
+      "title": "걍 웃겨 걍 ㅋㅋㅋ웃겨 ㅋㅋㅋㅋㅋㅋ영철영자 첨엔 얼굴만 봐도 짜증나던데 이젠 적응되니깐 걍 시트콤같음 웃겨 ㅋㅋㅋ",
+      "excerpt": "오늘꺼도 재밌겠닼ㅋㅋㅋ(예고 짤)",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4432158783#4432346320",
+      "postedLabel": "",
+      "postedAt": "2026-12-09T14:40:42+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T06:41:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 181871,
+      "source": "dc",
+      "externalId": "6749905",
+      "title": "마이콜은 확률 적은데 왜 고소한거노",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749905&page=1",
+      "postedLabel": "15:40",
+      "postedAt": "2026-12-09T15:40:03+09:00",
+      "views": 10,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T06:41:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 181872,
+      "source": "dc",
+      "externalId": "cmt-11090755",
+      "title": "그걸 쳐보는 니가 이상하다는 생각은 안 함??",
+      "excerpt": "일단 리섭이가 존나 난놈인 이유",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "112.148",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749903&page=1#cmt_11090755",
+      "postedLabel": "12.09 15:40:03",
+      "postedAt": "2026-12-09T15:40:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T06:41:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 181873,
+      "source": "dc",
+      "externalId": "6749906",
+      "title": "집 사진 못올리는것도 재혼가정이라서 집에 가기 싫으니까",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749906&page=1",
+      "postedLabel": "15:40",
+      "postedAt": "2026-12-09T15:40:15+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T06:41:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1682337,7 +1682415,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-09T15:37:58+09:00"
+      "slowAt": "2026-12-09T15:40:45+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1713296,7 +1713374,8 @@
         "6749864",
         "6749866",
         "6749880",
-        "6749897"
+        "6749897",
+        "6749903"
       ]
     },
     "blind": {
