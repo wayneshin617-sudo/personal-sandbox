@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T02:32:41+00:00",
+  "updatedAt": "2026-12-09T02:34:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1662938,6 +1662938,84 @@
       "firstSeenAt": "2026-12-09T02:32:41+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 180879,
+      "source": "qoo",
+      "externalId": "cmt-4432111527",
+      "title": "영호 일본가서 없는 걸 수도 있지않어? ㅋㅋㅋㅋ",
+      "excerpt": "SBS plus 솔로 리액션 출연진",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4431501757#4432111527",
+      "postedLabel": "",
+      "postedAt": "2026-12-09T10:33:39+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:34:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 180880,
+      "source": "dc",
+      "externalId": "6749276",
+      "title": "흙철이 이 새끼 존나 웃기네 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749276&page=1",
+      "postedLabel": "11:32",
+      "postedAt": "2026-12-09T11:32:40+09:00",
+      "views": 21,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:34:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180881,
+      "source": "dc",
+      "externalId": "cmt-11090083",
+      "title": "난 니 새끼가 싫어",
+      "excerpt": "저유튜버랑 마이콜 둘다 싫으면 개추",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749271&page=1#cmt_11090083",
+      "postedLabel": "12.09 11:32:57",
+      "postedAt": "2026-12-09T11:32:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:34:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 180882,
+      "source": "dc",
+      "externalId": "6749277",
+      "title": "리섭 지 얼굴 긁힌거 맞긴 해 ㅋㅋㅋ 촬영한거 봐라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749277&page=1",
+      "postedLabel": "11:33",
+      "postedAt": "2026-12-09T11:33:39+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:34:11+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1663122,7 +1663200,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T11:30:44+09:00"
+      "slowAt": "2026-12-09T11:33:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1693803,7 +1693881,8 @@
         "6749260",
         "6749262",
         "6749268",
-        "6749270"
+        "6749270",
+        "6749271"
       ]
     },
     "blind": {
