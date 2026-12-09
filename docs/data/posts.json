@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T19:43:55+00:00",
+  "updatedAt": "2026-12-09T19:45:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2041824,6 +2041824,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T19:43:55+00:00",
       "isSeed": false
+    },
+    {
+      "id": 200614,
+      "source": "qoo",
+      "externalId": "cmt-4432977783",
+      "title": "영숙이 본가랑 멀리 떨어져 살면서 엄마 자주 안봤으면 슬프긴하지만 돌아가신 실감이 잘 안나는걸수도 있겠다는 생각이 들기도 함",
+      "excerpt": "근데 난 일주일전에 엄마 돌아가셨으면",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4432974469#4432977783",
+      "postedLabel": "",
+      "postedAt": "2026-12-10T03:44:39+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:45:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200615,
+      "source": "dc",
+      "externalId": "cmt-11095559",
+      "title": "나쁜놈아ㅋㅋㅋㅌ - dc App",
+      "excerpt": "34영자는 배우상임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763319&page=4#cmt_11095559",
+      "postedLabel": "12.10 04:06:06",
+      "postedAt": "2026-12-10T04:06:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:45:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200616,
+      "source": "dc",
+      "externalId": "6763513",
+      "title": "밖에 나가면 한번만 너어보자할듯",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763513&page=1",
+      "postedLabel": "04:44",
+      "postedAt": "2026-12-10T04:44:40+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:45:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 200617,
+      "source": "dc",
+      "externalId": "6763514",
+      "title": "흙철이 라방에서 철벽치는거 ㅈㄴ웃겼음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.245",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763514&page=1",
+      "postedLabel": "04:44",
+      "postedAt": "2026-12-10T04:44:55+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:45:16+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2042008,7 +2042086,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-10T04:42:16+09:00"
+      "slowAt": "2026-12-10T04:44:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2074172,6 +2074250,7 @@
         "6763308",
         "6763309",
         "6763310",
+        "6763319",
         "6763325",
         "6763328",
         "6763333",
