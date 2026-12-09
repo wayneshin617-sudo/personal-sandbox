@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T02:38:46+00:00",
+  "updatedAt": "2026-12-09T02:40:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1663228,6 +1663228,102 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T02:38:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 180894,
+      "source": "dc",
+      "externalId": "6749289",
+      "title": "영자도 저정도면 상담필요 한듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749289&page=1",
+      "postedLabel": "11:38",
+      "postedAt": "2026-12-09T11:38:38+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-09T02:40:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180895,
+      "source": "dc",
+      "externalId": "cmt-11090094",
+      "title": "개노답",
+      "excerpt": "영자도 저정도면 상담필요 한듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.152",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749289&page=1#cmt_11090094",
+      "postedLabel": "12.09 11:39:10",
+      "postedAt": "2026-12-09T11:39:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:40:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 180896,
+      "source": "dc",
+      "externalId": "6749290",
+      "title": "34기=개노잼 팩트임 진짜 재밋엇으면 31기 몰아냇어야지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749290&page=1",
+      "postedLabel": "11:39",
+      "postedAt": "2026-12-09T11:39:49+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:40:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180897,
+      "source": "dc",
+      "externalId": "6749291",
+      "title": "물고기랑 오이지 혹시 유전자 같은거 아니냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749291&page=1",
+      "postedLabel": "11:39",
+      "postedAt": "2026-12-09T11:39:54+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:40:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180898,
+      "source": "dc",
+      "externalId": "6749292",
+      "title": "영철 진짜 애쓴다 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749292&page=1",
+      "postedLabel": "11:40",
+      "postedAt": "2026-12-09T11:40:00+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:40:20+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1663412,7 +1663508,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T11:36:55+09:00"
+      "slowAt": "2026-12-09T11:40:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1694096,7 +1694192,8 @@
         "6749268",
         "6749270",
         "6749271",
-        "6749287"
+        "6749287",
+        "6749289"
       ]
     },
     "blind": {
