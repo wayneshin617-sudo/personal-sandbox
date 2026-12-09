@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T04:17:00+00:00",
+  "updatedAt": "2026-12-09T04:18:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1669551,6 +1669551,64 @@
       "firstSeenAt": "2026-12-09T04:17:00+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 181219,
+      "source": "dc",
+      "externalId": "6749518",
+      "title": "범죄 우생학이 이래도 잘못된거냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749518&page=1",
+      "postedLabel": "13:17",
+      "postedAt": "2026-12-09T13:17:34+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T04:18:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 181220,
+      "source": "blind",
+      "externalId": "/kr/post/34%ED%98%84%EC%88%99%EB%8B%98-%EB%8B%AE%EC%9D%80%EA%BC%B4-aecvmho1",
+      "title": "34현숙님 닮은꼴",
+      "excerpt": "샘 알트먼",
+      "author": "h*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%ED%98%84%EC%88%99%EB%8B%98-%EB%8B%AE%EC%9D%80%EA%BC%B4-aecvmho1",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-09T13:17:44+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 1,
+      "firstSeenAt": "2026-12-09T04:18:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 181221,
+      "source": "blind",
+      "externalId": "cmt-464605334",
+      "title": "노잼",
+      "excerpt": "34현숙님 닮은꼴",
+      "author": "D*****",
+      "company": "뉴파워프라즈마",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%ED%98%84%EC%88%99%EB%8B%98-%EB%8B%AE%EC%9D%80%EA%BC%B4-aecvmho1#464605334",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-09T13:17:44+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T04:18:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1669735,7 +1669793,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T13:14:41+09:00"
+      "slowAt": "2026-12-09T13:17:44+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1700463,6 +1700521,7 @@
         "6749388",
         "6749390",
         "6749397",
+        "6749403",
         "6749404",
         "6749410",
         "6749411",
@@ -1712436,6 +1712495,7 @@
         "/kr/post/34%EC%A0%95%EC%88%99-%EB%9D%BC%EB%B0%A9-g3m6vibs",
         "/kr/post/34%EC%A0%95%EC%88%99-gs65y4vn",
         "/kr/post/34%ED%98%84%EC%88%99%EB%8B%98-%EA%B0%99%EC%9D%B4-%EC%9D%BC%EB%9D%BC%EC%9D%B4%EB%A6%B4%EB%A6%AC-%EB%8B%A4%EB%8B%88%EB%8A%94-%EC%97%AC%EC%9E%90%EB%9E%91-%EA%B2%B0%ED%98%BC-%ED%95%98%EB%A9%B4-%EB%A7%88%EC%9A%B4%EC%9E%90%EB%A1%9C-%EC%A2%80-%EC%8B%B8%EA%B2%8C-%EB%8C%80%EB%9F%89-%EB%B2%8C%ED%81%AC%EB%A1%9C-%EA%B5%AC%ED%95%A0-%EC%88%98-%EC%9E%88%EB%82%98%EC%9A%94-d0bo8nep",
+        "/kr/post/34%ED%98%84%EC%88%99%EB%8B%98-%EB%8B%AE%EC%9D%80%EA%BC%B4-aecvmho1",
         "/kr/post/34%ED%98%84%EC%88%99%EC%95%84-%EC%A7%9C%EC%A6%9D%EB%82%BC-%ED%95%84%EC%9A%94%EC%97%86%EB%8B%A4-btkec808",
         "/kr/post/34%ED%98%84%EC%88%99%EC%9D%80-%EA%B8%B0%EC%88%98%EC%9A%B4%EC%9D%B4-%E3%84%B9%E3%85%87-%EC%95%84%EC%89%AC%EC%9B%80-mbwejee2",
         "/kr/post/34%ED%98%84%EC%88%99%EC%9D%80-%EB%94%B1%EB%B4%90%EB%8F%84-%EA%B2%B0%ED%98%BC-%EB%AA%BB%EC%95%88%ED%95%A0%EA%B2%83%EA%B0%99%EC%9D%8C-esxofp3q",
