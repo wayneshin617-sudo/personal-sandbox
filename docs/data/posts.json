@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T03:23:14+00:00",
+  "updatedAt": "2026-12-09T03:24:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1666325,6 +1666325,122 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T03:23:14+00:00",
       "isSeed": false
+    },
+    {
+      "id": 181054,
+      "source": "dc",
+      "externalId": "cmt-11090064",
+      "title": "잘도 하겠다 여기저기 다 찝적이다가",
+      "excerpt": "34영수 최종선택 찐이면 떡상각",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749258&page=3#cmt_11090064",
+      "postedLabel": "12.09 11:26:13",
+      "postedAt": "2026-12-09T11:26:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T03:24:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 181055,
+      "source": "dc",
+      "externalId": "6749422",
+      "title": "라이브에서 상철이 근황",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "31.14",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749422&page=1",
+      "postedLabel": "12:23",
+      "postedAt": "2026-12-09T12:23:01+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T03:24:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 181056,
+      "source": "dc",
+      "externalId": "6749423",
+      "title": "아오 영신 때문에 되는 일이 없내 슈밤",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749423&page=1",
+      "postedLabel": "12:23",
+      "postedAt": "2026-12-09T12:23:17+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T03:24:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 181057,
+      "source": "dc",
+      "externalId": "6749424",
+      "title": "34기 솔로리액션 오늘 주요포인트 스브스플러스",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.85",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749424&page=1",
+      "postedLabel": "12:23",
+      "postedAt": "2026-12-09T12:23:20+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-09T03:24:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 181058,
+      "source": "dc",
+      "externalId": "cmt-11090225",
+      "title": "진짜 하나도 안 궁금하노 ㅋㅋ",
+      "excerpt": "34기 솔로리액션 오늘 주요포인트 스브스플러스",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749424&page=1#cmt_11090225",
+      "postedLabel": "12.09 12:23:49",
+      "postedAt": "2026-12-09T12:23:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T03:24:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 181059,
+      "source": "dc",
+      "externalId": "6749425",
+      "title": "이제 갤 눈정화가 좀 되겠구나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.106",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749425&page=1",
+      "postedLabel": "12:23",
+      "postedAt": "2026-12-09T12:23:51+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T03:24:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1666509,7 +1666625,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T12:20:34+09:00"
+      "slowAt": "2026-12-09T12:23:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1697225,7 +1697341,8 @@
         "6749410",
         "6749411",
         "6749412",
-        "6749420"
+        "6749420",
+        "6749424"
       ]
     },
     "blind": {
