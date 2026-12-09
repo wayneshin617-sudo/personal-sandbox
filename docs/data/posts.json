@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T10:35:40+00:00",
+  "updatedAt": "2026-12-09T10:36:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1698283,6 +1698283,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T10:35:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 182693,
+      "source": "dc",
+      "externalId": "6750383",
+      "title": "진짜 엔터 대표였어?????",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750383&page=1",
+      "postedLabel": "19:36",
+      "postedAt": "2026-12-09T19:36:06+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:36:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182694,
+      "source": "dc",
+      "externalId": "cmt-11091718",
+      "title": "영호화면만 나오면 텐션 다죽음 씹노잼 ㅋ",
+      "excerpt": "영호는 진짜 통편집 시켜 버려야됨 ㅉ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.195",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750382&page=1#cmt_11091718",
+      "postedLabel": "12.09 19:36:08",
+      "postedAt": "2026-12-09T19:36:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:36:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182695,
+      "source": "dc",
+      "externalId": "cmt-11091719",
+      "title": "장거리 해외거주 이 문제 때문에 뭐 이야기가 진행이 안되는 거 같음 ㅋㅋㅋ",
+      "excerpt": "영호는 진짜 통편집 시켜 버려야됨 ㅉ",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750382&page=1#cmt_11091719",
+      "postedLabel": "12.09 19:36:25",
+      "postedAt": "2026-12-09T19:36:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:36:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1698394,7 +1698453,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-09T19:33:11+09:00"
+      "slowAt": "2026-12-09T19:36:32+09:00"
     },
     "ig": {
       "doneIds": [
@@ -1729492,7 +1729551,8 @@
         "6750359",
         "6750367",
         "6750370",
-        "6750377"
+        "6750377",
+        "6750382"
       ]
     },
     "blind": {
