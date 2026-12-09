@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T04:35:29+00:00",
+  "updatedAt": "2026-12-09T04:36:29+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1670663,6 +1670663,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T04:35:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 181276,
+      "source": "dc",
+      "externalId": "cmt-11090123",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "리섭이랑 오이지 순자랑 존똑이란 글도 썰림 ㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749282&page=5#cmt_11090123",
+      "postedLabel": "12.09 11:48:59",
+      "postedAt": "2026-12-09T11:48:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T04:36:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 181277,
+      "source": "dc",
+      "externalId": "cmt-11090328",
+      "title": "삼일한순자년은 까야제맛",
+      "excerpt": "순자가 착하다 순자 편이 아님",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749441&page=2#cmt_11090328",
+      "postedLabel": "12.09 12:50:37",
+      "postedAt": "2026-12-09T12:50:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T04:36:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 181278,
+      "source": "dc",
+      "externalId": "6749550",
+      "title": "순천지들은 다 빵셔틀 출신인가?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "186.247",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749550&page=1",
+      "postedLabel": "13:35",
+      "postedAt": "2026-12-09T13:35:43+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T04:36:29+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1670847,7 +1670906,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T13:33:11+09:00"
+      "slowAt": "2026-12-09T13:36:12+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1701547,6 +1701606,7 @@
         "6749270",
         "6749271",
         "6749279",
+        "6749282",
         "6749283",
         "6749286",
         "6749287",
@@ -1701593,6 +1701653,7 @@
         "6749437",
         "6749439",
         "6749440",
+        "6749441",
         "6749442",
         "6749448",
         "6749450",
