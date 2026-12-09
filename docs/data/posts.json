@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T11:47:29+00:00",
+  "updatedAt": "2026-12-09T11:49:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1703510,6 +1703510,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T11:47:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 182961,
+      "source": "dc",
+      "externalId": "cmt-11091791",
+      "title": "https://m.dcinside.com/board/iamsolo/6220702 당시 글",
+      "excerpt": "저팔계 카톡까고 더 개같이 까였는데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750416&page=3#cmt_11091791",
+      "postedLabel": "12.09 19:55:28",
+      "postedAt": "2026-12-09T19:55:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T11:49:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182962,
+      "source": "dc",
+      "externalId": "6750536",
+      "title": "리섭 안 좋아하는데 이번 영상 내용은 완벽하네",
+      "excerpt": "",
+      "author": "HungryGhost",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750536&page=1",
+      "postedLabel": "20:48",
+      "postedAt": "2026-12-09T20:48:28+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T11:49:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182963,
+      "source": "dc",
+      "externalId": "6750537",
+      "title": "하필 묻은게 리섭 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750537&page=1",
+      "postedLabel": "20:48",
+      "postedAt": "2026-12-09T20:48:40+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T11:49:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182964,
+      "source": "dc",
+      "externalId": "6750538",
+      "title": "비주류 변호사 신혼여행 중 리섭동영상",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750538&page=1",
+      "postedLabel": "20:48",
+      "postedAt": "2026-12-09T20:48:51+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T11:49:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182965,
+      "source": "dc",
+      "externalId": "cmt-11091972",
+      "title": "기운이 섬뜩",
+      "excerpt": "a4냥이",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750535&page=1#cmt_11091972",
+      "postedLabel": "12.09 20:48:59",
+      "postedAt": "2026-12-09T20:48:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T11:49:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1703694,7 +1703791,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T20:45:29+09:00"
+      "slowAt": "2026-12-09T20:49:12+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1734745,6 +1734842,7 @@
         "6750410",
         "6750411",
         "6750414",
+        "6750416",
         "6750419",
         "6750425",
         "6750428",
@@ -1734765,7 +1734863,8 @@
         "6750519",
         "6750523",
         "6750528",
-        "6750533"
+        "6750533",
+        "6750535"
       ]
     },
     "blind": {
