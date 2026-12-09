@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T10:27:54+00:00",
+  "updatedAt": "2026-12-09T10:28:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1697343,6 +1697343,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T10:27:54+00:00",
       "isSeed": false
+    },
+    {
+      "id": 182645,
+      "source": "dc",
+      "externalId": "6750362",
+      "title": "영신에 법률자문받으러 몰려간거지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750362&page=1",
+      "postedLabel": "19:27",
+      "postedAt": "2026-12-09T19:27:47+09:00",
+      "views": 6,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:28:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182646,
+      "source": "dc",
+      "externalId": "6750363",
+      "title": "34 영호가 서울 살았으면??",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750363&page=1",
+      "postedLabel": "19:27",
+      "postedAt": "2026-12-09T19:27:51+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:28:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182647,
+      "source": "dc",
+      "externalId": "6750364",
+      "title": "원래 회사든 어디든 괴롭혀놓고 자긴억울하다함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750364&page=1",
+      "postedLabel": "19:27",
+      "postedAt": "2026-12-09T19:27:59+09:00",
+      "views": 6,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:28:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182648,
+      "source": "dc",
+      "externalId": "cmt-11091664",
+      "title": "몸서리까지 치네 그렇게 싫은데 저방엔 왜 들어가서 ㅈㄹ",
+      "excerpt": "순자 매너없네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750359&page=1#cmt_11091664",
+      "postedLabel": "12.09 19:28:27",
+      "postedAt": "2026-12-09T19:28:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:28:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1697527,7 +1697604,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T19:25:17+09:00"
+      "slowAt": "2026-12-09T19:28:37+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1728547,7 +1728624,8 @@
         "6750336",
         "6750338",
         "6750350",
-        "6750352"
+        "6750352",
+        "6750359"
       ]
     },
     "blind": {
