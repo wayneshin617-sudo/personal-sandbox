@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T12:34:23+00:00",
+  "updatedAt": "2026-12-09T12:35:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1707546,6 +1707546,64 @@
       "firstSeenAt": "2026-12-09T12:34:23+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 183169,
+      "source": "dc",
+      "externalId": "6750668",
+      "title": "나도 그 스타하는 여배우랑 결혼하고 싶더라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750668&page=1",
+      "postedLabel": "21:34",
+      "postedAt": "2026-12-09T21:34:34+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T12:35:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 183170,
+      "source": "dc",
+      "externalId": "cmt-11092126",
+      "title": "매력이지",
+      "excerpt": "근데 ㄹㅇ 배슬기는 왜 리섭이랑 결혼한 거임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750662&page=1#cmt_11092126",
+      "postedLabel": "12.09 21:35:01",
+      "postedAt": "2026-12-09T21:35:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T12:35:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 183171,
+      "source": "dc",
+      "externalId": "6750669",
+      "title": "파묘는 파묘대로 하고 유튜버 탈세신고는 신고대로 가즈아",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750669&page=1",
+      "postedLabel": "21:35",
+      "postedAt": "2026-12-09T21:35:05+09:00",
+      "views": 12,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T12:35:51+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1707730,7 +1707788,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T21:32:38+09:00"
+      "slowAt": "2026-12-09T21:35:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1738833,7 +1738891,8 @@
         "6750640",
         "6750650",
         "6750656",
-        "6750660"
+        "6750660",
+        "6750662"
       ]
     },
     "blind": {
