@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T10:54:41+00:00",
+  "updatedAt": "2026-12-09T10:55:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1699588,6 +1699588,66 @@
       "firstSeenAt": "2026-12-09T10:54:41+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 182760,
+      "source": "dc",
+      "externalId": "cmt-11091518",
+      "title": "인생 독고다이임",
+      "excerpt": "옥팔계는 나머지 글로리들한테 손절임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750298&page=3#cmt_11091518",
+      "postedLabel": "12.09 19:00:24",
+      "postedAt": "2026-12-09T19:00:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:55:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182761,
+      "source": "dc",
+      "externalId": "cmt-11091787",
+      "title": "너도 반백살이 넘었구나 나 중딩때 배운거다",
+      "excerpt": "사람들은 근묵자흑이 뭔지 모르나?s",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.152",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750425&page=1#cmt_11091787",
+      "postedLabel": "12.09 19:54:42",
+      "postedAt": "2026-12-09T19:54:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:55:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182762,
+      "source": "dc",
+      "externalId": "cmt-11091789",
+      "title": "순자같은 년은 피해야지",
+      "excerpt": "사람들은 근묵자흑이 뭔지 모르나?s",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.152",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750425&page=1#cmt_11091789",
+      "postedLabel": "12.09 19:54:53",
+      "postedAt": "2026-12-09T19:54:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:55:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1699772,7 +1699832,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T19:52:00+09:00"
+      "slowAt": "2026-12-09T19:55:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1730786,6 +1730846,7 @@
         "6750292",
         "6750293",
         "6750296",
+        "6750298",
         "6750302",
         "6750303",
         "6750307",
@@ -1730813,7 +1730874,8 @@
         "6750410",
         "6750411",
         "6750414",
-        "6750419"
+        "6750419",
+        "6750425"
       ]
     },
     "blind": {
