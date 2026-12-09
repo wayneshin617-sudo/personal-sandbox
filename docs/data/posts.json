@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T10:47:58+00:00",
+  "updatedAt": "2026-12-09T10:48:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1698961,6 +1698961,122 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T10:47:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 182728,
+      "source": "dc",
+      "externalId": "cmt-11091505",
+      "title": "적어도 와꾸는 빻는 누구보다는 신뢰감",
+      "excerpt": "근데 이 아저씨는 주류냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750287&page=3#cmt_11091505",
+      "postedLabel": "12.09 18:56:56",
+      "postedAt": "2026-12-09T18:56:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:48:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182729,
+      "source": "dc",
+      "externalId": "6750411",
+      "title": "34 현숙 자소때는 일본장거리 갈 수 있는것처럼 얘기하던데?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.108",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750411&page=1",
+      "postedLabel": "19:48",
+      "postedAt": "2026-12-09T19:48:07+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:48:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182730,
+      "source": "dc",
+      "externalId": "6750412",
+      "title": "근데 보험 영수랑 남사친 순자가 결혼한 거임?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750412&page=1",
+      "postedLabel": "19:48",
+      "postedAt": "2026-12-09T19:48:13+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:48:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182731,
+      "source": "dc",
+      "externalId": "6750413",
+      "title": "나뮤경리기사",
+      "excerpt": "",
+      "author": "ㅁㅁ",
+      "company": "",
+      "ip": "211.244",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750413&page=1",
+      "postedLabel": "19:48",
+      "postedAt": "2026-12-09T19:48:16+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:48:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182732,
+      "source": "dc",
+      "externalId": "cmt-11091753",
+      "title": "전혀",
+      "excerpt": "팔계 카톡원본 공개후 밝혀진 사실",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750410&page=1#cmt_11091753",
+      "postedLabel": "12.09 19:48:36",
+      "postedAt": "2026-12-09T19:48:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:48:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182733,
+      "source": "dc",
+      "externalId": "6750414",
+      "title": "최초로 여출이 1명도 참석안한 라방이 될수도있겠네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750414&page=1",
+      "postedLabel": "19:48",
+      "postedAt": "2026-12-09T19:48:39+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:48:58+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1699145,7 +1699261,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T19:45:21+09:00"
+      "slowAt": "2026-12-09T19:48:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1730153,6 +1730269,7 @@
         "6750284",
         "6750285",
         "6750286",
+        "6750287",
         "6750291",
         "6750292",
         "6750293",
@@ -1730179,7 +1730296,8 @@
         "6750393",
         "6750396",
         "6750397",
-        "6750408"
+        "6750408",
+        "6750410"
       ]
     },
     "blind": {
