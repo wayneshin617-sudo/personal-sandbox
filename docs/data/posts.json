@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T10:46:48+00:00",
+  "updatedAt": "2026-12-09T10:47:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1698903,6 +1698903,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T10:46:48+00:00",
       "isSeed": false
+    },
+    {
+      "id": 182725,
+      "source": "dc",
+      "externalId": "cmt-11091748",
+      "title": "알아서 고소하겠지 니걱정이나 해",
+      "excerpt": "아니 지금신행갈때임??3천개 댓글 고소해야지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750408&page=1#cmt_11091748",
+      "postedLabel": "12.09 19:47:06",
+      "postedAt": "2026-12-09T19:47:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:47:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182726,
+      "source": "dc",
+      "externalId": "6750409",
+      "title": "근데 궁금한데 병풍 이걸로 고소가 됨?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750409&page=1",
+      "postedLabel": "19:47",
+      "postedAt": "2026-12-09T19:47:24+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:47:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182727,
+      "source": "dc",
+      "externalId": "6750410",
+      "title": "팔계 카톡원본 공개후 밝혀진 사실",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750410&page=1",
+      "postedLabel": "19:47",
+      "postedAt": "2026-12-09T19:47:41+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T10:47:58+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -1730120,7 +1730178,8 @@
         "6750389",
         "6750393",
         "6750396",
-        "6750397"
+        "6750397",
+        "6750408"
       ]
     },
     "blind": {
