@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T02:00:01+00:00",
+  "updatedAt": "2026-12-09T02:01:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1660720,6 +1660720,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T02:00:01+00:00",
       "isSeed": false
+    },
+    {
+      "id": 180765,
+      "source": "dc",
+      "externalId": "6749213",
+      "title": "이 짤은 3대 굴욕짤 들어갈만 함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749213&page=1",
+      "postedLabel": "10:59",
+      "postedAt": "2026-12-09T10:59:45+09:00",
+      "views": 13,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:01:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180766,
+      "source": "dc",
+      "externalId": "6749214",
+      "title": "영철이 저 멘트는 영자가 진짜 무서운거임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749214&page=1",
+      "postedLabel": "10:59",
+      "postedAt": "2026-12-09T10:59:52+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-09T02:01:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 180767,
+      "source": "dc",
+      "externalId": "cmt-11089987",
+      "title": "둘다 비정상",
+      "excerpt": "영철이 저 멘트는 영자가 진짜 무서운거임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "61.85",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6749214&page=1#cmt_11089987",
+      "postedLabel": "12.09 11:00:25",
+      "postedAt": "2026-12-09T11:00:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T02:01:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1691563,7 +1691621,8 @@
         "6749203",
         "6749208",
         "6749209",
-        "6749211"
+        "6749211",
+        "6749214"
       ]
     },
     "blind": {
