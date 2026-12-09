@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T20:51:53+00:00",
+  "updatedAt": "2026-12-09T20:53:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2045574,6 +2045574,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T20:51:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 200805,
+      "source": "dc",
+      "externalId": "cmt-11095798",
+      "title": "영처리가 없어서그래",
+      "excerpt": "34기 솔리는 노잼이네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.245",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763528&page=2#cmt_11095798",
+      "postedLabel": "12.10 05:01:08",
+      "postedAt": "2026-12-10T05:01:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T20:53:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200806,
+      "source": "dc",
+      "externalId": "cmt-11095871",
+      "title": "헤어진건지, 둘이 알아보다가 헤어진건지 자세한 사유는 안 밝혔음. 아마도 사귀지도 않았을듯 거리때문에",
+      "excerpt": "영호 현숙 왜 헤어졌데?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763587&page=1#cmt_11095871",
+      "postedLabel": "12.10 05:52:15",
+      "postedAt": "2026-12-10T05:52:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T20:53:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200807,
+      "source": "dc",
+      "externalId": "6763590",
+      "title": "영자는 영철도 사귄걸로 칠걸? ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "146.70",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763590&page=1",
+      "postedLabel": "05:52",
+      "postedAt": "2026-12-10T05:52:46+09:00",
+      "views": 11,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T20:53:44+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2045685,7 +2045744,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-10T05:49:44+09:00"
+      "slowAt": "2026-12-10T05:53:25+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2078003,6 +2078062,7 @@
         "6763522",
         "6763524",
         "6763526",
+        "6763528",
         "6763532",
         "6763533",
         "6763535",
@@ -2078017,7 +2078077,8 @@
         "6763574",
         "6763581",
         "6763583",
-        "6763586"
+        "6763586",
+        "6763587"
       ]
     },
     "blind": {
