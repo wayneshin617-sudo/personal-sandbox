@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T19:49:19+00:00",
+  "updatedAt": "2026-12-09T19:50:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2042254,6 +2042254,85 @@
       "firstSeenAt": "2026-12-09T19:49:19+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 200636,
+      "source": "qoo",
+      "externalId": "cmt-4432978489",
+      "title": "나도 솔직히 영자 호감은 아닌데 영철이랑 엮이면 다 욕 먹는거 같음..",
+      "excerpt": "영철 말 애매하게 해서 또 온갖 데서 영자 욕 먹고 있네;",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4432974034#4432978489",
+      "postedLabel": "",
+      "postedAt": "2026-12-10T03:49:58+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:50:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200637,
+      "source": "blind",
+      "externalId": "cmt-464716711",
+      "title": "그니까 나도 보고 싶은데 흑흑",
+      "excerpt": "오늘 라방 왜 안올려주냐",
+      "author": "“******",
+      "company": "NEXON",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A4%EB%8A%98-%EB%9D%BC%EB%B0%A9-%EC%99%9C-%EC%95%88%EC%98%AC%EB%A0%A4%EC%A3%BC%EB%83%90-7rm0xc0l#464716711",
+      "postedLabel": "32분",
+      "postedAt": "2026-12-10T04:18:22+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:50:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200638,
+      "source": "dc",
+      "externalId": "6763524",
+      "title": "운용업도 아니고 해외지사 전산실이면 큰 의미없지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "180.80",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763524&page=1",
+      "postedLabel": "04:49",
+      "postedAt": "2026-12-10T04:49:57+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-09T19:50:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 200639,
+      "source": "dc",
+      "externalId": "cmt-11095773",
+      "title": "여기에 병신들은 1억 9천이라고 개소리하는 새끼들 존나 많다 ㅋㅋ",
+      "excerpt": "운용업도 아니고 해외지사 전산실이면 큰 의미없지",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763524&page=1#cmt_11095773",
+      "postedLabel": "12.10 04:50:14",
+      "postedAt": "2026-12-10T04:50:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T19:50:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2042438,7 +2042517,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-10T04:47:40+09:00"
+      "slowAt": "2026-12-10T04:50:22+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2074661,7 +2074740,8 @@
         "6763514",
         "6763515",
         "6763518",
-        "6763519"
+        "6763519",
+        "6763524"
       ]
     },
     "blind": {
