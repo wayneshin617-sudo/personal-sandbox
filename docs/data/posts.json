@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T23:12:20+00:00",
+  "updatedAt": "2026-12-09T23:13:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2053559,6 +2053559,103 @@
       "firstSeenAt": "2026-12-09T23:12:20+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 201212,
+      "source": "dc",
+      "externalId": "cmt-11096192",
+      "title": "자업자득",
+      "excerpt": "옥팔계냄새 안빠져서 힘들어하는 남자",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.123",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763671&page=2#cmt_11096192",
+      "postedLabel": "12.10 08:05:25",
+      "postedAt": "2026-12-10T08:05:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T23:13:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 201213,
+      "source": "dc",
+      "externalId": "cmt-11096215",
+      "title": "잘 낚네...",
+      "excerpt": "영철 현여친 있는데ㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.195",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763744&page=1#cmt_11096215",
+      "postedLabel": "12.10 08:12:05",
+      "postedAt": "2026-12-10T08:12:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T23:13:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 201214,
+      "source": "dc",
+      "externalId": "6763746",
+      "title": "34기 라방 수익 12만9천원",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763746&page=1",
+      "postedLabel": "08:12",
+      "postedAt": "2026-12-10T08:12:25+09:00",
+      "views": 38,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T23:13:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 201215,
+      "source": "dc",
+      "externalId": "6763747",
+      "title": "영철 존나 잘생겻네 ㅅㅂ ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763747&page=1",
+      "postedLabel": "08:12",
+      "postedAt": "2026-12-10T08:12:36+09:00",
+      "views": 46,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T23:13:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 201216,
+      "source": "dc",
+      "externalId": "6763748",
+      "title": "영호 막판 거짓말 보니까 이제야 인간답네 ㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763748&page=1",
+      "postedLabel": "08:13",
+      "postedAt": "2026-12-10T08:13:00+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T23:13:41+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2053743,7 +2053840,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-10T08:10:40+09:00"
+      "slowAt": "2026-12-10T08:13:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2086057,6 +2086154,7 @@
         "6763651",
         "6763665",
         "6763669",
+        "6763671",
         "6763673",
         "6763676",
         "6763679",
@@ -2086087,7 +2086185,8 @@
         "6763733",
         "6763735",
         "6763740",
-        "6763742"
+        "6763742",
+        "6763744"
       ]
     },
     "blind": {
