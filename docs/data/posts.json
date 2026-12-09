@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T21:12:48+00:00",
+  "updatedAt": "2026-12-09T21:13:57+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2046620,6 +2046620,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T21:12:48+00:00",
       "isSeed": false
+    },
+    {
+      "id": 200858,
+      "source": "dc",
+      "externalId": "6763606",
+      "title": "영철이 현숙 아니면 나머진 다 만날수 있단거 사과할줄 알았거든",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "59.15",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763606&page=1",
+      "postedLabel": "06:12",
+      "postedAt": "2026-12-10T06:12:31+09:00",
+      "views": 22,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-09T21:13:57+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 200859,
+      "source": "dc",
+      "externalId": "cmt-11095913",
+      "title": "팩트니까",
+      "excerpt": "영철이 현숙 아니면 나머진 다 만날수 있단거 사과할줄 알았거든",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763606&page=1#cmt_11095913",
+      "postedLabel": "12.10 06:13:05",
+      "postedAt": "2026-12-10T06:13:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T21:13:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 200860,
+      "source": "dc",
+      "externalId": "cmt-11095914",
+      "title": "ㄹㅇㅋㅋ",
+      "excerpt": "현숙 아마 어장안에 있던놈 하나 골랐을듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6763602&page=1#cmt_11095914",
+      "postedLabel": "12.10 06:13:28",
+      "postedAt": "2026-12-10T06:13:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T21:13:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2046731,7 +2046790,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-10T06:10:22+09:00"
+      "slowAt": "2026-12-10T06:13:40+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2079075,7 +2079134,9 @@
         "6763594",
         "6763597",
         "6763598",
-        "6763601"
+        "6763601",
+        "6763602",
+        "6763606"
       ]
     },
     "blind": {
