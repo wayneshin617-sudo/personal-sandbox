@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-09T08:39:53+00:00",
+  "updatedAt": "2026-12-09T08:41:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -1690349,6 +1690349,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-09T08:39:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 182287,
+      "source": "qoo",
+      "externalId": "cmt-4432458969",
+      "title": "@26 222어장인지도 모르겠음......ㅋㅋㅋ진짜 저런 소리 듣고도 좋다고 하는 거가 귀막고있는 거 아녀?",
+      "excerpt": "오늘꺼도 재밌겠닼ㅋㅋㅋ(예고 짤)",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4432158783#4432458969",
+      "postedLabel": "",
+      "postedAt": "2026-12-09T16:40:50+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:41:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182288,
+      "source": "dc",
+      "externalId": "cmt-11090946",
+      "title": "찐 똑똑하면 아예 고소를 안당함",
+      "excerpt": "리섭안티들은 모지란 친구들이 많노",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750020&page=3#cmt_11090946",
+      "postedLabel": "12.09 16:46:40",
+      "postedAt": "2026-12-09T16:46:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:41:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 182289,
+      "source": "dc",
+      "externalId": "6750152",
+      "title": "순천지들 전문직 빈공간드립 존나웃기다ㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750152&page=1",
+      "postedLabel": "17:39",
+      "postedAt": "2026-12-09T17:39:38+09:00",
+      "views": 12,
+      "recommends": 3,
+      "comments": 1,
+      "firstSeenAt": "2026-12-09T08:41:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182290,
+      "source": "dc",
+      "externalId": "6750153",
+      "title": "누구돌아가셨냐? 웃어라 초상집이야? 옥순아",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750153&page=1",
+      "postedLabel": "17:40",
+      "postedAt": "2026-12-09T17:40:18+09:00",
+      "views": 5,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:41:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 182291,
+      "source": "dc",
+      "externalId": "cmt-11091204",
+      "title": "공간자체가 없지",
+      "excerpt": "순천지들 전문직 빈공간드립 존나웃기다ㅋㅋㅋㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6750152&page=1#cmt_11091204",
+      "postedLabel": "12.09 17:41:07",
+      "postedAt": "2026-12-09T17:41:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-09T08:41:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -1690533,7 +1690631,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-09T17:37:54+09:00"
+      "slowAt": "2026-12-09T17:41:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -1721465,6 +1721563,7 @@
         "6750004",
         "6750006",
         "6750011",
+        "6750020",
         "6750025",
         "6750032",
         "6750036",
@@ -1721485,7 +1721584,8 @@
         "6750123",
         "6750124",
         "6750137",
-        "6750145"
+        "6750145",
+        "6750152"
       ]
     },
     "blind": {
