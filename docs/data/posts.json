@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T23:02:04+00:00",
+  "updatedAt": "2026-12-10T23:03:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2223455,6 +2223455,45 @@
       "firstSeenAt": "2026-12-10T23:02:04+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 209916,
+      "source": "dc",
+      "externalId": "cmt-11102362",
+      "title": "현커는 아니고 여친있대",
+      "excerpt": "1영호 현커임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768281&page=1#cmt_11102362",
+      "postedLabel": "12.11 08:02:42",
+      "postedAt": "2026-12-11T08:02:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T23:03:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 209917,
+      "source": "dc",
+      "externalId": "6768283",
+      "title": "갤주 벌써 보고싶노",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.127",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768283&page=1",
+      "postedLabel": "08:03",
+      "postedAt": "2026-12-11T08:03:07+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T23:03:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2223566,7 +2223605,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T08:00:29+09:00"
+      "slowAt": "2026-12-11T08:03:13+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2257433,7 +2257472,8 @@
         "6768269",
         "6768271",
         "6768273",
-        "6768276"
+        "6768276",
+        "6768281"
       ]
     },
     "blind": {
