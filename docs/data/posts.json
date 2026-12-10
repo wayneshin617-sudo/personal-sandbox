@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T15:26:51+00:00",
+  "updatedAt": "2026-12-10T15:27:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2207094,6 +2207094,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-10T15:26:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 209073,
+      "source": "dc",
+      "externalId": "6767563",
+      "title": "라방 시청자가 어제의 10% 수준도 안되네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.160",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767563&page=1",
+      "postedLabel": "00:26",
+      "postedAt": "2026-12-11T00:26:57+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T15:27:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209074,
+      "source": "dc",
+      "externalId": "cmt-11101447",
+      "title": "얼굴은 나아졌는데 표정이 풀죽었던데",
+      "excerpt": "34영철 어제 얼굴 흙빛인거",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767556&page=1#cmt_11101447",
+      "postedLabel": "12.11 00:27:07",
+      "postedAt": "2026-12-11T00:27:07+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T15:27:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 209075,
+      "source": "blind",
+      "externalId": "cmt-464854257",
+      "title": "ㄴㄴ 이건 아님. 이제까지 병풍이었던 의사가 얼마나 많았는데..",
+      "excerpt": "이번 나쏠 보면서 또 한번 느낀건",
+      "author": "!*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9D%B4%EB%B2%88-%EB%82%98%EC%8F%A0-%EB%B3%B4%EB%A9%B4%EC%84%9C-%EB%98%90-%ED%95%9C%EB%B2%88-%EB%8A%90%EB%82%80%EA%B1%B4-ay1udct3#464854257",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-11T00:27:34+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T15:27:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2207278,7 +2207337,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T00:24:27+09:00"
+      "slowAt": "2026-12-11T00:27:34+09:00"
     },
     "dc": {
       "doneIds": [
