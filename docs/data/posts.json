@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T23:32:20+00:00",
+  "updatedAt": "2026-12-10T23:33:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2224295,6 +2224295,45 @@
       "firstSeenAt": "2026-12-10T23:32:20+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 209959,
+      "source": "dc",
+      "externalId": "cmt-11102367",
+      "title": "걍 애시당초 한국녀랑 연애할 상황이 아니다 그냥 홍보하러 나온거 같은데 ㅋㅋ",
+      "excerpt": "ㄹㅇ?데이트한번안하고 일본으로 토낌?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768249&page=2#cmt_11102367",
+      "postedLabel": "12.11 08:06:26",
+      "postedAt": "2026-12-11T08:06:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T23:33:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 209960,
+      "source": "dc",
+      "externalId": "6768303",
+      "title": "맹기상에게 간택될 여출 포인트",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768303&page=1",
+      "postedLabel": "08:32",
+      "postedAt": "2026-12-11T08:32:48+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T23:33:34+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2224479,7 +2224518,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T08:29:41+09:00"
+      "slowAt": "2026-12-11T08:33:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2258270,6 +2258309,7 @@
         "6768245",
         "6768246",
         "6768248",
+        "6768249",
         "6768253",
         "6768260",
         "6768264",
