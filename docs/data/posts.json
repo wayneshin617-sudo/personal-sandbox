@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T01:33:30+00:00",
+  "updatedAt": "2026-12-10T01:34:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2071959,6 +2071959,84 @@
       "firstSeenAt": "2026-12-10T01:33:30+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 202155,
+      "source": "dc",
+      "externalId": "cmt-11096721",
+      "title": "ㅇㅇ - dc App",
+      "excerpt": "흙철이 라방서 주눅든 이유가 이거냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6764007&page=4#cmt_11096721",
+      "postedLabel": "12.10 09:35:29",
+      "postedAt": "2026-12-10T09:35:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T01:34:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 202156,
+      "source": "dc",
+      "externalId": "6764208",
+      "title": "여자들이 용기내서 고백하면 그냥 받아줘라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.222",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6764208&page=1",
+      "postedLabel": "10:33",
+      "postedAt": "2026-12-10T10:33:20+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T01:34:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 202157,
+      "source": "dc",
+      "externalId": "cmt-11097034",
+      "title": "나갤러(183.103) 서로 알아보다가 끝난거지. 문신 보면 성욕도 없어질듯 ㅋㅋ 34영식 같은 에겐남은 ㅋㅋ",
+      "excerpt": "영식이 언제 헤어짐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6764198&page=1#cmt_11097034",
+      "postedLabel": "12.10 10:33:42",
+      "postedAt": "2026-12-10T10:33:42+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T01:34:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 202158,
+      "source": "dc",
+      "externalId": "6764209",
+      "title": "영식이는 봉사하고 템플스테이 다니는데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6764209&page=1",
+      "postedLabel": "10:33",
+      "postedAt": "2026-12-10T10:33:46+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T01:34:53+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2072143,7 +2072221,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-10T10:31:48+09:00"
+      "slowAt": "2026-12-10T10:34:34+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2104585,6 +2104663,7 @@
         "6764000",
         "6764005",
         "6764006",
+        "6764007",
         "6764014",
         "6764022",
         "6764023",
