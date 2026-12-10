@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T17:10:59+00:00",
+  "updatedAt": "2026-12-10T17:12:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2216485,6 +2216485,83 @@
       "firstSeenAt": "2026-12-10T17:10:59+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 209558,
+      "source": "dc",
+      "externalId": "6768020",
+      "title": "일녀랑 썸만 타봐도 겉속 다른건 알텐데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768020&page=1",
+      "postedLabel": "02:10",
+      "postedAt": "2026-12-11T02:10:49+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T17:12:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209559,
+      "source": "dc",
+      "externalId": "6768024",
+      "title": "난 반대임 이번만큼은 여출들 편들고 싶음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768024&page=1",
+      "postedLabel": "02:11",
+      "postedAt": "2026-12-11T02:11:18+09:00",
+      "views": 12,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T17:12:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209560,
+      "source": "dc",
+      "externalId": "6768025",
+      "title": "와 나 사람 잘본다고 생각했는데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.88",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768025&page=1",
+      "postedLabel": "02:11",
+      "postedAt": "2026-12-11T02:11:33+09:00",
+      "views": 9,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T17:12:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209561,
+      "source": "dc",
+      "externalId": "cmt-11101874",
+      "title": "재밌었다고? 최고의노잼특집이였는데 물론 외녀는 문제없음 남자가문제였지",
+      "excerpt": "외녀특집 재밌긴 했음 다음엔 나이 밸런스만 좀 맞춰 씨빌",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "61.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768012&page=1#cmt_11101874",
+      "postedLabel": "12.11 02:11:47",
+      "postedAt": "2026-12-11T02:11:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T17:12:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2216669,7 +2216746,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T02:09:22+09:00"
+      "slowAt": "2026-12-11T02:11:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2250355,6 +2250432,7 @@
         "6768007",
         "6768008",
         "6768011",
+        "6768012",
         "6768013"
       ]
     },
