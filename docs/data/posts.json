@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T00:51:52+00:00",
+  "updatedAt": "2026-12-10T00:53:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2067413,6 +2067413,63 @@
       "firstSeenAt": "2026-12-10T00:51:52+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 201921,
+      "source": "dc",
+      "externalId": "6764077",
+      "title": "34영자 블라인드에 이런글쓸듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "119.192",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6764077&page=1",
+      "postedLabel": "09:51",
+      "postedAt": "2026-12-10T09:51:59+09:00",
+      "views": 22,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T00:53:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 201922,
+      "source": "dc",
+      "externalId": "6764078",
+      "title": "영자는 이제 불쾌하더라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6764078&page=1",
+      "postedLabel": "09:52",
+      "postedAt": "2026-12-10T09:52:05+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T00:53:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 201923,
+      "source": "dc",
+      "externalId": "6764079",
+      "title": "영철이가 ㄹㅇ 보살인데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6764079&page=1",
+      "postedLabel": "09:52",
+      "postedAt": "2026-12-10T09:52:13+09:00",
+      "views": 13,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T00:53:03+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2067597,7 +2067654,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-10T09:49:23+09:00"
+      "slowAt": "2026-12-10T09:52:44+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2100034,7 +2100091,8 @@
         "6764052",
         "6764056",
         "6764067",
-        "6764070"
+        "6764070",
+        "6764076"
       ]
     },
     "blind": {
