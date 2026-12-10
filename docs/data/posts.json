@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T17:14:27+00:00",
+  "updatedAt": "2026-12-10T17:15:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2216662,6 +2216662,63 @@
       "firstSeenAt": "2026-12-10T17:14:27+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 209567,
+      "source": "dc",
+      "externalId": "6768033",
+      "title": "작약은 다시봤으면 좋겠네 호감인데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "61.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768033&page=1",
+      "postedLabel": "02:14",
+      "postedAt": "2026-12-11T02:14:25+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T17:15:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209568,
+      "source": "dc",
+      "externalId": "6768035",
+      "title": "라방 참석도 일본인의 특성을 잘 보여준거임 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768035&page=1",
+      "postedLabel": "02:14",
+      "postedAt": "2026-12-11T02:14:39+09:00",
+      "views": 17,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T17:15:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209569,
+      "source": "dc",
+      "externalId": "6768036",
+      "title": "도태핝남들은 그냥 응우엔이 딱 어울림",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.62",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768036&page=1",
+      "postedLabel": "02:15",
+      "postedAt": "2026-12-11T02:15:14+09:00",
+      "views": 0,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-10T17:15:41+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2216846,7 +2216903,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T02:11:54+09:00"
+      "slowAt": "2026-12-11T02:15:22+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2250535,7 +2250592,9 @@
         "6768012",
         "6768013",
         "6768024",
-        "6768025"
+        "6768025",
+        "6768031",
+        "6768036"
       ]
     },
     "blind": {
