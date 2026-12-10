@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T22:08:23+00:00",
+  "updatedAt": "2026-12-10T22:09:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2222618,6 +2222618,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-10T22:08:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 209873,
+      "source": "dc",
+      "externalId": "cmt-11102239",
+      "title": "짭 드래곤 닮았는데",
+      "excerpt": "영철이가 30댄데도 손떤이유",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.122",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768210&page=1#cmt_11102239",
+      "postedLabel": "12.11 06:42:48",
+      "postedAt": "2026-12-11T06:42:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T22:09:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 209874,
+      "source": "dc",
+      "externalId": "cmt-11102264",
+      "title": "예전에 말실수 여러번 해서 나락간 여자연예인이랑 동명이인이네",
+      "excerpt": "나솔 남자출연자 이름이 하연수 ㄷㄷ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768260&page=1#cmt_11102264",
+      "postedLabel": "12.11 07:08:21",
+      "postedAt": "2026-12-11T07:08:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T22:09:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2222802,7 +2222842,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T07:05:40+09:00"
+      "slowAt": "2026-12-11T07:09:04+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2256578,6 +2256618,7 @@
         "6768203",
         "6768204",
         "6768205",
+        "6768210",
         "6768214",
         "6768217",
         "6768223",
@@ -2256588,7 +2256629,8 @@
         "6768245",
         "6768246",
         "6768248",
-        "6768253"
+        "6768253",
+        "6768260"
       ]
     },
     "blind": {
