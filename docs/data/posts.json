@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T19:13:33+00:00",
+  "updatedAt": "2026-12-10T19:14:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2220285,6 +2220285,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-10T19:13:33+00:00",
       "isSeed": false
+    },
+    {
+      "id": 209753,
+      "source": "dc",
+      "externalId": "cmt-11102132",
+      "title": "망도가 머임",
+      "excerpt": "왜놈 통수치는건 여전하네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "110.70",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768174&page=1#cmt_11102132",
+      "postedLabel": "12.11 04:13:45",
+      "postedAt": "2026-12-11T04:13:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T19:14:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2220469,7 +2220489,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T04:10:46+09:00"
+      "slowAt": "2026-12-11T04:14:13+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2254224,7 +2254244,8 @@
         "6768155",
         "6768156",
         "6768162",
-        "6768163"
+        "6768163",
+        "6768174"
       ]
     },
     "blind": {
