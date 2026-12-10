@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T17:40:35+00:00",
+  "updatedAt": "2026-12-10T17:42:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2218054,6 +2218054,124 @@
       "comments": null,
       "firstSeenAt": "2026-12-10T17:40:35+00:00",
       "isSeed": false
+    },
+    {
+      "id": 209639,
+      "source": "dc",
+      "externalId": "6768101",
+      "title": "16기영숙 34기영숙 친해지면어떨거같음?",
+      "excerpt": "",
+      "author": "종건준구",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768101&page=1",
+      "postedLabel": "02:40",
+      "postedAt": "2026-12-11T02:40:48+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-10T17:42:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209640,
+      "source": "dc",
+      "externalId": "6768102",
+      "title": "일본인들 회피형인거 모르냐?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.241",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768102&page=1",
+      "postedLabel": "02:40",
+      "postedAt": "2026-12-11T02:40:49+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": 3,
+      "firstSeenAt": "2026-12-10T17:42:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209641,
+      "source": "dc",
+      "externalId": "cmt-11101952",
+      "title": "이거 진짜임??",
+      "excerpt": "일본인들 회피형인거 모르냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768102&page=1#cmt_11101952",
+      "postedLabel": "12.11 02:41:14",
+      "postedAt": "2026-12-11T02:41:14+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T17:42:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 209642,
+      "source": "dc",
+      "externalId": "cmt-11101954",
+      "title": "둘이 눈이 닮음",
+      "excerpt": "16기영숙 34기영숙 친해지면어떨거같음?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "218.159",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768101&page=1#cmt_11101954",
+      "postedLabel": "12.11 02:41:37",
+      "postedAt": "2026-12-11T02:41:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T17:42:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 209643,
+      "source": "dc",
+      "externalId": "cmt-11101955",
+      "title": "한때 이걸로 일본 뉴스에도 나온 실제 현상임.",
+      "excerpt": "일본인들 회피형인거 모르냐?",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.241",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768102&page=1#cmt_11101955",
+      "postedLabel": "12.11 02:41:37",
+      "postedAt": "2026-12-11T02:41:37+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T17:42:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 209644,
+      "source": "dc",
+      "externalId": "cmt-11101956",
+      "title": "나갤러(211.241) 진짜 무섭노",
+      "excerpt": "일본인들 회피형인거 모르냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768102&page=1#cmt_11101956",
+      "postedLabel": "12.11 02:41:59",
+      "postedAt": "2026-12-11T02:41:59+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T17:42:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2218165,7 +2218283,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T02:38:30+09:00"
+      "slowAt": "2026-12-11T02:42:01+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2251947,7 +2252065,9 @@
         "6768084",
         "6768085",
         "6768089",
-        "6768092"
+        "6768092",
+        "6768101",
+        "6768102"
       ]
     },
     "blind": {
