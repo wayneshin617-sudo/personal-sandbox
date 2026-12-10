@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T16:35:03+00:00",
+  "updatedAt": "2026-12-10T16:36:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2213493,6 +2213493,103 @@
       "firstSeenAt": "2026-12-10T16:35:03+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 209403,
+      "source": "dc",
+      "externalId": "cmt-11101704",
+      "title": "원래 앞에서 센 애들이 속 구린건 없어 34영숙이 봐",
+      "excerpt": "여출중 그나마 진정성있던건 작약이였네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "39.121",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767853&page=1#cmt_11101704",
+      "postedLabel": "12.11 01:35:05",
+      "postedAt": "2026-12-11T01:35:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T16:36:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 209404,
+      "source": "dc",
+      "externalId": "6767856",
+      "title": "일녀가 답이다 이지랄하더니ㅋㅋㄱ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.62",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767856&page=1",
+      "postedLabel": "01:35",
+      "postedAt": "2026-12-11T01:35:13+09:00",
+      "views": 30,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T16:36:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209405,
+      "source": "dc",
+      "externalId": "cmt-11101705",
+      "title": "ㄹㅇ",
+      "excerpt": "레슬링은 앞으로 안 나왔으면",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767855&page=1#cmt_11101705",
+      "postedLabel": "12.11 01:35:13",
+      "postedAt": "2026-12-11T01:35:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T16:36:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 209406,
+      "source": "dc",
+      "externalId": "6767858",
+      "title": "망도 스토킹썰 처음만든새끼 개웃기네ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "61.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767858&page=1",
+      "postedLabel": "01:35",
+      "postedAt": "2026-12-11T01:35:48+09:00",
+      "views": 28,
+      "recommends": 4,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T16:36:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209407,
+      "source": "blind",
+      "externalId": "/kr/post/34-%EC%A0%95%EC%88%99-%EB%82%B4-%EC%8A%A4%ED%83%80%EC%9D%BC%EC%9D%B4%EC%95%BC-z11p55eq",
+      "title": "34 정숙 내 스타일이야",
+      "excerpt": "나솔땐 왜 나왔나 했는데 라방땐 완전 호감인데?",
+      "author": "마***",
+      "company": "삼성물산",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34-%EC%A0%95%EC%88%99-%EB%82%B4-%EC%8A%A4%ED%83%80%EC%9D%BC%EC%9D%B4%EC%95%BC-z11p55eq",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-11T01:36:22+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-10T16:36:39+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2213677,7 +2213774,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T01:33:04+09:00"
+      "slowAt": "2026-12-11T01:36:22+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2247321,7 +2247418,8 @@
         "6767835",
         "6767844",
         "6767850",
-        "6767853"
+        "6767853",
+        "6767855"
       ]
     },
     "blind": {
