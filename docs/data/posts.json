@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T13:37:19+00:00",
+  "updatedAt": "2026-12-10T13:38:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2190056,6 +2190056,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-10T13:37:19+00:00",
       "isSeed": false
+    },
+    {
+      "id": 208194,
+      "source": "dc",
+      "externalId": "cmt-11100981",
+      "title": "걍 방송에서 간본거 ㅋㅋ",
+      "excerpt": "현숙은 영호도 별루였나",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6766865&page=1#cmt_11100981",
+      "postedLabel": "12.10 22:37:08",
+      "postedAt": "2026-12-10T22:37:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T13:38:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 208195,
+      "source": "dc",
+      "externalId": "6766871",
+      "title": "깝치지 좀 마라 망도새끼야",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6766871&page=1",
+      "postedLabel": "22:37",
+      "postedAt": "2026-12-10T22:37:34+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T13:38:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 208196,
+      "source": "dc",
+      "externalId": "6766873",
+      "title": "작약 키도 크고 68kg정도 나갈듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6766873&page=1",
+      "postedLabel": "22:38",
+      "postedAt": "2026-12-10T22:38:01+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T13:38:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 208197,
+      "source": "dc",
+      "externalId": "6766874",
+      "title": "영철이 영자어머니 분량 챙겨드렸네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6766874&page=1",
+      "postedLabel": "22:38",
+      "postedAt": "2026-12-10T22:38:07+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T13:38:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2190240,7 +2190317,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-10T22:34:58+09:00"
+      "slowAt": "2026-12-10T22:38:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2223580,6 +2223657,7 @@
         "6766518",
         "6766520",
         "6766521",
+        "6766523",
         "6766525",
         "6766530",
         "6766531",
@@ -2223694,7 +2223772,8 @@
         "6766830",
         "6766839",
         "6766849",
-        "6766865"
+        "6766865",
+        "6766872"
       ]
     },
     "blind": {
