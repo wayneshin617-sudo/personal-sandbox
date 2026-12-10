@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T15:37:14+00:00",
+  "updatedAt": "2026-12-10T15:38:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2207699,6 +2207699,84 @@
       "firstSeenAt": "2026-12-10T15:37:14+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 209104,
+      "source": "dc",
+      "externalId": "cmt-11101191",
+      "title": "이제 시청자가 금지시켜야지",
+      "excerpt": "아이고 레슬러 또 나와야겠네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767198&page=8#cmt_11101191",
+      "postedLabel": "12.10 23:38:22",
+      "postedAt": "2026-12-10T23:38:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T15:38:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 209105,
+      "source": "dc",
+      "externalId": "cmt-11101297",
+      "title": "병신년아 왜 대답이없어 쫄튀했나 ㅋㅋ 노괴아줌마년 튀었노",
+      "excerpt": "근데 여기 글쓰는애들 노빠꾸네",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.71",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767206&page=8#cmt_11101297",
+      "postedLabel": "12.10 23:53:03",
+      "postedAt": "2026-12-10T23:53:03+09:00",
+      "views": null,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T15:38:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 209106,
+      "source": "dc",
+      "externalId": "6767595",
+      "title": "찬의타티스야 네임드되고싶어?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767595&page=1",
+      "postedLabel": "00:37",
+      "postedAt": "2026-12-11T00:37:00+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T15:38:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209107,
+      "source": "qoo",
+      "externalId": "4433899337",
+      "title": "현숙 인스타 구경 재밌다 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4433899337",
+      "postedLabel": "00:37",
+      "postedAt": "2026-12-11T00:37:00+09:00",
+      "views": 7,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T15:38:16+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2207810,7 +2207888,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T00:34:53+09:00"
+      "slowAt": "2026-12-11T00:38:01+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2241396,6 +2241474,7 @@
         "6767167",
         "6767178",
         "6767191",
+        "6767198",
         "6767206",
         "6767214",
         "6767215",
@@ -2241458,7 +2241537,8 @@
         "6767586",
         "6767588",
         "6767590",
-        "6767593"
+        "6767593",
+        "6767596"
       ]
     },
     "blind": {
@@ -2263312,7 +2263392,8 @@
         "4433857309",
         "4433862057",
         "4433884271",
-        "4433886094"
+        "4433886094",
+        "4433899337"
       ]
     },
     "keep": "v2",
