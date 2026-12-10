@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T16:04:12+00:00",
+  "updatedAt": "2026-12-10T16:05:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2210738,6 +2210738,122 @@
       "firstSeenAt": "2026-12-10T16:04:12+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 209260,
+      "source": "dc",
+      "externalId": "6767700",
+      "title": "성악이 왜 저래 신났노",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767700&page=1",
+      "postedLabel": "01:04",
+      "postedAt": "2026-12-11T01:04:01+09:00",
+      "views": 31,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-10T16:05:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209261,
+      "source": "dc",
+      "externalId": "cmt-11101612",
+      "title": "너는 진짜 병원 가봐라",
+      "excerpt": "원래 저주는 자기가 쓴대로 말한대로 고대로 당한대",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767697&page=1#cmt_11101612",
+      "postedLabel": "12.11 01:04:11",
+      "postedAt": "2026-12-11T01:04:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T16:05:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 209262,
+      "source": "dc",
+      "externalId": "cmt-11101613",
+      "title": "사랑의힘",
+      "excerpt": "성악이 왜 저래 신났노",
+      "author": "레브",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767700&page=1#cmt_11101613",
+      "postedLabel": "12.11 01:04:23",
+      "postedAt": "2026-12-11T01:04:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T16:05:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 209263,
+      "source": "dc",
+      "externalId": "6767701",
+      "title": "성악 한대맞을거같음 망도한테",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.245",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767701&page=1",
+      "postedLabel": "01:04",
+      "postedAt": "2026-12-11T01:04:34+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T16:05:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209264,
+      "source": "dc",
+      "externalId": "6767702",
+      "title": "한준호 장관시켜야되면 개추",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.220",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767702&page=1",
+      "postedLabel": "01:04",
+      "postedAt": "2026-12-11T01:04:40+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T16:05:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209265,
+      "source": "dc",
+      "externalId": "6767703",
+      "title": "망도=양원경+하주석 존똑이네 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767703&page=1",
+      "postedLabel": "01:04",
+      "postedAt": "2026-12-11T01:04:43+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T16:05:11+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2210922,7 +2211038,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T01:01:43+09:00"
+      "slowAt": "2026-12-11T01:04:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2244538,7 +2244654,9 @@
         "6767683",
         "6767690",
         "6767691",
-        "6767692"
+        "6767692",
+        "6767697",
+        "6767700"
       ]
     },
     "blind": {
