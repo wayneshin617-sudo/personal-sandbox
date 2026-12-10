@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T16:19:04+00:00",
+  "updatedAt": "2026-12-10T16:20:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2211834,6 +2211834,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-10T16:19:04+00:00",
       "isSeed": false
+    },
+    {
+      "id": 209317,
+      "source": "dc",
+      "externalId": "6767763",
+      "title": "만난지 100일 아직모른다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.245",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767763&page=1",
+      "postedLabel": "01:19",
+      "postedAt": "2026-12-11T01:19:00+09:00",
+      "views": 37,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T16:20:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209318,
+      "source": "dc",
+      "externalId": "cmt-11101663",
+      "title": "지가 뭐라도 된 양 점수 매기면서 착각속에 빠진듯",
+      "excerpt": "중매쟁이 그분은",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767761&page=1#cmt_11101663",
+      "postedLabel": "12.11 01:19:12",
+      "postedAt": "2026-12-11T01:19:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T16:20:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 209319,
+      "source": "dc",
+      "externalId": "6767765",
+      "title": "리섭 또 올리노ㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.65",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767765&page=1",
+      "postedLabel": "01:20",
+      "postedAt": "2026-12-11T01:20:10+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T16:20:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209320,
+      "source": "dc",
+      "externalId": "6767766",
+      "title": "갑자기 폭로 ???",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "115.21",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767766&page=1",
+      "postedLabel": "01:20",
+      "postedAt": "2026-12-11T01:20:19+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T16:20:40+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2212018,7 +2212095,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T01:17:12+09:00"
+      "slowAt": "2026-12-11T01:20:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2245646,7 +2245723,9 @@
         "6767734",
         "6767735",
         "6767737",
-        "6767757"
+        "6767747",
+        "6767757",
+        "6767761"
       ]
     },
     "blind": {
