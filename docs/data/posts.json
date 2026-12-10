@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T15:16:31+00:00",
+  "updatedAt": "2026-12-10T15:17:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2206068,6 +2206068,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-10T15:16:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 209020,
+      "source": "qoo",
+      "externalId": "4433884271",
+      "title": "옥순 상철한테 안말려들고 똑부러진거 닮고 싶다",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4433884271",
+      "postedLabel": "00:16",
+      "postedAt": "2026-12-11T00:16:00+09:00",
+      "views": 4,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T15:17:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209021,
+      "source": "dc",
+      "externalId": "6767513",
+      "title": "엄청 마니 안나왔네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767513&page=1",
+      "postedLabel": "00:16",
+      "postedAt": "2026-12-11T00:16:47+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T15:17:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209022,
+      "source": "dc",
+      "externalId": "6767516",
+      "title": "진지하게 맹기상 잘생긴거냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767516&page=1",
+      "postedLabel": "00:17",
+      "postedAt": "2026-12-11T00:17:14+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T15:17:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209023,
+      "source": "blind",
+      "externalId": "cmt-464852566",
+      "title": "너 진정성 없어? > 다른 사람한테 그냥 가 본거야? > 넌 나에게 진주였어.. > 내 세상이어줘서 고마웠다….",
+      "excerpt": "상철은 꺼드럭이 너무 심하다",
+      "author": "퇴*******",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%83%81%EC%B2%A0%EC%9D%80-%EA%BA%BC%EB%93%9C%EB%9F%AD%EC%9D%B4-%EB%84%88%EB%AC%B4-%EC%8B%AC%ED%95%98%EB%8B%A4-k0rjgq33#464852566",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-11T00:17:16+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T15:17:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2239801,7 +2239878,8 @@
         "6767481",
         "6767482",
         "6767502",
-        "6767505"
+        "6767505",
+        "6767509"
       ]
     },
     "blind": {
@@ -2261650,7 +2261728,8 @@
         "4433849569",
         "4433856687",
         "4433857309",
-        "4433862057"
+        "4433862057",
+        "4433884271"
       ]
     },
     "keep": "v2",
