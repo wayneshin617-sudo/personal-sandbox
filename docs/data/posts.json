@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T20:32:21+00:00",
+  "updatedAt": "2026-12-10T20:33:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2221410,6 +2221410,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-10T20:32:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 209811,
+      "source": "dc",
+      "externalId": "6768223",
+      "title": "맘에안들고 쎄하면 최종선택 하지말았어야지 일본할망구야",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768223&page=1",
+      "postedLabel": "05:32",
+      "postedAt": "2026-12-11T05:32:12+09:00",
+      "views": 17,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-10T20:33:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209812,
+      "source": "dc",
+      "externalId": "cmt-11102190",
+      "title": "망도니?",
+      "excerpt": "맘에안들고 쎄하면 최종선택 하지말았어야지 일본할망구야",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768223&page=1#cmt_11102190",
+      "postedLabel": "12.11 05:33:27",
+      "postedAt": "2026-12-11T05:33:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T20:33:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2221521,7 +2221560,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T05:30:24+09:00"
+      "slowAt": "2026-12-11T05:33:39+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2255363,7 +2255402,8 @@
         "6768191",
         "6768204",
         "6768205",
-        "6768214"
+        "6768214",
+        "6768223"
       ]
     },
     "blind": {
