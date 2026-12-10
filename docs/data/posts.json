@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T15:42:25+00:00",
+  "updatedAt": "2026-12-10T15:43:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2208227,6 +2208227,82 @@
       "firstSeenAt": "2026-12-10T15:42:25+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 209131,
+      "source": "dc",
+      "externalId": "6767610",
+      "title": "현숙은 입매때문인지 웃는게 참안이쁜듯",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "14.58",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767610&page=1",
+      "postedLabel": "00:42",
+      "postedAt": "2026-12-11T00:42:10+09:00",
+      "views": 32,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T15:43:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209132,
+      "source": "dc",
+      "externalId": "6767611",
+      "title": "1영호정도면 진지하게 백인한테도 먹힌다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "119.192",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767611&page=1",
+      "postedLabel": "00:42",
+      "postedAt": "2026-12-11T00:42:41+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T15:43:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209133,
+      "source": "dc",
+      "externalId": "6767612",
+      "title": "소고기 오마카세집 바가지 오지네..",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767612&page=1",
+      "postedLabel": "00:42",
+      "postedAt": "2026-12-11T00:42:49+09:00",
+      "views": 2,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T15:43:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209134,
+      "source": "dc",
+      "externalId": "6767613",
+      "title": "34영자 한의사라고 해봤자 별거 없자나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6767613&page=1",
+      "postedLabel": "00:42",
+      "postedAt": "2026-12-11T00:42:57+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T15:43:25+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2208411,7 +2208487,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T00:40:03+09:00"
+      "slowAt": "2026-12-11T00:43:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2241930,6 +2242006,7 @@
         "6767215",
         "6767252",
         "6767255",
+        "6767265",
         "6767267",
         "6767274",
         "6767317",
