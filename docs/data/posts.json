@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T01:17:31+00:00",
+  "updatedAt": "2026-12-10T01:19:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2070174,6 +2070174,44 @@
       "firstSeenAt": "2026-12-10T01:17:31+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 202063,
+      "source": "dc",
+      "externalId": "6764157",
+      "title": "영숙은 어떤 삶을 살아왔길래 무식함이 뚝뚝 떨어지냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6764157&page=1",
+      "postedLabel": "10:17",
+      "postedAt": "2026-12-10T10:17:17+09:00",
+      "views": 62,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T01:19:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 202064,
+      "source": "dc",
+      "externalId": "6764158",
+      "title": "남자가 다둥이면 여자는 외동으로 섭외하는게 낫지않냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6764158&page=1",
+      "postedLabel": "10:18",
+      "postedAt": "2026-12-10T10:18:10+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T01:19:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2070358,7 +2070396,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-10T10:15:31+09:00"
+      "slowAt": "2026-12-10T10:18:51+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2102783,6 +2102821,7 @@
         "6763931",
         "6763934",
         "6763939",
+        "6763941",
         "6763955",
         "6763963",
         "6763967",
