@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T23:25:13+00:00",
+  "updatedAt": "2026-12-10T23:26:30+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2224041,6 +2224041,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-10T23:25:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 209946,
+      "source": "dc",
+      "externalId": "cmt-11102405",
+      "title": "집사람이 서강준 좋아하는데...",
+      "excerpt": "영자가 좋아할 만함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768294&page=1#cmt_11102405",
+      "postedLabel": "12.11 08:25:15",
+      "postedAt": "2026-12-11T08:25:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T23:26:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2224225,7 +2224245,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T08:22:40+09:00"
+      "slowAt": "2026-12-11T08:26:11+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2258028,7 +2258048,8 @@
         "6768281",
         "6768284",
         "6768287",
-        "6768291"
+        "6768291",
+        "6768294"
       ]
     },
     "blind": {
