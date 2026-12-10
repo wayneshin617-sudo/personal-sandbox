@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T23:49:04+00:00",
+  "updatedAt": "2026-12-10T23:50:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2224627,6 +2224627,44 @@
       "firstSeenAt": "2026-12-10T23:49:04+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 209976,
+      "source": "qoo",
+      "externalId": "4433969686",
+      "title": "현숙 유투브도 하네 이거 링크 올려도 되는건가",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4433969686",
+      "postedLabel": "08:49",
+      "postedAt": "2026-12-11T08:49:00+09:00",
+      "views": 14,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T23:50:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209977,
+      "source": "dc",
+      "externalId": "6768313",
+      "title": "화제성없는 16영숙=34영숙",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768313&page=1",
+      "postedLabel": "08:50",
+      "postedAt": "2026-12-11T08:50:03+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T23:50:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2224738,7 +2224776,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T08:47:26+09:00"
+      "slowAt": "2026-12-11T08:50:29+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2280507,7 +2280545,9 @@
         "4433920232",
         "4433941868",
         "4433962591",
-        "4433966103"
+        "4433966103",
+        "4433969686",
+        "4433969881"
       ]
     },
     "keep": "v2",
