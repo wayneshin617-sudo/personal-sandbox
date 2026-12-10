@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T21:38:12+00:00",
+  "updatedAt": "2026-12-10T21:41:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2222325,6 +2222325,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-10T21:38:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 209858,
+      "source": "dc",
+      "externalId": "6768253",
+      "title": "쥐우성 아저씨 살쪘ㄴㅔ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.236",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768253&page=1",
+      "postedLabel": "06:40",
+      "postedAt": "2026-12-11T06:40:45+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T21:41:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 209859,
+      "source": "dc",
+      "externalId": "cmt-11102232",
+      "title": "아니야 코 성형티나.. 영자라서..",
+      "excerpt": "근데 영자 코성형했다는거 보니",
+      "author": "갈치얌ʕ••ʕ••ʔ",
+      "company": "",
+      "ip": "58.121",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768246&page=1#cmt_11102232",
+      "postedLabel": "12.11 06:40:53",
+      "postedAt": "2026-12-11T06:40:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T21:41:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2222436,7 +2222475,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T06:37:53+09:00"
+      "slowAt": "2026-12-11T06:41:06+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2256291,7 +2256330,8 @@
         "6768228",
         "6768231",
         "6768232",
-        "6768245"
+        "6768245",
+        "6768246"
       ]
     },
     "blind": {
