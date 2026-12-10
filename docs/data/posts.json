@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T06:28:06+00:00",
+  "updatedAt": "2026-12-10T06:29:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2120867,6 +2120867,103 @@
       "firstSeenAt": "2026-12-10T06:28:06+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 204657,
+      "source": "qoo",
+      "externalId": "cmt-4433347265",
+      "title": "본인이 말한거ㅋㅋ",
+      "excerpt": "새삼 팀옥순 나솔에 길이남을 명대사네",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4433336013#4433347265",
+      "postedLabel": "",
+      "postedAt": "2026-12-10T14:28:09+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T06:29:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 204658,
+      "source": "dc",
+      "externalId": "6765324",
+      "title": "솔정사 아지매 응원하는이유",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6765324&page=1",
+      "postedLabel": "15:27",
+      "postedAt": "2026-12-10T15:27:54+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T06:29:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 204659,
+      "source": "dc",
+      "externalId": "6765325",
+      "title": "영숙이랑 정희는 요리 안해봤음? 순자를 좀 배워라.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.201",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6765325&page=1",
+      "postedLabel": "15:27",
+      "postedAt": "2026-12-10T15:27:54+09:00",
+      "views": 19,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T06:29:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 204660,
+      "source": "dc",
+      "externalId": "cmt-11098571",
+      "title": "솔정사 아줌마 말이 틀릴말이 없지 ㅋㅋ 술집 나가서 돈 땡긴거야 ㅋㅋㅋ",
+      "excerpt": "인테리어 업체 월급 빤하지 않음?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6765323&page=1#cmt_11098571",
+      "postedLabel": "12.10 15:28:00",
+      "postedAt": "2026-12-10T15:28:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T06:29:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 204661,
+      "source": "qoo",
+      "externalId": "4433415454",
+      "title": "이번 기수 다들 진정성 있어서 좋았음",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4433415454",
+      "postedLabel": "15:28",
+      "postedAt": "2026-12-10T15:28:00+09:00",
+      "views": 2,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T06:29:04+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2121051,7 +2121148,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-10T15:25:42+09:00"
+      "slowAt": "2026-12-10T15:28:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2153941,7 +2154038,8 @@
         "6765311",
         "6765312",
         "6765314",
-        "6765317"
+        "6765317",
+        "6765323"
       ]
     },
     "blind": {
@@ -2175547,7 +2175645,8 @@
         "4433371873",
         "4433380934",
         "4433383360",
-        "4433404272"
+        "4433404272",
+        "4433415454"
       ]
     },
     "keep": "v2",
