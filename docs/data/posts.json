@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T15:17:40+00:00",
+  "updatedAt": "2026-12-11T15:19:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2294446,6 +2294446,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T15:17:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 213548,
+      "source": "qoo",
+      "externalId": "cmt-4434574564",
+      "title": "그 현숙 몇기인지는 모르겠지만 그 쟁취해낸 ㅇㅇ 얼굴은 아는데 발레하신 처음부터 인기 많았고",
+      "excerpt": "최애 출연자 누구야?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4434573350#4434574564",
+      "postedLabel": "",
+      "postedAt": "2026-12-11T23:18:57+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T15:19:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213549,
+      "source": "dc",
+      "externalId": "6770153",
+      "title": "영철이 라방 전에 키높이 구두에 라미까지 한건 영자",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770153&page=1",
+      "postedLabel": "00:17",
+      "postedAt": "2026-12-12T00:17:30+09:00",
+      "views": 21,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T15:19:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213550,
+      "source": "dc",
+      "externalId": "6770154",
+      "title": "34영호 나온 대학 ucl 영국... 와 완전 초엘리트였네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "175.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770154&page=1",
+      "postedLabel": "00:17",
+      "postedAt": "2026-12-12T00:17:49+09:00",
+      "views": 32,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T15:19:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213551,
+      "source": "blind",
+      "externalId": "cmt-464998127",
+      "title": "웅 저거 패션이야 ㅋㅋㅋㅋㅋ 왜 저렇게 차는지 모르겠지만",
+      "excerpt": "영숙 라방. 난리다",
+      "author": "l*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%88%99-%EB%9D%BC%EB%B0%A9-%EB%82%9C%EB%A6%AC%EB%8B%A4-74icivfy#464998127",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-12T00:17:57+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T15:19:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213552,
+      "source": "dc",
+      "externalId": "6770156",
+      "title": "영철 눈에다 뭐한거임?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770156&page=1",
+      "postedLabel": "00:18",
+      "postedAt": "2026-12-12T00:18:15+09:00",
+      "views": 18,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T15:19:16+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2294630,7 +2294727,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T00:15:48+09:00"
+      "slowAt": "2026-12-12T00:18:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2329124,7 +2329221,8 @@
         "6770136",
         "6770140",
         "6770142",
-        "6770146"
+        "6770146",
+        "6770149"
       ]
     },
     "blind": {
