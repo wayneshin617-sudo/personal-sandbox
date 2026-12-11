@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T04:16:23+00:00",
+  "updatedAt": "2026-12-11T04:17:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2241286,6 +2241286,105 @@
       "comments": 0,
       "firstSeenAt": "2026-12-11T04:16:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210828,
+      "source": "dc",
+      "externalId": "cmt-11103051",
+      "title": "ㅎㄷㄷ",
+      "excerpt": "남자1호 피지컬이면 한손으로 사과 부시기 가능?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768587&page=3#cmt_11103051",
+      "postedLabel": "12.11 12:29:11",
+      "postedAt": "2026-12-11T12:29:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T04:17:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210829,
+      "source": "dc",
+      "externalId": "cmt-11103157",
+      "title": "분석 딱이네 다 맞는말 ㅋㅋㅋㅋ 상철이 찌질의역사 그 느낌 ㅋㅋㅋㅋ - dc App",
+      "excerpt": "34기 정주행하고 보이는 남출 심리",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768398&page=6#cmt_11103157",
+      "postedLabel": "12.11 13:01:27",
+      "postedAt": "2026-12-11T13:01:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T04:17:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210830,
+      "source": "dc",
+      "externalId": "6768738",
+      "title": "영철이 여지 준게 맞냐?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768738&page=1",
+      "postedLabel": "13:16",
+      "postedAt": "2026-12-11T13:16:36+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-11T04:17:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210831,
+      "source": "dc",
+      "externalId": "cmt-11103242",
+      "title": "한의사라서 눈딱감고 어케 견뎌볼까 했는데 도저히 극복못한거 아니냐",
+      "excerpt": "영철이 여지 준게 맞냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768738&page=1#cmt_11103242",
+      "postedLabel": "12.11 13:17:20",
+      "postedAt": "2026-12-11T13:17:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T04:17:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210832,
+      "source": "blind",
+      "externalId": "cmt-464912291",
+      "title": "정숙이 너무 무례하게 몰아붙이긴 하더라 광수가 잘 했단건 절대 아니고 (나 같음 그냥 선택도, 상대도 안 했을 거 같음)",
+      "excerpt": "광수 운거 말이여 솔직히",
+      "author": "a******",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B4%91%EC%88%98-%EC%9A%B4%EA%B1%B0-%EB%A7%90%EC%9D%B4%EC%97%AC-%EC%86%94%EC%A7%81%ED%9E%88-t6tdpzta#464912291",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-11T13:17:31+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T04:17:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2241397,7 +2241496,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T13:14:41+09:00"
+      "slowAt": "2026-12-11T13:17:31+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2275407,6 +2275506,7 @@
         "6768581",
         "6768582",
         "6768585",
+        "6768587",
         "6768594",
         "6768595",
         "6768596",
@@ -2275437,7 +2275537,8 @@
         "6768718",
         "6768726",
         "6768730",
-        "6768735"
+        "6768735",
+        "6768738"
       ]
     },
     "blind": {
@@ -2276308,6 +2276409,7 @@
         "/kr/post/%EA%B4%91%EC%88%98-%EC%9A%B0%EB%83%90-e5752yds",
         "/kr/post/%EA%B4%91%EC%88%98-%EC%9A%B0%EB%8A%94%EB%B6%80%EB%B6%84%EC%9D%B8%EB%8E%88%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B-8llmfsbk",
         "/kr/post/%EA%B4%91%EC%88%98-%EC%9A%B0%EC%9A%B8%EC%A6%9D-%ED%99%98%EC%9E%90%EC%9E%84-xbaf75oh",
+        "/kr/post/%EA%B4%91%EC%88%98-%EC%9A%B4%EA%B1%B0-%EB%A7%90%EC%9D%B4%EC%97%AC-%EC%86%94%EC%A7%81%ED%9E%88-t6tdpzta",
         "/kr/post/%EA%B4%91%EC%88%98-%EC%9A%B4%EA%B2%8C-%EB%A7%9E%EC%95%98%EB%84%A4-%E3%85%8B%E3%85%8B-giy1hm3n",
         "/kr/post/%EA%B4%91%EC%88%98-%EC%9A%B8%EC%97%88%EB%82%98%EB%B3%B8%EB%8D%B0-cxbw0c54",
         "/kr/post/%EA%B4%91%EC%88%98-%EC%9A%B8%EC%97%88%EB%82%98%EB%B4%90-g0ijvhwu",
