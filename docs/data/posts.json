@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T02:18:15+00:00",
+  "updatedAt": "2026-12-11T02:19:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2232014,6 +2232014,45 @@
       "firstSeenAt": "2026-12-11T02:18:15+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 210353,
+      "source": "dc",
+      "externalId": "cmt-11102652",
+      "title": "잘풀려봐야 퐁퐁남이구나 - dc App",
+      "excerpt": "일론머스크가 한국에서 태어났다면 존나 웃기네ㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768399&page=2#cmt_11102652",
+      "postedLabel": "12.11 10:28:10",
+      "postedAt": "2026-12-11T10:28:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T02:19:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210354,
+      "source": "dc",
+      "externalId": "6768471",
+      "title": "망도 불쌍하네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768471&page=1",
+      "postedLabel": "11:18",
+      "postedAt": "2026-12-11T11:18:00+09:00",
+      "views": 22,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T02:19:34+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2232198,7 +2232237,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T11:16:38+09:00"
+      "slowAt": "2026-12-11T11:19:15+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2266057,6 +2266096,7 @@
         "6768396",
         "6768397",
         "6768398",
+        "6768399",
         "6768400",
         "6768401",
         "6768408",
