@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T11:39:13+00:00",
+  "updatedAt": "2026-12-11T11:40:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2280664,6 +2280664,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T11:39:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 212844,
+      "source": "blind",
+      "externalId": "cmt-464954035",
+      "title": "얼굴 키만으로도 9될듯",
+      "excerpt": "이 정도면 7의 남자인가?",
+      "author": "k*****",
+      "company": "중앙일보",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9D%B4-%EC%A0%95%EB%8F%84%EB%A9%B4-7%EC%9D%98-%EB%82%A8%EC%9E%90%EC%9D%B8%EA%B0%80-ox831fho#464954035",
+      "postedLabel": "2시간",
+      "postedAt": "2026-12-11T18:40:17+09:00",
+      "views": null,
+      "recommends": 6,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T11:40:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212845,
+      "source": "dc",
+      "externalId": "6769805",
+      "title": "옥순 이름 디게 특이하네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769805&page=1",
+      "postedLabel": "20:38",
+      "postedAt": "2026-12-11T20:38:59+09:00",
+      "views": 24,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T11:40:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212846,
+      "source": "dc",
+      "externalId": "6769806",
+      "title": "다들 34기얘기하는데 31기얘기 꿋꿋이 하는 버러지들",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.172",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769806&page=1",
+      "postedLabel": "20:39",
+      "postedAt": "2026-12-11T20:39:06+09:00",
+      "views": 11,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-11T11:40:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212847,
+      "source": "dc",
+      "externalId": "6769807",
+      "title": "순자말이야",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769807&page=1",
+      "postedLabel": "20:39",
+      "postedAt": "2026-12-11T20:39:06+09:00",
+      "views": 17,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T11:40:39+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2280775,7 +2280852,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T20:37:28+09:00"
+      "slowAt": "2026-12-11T20:40:21+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2315197,7 +2315274,8 @@
         "6769789",
         "6769794",
         "6769795",
-        "6769802"
+        "6769802",
+        "6769806"
       ]
     },
     "blind": {
