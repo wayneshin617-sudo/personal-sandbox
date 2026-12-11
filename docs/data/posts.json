@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T23:42:45+00:00",
+  "updatedAt": "2026-12-11T23:43:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2314720,6 +2314720,65 @@
       "firstSeenAt": "2026-12-11T23:42:45+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 214582,
+      "source": "dc",
+      "externalId": "cmt-11106468",
+      "title": "같은이모티콘붙이면 알바니ㅋㅋㅋ ㅋㅋ 이짓하고 있는 니인생도 ㅉㅉ 내댓글이 알바래 병신년 그냥자라",
+      "excerpt": "아오이 순자 존나 징그러운 거",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770516&page=2#cmt_11106468",
+      "postedLabel": "12.12 08:18:41",
+      "postedAt": "2026-12-12T08:18:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T23:43:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214583,
+      "source": "dc",
+      "externalId": "6770590",
+      "title": "차라리 집데이트에서 독서했다면 그럴듯한데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770590&page=1",
+      "postedLabel": "08:42",
+      "postedAt": "2026-12-12T08:42:43+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-11T23:43:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214584,
+      "source": "dc",
+      "externalId": "cmt-11106523",
+      "title": "O신이라 글치 뭐",
+      "excerpt": "차라리 집데이트에서 독서했다면 그럴듯한데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770590&page=1#cmt_11106523",
+      "postedLabel": "12.12 08:43:26",
+      "postedAt": "2026-12-12T08:43:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T23:43:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2314904,7 +2314963,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T08:40:25+09:00"
+      "slowAt": "2026-12-12T08:43:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2349587,6 +2349646,7 @@
         "6770500",
         "6770504",
         "6770515",
+        "6770516",
         "6770518",
         "6770519",
         "6770521",
@@ -2349610,7 +2349670,8 @@
         "6770582",
         "6770583",
         "6770586",
-        "6770588"
+        "6770588",
+        "6770590"
       ]
     },
     "blind": {
