@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T10:00:34+00:00",
+  "updatedAt": "2026-12-11T10:01:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2272949,6 +2272949,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T10:00:34+00:00",
       "isSeed": false
+    },
+    {
+      "id": 212448,
+      "source": "dc",
+      "externalId": "cmt-11104408",
+      "title": "밑에 뭐야 똑같이 생겼네 ㅋㅋㅋㅋㅋ",
+      "excerpt": "얘네 둘도 나솔 나오면 의자왕이긔?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769419&page=3#cmt_11104408",
+      "postedLabel": "12.11 18:04:50",
+      "postedAt": "2026-12-11T18:04:50+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T10:01:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212449,
+      "source": "dc",
+      "externalId": "6769566",
+      "title": "영자 왜 욕하지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769566&page=1",
+      "postedLabel": "19:00",
+      "postedAt": "2026-12-11T19:00:25+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T10:01:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212450,
+      "source": "dc",
+      "externalId": "6769567",
+      "title": "순저리가 이때",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769567&page=1",
+      "postedLabel": "19:00",
+      "postedAt": "2026-12-11T19:00:30+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T10:01:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212451,
+      "source": "dc",
+      "externalId": "cmt-11104583",
+      "title": "영철이 유튭 여론 완전 좋더라ㅋㅋ",
+      "excerpt": "영철 영자 민심",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769562&page=1#cmt_11104583",
+      "postedLabel": "12.11 19:00:54",
+      "postedAt": "2026-12-11T19:00:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T10:01:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212452,
+      "source": "dc",
+      "externalId": "6769569",
+      "title": "한동안 재미없을 거 같다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769569&page=1",
+      "postedLabel": "19:01",
+      "postedAt": "2026-12-11T19:01:00+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T10:01:52+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2273133,7 +2273230,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T18:58:57+09:00"
+      "slowAt": "2026-12-11T19:01:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2307381,6 +2307478,7 @@
         "6769408",
         "6769411",
         "6769417",
+        "6769419",
         "6769422",
         "6769424",
         "6769425",
@@ -2307411,7 +2307509,8 @@
         "6769541",
         "6769554",
         "6769555",
-        "6769557"
+        "6769557",
+        "6769562"
       ]
     },
     "blind": {
