@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T00:06:30+00:00",
+  "updatedAt": "2026-12-11T00:08:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2225316,6 +2225316,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T00:06:30+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210011,
+      "source": "dc",
+      "externalId": "6768321",
+      "title": "순자미쳤네 ㅈㄴ예쁘네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768321&page=1",
+      "postedLabel": "09:07",
+      "postedAt": "2026-12-11T09:07:08+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T00:08:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210012,
+      "source": "dc",
+      "externalId": "6768322",
+      "title": "옥순이 왜 라방때 체리필터가되서 나왔냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768322&page=1",
+      "postedLabel": "09:07",
+      "postedAt": "2026-12-11T09:07:10+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T00:08:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210013,
+      "source": "dc",
+      "externalId": "6768323",
+      "title": "34영숙 모친상 기사 댓글 보니까 빠는 댓글만 있더라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768323&page=1",
+      "postedLabel": "09:07",
+      "postedAt": "2026-12-11T09:07:29+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T00:08:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210014,
+      "source": "dc",
+      "externalId": "cmt-11102523",
+      "title": "ㅇㅇ부모님 연세 높으니까 집에서 사투리 심한 말 썼지",
+      "excerpt": "34영숙이랑 11영철 둘다 부산인데 전자가 왜 더 사투리 심함?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.152",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768320&page=1#cmt_11102523",
+      "postedLabel": "12.11 09:07:39",
+      "postedAt": "2026-12-11T09:07:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T00:08:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2225427,7 +2225504,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T09:04:29+09:00"
+      "slowAt": "2026-12-11T09:07:56+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2259316,7 +2259393,8 @@
         "6768308",
         "6768309",
         "6768313",
-        "6768317"
+        "6768317",
+        "6768320"
       ]
     },
     "blind": {
