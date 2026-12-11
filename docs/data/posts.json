@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T01:33:43+00:00",
+  "updatedAt": "2026-12-11T01:35:27+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2229688,6 +2229688,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T01:33:43+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210234,
+      "source": "dc",
+      "externalId": "6768415",
+      "title": "34멤버 몇이랑 영호보러 방문한겨~",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768415&page=1",
+      "postedLabel": "10:33",
+      "postedAt": "2026-12-11T10:33:40+09:00",
+      "views": 37,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-11T01:35:27+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210235,
+      "source": "dc",
+      "externalId": "cmt-11102672",
+      "title": "34기 꽤 친하네 일본도 같이 가고 현숙이랑 영호 깨져서 남출여출 친목은 깨진건가",
+      "excerpt": "34멤버 몇이랑 영호보러 방문한겨~",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.152",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768415&page=1#cmt_11102672",
+      "postedLabel": "12.11 10:34:55",
+      "postedAt": "2026-12-11T10:34:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:35:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2229799,7 +2229838,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T10:31:43+09:00"
+      "slowAt": "2026-12-11T10:35:09+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2263712,6 +2263751,7 @@
         "6768340",
         "6768341",
         "6768342",
+        "6768348",
         "6768349",
         "6768365",
         "6768366",
@@ -2263727,7 +2263767,8 @@
         "6768400",
         "6768401",
         "6768408",
-        "6768411"
+        "6768411",
+        "6768415"
       ]
     },
     "blind": {
@@ -2266440,6 +2266481,7 @@
         "/kr/post/%EB%8B%A4%EC%9D%8C%EC%A3%BC%EB%8F%84-%EC%9E%AC%EB%B0%8C%EA%B2%A0%EB%8B%A4-k2q6gez3",
         "/kr/post/%EB%8B%A4%EC%9D%8C%EC%A3%BC%EB%B6%80%ED%84%B0%EB%8A%94-%EC%9E%A5%EB%AF%B8-%EC%9B%83%EB%8A%94%EA%B1%B0-%EC%95%88%EB%B4%90%EB%8F%84-%EB%90%98%EA%B2%A0%EA%B5%AC%EB%82%98-h0biq26f",
         "/kr/post/%EB%8B%A4%EC%9D%8C%EC%A3%BC%EC%97%90-%EA%BC%AD-%EB%B4%90%EC%95%BC%ED%95%98%EB%8A%94-%EB%AA%85%EC%9E%A5%EB%A9%B4-%E3%85%9C%E3%85%9C%E3%85%9C-4tmom61s",
+        "/kr/post/%EB%8B%A4%EC%9D%8C%EC%A3%BC%EC%97%90-%EB%82%98%EC%86%94%EC%82%AC%EA%B3%84-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%B6%9C%EC%97%B0%EC%9E%90-%EB%82%98%EC%98%A4%EB%8B%88%EA%B9%8C-%EB%8C%80%EC%B6%A9-n0ivwp0x",
         "/kr/post/%EB%8B%A4%EC%9D%8C%EC%A3%BC-%EA%B8%B0%EB%8C%80-%EB%90%9C%EB%8B%A4-yc06d6oc",
         "/kr/post/%EB%8B%A4%EC%9D%8C%EC%A3%BC-%EB%8C%80%EB%B0%95%EC%9D%BC%EB%93%AF-d0z8vyx0",
         "/kr/post/%EB%8B%A4%EC%9D%8C%EC%A3%BC-%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%98%81%ED%98%B8-%ED%98%84%EC%88%99-%EC%98%81%EC%B2%A0-op53w7ij",
