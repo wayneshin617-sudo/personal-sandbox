@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T18:13:50+00:00",
+  "updatedAt": "2026-12-11T18:15:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2305884,6 +2305884,82 @@
       "firstSeenAt": "2026-12-11T18:13:50+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 214132,
+      "source": "dc",
+      "externalId": "6770415",
+      "title": "34영호는 못생긴게 병크야",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770415&page=1",
+      "postedLabel": "03:13",
+      "postedAt": "2026-12-12T03:13:01+09:00",
+      "views": 10,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T18:15:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214133,
+      "source": "dc",
+      "externalId": "6770418",
+      "title": "영철이 악성곱슬이냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770418&page=1",
+      "postedLabel": "03:14",
+      "postedAt": "2026-12-12T03:14:22+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T18:15:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214134,
+      "source": "dc",
+      "externalId": "6770420",
+      "title": "책 많이 읽으면 공부 잘한다든데 아닌가봐...",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770420&page=1",
+      "postedLabel": "03:14",
+      "postedAt": "2026-12-12T03:14:52+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T18:15:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214135,
+      "source": "dc",
+      "externalId": "6770421",
+      "title": "한국에서.",
+      "excerpt": "",
+      "author": "경기",
+      "company": "",
+      "ip": "217.119",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770421&page=1",
+      "postedLabel": "03:15",
+      "postedAt": "2026-12-12T03:15:16+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T18:15:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2306068,7 +2306144,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T03:11:35+09:00"
+      "slowAt": "2026-12-12T03:15:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2340682,7 +2340758,8 @@
         "6770400",
         "6770402",
         "6770406",
-        "6770408"
+        "6770408",
+        "6770414"
       ]
     },
     "blind": {
