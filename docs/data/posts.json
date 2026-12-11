@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T01:04:25+00:00",
+  "updatedAt": "2026-12-11T01:05:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2228418,6 +2228418,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T01:04:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210169,
+      "source": "dc",
+      "externalId": "cmt-11102394",
+      "title": "168 - dc App",
+      "excerpt": "현숙 키 몇이야?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.241",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768286&page=2#cmt_11102394",
+      "postedLabel": "12.11 08:19:03",
+      "postedAt": "2026-12-11T08:19:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:05:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210170,
+      "source": "dc",
+      "externalId": "6768382",
+      "title": "난 영철이 처음부터 옥순이 먹버했을것 같단 생각들었는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768382&page=1",
+      "postedLabel": "10:05",
+      "postedAt": "2026-12-11T10:05:01+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:05:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210171,
+      "source": "dc",
+      "externalId": "6768383",
+      "title": "영철 고향이 논산인데 여기 원래 전라도였덩곳이잖아",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768383&page=1",
+      "postedLabel": "10:05",
+      "postedAt": "2026-12-11T10:05:09+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:05:25+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2228529,7 +2228587,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T10:01:41+09:00"
+      "slowAt": "2026-12-11T10:05:08+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2262412,6 +2262470,7 @@
         "6768282",
         "6768284",
         "6768285",
+        "6768286",
         "6768287",
         "6768291",
         "6768293",
@@ -2262440,7 +2262499,8 @@
         "6768365",
         "6768366",
         "6768370",
-        "6768375"
+        "6768375",
+        "6768380"
       ]
     },
     "blind": {
