@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T14:02:11+00:00",
+  "updatedAt": "2026-12-11T14:03:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2289217,6 +2289217,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T14:02:11+00:00",
       "isSeed": false
+    },
+    {
+      "id": 213281,
+      "source": "dc",
+      "externalId": "6770027",
+      "title": "리섭보면 달콤한인생 이병헌 떠오른다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770027&page=1",
+      "postedLabel": "23:02",
+      "postedAt": "2026-12-11T23:02:10+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:03:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213282,
+      "source": "dc",
+      "externalId": "6770028",
+      "title": "근데 이거보고 영철햄 까는새끼는",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.37",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770028&page=1",
+      "postedLabel": "23:02",
+      "postedAt": "2026-12-11T23:02:15+09:00",
+      "views": 13,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-11T14:03:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2289401,7 +2289439,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T22:59:48+09:00"
+      "slowAt": "2026-12-11T23:02:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2323847,7 +2323885,8 @@
         "6770001",
         "6770008",
         "6770018",
-        "6770020"
+        "6770020",
+        "6770028"
       ]
     },
     "blind": {
