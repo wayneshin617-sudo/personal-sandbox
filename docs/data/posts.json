@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T13:03:03+00:00",
+  "updatedAt": "2026-12-11T13:04:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2285306,6 +2285306,66 @@
       "firstSeenAt": "2026-12-11T13:03:03+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 213081,
+      "source": "dc",
+      "externalId": "cmt-11104873",
+      "title": "니도 몸파냐",
+      "excerpt": "설사 술집 출신이라 해도 그걸 주댕이로 내뱉지는 않어",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "134.82",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769704&page=4#cmt_11104873",
+      "postedLabel": "12.11 20:06:00",
+      "postedAt": "2026-12-11T20:06:00+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T13:04:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213082,
+      "source": "dc",
+      "externalId": "cmt-11104881",
+      "title": "뇌에 생각이란걸 집어 넣어라",
+      "excerpt": "설사 술집 출신이라 해도 그걸 주댕이로 내뱉지는 않어",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769704&page=4#cmt_11104881",
+      "postedLabel": "12.11 20:07:46",
+      "postedAt": "2026-12-11T20:07:46+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T13:04:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213083,
+      "source": "dc",
+      "externalId": "cmt-11105183",
+      "title": "고졸 수준임",
+      "excerpt": "근데 리섭이라는 사람 인간적으로 좀 짜치는 느낌이야",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769921&page=1#cmt_11105183",
+      "postedLabel": "12.11 22:01:36",
+      "postedAt": "2026-12-11T22:01:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T13:04:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2285490,7 +2285550,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T22:01:17+09:00"
+      "slowAt": "2026-12-11T22:04:06+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2319835,6 +2319895,7 @@
         "6769694",
         "6769696",
         "6769700",
+        "6769704",
         "6769708",
         "6769709",
         "6769713",
@@ -2319895,6 +2319956,7 @@
         "6769906",
         "6769908",
         "6769915",
+        "6769921",
         "6769923"
       ]
     },
