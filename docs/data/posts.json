@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T18:04:18+00:00",
+  "updatedAt": "2026-12-11T18:06:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2305460,6 +2305460,64 @@
       "firstSeenAt": "2026-12-11T18:04:18+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 214110,
+      "source": "dc",
+      "externalId": "6770400",
+      "title": "순자 욕심부려서 아웃라인으로 쌍수조진거내",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.222",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770400&page=1",
+      "postedLabel": "03:04",
+      "postedAt": "2026-12-12T03:04:21+09:00",
+      "views": 32,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-11T18:06:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214111,
+      "source": "dc",
+      "externalId": "6770401",
+      "title": "일본녀는 일본으로 토끼고 쌩깔거면서",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770401&page=1",
+      "postedLabel": "03:05",
+      "postedAt": "2026-12-12T03:05:10+09:00",
+      "views": 13,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T18:06:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214112,
+      "source": "dc",
+      "externalId": "cmt-11106075",
+      "title": "눈빛봐라 ㅋㅋㅋ",
+      "excerpt": "순자 욕심부려서 아웃라인으로 쌍수조진거내",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770400&page=1#cmt_11106075",
+      "postedLabel": "12.12 03:05:20",
+      "postedAt": "2026-12-12T03:05:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T18:06:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2305571,7 +2305629,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-12T03:02:09+09:00"
+      "slowAt": "2026-12-12T03:05:55+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2340252,7 +2340310,8 @@
         "6770380",
         "6770387",
         "6770390",
-        "6770399"
+        "6770399",
+        "6770400"
       ]
     },
     "blind": {
