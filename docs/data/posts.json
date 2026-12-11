@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T08:44:40+00:00",
+  "updatedAt": "2026-12-11T08:45:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2265737,6 +2265737,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T08:44:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 212078,
+      "source": "dc",
+      "externalId": "cmt-11104102",
+      "title": "머슴같음",
+      "excerpt": "남자1호 요즘 왜이럼",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.29",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769197&page=3#cmt_11104102",
+      "postedLabel": "12.11 16:46:12",
+      "postedAt": "2026-12-11T16:46:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T08:45:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212079,
+      "source": "dc",
+      "externalId": "cmt-11104191",
+      "title": "배 저렇게 나오는건 약물의심 해볼만함 그리고 정황상 거의맞아",
+      "excerpt": "남자1호 요즘 왜이럼",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769197&page=3#cmt_11104191",
+      "postedLabel": "12.11 17:03:12",
+      "postedAt": "2026-12-11T17:03:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T08:45:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212080,
+      "source": "dc",
+      "externalId": "6769368",
+      "title": "영호 카톡도 왠지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769368&page=1",
+      "postedLabel": "17:45",
+      "postedAt": "2026-12-11T17:45:03+09:00",
+      "views": 13,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T08:45:41+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2265921,7 +2265980,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T17:42:21+09:00"
+      "slowAt": "2026-12-11T17:45:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2300089,6 +2300148,7 @@
         "6769185",
         "6769191",
         "6769194",
+        "6769197",
         "6769200",
         "6769210",
         "6769212",
