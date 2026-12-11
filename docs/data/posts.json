@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T01:50:22+00:00",
+  "updatedAt": "2026-12-11T01:51:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2230647,6 +2230647,104 @@
       "firstSeenAt": "2026-12-11T01:50:22+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 210283,
+      "source": "dc",
+      "externalId": "cmt-11102703",
+      "title": "얘는 잇몸만 문제가 아닌거 같은데...외모 고쳐도 그 이상한 성격도 같이 고쳐야...",
+      "excerpt": "영자 예뻐지긴 했네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "59.14",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768434&page=1#cmt_11102703",
+      "postedLabel": "12.11 10:50:43",
+      "postedAt": "2026-12-11T10:50:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:51:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210284,
+      "source": "dc",
+      "externalId": "cmt-11102705",
+      "title": "의사랑 잘 어울린다",
+      "excerpt": "영자 예뻐지긴 했네",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768434&page=1#cmt_11102705",
+      "postedLabel": "12.11 10:50:58",
+      "postedAt": "2026-12-11T10:50:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:51:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210285,
+      "source": "dc",
+      "externalId": "6768435",
+      "title": "야야옥순",
+      "excerpt": "",
+      "author": "조아마심",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768435&page=1",
+      "postedLabel": "10:51",
+      "postedAt": "2026-12-11T10:51:05+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:51:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210286,
+      "source": "blind",
+      "externalId": "cmt-464895839",
+      "title": "그냥 듣고넘길 허세같은거지뭐",
+      "excerpt": "상철 말버릇 좀 무섭지않아?",
+      "author": "I*******",
+      "company": "의사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%83%81%EC%B2%A0-%EB%A7%90%EB%B2%84%EB%A6%87-%EC%A2%80-%EB%AC%B4%EC%84%AD%EC%A7%80%EC%95%8A%EC%95%84-6az30bo3#464895839",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-11T10:51:24+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:51:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210287,
+      "source": "dc",
+      "externalId": "6768436",
+      "title": "영호 명박이 무조건 따먹었을듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "162.128",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768436&page=1",
+      "postedLabel": "10:51",
+      "postedAt": "2026-12-11T10:51:24+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:51:39+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2230758,7 +2230856,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T10:48:45+09:00"
+      "slowAt": "2026-12-11T10:51:24+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2264692,7 +2264790,8 @@
         "6768415",
         "6768419",
         "6768422",
-        "6768431"
+        "6768431",
+        "6768434"
       ]
     },
     "blind": {
@@ -2286592,7 +2286691,8 @@
         "4433969686",
         "4433969881",
         "4434012458",
-        "4434025823"
+        "4434025823",
+        "4434035473"
       ]
     },
     "keep": "v2",
