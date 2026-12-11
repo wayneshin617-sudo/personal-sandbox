@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T10:15:23+00:00",
+  "updatedAt": "2026-12-11T10:17:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2274162,6 +2274162,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T10:15:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 212510,
+      "source": "qoo",
+      "externalId": "cmt-4434368205",
+      "title": "구설수의 핵",
+      "excerpt": "영철이랑 엮이면 욕먹는거 신기하네",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4434362062#4434368205",
+      "postedLabel": "",
+      "postedAt": "2026-12-11T18:15:42+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T10:17:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212511,
+      "source": "dc",
+      "externalId": "6769601",
+      "title": "영철옥순 현커증거",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.220",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769601&page=1",
+      "postedLabel": "19:15",
+      "postedAt": "2026-12-11T19:15:44+09:00",
+      "views": 22,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T10:17:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212512,
+      "source": "dc",
+      "externalId": "6769602",
+      "title": "남자1호 일본원숭이 같노",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769602&page=1",
+      "postedLabel": "19:15",
+      "postedAt": "2026-12-11T19:15:59+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T10:17:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212513,
+      "source": "dc",
+      "externalId": "cmt-11104647",
+      "title": "영철이 닮았다고 거론되는 연예인 목록 임시완 이승기 un 최정원 등",
+      "excerpt": "영철이가 핫하긴 하네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769600&page=1#cmt_11104647",
+      "postedLabel": "12.11 19:16:24",
+      "postedAt": "2026-12-11T19:16:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T10:17:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2274273,7 +2274351,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T19:13:46+09:00"
+      "slowAt": "2026-12-11T19:16:50+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2308636,7 +2308714,8 @@
         "6769575",
         "6769580",
         "6769582",
-        "6769597"
+        "6769597",
+        "6769600"
       ]
     },
     "blind": {
