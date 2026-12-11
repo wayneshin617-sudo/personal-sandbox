@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T23:35:32+00:00",
+  "updatedAt": "2026-12-11T23:36:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2314505,6 +2314505,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T23:35:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 214571,
+      "source": "dc",
+      "externalId": "6770585",
+      "title": "그러네 정말 형제 느낌이다.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.173",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770585&page=1",
+      "postedLabel": "08:35",
+      "postedAt": "2026-12-12T08:35:16+09:00",
+      "views": 18,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T23:36:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214572,
+      "source": "dc",
+      "externalId": "cmt-11106505",
+      "title": "제외",
+      "excerpt": "<소신발언> 리섭이 경수보다 잘생겼어",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770583&page=1#cmt_11106505",
+      "postedLabel": "12.12 08:35:50",
+      "postedAt": "2026-12-12T08:35:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T23:36:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2314616,7 +2314655,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-12T08:33:10+09:00"
+      "slowAt": "2026-12-12T08:36:14+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2349392,7 +2349431,8 @@
         "6770567",
         "6770568",
         "6770576",
-        "6770582"
+        "6770582",
+        "6770583"
       ]
     },
     "blind": {
