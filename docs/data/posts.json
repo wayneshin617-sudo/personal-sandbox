@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T11:53:47+00:00",
+  "updatedAt": "2026-12-11T11:55:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2281617,6 +2281617,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T11:53:47+00:00",
       "isSeed": false
+    },
+    {
+      "id": 212893,
+      "source": "dc",
+      "externalId": "6769837",
+      "title": "여자들 어깨넓은 남자 좋아하면 아런거 좋아함?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769837&page=1",
+      "postedLabel": "20:54",
+      "postedAt": "2026-12-11T20:54:39+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T11:55:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212894,
+      "source": "dc",
+      "externalId": "cmt-11105041",
+      "title": "박아줘",
+      "excerpt": "뭐라고 써져있는거임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769835&page=1#cmt_11105041",
+      "postedLabel": "12.11 20:55:21",
+      "postedAt": "2026-12-11T20:55:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T11:55:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212895,
+      "source": "dc",
+      "externalId": "cmt-11105042",
+      "title": "insert coin - dc App",
+      "excerpt": "뭐라고 써져있는거임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769835&page=1#cmt_11105042",
+      "postedLabel": "12.11 20:55:23",
+      "postedAt": "2026-12-11T20:55:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T11:55:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212896,
+      "source": "blind",
+      "externalId": "cmt-464967892",
+      "title": "안예쁨",
+      "excerpt": "옥순괜찮은데왜 인기없었던걸까초반에",
+      "author": "나***",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C%EA%B4%9C%EC%B0%AE%EC%9D%80%EB%8D%B0%EC%99%9C-%EC%9D%B8%EA%B8%B0%EC%97%86%EC%97%88%EB%8D%98%EA%B1%B8%EA%B9%8C%EC%B4%88%EB%B0%98%EC%97%90-l6q6wyxt#464967892",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-11T20:55:28+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T11:55:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2281728,7 +2281807,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T20:51:58+09:00"
+      "slowAt": "2026-12-11T20:55:28+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2316159,7 +2316238,8 @@
         "6769820",
         "6769823",
         "6769827",
-        "6769832"
+        "6769832",
+        "6769835"
       ]
     },
     "blind": {
