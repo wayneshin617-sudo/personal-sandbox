@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T23:32:29+00:00",
+  "updatedAt": "2026-12-11T23:34:30+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2314407,6 +2314407,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T23:32:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 214566,
+      "source": "dc",
+      "externalId": "cmt-11106502",
+      "title": "? (허위사실 적시는 하지 마시고 제글은 모두 남아있습니다 )",
+      "excerpt": "물음표 슌자귀신 12일날 두고보자더니",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770582&page=1#cmt_11106502",
+      "postedLabel": "12.12 08:33:47",
+      "postedAt": "2026-12-12T08:33:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T23:34:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214567,
+      "source": "dc",
+      "externalId": "6770583",
+      "title": "<소신발언> 리섭이 경수보다 잘생겼어",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770583&page=1",
+      "postedLabel": "08:33",
+      "postedAt": "2026-12-12T08:33:59+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T23:34:30+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214568,
+      "source": "blind",
+      "externalId": "cmt-465026330",
+      "title": "안빼잖아..",
+      "excerpt": "34기 정숙이 필터쓴 사진그만좀 올려라",
+      "author": "나***",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EC%A0%95%EC%88%99%EC%9D%B4-%ED%95%84%ED%84%B0%EC%93%B4-%EC%82%AC%EC%A7%84%EA%B7%B8%EB%A7%8C%EC%A2%80-%EC%98%AC%EB%A0%A4%EB%9D%BC-8kamru4k#465026330",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-12T08:34:12+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T23:34:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2314591,7 +2314650,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T08:31:08+09:00"
+      "slowAt": "2026-12-12T08:34:12+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2349293,7 +2349352,8 @@
         "6770564",
         "6770567",
         "6770568",
-        "6770576"
+        "6770576",
+        "6770582"
       ]
     },
     "blind": {
