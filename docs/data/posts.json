@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T22:47:22+00:00",
+  "updatedAt": "2026-12-11T22:49:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2313785,6 +2313785,66 @@
       "firstSeenAt": "2026-12-11T22:47:22+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 214534,
+      "source": "dc",
+      "externalId": "cmt-11106315",
+      "title": "동종업계에서도 개무시당하더라 비주류는 - dc App",
+      "excerpt": "리섭 상철영상보고 영상 몇개 정주행 하고 느낀점",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770375&page=4#cmt_11106315",
+      "postedLabel": "12.12 06:03:01",
+      "postedAt": "2026-12-12T06:03:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T22:49:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214535,
+      "source": "dc",
+      "externalId": "cmt-11106401",
+      "title": "영식이가 헤어져서 을매나 다행인지 십",
+      "excerpt": "영숙이는 지가 유쾌한줄알아",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770564&page=1#cmt_11106401",
+      "postedLabel": "12.12 07:47:17",
+      "postedAt": "2026-12-12T07:47:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T22:49:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214536,
+      "source": "blind",
+      "externalId": "cmt-465023223",
+      "title": "영호나이엔 결혼생각있음 또래 만나는건 좀 꺼려지지...",
+      "excerpt": "라방보고 후기",
+      "author": "1*********",
+      "company": "유플러스아이티",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%9D%BC%EB%B0%A9%EB%B3%B4%EA%B3%A0-%ED%9B%84%EA%B8%B0-fdq1z0a0#465023223",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-12T07:48:47+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T22:49:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2313969,7 +2314029,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T07:45:19+09:00"
+      "slowAt": "2026-12-12T07:48:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2348664,7 +2348724,8 @@
         "6770541",
         "6770543",
         "6770551",
-        "6770562"
+        "6770562",
+        "6770564"
       ]
     },
     "blind": {
