@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T16:45:21+00:00",
+  "updatedAt": "2026-12-11T16:47:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2299766,6 +2299766,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T16:45:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 213820,
+      "source": "dc",
+      "externalId": "cmt-11105893",
+      "title": "오줌발 파괴적인거보소",
+      "excerpt": "흙철이 보고 하체부실이라는 놈이 있네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.47",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770289&page=1#cmt_11105893",
+      "postedLabel": "12.12 01:45:48",
+      "postedAt": "2026-12-12T01:45:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T16:47:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213821,
+      "source": "dc",
+      "externalId": "cmt-11105895",
+      "title": "솔직히 와꾸로는 못까지",
+      "excerpt": "흙철이 보고 하체부실이라는 놈이 있네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.51",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770289&page=1#cmt_11105895",
+      "postedLabel": "12.12 01:46:41",
+      "postedAt": "2026-12-12T01:46:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T16:47:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213822,
+      "source": "dc",
+      "externalId": "6770290",
+      "title": "남지들이 카리나한테 왜 열광하는지 비로소 이해할갓 같다..",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770290&page=1",
+      "postedLabel": "01:46",
+      "postedAt": "2026-12-12T01:46:43+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T16:47:26+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2299950,7 +2300009,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T01:43:07+09:00"
+      "slowAt": "2026-12-12T01:47:09+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2334505,7 +2334564,8 @@
         "6770271",
         "6770283",
         "6770286",
-        "6770288"
+        "6770288",
+        "6770289"
       ]
     },
     "blind": {
