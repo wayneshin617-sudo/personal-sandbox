@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T10:14:03+00:00",
+  "updatedAt": "2026-12-11T10:15:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2274104,6 +2274104,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T10:14:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 212507,
+      "source": "dc",
+      "externalId": "cmt-11104481",
+      "title": "의자왕이 분량 그렇게 못받는거 처음 봄ㅋㅋㅋ",
+      "excerpt": "영호 뭔가 어그로끄는 방법을 모르는듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769443&page=3#cmt_11104481",
+      "postedLabel": "12.11 18:27:30",
+      "postedAt": "2026-12-11T18:27:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T10:15:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212508,
+      "source": "dc",
+      "externalId": "6769598",
+      "title": "남피디는 영철이 평생 솔로이길 바랄걸",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769598&page=1",
+      "postedLabel": "19:14",
+      "postedAt": "2026-12-11T19:14:13+09:00",
+      "views": 10,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T10:15:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212509,
+      "source": "dc",
+      "externalId": "6769600",
+      "title": "영철이가 핫하긴 하네",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769600&page=1",
+      "postedLabel": "19:14",
+      "postedAt": "2026-12-11T19:14:44+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T10:15:23+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2274288,7 +2274346,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T19:12:27+09:00"
+      "slowAt": "2026-12-11T19:15:06+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2308547,6 +2308605,7 @@
         "6769437",
         "6769439",
         "6769440",
+        "6769443",
         "6769447",
         "6769451",
         "6769460",
@@ -2308576,7 +2308635,8 @@
         "6769571",
         "6769575",
         "6769580",
-        "6769582"
+        "6769582",
+        "6769597"
       ]
     },
     "blind": {
