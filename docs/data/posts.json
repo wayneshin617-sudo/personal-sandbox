@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T07:15:01+00:00",
+  "updatedAt": "2026-12-11T07:16:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2256656,6 +2256656,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T07:15:01+00:00",
       "isSeed": false
+    },
+    {
+      "id": 211613,
+      "source": "dc",
+      "externalId": "6769112",
+      "title": "31경수 34영철 레알 같은피해자아님?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769112&page=1",
+      "postedLabel": "16:14",
+      "postedAt": "2026-12-11T16:14:56+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T07:16:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 211614,
+      "source": "dc",
+      "externalId": "cmt-11103982",
+      "title": "거절했다가 기어이 불러다 다시 붙들어 맨거 영철이잖슴? - dc App",
+      "excerpt": "영철은 첫날부터 네비로 쓰면서 거절했음",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.79",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769108&page=1#cmt_11103982",
+      "postedLabel": "12.11 16:15:21",
+      "postedAt": "2026-12-11T16:15:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T07:16:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 211615,
+      "source": "dc",
+      "externalId": "6769114",
+      "title": "영호같은 남자는 현숙 같은 여자랑 맞는구나",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.29",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769114&page=1",
+      "postedLabel": "16:15",
+      "postedAt": "2026-12-11T16:15:42+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T07:16:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2256840,7 +2256898,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T16:12:17+09:00"
+      "slowAt": "2026-12-11T16:15:44+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2290920,6 +2290978,7 @@
         "6768962",
         "6768963",
         "6768966",
+        "6768967",
         "6768978",
         "6768980",
         "6768981",
@@ -2290945,7 +2291004,8 @@
         "6769087",
         "6769093",
         "6769096",
-        "6769106"
+        "6769106",
+        "6769108"
       ]
     },
     "blind": {
