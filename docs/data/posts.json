@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T14:20:01+00:00",
+  "updatedAt": "2026-12-11T14:21:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2290120,6 +2290120,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T14:20:01+00:00",
       "isSeed": false
+    },
+    {
+      "id": 213327,
+      "source": "dc",
+      "externalId": "6770053",
+      "title": "Yellow - Coldplay 정도면 유명한편이냐",
+      "excerpt": "",
+      "author": "LEGEND",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770053&page=1",
+      "postedLabel": "23:19",
+      "postedAt": "2026-12-11T23:19:56+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:21:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213328,
+      "source": "dc",
+      "externalId": "6770055",
+      "title": "순자님 까는글 많은거 보니",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "175.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770055&page=1",
+      "postedLabel": "23:20",
+      "postedAt": "2026-12-11T23:20:24+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:21:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213329,
+      "source": "dc",
+      "externalId": "6770056",
+      "title": "노무사만 따면 여자가 줄 설줄 알았겠지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "180.80",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770056&page=1",
+      "postedLabel": "23:20",
+      "postedAt": "2026-12-11T23:20:33+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:21:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213330,
+      "source": "dc",
+      "externalId": "cmt-11105444",
+      "title": "어짜피 하버드밑엔 서울대고 나발이고 다 지잡임ㅋㅋㅋ",
+      "excerpt": "정신과의사가 말하길 우리나라 기준이 넘 빡세서 정신병 걸린다더라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "203.251",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770050&page=1#cmt_11105444",
+      "postedLabel": "12.11 23:20:42",
+      "postedAt": "2026-12-11T23:20:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:21:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2290231,7 +2290308,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T23:17:35+09:00"
+      "slowAt": "2026-12-11T23:20:42+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2324760,7 +2324837,8 @@
         "6770034",
         "6770038",
         "6770045",
-        "6770048"
+        "6770048",
+        "6770050"
       ]
     },
     "blind": {
