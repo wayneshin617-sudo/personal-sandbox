@@ -21,6 +21,8 @@ SHEET_PAY = "납부내역"
 SHEET_METER = "수도검침"
 SHEET_METER_NEXT = "수도검침 (다음달)"
 SHEET_BILL = "고지서"
+# 예전 파일에 있던 보조 탭. 납부내역 F·G가 이 탭을 끌어오므로 값을 숫자로 옮긴 뒤 지운다.
+DROP_SHEETS = ("계좌이체 현황", "입금 대조")
 
 # 수도검침 탭은 왼쪽(가동)과 오른쪽(나동) 두 묶음이다. 사용량 열 이름으로 구분한다.
 METER_SIDES = {
@@ -245,6 +247,15 @@ def read_inputs(path: str | Path, ym: str) -> tuple[Layout, dict[str, dict], lis
     """
     _, mon = parse_ym(ym)
     wb = openpyxl.load_workbook(path, data_only=False)
+    cached = openpyxl.load_workbook(path, data_only=True)
+
+    def val(ws, coord):
+        """칸 값. 수식이면 엑셀이 마지막으로 계산해 둔 값을 쓴다."""
+        v = ws[coord].value
+        if isinstance(v, str) and v.startswith("="):
+            v = cached[ws.title][coord].value
+        return _clean_int(v)
+
     try:
         layout = _layout_from_wb(wb)
         fee, pay = wb[SHEET_FEE], wb[SHEET_PAY]
@@ -264,7 +275,7 @@ def read_inputs(path: str | Path, ym: str) -> tuple[Layout, dict[str, dict], lis
         inputs: dict[str, dict] = {}
         for u in layout.units:
             item = {
-                "prev_bill": _clean_int(fee[f"V{u.fee_row}"].value),
+                "prev_bill": val(fee, f"V{u.fee_row}"),
                 "transfer": None,
                 "cash": None,
                 "meter_prev": None,
@@ -273,20 +284,27 @@ def read_inputs(path: str | Path, ym: str) -> tuple[Layout, dict[str, dict], lis
                 "prev_usage": None,
             }
             for r in u.pay_rows[:1]:
-                item["transfer"] = _clean_int(pay[f"F{r}"].value)
-                item["cash"] = _clean_int(pay[f"G{r}"].value)
+                item["transfer"] = val(pay, f"F{r}")
+                item["cash"] = val(pay, f"G{r}")
             if u.meter_side:
                 cols, r = METER_SIDES[u.meter_side], u.meter_row
-                item["meter_prev"] = _clean_int(src[f"{cols['prev']}{r}"].value)
-                item["meter_cur"] = _clean_int(src[f"{cols['cur']}{r}"].value)
-                item["prev_usage"] = _clean_int(src[f"{cols['last']}{r}"].value)
+                item["meter_prev"] = val(src, f"{cols['prev']}{r}")
+                item["meter_cur"] = val(src, f"{cols['cur']}{r}")
+                item["prev_usage"] = val(src, f"{cols['last']}{r}")
                 usage_cell = src[f"{cols['usage']}{r}"].value
                 if _num(usage_cell) is not None:
                     item["usage_override"] = _clean_int(usage_cell)
             inputs[u.key] = item
+        dropped = [n for n in DROP_SHEETS if n in wb.sheetnames]
+        if dropped:
+            notes.append(
+                "납부내역의 계좌이체·현금 금액을 숫자로 옮겼고, 저장할 때 "
+                + ", ".join(f"'{n}'" for n in dropped) + " 탭은 지웁니다."
+            )
         return layout, inputs, notes
     finally:
         wb.close()
+        cached.close()
 
 
 # ---------------------------------------------------------------- 계산
@@ -472,6 +490,15 @@ def write_month(
 
     if SHEET_BILL in wb.sheetnames:
         _write_bill_labels(wb[SHEET_BILL], f"{y}년 {m}월분", due)
+
+    for name in DROP_SHEETS:
+        if name in wb.sheetnames:
+            wb.remove(wb[name])
+            for ws in wb.worksheets:
+                for row in ws.iter_rows():
+                    for c in row:
+                        if isinstance(c.value, str) and c.value.startswith("=") and name in c.value:
+                            c.value = None
 
     wb.calculation.fullCalcOnLoad = True
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)

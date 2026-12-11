@@ -53,7 +53,8 @@ function setSync(text, cls = "") {
 async function boot() {
   const st = await api("/api/state");
   state.months = st.months;
-  $("#dataDir").textContent = "데이터 폴더: " + st.data_dir;
+  $("#dataDir").textContent = "자료 폴더: " + st.data_dir;
+  if (st.scan_notes && st.scan_notes.length) toast(st.scan_notes.map(esc).join("<br>"), 9000);
   renderMonthSelect();
   if (!state.months.length) {
     $("#emptyState").hidden = false;
@@ -95,7 +96,7 @@ async function loadMonth(ym) {
 
 function renderAll() {
   const d = state.detail;
-  $("#notes").innerHTML = d.notes.map((n) => `<div class="note">${esc(n)}</div>`).join("");
+  renderNotes();
   $("#thPrevMeter").textContent = `${d.prev_label}말 검침`;
   $("#thCurMeter").textContent = `${d.month}월말 검침`;
   $("#dueDate").value = d.due_date;
@@ -105,6 +106,30 @@ function renderAll() {
   renderCards();
   renderSaves();
   applyFilter();
+}
+
+function renderNotes() {
+  const d = state.detail;
+  let html = d.notes.map((n) => `<div class="note">${esc(n)}</div>`).join("");
+  const pc = d.prev_check;
+  if (pc && pc.mismatch) {
+    html += `<div class="note action"><span>전월 청구금이 ${esc(pc.prev_label)} 금월 청구금과 다른 세대가 <b>${pc.mismatch}곳</b> 있습니다 (${esc(pc.examples.join(", "))}${pc.mismatch > 5 ? " 등" : ""}).</span>
+      <button class="btn ghost small" type="button" id="btnFillPrev">${esc(pc.prev_label)} 금월 청구금으로 채우기</button></div>`;
+  }
+  $("#notes").innerHTML = html;
+}
+
+async function fillPrevBill() {
+  const pc = state.detail.prev_check;
+  if (!confirm(`${state.detail.rows.length}세대 전월 청구금을 ${pc.prev_label} 금월 청구금으로 바꿉니다. 계속할까요?`)) return;
+  try {
+    await flush();
+    state.detail = await api(`/api/months/${state.ym}/fill-prev-bill`, { method: "POST", body: "{}" });
+    renderAll();
+    toast("전월 청구금을 채웠습니다. 납부 내역이 이번 달 것인지도 확인해 주세요.", 7000);
+  } catch (e) {
+    toast(esc(e.message));
+  }
 }
 
 function rowClass(r, i, rows) {
@@ -330,6 +355,7 @@ function mergeDetail(d) {
   state.detail = d;
   updateComputed();
   renderSaves();
+  renderNotes();
 }
 
 function onInput(e) {
@@ -502,6 +528,18 @@ async function doNext() {
   }
 }
 
+async function rescan() {
+  try {
+    await flush();
+    const res = await api("/api/scan", { method: "POST", body: "{}" });
+    toast(res.notes.length ? res.notes.map(esc).join("<br>") : "전월 자료 폴더에 새 파일이 없습니다.", 9000);
+    if (!state.ym && res.months.length) state.ym = res.months[0].ym;
+    await boot();
+  } catch (e) {
+    toast("읽지 못했습니다: " + esc(e.message));
+  }
+}
+
 // ------------------------------------------------------------------ 기간 조회
 
 function archiveQuery() {
@@ -549,7 +587,7 @@ function bind() {
   $("#importGo").addEventListener("click", doImport);
   $("#btnNext").addEventListener("click", openNext);
   $("#nextGo").addEventListener("click", doNext);
-  $("#btnFolder").addEventListener("click", () => api("/api/open-folder", { method: "POST", body: "{}" }).catch((e) => toast(esc(e.message))));
+
   $("#btnArchive").addEventListener("click", runArchive);
   for (const id of ["#rangeStart", "#rangeEnd", "#allVersions"]) $(id).addEventListener("change", syncArchiveLinks);
   $("#basisSeg").addEventListener("click", (e) => {
@@ -589,6 +627,10 @@ function bind() {
     if (f) fillFull(f.dataset.fill);
     const o = e.target.closest("[data-open]");
     if (o) openSave(o.dataset.open);
+    const fo = e.target.closest("[data-folder]");
+    if (fo) api(`/api/open-folder?which=${fo.dataset.folder}`, { method: "POST", body: "{}" }).catch((err) => toast(esc(err.message)));
+    if (e.target.closest("[data-scan]")) rescan();
+    if (e.target.closest("#btnFillPrev")) fillPrevBill();
   });
   document.addEventListener("keydown", (e) => {
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") {

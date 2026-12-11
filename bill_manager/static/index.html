@@ -28,6 +28,11 @@
     <p>관리비·납부내역·수도검침·고지서 탭이 있는 파일이면 됩니다. 세대 목록, 고정 관리비, 전월 청구금, 검침값을 그대로 읽어옵니다.
        수도검침 탭이 아직 지난달 상태여도, 다음달 탭을 이번 달 검침으로 알아서 가져옵니다.</p>
     <button class="btn primary big" id="btnImportEmpty" type="button">엑셀 파일 고르기</button>
+    <p class="or">또는 예전 달 파일들을 <b>전월 자료</b> 폴더에 넣고 "다시 읽기"를 누르세요. 파일 이름의 'OO년 O월'로 달을 알아봅니다.</p>
+    <div class="row-actions center">
+      <button class="btn ghost" type="button" data-folder="prev">전월 자료 폴더 열기</button>
+      <button class="btn ghost" type="button" data-scan>전월 자료 다시 읽기</button>
+    </div>
   </section>
 
   <section id="monthView" hidden>
@@ -103,7 +108,14 @@
           <h2>이번 달 저장 기록</h2>
           <p class="hint">저장할 때마다 새 파일이 따로 남습니다. 맨 위가 최신입니다.</p>
           <ul class="saves" id="saveList"></ul>
-          <button class="btn ghost small" id="btnFolder" type="button">저장 폴더 열기</button>
+          <h2 class="gap">자료 폴더</h2>
+          <p class="hint"><b>전월 자료</b>: 예전 달 엑셀을 넣어 두면 프로그램을 켤 때 그 달로 가져옵니다.<br>
+            <b>월별 고지서</b>: 저장한 고지서 파일이 달별 폴더로 쌓입니다.</p>
+          <div class="row-actions">
+            <button class="btn ghost small" type="button" data-folder="prev">전월 자료 폴더 열기</button>
+            <button class="btn ghost small" type="button" data-folder="out">월별 고지서 폴더 열기</button>
+            <button class="btn ghost small" type="button" data-scan>전월 자료 다시 읽기</button>
+          </div>
           <p class="hint mono" id="dataDir"></p>
         </section>
         <section class="box">

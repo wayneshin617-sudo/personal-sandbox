@@ -6,6 +6,7 @@ import json
 import os
 import shutil
 import sqlite3
+import sys
 from contextlib import contextmanager
 from datetime import date, datetime
 from pathlib import Path
@@ -15,17 +16,58 @@ from . import workbook as wbk
 INPUT_FIELDS = ["prev_bill", "transfer", "cash", "meter_prev", "meter_cur", "usage_override", "prev_usage"]
 
 
+APP_FOLDER = "고지서관리"
+PREV_DIR = "전월 자료"        # 예전 고지서 엑셀을 넣어 두는 곳. 시작할 때 자동으로 가져온다.
+OUT_DIR = "월별 고지서"       # 저장할 때마다 만들어지는 고지서 파일
+BASE_DIR = "기준 파일"        # 달마다 쓰는 원본 엑셀 (프로그램 내부용)
+DB_NAME = "고지서기록.db"
+README_NAME = "이 폴더 안내.txt"
+README_TEXT = f"""고지서 관리 프로그램의 자료 폴더입니다.
+
+{PREV_DIR}  : 예전 달 고지서 엑셀(예: 고지서 26년 10월분.xlsx)을 여기에 넣어 두세요.
+             파일 이름에 'OO년 O월'이 있으면 프로그램을 켤 때 그 달로 자동으로 가져옵니다.
+{OUT_DIR}  : 저장할 때마다 만들어지는 고지서 파일이 달별 폴더로 쌓입니다.
+{BASE_DIR}  : 프로그램이 쓰는 원본입니다. 고치거나 지우지 마세요.
+{DB_NAME} : 입력값 기록입니다. 지우지 마세요.
+
+이 폴더째 복사해 두면 백업이 됩니다.
+"""
+
+
+def _documents_dir() -> Path:
+    if sys.platform.startswith("win"):
+        try:
+            import ctypes
+            from ctypes import wintypes
+
+            buf = ctypes.create_unicode_buffer(wintypes.MAX_PATH)
+            if ctypes.windll.shell32.SHGetFolderPathW(None, 5, None, 0, buf) == 0 and buf.value:  # 5 = 내 문서
+                return Path(buf.value)
+        except Exception:  # noqa: BLE001
+            pass
+    docs = Path.home() / "Documents"
+    return docs if docs.is_dir() else Path.home()
+
+
 def default_data_dir() -> Path:
     env = os.environ.get("BILL_DATA_DIR")
-    return Path(env) if env else Path.home() / "고지서관리"
+    if env:
+        return Path(env)
+    legacy = Path.home() / APP_FOLDER
+    if (legacy / "bills.db").exists() or (legacy / DB_NAME).exists():
+        return legacy
+    return _documents_dir() / APP_FOLDER
 
 
 class Store:
     def __init__(self, data_dir: str | Path | None = None):
         self.dir = Path(data_dir) if data_dir else default_data_dir()
-        (self.dir / "bases").mkdir(parents=True, exist_ok=True)
-        (self.dir / "files").mkdir(parents=True, exist_ok=True)
-        self.db_path = self.dir / "bills.db"
+        for d in (PREV_DIR, OUT_DIR, BASE_DIR):
+            (self.dir / d).mkdir(parents=True, exist_ok=True)
+        if not (self.dir / README_NAME).exists():
+            (self.dir / README_NAME).write_text(README_TEXT, encoding="utf-8-sig")
+        self.db_path = self.dir / DB_NAME
+        self._migrate_english_names()
         self._layout_cache: dict[tuple[str, float], wbk.Layout] = {}
         with self._conn() as c:
             c.executescript(
@@ -55,8 +97,32 @@ class Store:
                     unpaid_units INTEGER NOT NULL,
                     snapshot TEXT NOT NULL
                 );
+                CREATE TABLE IF NOT EXISTS scanned (
+                    name TEXT PRIMARY KEY,
+                    size INTEGER NOT NULL,
+                    mtime REAL NOT NULL
+                );
                 """
             )
+
+    def _migrate_english_names(self):
+        """초기 버전의 영어 폴더(bases, files, bills.db)를 한글 이름으로 옮긴다."""
+        old_db = self.dir / "bills.db"
+        if not old_db.exists() or self.db_path.exists():
+            return
+        for old, new in (("bases", BASE_DIR), ("files", OUT_DIR)):
+            src = self.dir / old
+            if src.is_dir():
+                for item in src.iterdir():
+                    shutil.move(str(item), str(self.dir / new / item.name))
+                src.rmdir()
+        os.replace(old_db, self.db_path)
+        with self._conn() as c:
+            c.execute("UPDATE months SET base_file = ? || substr(base_file, 6) WHERE base_file LIKE 'bases/%'", (BASE_DIR,))
+            c.execute("UPDATE saves SET file = ? || substr(file, 6) WHERE file LIKE 'files/%'", (OUT_DIR,))
+
+    def folder(self, which: str) -> Path:
+        return {"prev": self.dir / PREV_DIR, "out": self.dir / OUT_DIR}.get(which, self.dir)
 
     @contextmanager
     def _conn(self):
@@ -101,9 +167,8 @@ class Store:
 
     def import_workbook(self, src: str | Path, ym: str) -> dict:
         """엑셀 파일을 그 달의 기준 파일로 등록하고 수동 입력값을 가져온다."""
-        wbk.parse_ym(ym)
-        rel = f"bases/{ym}.xlsx"
-        tmp = self.dir / f"bases/{ym}.importing.xlsx"
+        rel = f"{BASE_DIR}/{_month_label(ym)}.xlsx"
+        tmp = self.dir / f"{BASE_DIR}/{_month_label(ym)} 가져오는 중.xlsx"
         shutil.copyfile(src, tmp)
         try:
             layout, inputs, notes = wbk.read_inputs(tmp, ym)
@@ -153,7 +218,7 @@ class Store:
                 "usage_override": None,
                 "prev_usage": r["usage"],
             }
-        rel = f"bases/{nxt}.xlsx"
+        rel = f"{BASE_DIR}/{_month_label(nxt)}.xlsx"
         shutil.copyfile(self.dir / last["file"], self.dir / rel)
         notes = []
         if missing:
@@ -242,15 +307,46 @@ class Store:
             "rows": results,
             "saves": saves,
             "summary": _summary(results),
+            "prev_check": self._prev_check(ym, results),
         }
+
+    def _prev_totals(self, ym: str) -> dict[str, int] | None:
+        """앞 달의 세대별 금월 청구금. 저장본이 있으면 마지막 저장본 기준."""
+        prev = wbk.shift_ym(ym, -1)
+        with self._conn() as c:
+            if not c.execute("SELECT 1 FROM months WHERE ym=?", (prev,)).fetchone():
+                return None
+            row = c.execute("SELECT snapshot FROM saves WHERE ym=? ORDER BY id DESC LIMIT 1", (prev,)).fetchone()
+        if row:
+            return {u["unit"]: u["total"] for u in json.loads(row["snapshot"])}
+        return {r["key"]: r["total"] for r in wbk.compute(self.layout_for(prev), self.inputs(prev))}
+
+    def _prev_check(self, ym: str, results: list[dict]) -> dict | None:
+        totals = self._prev_totals(ym)
+        if totals is None:
+            return None
+        diff = [r for r in results if r["key"] in totals and totals[r["key"]] != r["input"].get("prev_bill")]
+        return {
+            "prev_label": _month_label(wbk.shift_ym(ym, -1)),
+            "mismatch": len(diff),
+            "examples": [f"{r['dong']}동 {r['ho']}호" for r in diff[:5]],
+        }
+
+    def fill_prev_bill(self, ym: str) -> int:
+        """전월 청구금을 앞 달 금월 청구금으로 채운다."""
+        totals = self._prev_totals(ym)
+        if totals is None:
+            raise wbk.WorkbookError(f"{_month_label(wbk.shift_ym(ym, -1))} 자료가 없습니다.")
+        self.update_inputs(ym, {k: {"prev_bill": v} for k, v in totals.items() if k in self.layout_for(ym).by_key()})
+        return len(totals)
 
     # ------------------------------------------------------------ 저장
 
-    def save_month(self, ym: str) -> dict:
+    def save_month(self, ym: str, tag: str = "") -> dict:
         row = self._month_row(ym)
         detail = self.month_detail(ym)
-        stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
-        rel = f"files/{ym}/{wbk.file_name_for(ym)[:-5]} ({stamp}).xlsx"
+        stamp = datetime.now().strftime("%Y-%m-%d %H시%M분%S초")
+        rel = f"{OUT_DIR}/{_month_label(ym)}/{wbk.file_name_for(ym)[:-5]} ({tag}{stamp} 저장).xlsx"
         wbk.write_month(
             self.dir / row["base_file"],
             self.dir / rel,
@@ -319,6 +415,48 @@ class Store:
             r["name"] = wbk.file_name_for(r["ym"])
             r["exists"] = (self.dir / r["file"]).exists()
         return picked
+
+
+    # ------------------------------------------------------------ 전월 자료 폴더
+
+    def scan_prev_folder(self) -> list[str]:
+        """'전월 자료' 폴더의 엑셀 중 아직 없는 달을 가져와 저장 파일로 남긴다."""
+        msgs = []
+        folder = self.dir / PREV_DIR
+        existing = {m["ym"] for m in self.months()}
+        with self._conn() as c:
+            seen = {r["name"]: (r["size"], r["mtime"]) for r in c.execute("SELECT * FROM scanned")}
+        for f in sorted(folder.glob("*.xlsx")):
+            if f.name.startswith("~$"):
+                continue
+            st = f.stat()
+            if seen.get(f.name) == (st.st_size, st.st_mtime):
+                continue
+            ym = wbk.guess_ym_from_filename(f.name)
+            if not ym:
+                msgs.append(f"{f.name}: 파일 이름에서 'OO년 O월'을 찾지 못해 건너뛰었습니다.")
+            elif ym in existing:
+                msgs.append(f"{f.name}: {_month_label(ym)}이 이미 있어 건너뛰었습니다. 바꾸려면 '엑셀 가져오기'를 쓰세요.")
+            else:
+                try:
+                    self.import_workbook(f, ym)
+                    self.save_month(ym, tag="전월 자료에서 가져옴 ")
+                    existing.add(ym)
+                    msgs.append(f"{f.name}: {_month_label(ym)}으로 가져왔습니다.")
+                except Exception as e:  # noqa: BLE001
+                    msgs.append(f"{f.name}: 가져오지 못했습니다 ({e}).")
+                    continue
+            with self._conn() as c:
+                c.execute(
+                    "INSERT OR REPLACE INTO scanned (name, size, mtime) VALUES (?,?,?)",
+                    (f.name, st.st_size, st.st_mtime),
+                )
+        return msgs
+
+
+def _month_label(ym: str) -> str:
+    y, m = wbk.parse_ym(ym)
+    return f"{y}년 {m}월분"
 
 
 def _summary(results: list[dict]) -> dict:

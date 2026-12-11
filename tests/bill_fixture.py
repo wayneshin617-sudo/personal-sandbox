@@ -9,7 +9,7 @@ NA = [101, 102, 201]
 FEES = {"D": 35000, "E": 50000, "F": 3000, "H": 1500, "I": 2500, "J": 5000, "K": 2500}
 
 
-def build(path, water_month=10, next_month=11):
+def build(path, water_month=10, next_month=11, with_match_tabs=False):
     wb = openpyxl.Workbook()
     fee = wb.active
     fee.title = "관리비"
@@ -102,5 +102,15 @@ def build(path, water_month=10, next_month=11):
         bill[f"N{top + 15}"] = "=$D$17"
         bill[f"D{top + 15}"] = "=DATE(YEAR(TODAY()),MONTH(TODAY()),25)" if i == 0 else "=$D$17"
         bill[f"B{top + 21}"] = "2025 년          월          일"
+    if with_match_tabs:
+        # 예전 파일처럼 납부내역 F·G가 '입금 대조' 탭을 끌어오는 구조
+        wb.create_sheet("계좌이체 현황")["A1"] = "거래일시"
+        match = wb.create_sheet("입금 대조")
+        for i, _ in enumerate(units):
+            p, m = 2 + i, 4 + i
+            match[f"F{m}"] = 90000 + i
+            match[f"G{m}"] = 1000 if i == 0 else None
+            pay[f"F{p}"] = f"=IF(COUNT('입금 대조'!F{m})=0,\"\",'입금 대조'!F{m})"
+            pay[f"G{p}"] = f"=IF(COUNT('입금 대조'!G{m})=0,\"\",'입금 대조'!G{m})"
     wb.save(path)
     return units

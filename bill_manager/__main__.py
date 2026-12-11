@@ -49,15 +49,18 @@ def open_window(url: str):
 def main(argv=None):
     ap = argparse.ArgumentParser(description="고지서 관리")
     ap.add_argument("--port", type=int, default=8765)
-    ap.add_argument("--data-dir", default=None, help="데이터 폴더 (기본: 내 폴더/고지서관리)")
+    ap.add_argument("--data-dir", default=None, help="자료 폴더 (기본: 문서/고지서관리)")
     ap.add_argument("--no-window", action="store_true", help="창을 자동으로 열지 않음")
     args = ap.parse_args(argv)
 
     store = Store(args.data_dir)
     httpd = make_server(store, port=args.port)
+    httpd.scan_notes = store.scan_prev_folder()
+    for note in httpd.scan_notes:
+        print("전월 자료:", note)
     url = f"http://127.0.0.1:{httpd.server_address[1]}/"
     print(f"고지서 관리 실행 중: {url}")
-    print(f"데이터 폴더: {store.dir}")
+    print(f"자료 폴더: {store.dir}")
     print("끝내려면 이 창을 닫거나 Ctrl+C 를 누르세요.")
     if not args.no_window:
         threading.Timer(0.6, open_window, args=(url,)).start()

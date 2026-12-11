@@ -64,9 +64,13 @@ main { padding: 16px 20px 60px; max-width: 1480px; margin: 0 auto; }
 .empty { max-width: 620px; margin: 80px auto; text-align: center; }
 .empty h1 { font-size: 22px; margin: 0 0 12px; }
 .empty p { color: var(--muted); margin: 0 0 24px; }
+.empty .or { margin: 28px 0 0; font-size: 13px; }
+.row-actions.center { justify-content: center; }
+.box h2.gap { margin-top: 22px; }
 
 /* ---------------------------------------------------------------- 알림·요약 */
 .notes { display: grid; gap: 6px; margin-bottom: 12px; }
+.note.action { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .note { padding: 8px 12px; border-radius: var(--radius); background: var(--warn-soft); color: #6d4300; font-size: 13px; }
 
 .cards { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }

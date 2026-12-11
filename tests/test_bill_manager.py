@@ -1,5 +1,7 @@
 import json
+import os
 import shutil
+import sqlite3
 import subprocess
 import tempfile
 import threading
@@ -13,7 +15,7 @@ import openpyxl
 
 from bill_manager import workbook as wbk
 from bill_manager.server import make_server
-from bill_manager.store import Store
+from bill_manager.store import BASE_DIR, OUT_DIR, PREV_DIR, Store
 from tests import bill_fixture
 
 
@@ -155,6 +157,82 @@ class BillManagerTest(unittest.TestCase):
         self.assertEqual(len(self.store.archive(today, today, latest_only=False)), 2)
         self.assertEqual(len(self.store.archive("2026-11-01", "2026-11-30", basis="month")), 1)
         self.assertEqual(self.store.archive("2026-12-01", "2026-12-31", basis="month"), [])
+
+    def test_korean_folders(self):
+        for d in (PREV_DIR, OUT_DIR, BASE_DIR):
+            self.assertTrue((self.store.dir / d).is_dir())
+        self.assertTrue((self.store.dir / "이 폴더 안내.txt").exists())
+        self.store.import_workbook(self.src, "2026-11")
+        self.assertTrue((self.store.dir / BASE_DIR / "2026년 11월분.xlsx").exists())
+        saved = self.store.save_month("2026-11")
+        self.assertTrue(saved["file"].startswith(f"{OUT_DIR}/2026년 11월분/고지서 26년 11월분 ("))
+
+    def test_prev_folder_is_imported_once(self):
+        shutil.copy(self.src, self.store.dir / PREV_DIR / "고지서 26년 10월분.xlsx")
+        (self.store.dir / PREV_DIR / "메모.xlsx").write_bytes(self.src.read_bytes())
+        notes = self.store.scan_prev_folder()
+        self.assertEqual([m["ym"] for m in self.store.months()], ["2026-10"])
+        self.assertTrue(any("2026년 10월분으로 가져왔습니다" in n for n in notes))
+        self.assertTrue(any("메모.xlsx" in n for n in notes))
+        self.assertEqual(len(self.store.archive("2026-10-01", "2026-10-31", basis="month")), 1)
+        self.assertEqual(self.store.scan_prev_folder(), [])
+        # 가져온 달에서 바로 다음 달을 시작할 수 있다
+        self.assertEqual(self.store.start_next_month("2026-10")["ym"], "2026-11")
+
+    def test_old_english_folders_are_moved(self):
+        d = self.tmp / "old"
+        self.store = Store(d)
+        self.store.import_workbook(self.src, "2026-11")
+        saved = self.store.save_month("2026-11")
+        (d / BASE_DIR / "2026년 11월분.xlsx").rename(d / "x.xlsx")
+        (d / "bases").mkdir()
+        (d / "x.xlsx").rename(d / "bases" / "2026-11.xlsx")
+        (d / "files").mkdir()
+        os.rename(d / OUT_DIR / "2026년 11월분", d / "files" / "2026-11")
+        with sqlite3.connect(d / "고지서기록.db") as c:
+            c.execute("UPDATE months SET base_file='bases/2026-11.xlsx'")
+            c.execute("UPDATE saves SET file='files/2026-11/' || substr(file, length(?) + 2)", (OUT_DIR + "/2026년 11월분",))
+        os.rename(d / "고지서기록.db", d / "bills.db")
+        store = Store(d)
+        self.assertFalse((d / "bases").exists())
+        self.assertTrue(store.base_path("2026-11").exists())
+        path, _ = store.save_file(saved["id"])
+        self.assertTrue(path.exists(), path)
+
+    def test_match_tabs_are_dropped_after_values_kept(self):
+        src = self.tmp / "match.xlsx"
+        bill_fixture.build(src, with_match_tabs=True)
+        out = self.tmp / "out.xlsx"
+        wbk.write_month(src, out, "2026-11", {"가-101": {"transfer": 5}})
+        wb = openpyxl.load_workbook(out)
+        self.assertNotIn("입금 대조", wb.sheetnames)
+        self.assertNotIn("계좌이체 현황", wb.sheetnames)
+        self.assertEqual(wb["납부내역"]["F2"].value, 5)
+        self.assertIsNone(wb["납부내역"]["F3"].value)
+
+    @unittest.skipUnless(shutil.which("soffice"), "LibreOffice 없음")
+    def test_import_reads_formula_payments(self):
+        src = self.tmp / "match.xlsx"
+        bill_fixture.build(src, with_match_tabs=True)
+        out = self.tmp / "calc"
+        subprocess.run(["soffice", "--headless", "--convert-to", "xlsx", "--outdir", str(out), str(src)],
+                       check=True, capture_output=True, timeout=180)
+        _, inputs, notes = wbk.read_inputs(next(out.glob("*.xlsx")), "2026-10")
+        self.assertEqual((inputs["가-101"]["transfer"], inputs["가-101"]["cash"]), (90000, 1000))
+        self.assertEqual((inputs["가-102"]["transfer"], inputs["가-102"]["cash"]), (90001, None))
+        self.assertTrue(any("입금 대조" in n for n in notes))
+
+    def test_fill_prev_bill_from_previous_month(self):
+        self.store.import_workbook(self.src, "2026-10")
+        self.store.import_workbook(self.src, "2026-11")
+        d = self.store.month_detail("2026-11")
+        self.assertGreater(d["prev_check"]["mismatch"], 0)
+        prev = {r["key"]: r["total"] for r in self.store.month_detail("2026-10")["rows"]}
+        self.store.fill_prev_bill("2026-11")
+        d = self.store.month_detail("2026-11")
+        self.assertEqual(d["prev_check"]["mismatch"], 0)
+        self.assertEqual({r["key"]: r["input"]["prev_bill"] for r in d["rows"]}, prev)
+        self.assertIsNone(self.store.month_detail("2026-10")["prev_check"])
 
     def test_month_helpers(self):
         self.assertEqual(wbk.shift_ym("2026-12", 1), "2027-01")

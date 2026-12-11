@@ -190,7 +190,20 @@ class Handler(BaseHTTPRequestHandler):
     def _api(self, method: str, p: list[str], q: dict):
         st = self.store
         if method == "GET" and p == ["state"]:
-            return self._json({"data_dir": str(st.dir), "months": st.months()})
+            scan_notes = getattr(self.server, "scan_notes", [])
+            self.server.scan_notes = []
+            return self._json(
+                {
+                    "data_dir": str(st.dir),
+                    "prev_dir": str(st.folder("prev")),
+                    "out_dir": str(st.folder("out")),
+                    "months": st.months(),
+                    "scan_notes": scan_notes,
+                }
+            )
+
+        if method == "POST" and p == ["scan"]:
+            return self._json({"notes": st.scan_prev_folder(), "months": st.months()})
 
         if p[:1] == ["months"] and len(p) >= 2:
             ym = p[1]
@@ -211,6 +224,9 @@ class Handler(BaseHTTPRequestHandler):
                     st.update_inputs(ym, body.get("changes") or {}, body.get("due_date"))
                 saved = st.save_month(ym)
                 return self._json({"saved": saved, "detail": st.month_detail(ym)})
+            if method == "POST" and rest == ["fill-prev-bill"]:
+                st.fill_prev_bill(ym)
+                return self._json(st.month_detail(ym))
             if method == "POST" and rest == ["next"]:
                 return self._json(st.start_next_month(ym))
 
@@ -242,7 +258,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self._json({"ok": True})
 
         if method == "POST" and p == ["open-folder"]:
-            open_path(st.dir / "files")
+            open_path(st.folder(q.get("which", "")))
             return self._json({"ok": True})
 
         if p[:1] == ["archive"]:
