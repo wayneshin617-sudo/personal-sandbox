@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T07:17:27+00:00",
+  "updatedAt": "2026-12-11T07:18:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2256792,6 +2256792,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T07:17:27+00:00",
       "isSeed": false
+    },
+    {
+      "id": 211620,
+      "source": "dc",
+      "externalId": "6769117",
+      "title": "34순자는 현숙이랑 방송끝나고 친하졌네?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769117&page=1",
+      "postedLabel": "16:17",
+      "postedAt": "2026-12-11T16:17:17+09:00",
+      "views": 21,
+      "recommends": 1,
+      "comments": 2,
+      "firstSeenAt": "2026-12-11T07:18:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 211621,
+      "source": "dc",
+      "externalId": "cmt-11103990",
+      "title": "못친해질 이유는 없지",
+      "excerpt": "34순자는 현숙이랑 방송끝나고 친하졌네?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769117&page=1#cmt_11103990",
+      "postedLabel": "12.11 16:17:32",
+      "postedAt": "2026-12-11T16:17:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T07:18:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 211622,
+      "source": "dc",
+      "externalId": "cmt-11103991",
+      "title": "순자 안따까워 ㅋㅋ",
+      "excerpt": "34순자는 현숙이랑 방송끝나고 친하졌네?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769117&page=1#cmt_11103991",
+      "postedLabel": "12.11 16:17:52",
+      "postedAt": "2026-12-11T16:17:52+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T07:18:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 211623,
+      "source": "dc",
+      "externalId": "6769119",
+      "title": "영호가 순자 끝까지 잡아둔거 맞잖아",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769119&page=1",
+      "postedLabel": "16:17",
+      "postedAt": "2026-12-11T16:17:55+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T07:18:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 211624,
+      "source": "dc",
+      "externalId": "6769120",
+      "title": "팩트는 31순자햄에비하면 34기영자햄은 약과였다는거임",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "138.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769120&page=1",
+      "postedLabel": "16:17",
+      "postedAt": "2026-12-11T16:17:55+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T07:18:40+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2256976,7 +2257073,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T16:15:44+09:00"
+      "slowAt": "2026-12-11T16:18:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2291085,7 +2291182,8 @@
         "6769096",
         "6769106",
         "6769108",
-        "6769114"
+        "6769114",
+        "6769117"
       ]
     },
     "blind": {
