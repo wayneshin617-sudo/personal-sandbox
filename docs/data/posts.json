@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T15:05:14+00:00",
+  "updatedAt": "2026-12-11T15:06:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2293720,6 +2293720,85 @@
       "firstSeenAt": "2026-12-11T15:05:14+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 213511,
+      "source": "qoo",
+      "externalId": "cmt-4434567275",
+      "title": "그래서 초반 폭로 뭘까 궁금함 ㅋㅋㅋㅋㅋ 그냥 인기 많았던거 질투였나 싶",
+      "excerpt": "영숙 나솔인재일 줄 알았는데 생각보다 멀쩡했음",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4434556412#4434567275",
+      "postedLabel": "",
+      "postedAt": "2026-12-11T23:05:40+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T15:06:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213512,
+      "source": "dc",
+      "externalId": "cmt-11105417",
+      "title": "그만까고 자라",
+      "excerpt": "경수-순자 결국 결론은",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770033&page=2#cmt_11105417",
+      "postedLabel": "12.11 23:10:46",
+      "postedAt": "2026-12-11T23:10:46+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T15:06:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213513,
+      "source": "dc",
+      "externalId": "cmt-11105424",
+      "title": "까긴 뭘 까? 니 조시나 까좝사",
+      "excerpt": "경수-순자 결국 결론은",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770033&page=2#cmt_11105424",
+      "postedLabel": "12.11 23:12:11",
+      "postedAt": "2026-12-11T23:12:11+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T15:06:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213514,
+      "source": "dc",
+      "externalId": "6770138",
+      "title": "요즘 이쁜 서양 여배우 누구있냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770138&page=1",
+      "postedLabel": "00:06",
+      "postedAt": "2026-12-12T00:06:15+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T15:06:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2293904,7 +2293983,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T00:03:26+09:00"
+      "slowAt": "2026-12-12T00:06:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2328370,6 +2328449,7 @@
         "6770029",
         "6770031",
         "6770032",
+        "6770033",
         "6770034",
         "6770038",
         "6770045",
