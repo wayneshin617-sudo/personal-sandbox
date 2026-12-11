@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T01:49:02+00:00",
+  "updatedAt": "2026-12-11T01:50:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2230589,6 +2230589,64 @@
       "firstSeenAt": "2026-12-11T01:49:02+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 210280,
+      "source": "dc",
+      "externalId": "6768432",
+      "title": "영자는 잇몸만 하지 왜 그랬대",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768432&page=1",
+      "postedLabel": "10:48",
+      "postedAt": "2026-12-11T10:48:57+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:50:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210281,
+      "source": "dc",
+      "externalId": "6768434",
+      "title": "영자 예뻐지긴 했네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768434&page=1",
+      "postedLabel": "10:49",
+      "postedAt": "2026-12-11T10:49:24+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:50:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210282,
+      "source": "dc",
+      "externalId": "cmt-11102701",
+      "title": "맞지...ㅋㅋㅋㅋㅋㅋㅋㅋ 갤에 누가 올린 패션왕 캐릭터 느낌 딱 그거임",
+      "excerpt": "잇몸 미인이 얼마나 많은데 ㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "59.14",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768431&page=1#cmt_11102701",
+      "postedLabel": "12.11 10:49:51",
+      "postedAt": "2026-12-11T10:49:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:50:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2230773,7 +2230831,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T10:47:25+09:00"
+      "slowAt": "2026-12-11T10:50:04+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2264633,7 +2264691,8 @@
         "6768411",
         "6768415",
         "6768419",
-        "6768422"
+        "6768422",
+        "6768431"
       ]
     },
     "blind": {
