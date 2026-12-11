@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T03:17:40+00:00",
+  "updatedAt": "2026-12-11T03:19:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2235780,6 +2235780,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T03:17:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210546,
+      "source": "dc",
+      "externalId": "6768588",
+      "title": "로코드라마 한편 뚝딱이네ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.77",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768588&page=1",
+      "postedLabel": "12:17",
+      "postedAt": "2026-12-11T12:17:47+09:00",
+      "views": 32,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T03:19:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210547,
+      "source": "dc",
+      "externalId": "6768589",
+      "title": "7영호는 답이 없다",
+      "excerpt": "",
+      "author": "123",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768589&page=1",
+      "postedLabel": "12:18",
+      "postedAt": "2026-12-11T12:18:30+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T03:19:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210548,
+      "source": "dc",
+      "externalId": "cmt-11103000",
+      "title": "영호가 백합을 만나겠냐",
+      "excerpt": "34영호 백합 둘다 솔로니까 둘이 사귀자",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768585&page=1#cmt_11103000",
+      "postedLabel": "12.11 12:18:46",
+      "postedAt": "2026-12-11T12:18:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T03:19:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210549,
+      "source": "dc",
+      "externalId": "6768590",
+      "title": "이 표정에 대한 해명하긴했음?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768590&page=1",
+      "postedLabel": "12:18",
+      "postedAt": "2026-12-11T12:18:51+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T03:19:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2235964,7 +2236041,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T12:15:37+09:00"
+      "slowAt": "2026-12-11T12:19:29+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2269876,7 +2269953,8 @@
         "6768557",
         "6768564",
         "6768575",
-        "6768582"
+        "6768582",
+        "6768585"
       ]
     },
     "blind": {
