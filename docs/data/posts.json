@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T14:36:57+00:00",
+  "updatedAt": "2026-12-11T14:38:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2291469,6 +2291469,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T14:36:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 213396,
+      "source": "dc",
+      "externalId": "6770086",
+      "title": "지금 나솔갤에 화가 잔뜩난분이 있는거같다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770086&page=1",
+      "postedLabel": "23:36",
+      "postedAt": "2026-12-11T23:36:53+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:38:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213397,
+      "source": "dc",
+      "externalId": "6770087",
+      "title": "영철이 공뭔 때려친건 너무 리스크가 큰데",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770087&page=1",
+      "postedLabel": "23:37",
+      "postedAt": "2026-12-11T23:37:12+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:38:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213398,
+      "source": "dc",
+      "externalId": "cmt-11105512",
+      "title": "0커플이라 아쉽 ㅋㅋㅋ",
+      "excerpt": "34기 <- 다들 그냥 잘 살길 바라면 개추 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770085&page=1#cmt_11105512",
+      "postedLabel": "12.11 23:37:31",
+      "postedAt": "2026-12-11T23:37:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:38:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213399,
+      "source": "dc",
+      "externalId": "cmt-11105513",
+      "title": "영자 옥순 머리크기 ㄷㄷㄷ",
+      "excerpt": "34기 <- 다들 그냥 잘 살길 바라면 개추 ㅋㅋㅋ",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770085&page=1#cmt_11105513",
+      "postedLabel": "12.11 23:37:49",
+      "postedAt": "2026-12-11T23:37:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:38:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2291653,7 +2291731,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T23:34:36+09:00"
+      "slowAt": "2026-12-11T23:37:44+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2326120,7 +2326198,8 @@
         "6770072",
         "6770075",
         "6770077",
-        "6770079"
+        "6770079",
+        "6770085"
       ]
     },
     "blind": {
