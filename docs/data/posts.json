@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T01:21:47+00:00",
+  "updatedAt": "2026-12-11T01:23:30+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2229257,6 +2229257,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T01:21:47+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210212,
+      "source": "dc",
+      "externalId": "cmt-11102599",
+      "title": "잠깐 쳐다봤는데 행복충전 ㅋㅋㅋ",
+      "excerpt": "사람 표정 잘읽는 사람만 질문",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768269&page=3#cmt_11102599",
+      "postedLabel": "12.11 09:53:54",
+      "postedAt": "2026-12-11T09:53:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:23:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210213,
+      "source": "blind",
+      "externalId": "cmt-464890822",
+      "title": "옥순이 자기한테 다 넘어왔다고 생각하고 꺼드럭꺼드럭대다가 망침ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "상철은 옥순이가 자기한테 왓다고 생각하는거야?",
+      "author": "i*********",
+      "company": "한국수력원자력",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%83%81%EC%B2%A0%EC%9D%80-%EC%98%A5%EC%88%9C%EC%9D%B4%EA%B0%80-%EC%9E%90%EA%B8%B0%ED%95%9C%ED%85%8C-%EC%99%93%EB%8B%A4%EA%B3%A0-%EC%83%9D%EA%B0%81%ED%95%98%EB%8A%94%EA%B1%B0%EC%95%BC-1d1l3aky#464890822",
+      "postedLabel": "16분",
+      "postedAt": "2026-12-11T10:07:11+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:23:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210214,
+      "source": "dc",
+      "externalId": "cmt-11102640",
+      "title": "정병줌들 망상 - dc App",
+      "excerpt": "영철 옥순 일본 썰은 뭐임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "182.216",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768400&page=1#cmt_11102640",
+      "postedLabel": "12.11 10:21:40",
+      "postedAt": "2026-12-11T10:21:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:23:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2229441,7 +2229501,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T10:20:13+09:00"
+      "slowAt": "2026-12-11T10:23:11+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2263279,6 +2263339,7 @@
         "6768337",
         "6768340",
         "6768341",
+        "6768342",
         "6768349",
         "6768365",
         "6768366",
@@ -2263290,7 +2263351,8 @@
         "6768389",
         "6768391",
         "6768397",
-        "6768398"
+        "6768398",
+        "6768400"
       ]
     },
     "blind": {
