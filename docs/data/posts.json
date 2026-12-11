@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T13:46:30+00:00",
+  "updatedAt": "2026-12-11T13:48:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2287948,6 +2287948,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T13:46:30+00:00",
       "isSeed": false
+    },
+    {
+      "id": 213216,
+      "source": "dc",
+      "externalId": "6769991",
+      "title": "요즘 병원들 왜 학력안쓰냐.관심없는 어디학회 회원인지만 밝히냐.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769991&page=1",
+      "postedLabel": "22:46",
+      "postedAt": "2026-12-11T22:46:57+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T13:48:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213217,
+      "source": "qoo",
+      "externalId": "4434556412",
+      "title": "영숙 나솔인재일 줄 알았는데 생각보다 멀쩡했음",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4434556412",
+      "postedLabel": "22:47",
+      "postedAt": "2026-12-11T22:47:00+09:00",
+      "views": 5,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T13:48:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213218,
+      "source": "dc",
+      "externalId": "cmt-11105326",
+      "title": "심하네 ㅋ",
+      "excerpt": "영자 욕하는 놈들은 반성해라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769988&page=1#cmt_11105326",
+      "postedLabel": "12.11 22:47:02",
+      "postedAt": "2026-12-11T22:47:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T13:48:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213219,
+      "source": "dc",
+      "externalId": "6769992",
+      "title": "영철이 손 덜덜 떨던 거 계속 생각나",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.140",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769992&page=1",
+      "postedLabel": "22:47",
+      "postedAt": "2026-12-11T22:47:45+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T13:48:17+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2288059,7 +2288136,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T22:44:25+09:00"
+      "slowAt": "2026-12-11T22:48:02+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2322565,7 +2322642,8 @@
         "6769976",
         "6769979",
         "6769984",
-        "6769987"
+        "6769987",
+        "6769988"
       ]
     },
     "blind": {
@@ -2344587,7 +2344665,8 @@
         "4434455819",
         "4434499316",
         "4434507985",
-        "4434523221"
+        "4434523221",
+        "4434556412"
       ]
     },
     "keep": "v2",
