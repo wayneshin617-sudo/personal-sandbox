@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T15:20:49+00:00",
+  "updatedAt": "2026-12-11T15:22:24+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2294661,6 +2294661,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T15:20:49+00:00",
       "isSeed": false
+    },
+    {
+      "id": 213559,
+      "source": "dc",
+      "externalId": "cmt-11105459",
+      "title": "예?",
+      "excerpt": "솔직히 현숙이 거미 닮지 않았냐?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770058&page=2#cmt_11105459",
+      "postedLabel": "12.11 23:24:14",
+      "postedAt": "2026-12-11T23:24:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T15:22:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213560,
+      "source": "dc",
+      "externalId": "cmt-11105666",
+      "title": "외모론 못깐다",
+      "excerpt": "변호사 상철 아주머니 느낌으로 생겼다고 생각했는데",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770158&page=1#cmt_11105666",
+      "postedLabel": "12.12 00:20:47",
+      "postedAt": "2026-12-12T00:20:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T15:22:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213561,
+      "source": "dc",
+      "externalId": "6770160",
+      "title": "솔직히 옥순 이 착장은",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770160&page=1",
+      "postedLabel": "00:21",
+      "postedAt": "2026-12-12T00:21:17+09:00",
+      "views": 22,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T15:22:24+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2294845,7 +2294904,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T00:18:57+09:00"
+      "slowAt": "2026-12-12T00:22:05+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2329342,7 +2329401,8 @@
         "6770142",
         "6770146",
         "6770149",
-        "6770157"
+        "6770157",
+        "6770158"
       ]
     },
     "blind": {
