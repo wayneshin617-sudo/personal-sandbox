@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T16:39:23+00:00",
+  "updatedAt": "2026-12-11T16:41:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2299611,6 +2299611,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T16:39:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 213812,
+      "source": "dc",
+      "externalId": "cmt-11105744",
+      "title": "쇼트트랙 이정민도",
+      "excerpt": "뽀뽀남 암만봐도 닮은꼴 베스트 ㄹㅇ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "116.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770194&page=2#cmt_11105744",
+      "postedLabel": "12.12 00:44:03",
+      "postedAt": "2026-12-12T00:44:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T16:41:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213813,
+      "source": "blind",
+      "externalId": "cmt-465007750",
+      "title": "40대 부장님이 20대 신입사원에게 '능력 안 보고' '명확한 기준으로 한 가지만 보고' '대쉬' 하는것고 정말 옳은 선택일 것 같아여.",
+      "excerpt": "영자 훈남 한번은 걸릴거같다",
+      "author": "우******",
+      "company": "약사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%9E%90-%ED%9B%88%EB%82%A8-%ED%95%9C%EB%B2%88%EC%9D%80-%EA%B1%B8%EB%A6%B4%EA%B1%B0%EA%B0%99%EB%8B%A4-oeze743l#465007750",
+      "postedLabel": "2분",
+      "postedAt": "2026-12-12T01:39:03+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T16:41:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2299722,7 +2299762,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-12T01:37:00+09:00"
+      "slowAt": "2026-12-12T01:41:03+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2334327,6 +2334367,7 @@
         "6770185",
         "6770186",
         "6770193",
+        "6770194",
         "6770200",
         "6770203",
         "6770205",
@@ -2334346,7 +2334387,8 @@
         "6770259",
         "6770267",
         "6770270",
-        "6770271"
+        "6770271",
+        "6770283"
       ]
     },
     "blind": {
@@ -2356392,7 +2356434,8 @@
         "4434623246",
         "4434626095",
         "4434630314",
-        "4434631029"
+        "4434631029",
+        "4434636249"
       ]
     },
     "keep": "v2",
