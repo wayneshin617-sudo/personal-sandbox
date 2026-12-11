@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T14:06:24+00:00",
+  "updatedAt": "2026-12-11T14:07:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2289394,6 +2289394,64 @@
       "firstSeenAt": "2026-12-11T14:06:24+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 213290,
+      "source": "dc",
+      "externalId": "6770033",
+      "title": "경수-순자 결국 결론은",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770033&page=1",
+      "postedLabel": "23:06",
+      "postedAt": "2026-12-11T23:06:10+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:07:26+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213291,
+      "source": "qoo",
+      "externalId": "4434568132",
+      "title": "근데 싱기하게 다둥이집안이라 기수들끼리 엄청 친한거 같음 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4434568132",
+      "postedLabel": "23:07",
+      "postedAt": "2026-12-11T23:07:00+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:07:26+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213292,
+      "source": "dc",
+      "externalId": "cmt-11105410",
+      "title": "솔직히 별로임 34기가 예고더 쌨음 - dc App",
+      "excerpt": "35기 짐승남+느좋남+미친비주얼 여출특집",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770032&page=1#cmt_11105410",
+      "postedLabel": "12.11 23:07:06",
+      "postedAt": "2026-12-11T23:07:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:07:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2324027,7 +2324085,8 @@
         "6770018",
         "6770020",
         "6770028",
-        "6770029"
+        "6770029",
+        "6770032"
       ]
     },
     "blind": {
@@ -2346051,7 +2346110,8 @@
         "4434499316",
         "4434507985",
         "4434523221",
-        "4434556412"
+        "4434556412",
+        "4434568132"
       ]
     },
     "keep": "v2",
