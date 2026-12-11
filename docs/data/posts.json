@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T22:06:11+00:00",
+  "updatedAt": "2026-12-11T22:07:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2312899,6 +2312899,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T22:06:11+00:00",
       "isSeed": false
+    },
+    {
+      "id": 214489,
+      "source": "dc",
+      "externalId": "cmt-11106323",
+      "title": "김진호?",
+      "excerpt": "34영철 과거 축가모습",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770521&page=1#cmt_11106323",
+      "postedLabel": "12.12 06:16:01",
+      "postedAt": "2026-12-12T06:16:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T22:07:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214490,
+      "source": "dc",
+      "externalId": "6770548",
+      "title": "또 당했구나...",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "49.165",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770548&page=1",
+      "postedLabel": "07:06",
+      "postedAt": "2026-12-12T07:06:32+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T22:07:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214491,
+      "source": "dc",
+      "externalId": "6770549",
+      "title": "출연자들 SNS 보니깑 나솔에서는 결혼상대 찾는거아님",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770549&page=1",
+      "postedLabel": "07:06",
+      "postedAt": "2026-12-12T07:06:59+09:00",
+      "views": 2,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T22:07:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2313083,7 +2313141,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T07:04:27+09:00"
+      "slowAt": "2026-12-12T07:07:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2347766,6 +2347824,7 @@
         "6770515",
         "6770518",
         "6770519",
+        "6770521",
         "6770522",
         "6770531",
         "6770533",
