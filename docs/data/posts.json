@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T08:22:59+00:00",
+  "updatedAt": "2026-12-11T08:24:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2263330,6 +2263330,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T08:22:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 211955,
+      "source": "dc",
+      "externalId": "cmt-11104277",
+      "title": "애시당초 지금 상황이 한국녀랑 연애하기 어려운 거 아니냐?? 그것도 결혼을 생각할 나이의 한국녀라면 ㅋㅋㅋ",
+      "excerpt": "영호 외모 나이 보면",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769302&page=1#cmt_11104277",
+      "postedLabel": "12.11 17:22:44",
+      "postedAt": "2026-12-11T17:22:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T08:24:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 211956,
+      "source": "dc",
+      "externalId": "6769305",
+      "title": "내가 오늘 옥순이 울릴거야",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769305&page=1",
+      "postedLabel": "17:23",
+      "postedAt": "2026-12-11T17:23:14+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T08:24:01+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2263514,7 +2263553,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T17:20:39+09:00"
+      "slowAt": "2026-12-11T17:23:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2297690,7 +2297729,8 @@
         "6769282",
         "6769296",
         "6769298",
-        "6769301"
+        "6769301",
+        "6769302"
       ]
     },
     "blind": {
