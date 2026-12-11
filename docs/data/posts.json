@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T17:46:53+00:00",
+  "updatedAt": "2026-12-11T17:48:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2304125,6 +2304125,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T17:46:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 214042,
+      "source": "dc",
+      "externalId": "cmt-11105907",
+      "title": "영철 따위랑 비교 ㄴㄴ - dc App",
+      "excerpt": "남지들이 카리나한테 왜 열광하는지 비로소 이해할갓 같다..",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770290&page=2#cmt_11105907",
+      "postedLabel": "12.12 01:51:13",
+      "postedAt": "2026-12-12T01:51:13+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T17:48:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214043,
+      "source": "dc",
+      "externalId": "cmt-11105993",
+      "title": "이건 좀.. 대놓고 성인방송 느낌이네",
+      "excerpt": "남지들이 카리나한테 왜 열광하는지 비로소 이해할갓 같다..",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770290&page=2#cmt_11105993",
+      "postedLabel": "12.12 02:26:52",
+      "postedAt": "2026-12-12T02:26:52+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T17:48:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214044,
+      "source": "dc",
+      "externalId": "cmt-11106031",
+      "title": "순자 얘도 존나 얼빠긴 하더라 ㅋ",
+      "excerpt": "현숙보다는 옥순이 낫다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770373&page=1#cmt_11106031",
+      "postedLabel": "12.12 02:47:08",
+      "postedAt": "2026-12-12T02:47:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T17:48:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2304309,7 +2304369,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T02:45:11+09:00"
+      "slowAt": "2026-12-12T02:48:00+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2338903,7 +2338963,8 @@
         "6770351",
         "6770359",
         "6770365",
-        "6770370"
+        "6770370",
+        "6770373"
       ]
     },
     "blind": {
