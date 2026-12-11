@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T07:03:04+00:00",
+  "updatedAt": "2026-12-11T07:04:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2255546,6 +2255546,124 @@
       "comments": 0,
       "firstSeenAt": "2026-12-11T07:03:04+00:00",
       "isSeed": false
+    },
+    {
+      "id": 211556,
+      "source": "dc",
+      "externalId": "cmt-11103651",
+      "title": "예쁜 얼굴은 맞음",
+      "excerpt": "솔직히 34영숙보다 솔정사줌이 더 이쁜데 ㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768949&page=3#cmt_11103651",
+      "postedLabel": "12.11 15:07:11",
+      "postedAt": "2026-12-11T15:07:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T07:04:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 211557,
+      "source": "dc",
+      "externalId": "cmt-11103656",
+      "title": "영숙은 예쁜편이긴함혀5 - dc App",
+      "excerpt": "솔직히 34영숙보다 솔정사줌이 더 이쁜데 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768949&page=3#cmt_11103656",
+      "postedLabel": "12.11 15:08:57",
+      "postedAt": "2026-12-11T15:08:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T07:04:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 211558,
+      "source": "dc",
+      "externalId": "6769079",
+      "title": "광수 여친 구라아냐?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769079&page=1",
+      "postedLabel": "16:02",
+      "postedAt": "2026-12-11T16:02:56+09:00",
+      "views": 15,
+      "recommends": 2,
+      "comments": 2,
+      "firstSeenAt": "2026-12-11T07:04:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 211559,
+      "source": "dc",
+      "externalId": "cmt-11103903",
+      "title": "정숙이 아니냐??",
+      "excerpt": "광수 여친 구라아냐?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769079&page=1#cmt_11103903",
+      "postedLabel": "12.11 16:03:24",
+      "postedAt": "2026-12-11T16:03:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T07:04:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 211560,
+      "source": "dc",
+      "externalId": "6769080",
+      "title": "승무원이 달라고도 안했는데 간식주면",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769080&page=1",
+      "postedLabel": "16:03",
+      "postedAt": "2026-12-11T16:03:44+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T07:04:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 211561,
+      "source": "dc",
+      "externalId": "cmt-11103905",
+      "title": "정숙도 의심스러움",
+      "excerpt": "광수 여친 구라아냐?",
+      "author": "123",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769079&page=1#cmt_11103905",
+      "postedLabel": "12.11 16:03:59",
+      "postedAt": "2026-12-11T16:03:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T07:04:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2255657,7 +2255775,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T16:01:25+09:00"
+      "slowAt": "2026-12-11T16:04:00+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2289823,7 +2289941,8 @@
         "6769055",
         "6769060",
         "6769073",
-        "6769075"
+        "6769075",
+        "6769079"
       ]
     },
     "blind": {
@@ -2303115,6 +2303234,7 @@
         "/kr/post/34%EA%B8%B0-%EC%98%81%EC%B2%A0%EA%B3%BC-%ED%98%84%EC%88%99-rz2dspyv",
         "/kr/post/34%EA%B8%B0-%EC%98%81%EC%B2%A0%EB%8B%98-%EB%88%84%EA%B5%AC%EB%8B%AE%EC%95%98%EB%8A%94%EC%A7%80-%EC%83%9D%EA%B0%81%EB%82%AC%EC%96%B4-0mfwekk6",
         "/kr/post/34%EA%B8%B0-%EC%98%81%EC%B2%A0%EB%8B%98-%EC%97%AC%EC%82%AC%EC%B9%9C-%EB%93%B1%ED%8C%90-eqyapz3c",
+        "/kr/post/34%EA%B8%B0-%EC%98%81%EC%B2%A0%EC%9D%80-%EA%B3%B5%EB%AC%B4%EC%9B%90-%EC%9D%98%EC%9B%90%EB%A9%B4%EC%A7%81-%ED%95%9C%EA%B2%8C-%EC%98%A4%ED%9E%88%EB%A0%A4-%EC%9E%98%ED%95%9C%EA%B2%83-%EA%B0%99%EC%9D%8C-dc3x6ksq",
         "/kr/post/34%EA%B8%B0-%EC%98%81%EC%B2%A0%EC%9D%80-%EA%BA%BC%EB%93%9C%EB%9F%AD-%EB%8C%80%EC%A7%80%EB%A7%8C-%EC%95%8A%EC%95%84%EB%8F%84-%EA%B4%9C%EC%B0%AE%EC%9D%80%EB%8D%B0-j5o24d3i",
         "/kr/post/34%EA%B8%B0-%EC%98%81%EC%B2%A0%EC%9D%80-%EB%8C%80%EA%B0%80%EB%A6%AC%EA%B0%80-%EB%82%98%EC%81%A8-urtxzo3k",
         "/kr/post/34%EA%B8%B0-%EC%98%81%EC%B2%A0%EC%9D%80-%EB%AA%A8%EC%86%94%ED%8A%B9%EC%A7%91-%EB%82%98%EC%99%94%EC%9C%BC%EB%A9%B4-%EB%AA%B0%ED%91%9C-%EB%B0%9B%EC%95%98%EC%9D%84%EB%93%AF-a2uqqt0h",
