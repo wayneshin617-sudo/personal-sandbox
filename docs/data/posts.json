@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T11:29:05+00:00",
+  "updatedAt": "2026-12-11T11:30:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2279941,6 +2279941,84 @@
       "firstSeenAt": "2026-12-11T11:29:05+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 212807,
+      "source": "dc",
+      "externalId": "cmt-11104721",
+      "title": "난 오히려 여기갤만 들어오면 영호가 댓글 알바 쓰는거 같아 유튜브에선 영철 잘생겼다 소리 밖에 없던데",
+      "excerpt": "암만봐도 영호가 우월한데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769626&page=3#cmt_11104721",
+      "postedLabel": "12.11 19:32:12",
+      "postedAt": "2026-12-11T19:32:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T11:30:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212808,
+      "source": "dc",
+      "externalId": "cmt-11104821",
+      "title": "얼굴 자체는 비교불가 영철승임",
+      "excerpt": "암만봐도 영호가 우월한데",
+      "author": "국갤러",
+      "company": "",
+      "ip": "180.83",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769626&page=3#cmt_11104821",
+      "postedLabel": "12.11 19:57:26",
+      "postedAt": "2026-12-11T19:57:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T11:30:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212809,
+      "source": "dc",
+      "externalId": "6769784",
+      "title": "영자 유전자좋음 키크고 뇌발달됨",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769784&page=1",
+      "postedLabel": "20:29",
+      "postedAt": "2026-12-11T20:29:06+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T11:30:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212810,
+      "source": "dc",
+      "externalId": "6769787",
+      "title": "영숙은 라이벌 잘 담굴거 같던데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769787&page=1",
+      "postedLabel": "20:29",
+      "postedAt": "2026-12-11T20:29:38+09:00",
+      "views": 1,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T11:30:31+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2280125,7 +2280203,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T20:27:20+09:00"
+      "slowAt": "2026-12-11T20:30:13+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2314466,7 +2314544,8 @@
         "6769771",
         "6769773",
         "6769778",
-        "6769782"
+        "6769782",
+        "6769785"
       ]
     },
     "blind": {
