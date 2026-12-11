@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T15:59:26+00:00",
+  "updatedAt": "2026-12-11T16:00:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2297345,6 +2297345,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T15:59:26+00:00",
       "isSeed": false
+    },
+    {
+      "id": 213696,
+      "source": "qoo",
+      "externalId": "cmt-4434595891",
+      "title": "@2 3333",
+      "excerpt": "영숙 나솔인재일 줄 알았는데 생각보다 멀쩡했음",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4434556412#4434595891",
+      "postedLabel": "",
+      "postedAt": "2026-12-11T23:59:57+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T16:00:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213697,
+      "source": "dc",
+      "externalId": "cmt-11105793",
+      "title": "건대 충주 출신임",
+      "excerpt": "투표)34영호 출신대학 어디일까?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770225&page=1#cmt_11105793",
+      "postedLabel": "12.12 00:59:30",
+      "postedAt": "2026-12-12T00:59:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T16:00:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213698,
+      "source": "dc",
+      "externalId": "6770227",
+      "title": "옥천지 자승자박",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770227&page=1",
+      "postedLabel": "00:59",
+      "postedAt": "2026-12-12T00:59:38+09:00",
+      "views": 12,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T16:00:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213699,
+      "source": "dc",
+      "externalId": "6770228",
+      "title": "여동생이 이렇게 이쁜데 현숙 외엔 눈에 안들어올만해",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.213",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770228&page=1",
+      "postedLabel": "00:59",
+      "postedAt": "2026-12-12T00:59:54+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T16:00:53+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2297529,7 +2297607,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T00:57:41+09:00"
+      "slowAt": "2026-12-12T01:00:36+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2332057,7 +2332135,8 @@
         "6770215",
         "6770217",
         "6770219",
-        "6770220"
+        "6770220",
+        "6770225"
       ]
     },
     "blind": {
