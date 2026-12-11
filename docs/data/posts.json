@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T01:28:37+00:00",
+  "updatedAt": "2026-12-11T01:30:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2229531,6 +2229531,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T01:28:37+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210226,
+      "source": "dc",
+      "externalId": "cmt-11102425",
+      "title": "현커 제로 ㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "34기는 뭔가 간잽이 특집 같음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768298&page=3#cmt_11102425",
+      "postedLabel": "12.11 08:34:50",
+      "postedAt": "2026-12-11T08:34:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:30:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210227,
+      "source": "qoo",
+      "externalId": "cmt-4433986781",
+      "title": "ㄹㅇ 낯설지 않아 ㅋㅋㅋ",
+      "excerpt": "영자 마치 한남의 영역에 진출한 한녀 어쩌구 완전 그거같아",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4433903850#4433986781",
+      "postedLabel": "",
+      "postedAt": "2026-12-11T09:28:59+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:30:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210228,
+      "source": "dc",
+      "externalId": "6768411",
+      "title": "옥순이가 안사귄다는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "122.45",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768411&page=1",
+      "postedLabel": "10:29",
+      "postedAt": "2026-12-11T10:29:54+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:30:19+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2229715,7 +2229774,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T10:26:37+09:00"
+      "slowAt": "2026-12-11T10:30:01+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2263532,6 +2263591,7 @@
         "6768294",
         "6768295",
         "6768297",
+        "6768298",
         "6768300",
         "6768302",
         "6768303",
