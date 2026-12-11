@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T01:16:08+00:00",
+  "updatedAt": "2026-12-11T01:17:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2229120,6 +2229120,25 @@
       "firstSeenAt": "2026-12-11T01:16:08+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 210205,
+      "source": "dc",
+      "externalId": "6768398",
+      "title": "34기 정주행하고 보이는 남출 심리",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.37",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768398&page=1",
+      "postedLabel": "10:16",
+      "postedAt": "2026-12-11T10:16:11+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:17:07+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2229304,7 +2229323,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T10:13:24+09:00"
+      "slowAt": "2026-12-11T10:16:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2263151,7 +2263170,8 @@
         "6768386",
         "6768387",
         "6768389",
-        "6768391"
+        "6768391",
+        "6768397"
       ]
     },
     "blind": {
