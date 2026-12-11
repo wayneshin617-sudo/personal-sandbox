@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T02:28:45+00:00",
+  "updatedAt": "2026-12-11T02:30:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2232462,6 +2232462,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T02:28:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210376,
+      "source": "dc",
+      "externalId": "6768486",
+      "title": "여자랑 룸으로 된 술집가서 이런 행동하는 남자 어때",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.33",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768486&page=1",
+      "postedLabel": "11:29",
+      "postedAt": "2026-12-11T11:29:40+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T02:30:03+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2232646,7 +2232665,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T11:27:09+09:00"
+      "slowAt": "2026-12-11T11:29:46+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2266526,7 +2266545,8 @@
         "6768454",
         "6768461",
         "6768467",
-        "6768479"
+        "6768479",
+        "6768484"
       ]
     },
     "blind": {
