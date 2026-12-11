@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-10T23:58:00+00:00",
+  "updatedAt": "2026-12-10T23:59:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2225080,6 +2225080,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-10T23:58:00+00:00",
       "isSeed": false
+    },
+    {
+      "id": 209999,
+      "source": "dc",
+      "externalId": "cmt-11102514",
+      "title": "수술 전은 화장 안 하고 수술 후는 화장해서 사진을 찍네 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "영자 쌍수한 성형외과 미감좀봐라;;;ㅠㅠ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768317&page=1#cmt_11102514",
+      "postedLabel": "12.11 08:59:09",
+      "postedAt": "2026-12-11T08:59:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T23:59:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210000,
+      "source": "dc",
+      "externalId": "6768318",
+      "title": "척추문신은 무슨 수술실밥같네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768318&page=1",
+      "postedLabel": "08:59",
+      "postedAt": "2026-12-11T08:59:12+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-10T23:59:42+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2225264,7 +2225303,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T08:55:38+09:00"
+      "slowAt": "2026-12-11T08:59:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2259077,7 +2259116,8 @@
         "6768305",
         "6768308",
         "6768309",
-        "6768313"
+        "6768313",
+        "6768317"
       ]
     },
     "blind": {
