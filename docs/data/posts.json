@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T14:11:36+00:00",
+  "updatedAt": "2026-12-11T14:13:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2289572,6 +2289572,45 @@
       "firstSeenAt": "2026-12-11T14:11:36+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 213299,
+      "source": "dc",
+      "externalId": "6770039",
+      "title": "34기 광수랑 정숙이",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.232",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770039&page=1",
+      "postedLabel": "23:12",
+      "postedAt": "2026-12-11T23:12:46+09:00",
+      "views": 17,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:13:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213300,
+      "source": "blind",
+      "externalId": "cmt-464988779",
+      "title": "살다보니 저게 제일 똑똑한거임 ㅋㅋㅋㅋㅋㅋㅋ 그냥 현숙처럼 사는게 답임",
+      "excerpt": "34기 현숙같은 여자만 걸러도 인생 성공임",
+      "author": "i*********",
+      "company": "비공개",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%ED%98%84%EC%88%99%EA%B0%99%EC%9D%80-%EC%97%AC%EC%9E%90%EB%A7%8C-%EA%B1%B8%EB%9F%AC%EB%8F%84-%EC%9D%B8%EC%83%9D-%EC%84%B1%EA%B3%B5%EC%9E%84-ddcz3sl7#464988779",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-11T23:13:26+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:13:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2324207,7 +2324246,8 @@
         "6770028",
         "6770029",
         "6770032",
-        "6770034"
+        "6770034",
+        "6770038"
       ]
     },
     "blind": {
