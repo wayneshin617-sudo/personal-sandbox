@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T09:04:24+00:00",
+  "updatedAt": "2026-12-11T09:05:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2267682,6 +2267682,103 @@
       "firstSeenAt": "2026-12-11T09:04:24+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 212178,
+      "source": "dc",
+      "externalId": "6769425",
+      "title": "외국 나와있음 진짜 할거 없음 영호 이해감",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.119",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769425&page=1",
+      "postedLabel": "18:04",
+      "postedAt": "2026-12-11T18:04:32+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T09:05:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212179,
+      "source": "dc",
+      "externalId": "6769426",
+      "title": "아 근데 진짜 존나 잘생겼네 ㅅㅂ ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769426&page=1",
+      "postedLabel": "18:04",
+      "postedAt": "2026-12-11T18:04:32+09:00",
+      "views": 36,
+      "recommends": 4,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T09:05:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212180,
+      "source": "dc",
+      "externalId": "cmt-11104407",
+      "title": "0표라 간건 맞지 뭐가 문제임 낙동강 오리알 순자는 좋아보이냐?",
+      "excerpt": "영자는 영철이 노린 이유도 음침해보임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769422&page=1#cmt_11104407",
+      "postedLabel": "12.11 18:04:37",
+      "postedAt": "2026-12-11T18:04:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T09:05:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212181,
+      "source": "qoo",
+      "externalId": "4434362062",
+      "title": "영철이랑 엮이면 욕먹는거 신기하네",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4434362062",
+      "postedLabel": "18:05",
+      "postedAt": "2026-12-11T18:05:00+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T09:05:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212182,
+      "source": "dc",
+      "externalId": "cmt-11104410",
+      "title": "영자 첫인상 영철 선택했는데? 영호가 2픽 아님?",
+      "excerpt": "영자는 영철이 노린 이유도 음침해보임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769422&page=1#cmt_11104410",
+      "postedLabel": "12.11 18:05:34",
+      "postedAt": "2026-12-11T18:05:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T09:05:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2267793,7 +2267890,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T18:02:36+09:00"
+      "slowAt": "2026-12-11T18:05:37+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2302093,7 +2302190,8 @@
         "6769406",
         "6769408",
         "6769411",
-        "6769417"
+        "6769417",
+        "6769422"
       ]
     },
     "blind": {
@@ -2324067,7 +2324165,8 @@
         "4434101090",
         "4434106118",
         "4434120565",
-        "4434178459"
+        "4434178459",
+        "4434362062"
       ]
     },
     "keep": "v2",
