@@ -33,6 +33,11 @@ try {
         $url = $base + "/" + (($f -split "/" | ForEach-Object { [uri]::EscapeDataString($_) }) -join "/")
         Invoke-WebRequest -UseBasicParsing -Uri $url -OutFile (Join-Path $tmp $f)
     }
+    # GitHub raw 파일은 LF 줄바꿈이라 cmd용 bat은 CRLF로 바꾼다 (bat 내용은 ASCII)
+    Get-ChildItem $tmp -Filter *.bat | ForEach-Object {
+        $text = [IO.File]::ReadAllText($_.FullName) -replace "`r?`n", "`r`n"
+        [IO.File]::WriteAllText($_.FullName, $text, [Text.Encoding]::ASCII)
+    }
     foreach ($f in $files) { Move-Item -Force (Join-Path $tmp $f) (Join-Path $app $f) }
     Remove-Item -Recurse -Force $tmp
 
