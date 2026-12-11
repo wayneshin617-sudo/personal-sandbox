@@ -4,7 +4,13 @@
 
 ## 실행
 
-Windows: `bill_manager\start.bat`을 두 번 누릅니다. 처음 한 번은 필요한 패키지(openpyxl)를 설치합니다. Edge나 Chrome이 있으면 주소창 없는 앱 창으로 열립니다.
+Windows 처음 설치:
+
+1. [Python](https://www.python.org/downloads/)을 설치합니다. 설치 첫 화면에서 "Add python.exe to PATH"를 체크합니다.
+2. 이 저장소를 zip으로 받아 원하는 곳(예: `C:\고지서관리프로그램`)에 풀어 둡니다. 바탕화면이나 다운로드 폴더는 실수로 지우기 쉬우니 피하는 편이 좋습니다.
+3. `bill_manager\make_shortcut.bat`을 두 번 누르면 바탕화면에 "고지서 관리" 아이콘이 생깁니다.
+
+이후에는 바탕화면 아이콘을 두 번 누르면 됩니다(`bill_manager\start.bat`과 같습니다). 처음 한 번은 필요한 패키지(openpyxl)를 설치합니다. Edge나 Chrome이 있으면 주소창 없는 앱 창으로 열리고, 뒤에서 도는 검은 창은 최소화된 상태로 뜹니다. 그 창을 닫으면 프로그램이 끝납니다.
 
 직접 실행할 때는 저장소 폴더에서 다음을 실행합니다.
 
