@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T02:41:53+00:00",
+  "updatedAt": "2026-12-11T02:43:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2233380,6 +2233380,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T02:41:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210423,
+      "source": "dc",
+      "externalId": "cmt-11102773",
+      "title": "ㅋㅋㅋㅋ",
+      "excerpt": "영자 라방 이 느낌이라니까;",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768420&page=2#cmt_11102773",
+      "postedLabel": "12.11 11:18:58",
+      "postedAt": "2026-12-11T11:18:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T02:43:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210424,
+      "source": "dc",
+      "externalId": "6768512",
+      "title": "나 진짜 아줌마같아?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768512&page=1",
+      "postedLabel": "11:42",
+      "postedAt": "2026-12-11T11:42:42+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-11T02:43:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210425,
+      "source": "dc",
+      "externalId": "cmt-11102866",
+      "title": "주면 먹음",
+      "excerpt": "나 진짜 아줌마같아?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768512&page=1#cmt_11102866",
+      "postedLabel": "12.11 11:42:57",
+      "postedAt": "2026-12-11T11:42:57+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T02:43:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210426,
+      "source": "dc",
+      "externalId": "cmt-11102867",
+      "title": "그게머임",
+      "excerpt": "나 진짜 아줌마같아?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768512&page=1#cmt_11102867",
+      "postedLabel": "12.11 11:43:27",
+      "postedAt": "2026-12-11T11:43:27+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T02:43:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2233564,7 +2233643,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T11:40:13+09:00"
+      "slowAt": "2026-12-11T11:43:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2267436,6 +2267515,7 @@
         "6768415",
         "6768417",
         "6768419",
+        "6768420",
         "6768422",
         "6768431",
         "6768434",
@@ -2267454,7 +2267534,8 @@
         "6768490",
         "6768497",
         "6768502",
-        "6768505"
+        "6768505",
+        "6768512"
       ]
     },
     "blind": {
