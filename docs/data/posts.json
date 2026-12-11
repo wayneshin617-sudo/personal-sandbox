@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T02:04:58+00:00",
+  "updatedAt": "2026-12-11T02:06:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2231506,6 +2231506,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T02:04:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210327,
+      "source": "dc",
+      "externalId": "6768459",
+      "title": "어플에서 만난 남자가 이러는거 뭐임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.33",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768459&page=1",
+      "postedLabel": "11:04",
+      "postedAt": "2026-12-11T11:04:51+09:00",
+      "views": 11,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T02:06:18+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210328,
+      "source": "blind",
+      "externalId": "/kr/post/%EA%B7%B8%EB%9E%98%EC%84%9C-%EC%98%81%EC%B2%A0-%EC%A7%81%EC%97%85%EC%9D%B4-%EB%AD%90%EC%9E%84-%EC%A7%80%EA%B8%88-qrs0stht",
+      "title": "그래서 영철 직업이 뭐임 지금?",
+      "excerpt": "인플루언서임?",
+      "author": "돈*******",
+      "company": "경기도청",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B7%B8%EB%9E%98%EC%84%9C-%EC%98%81%EC%B2%A0-%EC%A7%81%EC%97%85%EC%9D%B4-%EB%AD%90%EC%9E%84-%EC%A7%80%EA%B8%88-qrs0stht",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-11T11:05:01+09:00",
+      "views": 9,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-11T02:06:18+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210329,
+      "source": "dc",
+      "externalId": "cmt-11102736",
+      "title": "귀염상이네 남친이",
+      "excerpt": "정숙이 남친은 실체가 있는데 광수 여친은",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768454&page=1#cmt_11102736",
+      "postedLabel": "12.11 11:05:05",
+      "postedAt": "2026-12-11T11:05:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T02:06:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210330,
+      "source": "blind",
+      "externalId": "cmt-464897755",
+      "title": "? 얘네 왤케 화남…. 현숙처럼 불나방처럼 좋아하다가 팍 식고 영자 됫단게 포인튼데.. 거지들은 화가 많구나",
+      "excerpt": "나 영철같은 남자한테 현숙, 영자 당한적 있음",
+      "author": "h********* 작성자",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98-%EC%98%81%EC%B2%A0%EA%B0%99%EC%9D%80-%EB%82%A8%EC%9E%90%ED%95%9C%ED%85%8C-%ED%98%84%EC%88%99-%EC%98%81%EC%9E%90-%EB%8B%B9%ED%95%9C%EC%A0%81-%EC%9E%88%EC%9D%8C-u77syu1d#464897755",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-11T11:06:01+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T02:06:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2231690,7 +2231768,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T11:03:22+09:00"
+      "slowAt": "2026-12-11T11:06:01+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2265559,7 +2265637,8 @@
         "6768444",
         "6768449",
         "6768452",
-        "6768453"
+        "6768453",
+        "6768454"
       ]
     },
     "blind": {
