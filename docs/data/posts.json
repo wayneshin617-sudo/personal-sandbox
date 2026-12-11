@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T14:49:39+00:00",
+  "updatedAt": "2026-12-11T14:50:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2292525,6 +2292525,45 @@
       "comments": 0,
       "firstSeenAt": "2026-12-11T14:49:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 213450,
+      "source": "dc",
+      "externalId": "cmt-11105552",
+      "title": "어후 인스타 또 퍼오는 니가 더 꼴값이다.이제 놔줘라",
+      "excerpt": "순자경수 맨날 꼴값이다 진짜",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770111&page=1#cmt_11105552",
+      "postedLabel": "12.11 23:50:09",
+      "postedAt": "2026-12-11T23:50:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:50:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213451,
+      "source": "dc",
+      "externalId": "6770112",
+      "title": "순자 차단 삭제한다는거 다 소문나서",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770112&page=1",
+      "postedLabel": "23:50",
+      "postedAt": "2026-12-11T23:50:17+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:50:45+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2292709,7 +2292748,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T23:47:17+09:00"
+      "slowAt": "2026-12-11T23:50:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2327184,7 +2327223,8 @@
         "6770085",
         "6770095",
         "6770100",
-        "6770104"
+        "6770104",
+        "6770111"
       ]
     },
     "blind": {
@@ -2339017,6 +2339057,7 @@
         "/kr/post/%ED%95%98%EB%8B%89-%EB%A9%94%EC%9D%B8%ED%8A%B8-10%EB%85%84%EC%B0%A8%EC%AF%A4%EC%9D%B4%EB%A9%B4-woimbsrb",
         "/kr/post/%ED%95%98%EB%8B%89-%EC%82%BC%EC%A0%84-%EC%A3%BC%EA%B0%80-%EB%B0%98%ED%86%A0%EB%A7%89%EB%82%98%EC%84%9C-lgmel23j",
         "/kr/post/%ED%95%98%EB%8B%89-%EC%83%81%EC%B2%A0%EC%9D%B4-u6z0s3yq",
+        "/kr/post/%ED%95%98%EB%8B%89-%EC%83%81%EC%B2%A0-c7kwqrvm",
         "/kr/post/%ED%95%98%EB%8B%89-%EC%83%9D%EC%82%B0%EC%A7%81%EB%93%A4-%EC%88%98%EC%A4%80%EC%9D%B4-%EC%9B%90%EB%9E%98-%EC%A0%80%EB%9F%B0%EA%B1%B4%EA%B0%80-wosf3qj7",
         "/kr/post/%ED%95%98%EB%8B%89-%EC%83%9D%EC%82%B0%EC%A7%81%EC%9D%98-%EC%9E%90%EC%8B%A0%EA%B0%90%EC%9D%80-n8zvnicq",
         "/kr/post/%ED%95%98%EB%8B%89-%EC%84%B1%EA%B3%BC%EA%B8%88%EC%9D%B4-%EA%B4%B4%EB%AC%BC%EC%9D%84-%EB%A7%8C%EB%93%A4%EC%97%88%EB%84%A4-%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B-oo1d6e52",
