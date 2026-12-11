@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T01:17:07+00:00",
+  "updatedAt": "2026-12-11T01:19:30+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2229139,6 +2229139,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T01:17:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210206,
+      "source": "dc",
+      "externalId": "6768399",
+      "title": "일론머스크가 한국에서 태어났다면 존나 웃기네ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "125.132",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768399&page=1",
+      "postedLabel": "10:18",
+      "postedAt": "2026-12-11T10:18:10+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:19:30+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210207,
+      "source": "blind",
+      "externalId": "cmt-464892068",
+      "title": "그건 니 상각이고 순자 본인이 영호가 좋고 영수나 영식이 별로라서 그랬던 걸텐데 뭔 상관. 영호 태도때문에 안타까운건 맞지만.",
+      "excerpt": "순자 보면서 안타까웠던 점",
+      "author": "n*********",
+      "company": "삼성의료원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%88%9C%EC%9E%90-%EB%B3%B4%EB%A9%B4%EC%84%9C-%EC%95%88%ED%83%80%EA%B9%8C%EC%9B%A0%EB%8D%98-%EC%A0%90-colfr4o5#464892068",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-11T10:18:13+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:19:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210208,
+      "source": "dc",
+      "externalId": "cmt-11102633",
+      "title": "영호는 반한 여자가 없었던거 같어 최종결정하고 현숙이한테 하는거보니 맘에 쏙 드는 여자 있음 적극적이였을거 같어",
+      "excerpt": "34기 정주행하고 보이는 남출 심리",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.152",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768398&page=1#cmt_11102633",
+      "postedLabel": "12.11 10:18:38",
+      "postedAt": "2026-12-11T10:18:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:19:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210209,
+      "source": "blind",
+      "externalId": "cmt-464892153",
+      "title": "눈이 높은거 같더라,",
+      "excerpt": "순자 보면서 안타까웠던 점",
+      "author": "뾰****",
+      "company": "대한적십자사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%88%9C%EC%9E%90-%EB%B3%B4%EB%A9%B4%EC%84%9C-%EC%95%88%ED%83%80%EA%B9%8C%EC%9B%A0%EB%8D%98-%EC%A0%90-colfr4o5#464892153",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-11T10:19:13+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:19:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2263171,7 +2263250,8 @@
         "6768387",
         "6768389",
         "6768391",
-        "6768397"
+        "6768397",
+        "6768398"
       ]
     },
     "blind": {
