@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T01:56:52+00:00",
+  "updatedAt": "2026-12-11T01:58:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2231034,6 +2231034,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T01:56:52+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210303,
+      "source": "dc",
+      "externalId": "6768448",
+      "title": "칠급에 일반인 포식자 ㅆㅅㅌㅊ와꾸인데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768448&page=1",
+      "postedLabel": "10:56",
+      "postedAt": "2026-12-11T10:56:48+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:58:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210304,
+      "source": "dc",
+      "externalId": "cmt-11102724",
+      "title": "얼빠라서 가능 ㅋㅋ",
+      "excerpt": "영자는 지금도 영철이 사귀자면 바로 사귈껄",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768444&page=1#cmt_11102724",
+      "postedLabel": "12.11 10:57:36",
+      "postedAt": "2026-12-11T10:57:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:58:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210305,
+      "source": "blind",
+      "externalId": "/kr/post/%EB%82%98-%EC%98%81%EC%B2%A0%EA%B0%99%EC%9D%80-%EB%82%A8%EC%9E%90%ED%95%9C%ED%85%8C-%ED%98%84%EC%88%99-%EC%98%81%EC%9E%90-%EB%8B%B9%ED%95%9C%EC%A0%81-%EC%9E%88%EC%9D%8C-u77syu1d",
+      "title": "나 영철같은 남자한테 현숙, 영자 당한적 있음",
+      "excerpt": "갑자기 불나방처럼 날 좋다고 함 이것저것 챙겨주고 내 행동을 하나하나 스캔하고 입력시킴 주변에선 누가봐도 쟤가 날 좋아함 2달 저렇게 쫓아다녔는데 관계 정의는 나한테 계속 미룸 (자기의 사회적 위치 고려한듯) 나도 현숙같이 수동적인 성격이 (?) 있어서 질질끔 남자 소개팅 하고 옥순 같은 여자랑 썸 타기 시작함 이때쯤 어떤 계기로 인해 내가 영자처럼 이 남자를 좋아하게 됌 남자 즐기기 시작하면서 관계 정의 하라고 하면 밀어냄 빠져나오느라 힘들었엉 영철 같은 남자 살면서 한번쯤은 다 겪는 유형인듯",
+      "author": "h*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98-%EC%98%81%EC%B2%A0%EA%B0%99%EC%9D%80-%EB%82%A8%EC%9E%90%ED%95%9C%ED%85%8C-%ED%98%84%EC%88%99-%EC%98%81%EC%9E%90-%EB%8B%B9%ED%95%9C%EC%A0%81-%EC%9E%88%EC%9D%8C-u77syu1d",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-11T10:57:53+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-11T01:58:11+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2231218,7 +2231276,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T10:55:16+09:00"
+      "slowAt": "2026-12-11T10:57:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2265081,7 +2265139,8 @@
         "6768422",
         "6768431",
         "6768434",
-        "6768439"
+        "6768439",
+        "6768444"
       ]
     },
     "blind": {
