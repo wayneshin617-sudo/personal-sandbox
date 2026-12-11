@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T10:28:15+00:00",
+  "updatedAt": "2026-12-11T10:30:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2275021,6 +2275021,85 @@
       "comments": 0,
       "firstSeenAt": "2026-12-11T10:28:15+00:00",
       "isSeed": false
+    },
+    {
+      "id": 212554,
+      "source": "dc",
+      "externalId": "cmt-11104045",
+      "title": "순자는 왜 - dc App",
+      "excerpt": "갤이랑 다르게,인스타 옥순, 순자가 팔로워 젤 많이 늘어난 이유가 있네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769145&page=8#cmt_11104045",
+      "postedLabel": "12.11 16:32:04",
+      "postedAt": "2026-12-11T16:32:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T10:30:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212555,
+      "source": "dc",
+      "externalId": "6769626",
+      "title": "암만봐도 영호가 우월한데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769626&page=1",
+      "postedLabel": "19:28",
+      "postedAt": "2026-12-11T19:28:57+09:00",
+      "views": 18,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T10:30:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212556,
+      "source": "dc",
+      "externalId": "cmt-11104708",
+      "title": "어딘데 거기가",
+      "excerpt": "34현숙 후려치는줌들은 일라이릴리가 어딘지모를듯",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.48",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769625&page=1#cmt_11104708",
+      "postedLabel": "12.11 19:29:01",
+      "postedAt": "2026-12-11T19:29:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T10:30:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212557,
+      "source": "blind",
+      "externalId": "cmt-464956940",
+      "title": "이아쥼마는 이혼해서 악만남은거같아 특히 30넘은 여자 적대적으로대하며 돌싱남 계속 추천해줌",
+      "excerpt": "솔정사 아줌마가 34 영숙보고 술집여자라고 해버림",
+      "author": "l*******",
+      "company": "CJ",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%86%94%EC%A0%95%EC%82%AC-%EC%95%84%EC%A4%8C%EB%A7%88%EA%B0%80-34-%EC%98%81%EC%88%99%EB%B3%B4%EA%B3%A0-%EC%88%A0%EC%A7%91%EC%97%AC%EC%9E%90%EB%9D%BC%EA%B3%A0-%ED%95%B4%EB%B2%84%EB%A6%BC-qg1lm3d1#464956940",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-11T19:29:47+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T10:30:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2275205,7 +2275284,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T19:26:00+09:00"
+      "slowAt": "2026-12-11T19:29:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2309363,6 +2309442,7 @@
         "6769139",
         "6769141",
         "6769142",
+        "6769145",
         "6769146",
         "6769147",
         "6769152",
@@ -2309502,7 +2309582,8 @@
         "6769605",
         "6769608",
         "6769615",
-        "6769619"
+        "6769619",
+        "6769625"
       ]
     },
     "blind": {
@@ -2313987,6 +2314068,7 @@
         "/kr/post/%EC%86%94%EB%A1%9C%EC%9D%B8-%EB%82%A8%EC%9E%90%EB%93%A4-%EB%AA%85%EC%8B%AC%ED%95%B4-6a6lwrw1",
         "/kr/post/%EC%86%94%EB%A1%9C-%EC%9E%AC%EB%AF%B8%EC%9E%88%EB%82%98-dwbloooj",
         "/kr/post/%EC%86%94%EB%A1%9C-nq8c8gmu",
+        "/kr/post/%EC%86%94%EC%A0%95%EC%82%AC-%EC%95%84%EC%A4%8C%EB%A7%88%EA%B0%80-34-%EC%98%81%EC%88%99%EB%B3%B4%EA%B3%A0-%EC%88%A0%EC%A7%91%EC%97%AC%EC%9E%90%EB%9D%BC%EA%B3%A0-%ED%95%B4%EB%B2%84%EB%A6%BC-qg1lm3d1",
         "/kr/post/%EC%86%94%EC%A0%95%EC%82%AC-%EC%95%84%EC%A4%8C%EB%A7%88-%EC%84%A0%EB%84%98%EB%84%A4-72fulg3g",
         "/kr/post/%EC%86%94%EC%A0%95%EC%82%AC-%EC%95%84%EC%A4%8C%EB%A7%88-%EC%84%A0%EB%84%98%EB%84%A4-y0um3bi6",
         "/kr/post/%EC%86%94%EC%A7%81%ED%95%9C-%ED%99%94%EB%81%88%ED%95%A8-34%EA%B8%B0-%EC%98%81%EC%88%99-427u2qmb",
@@ -2318130,6 +2318212,7 @@
         "/kr/post/%EC%98%81%ED%98%B8%EB%8A%94-%EC%84%A0%ED%83%9D%EC%9D%80-%ED%95%98%EA%B2%A0%EC%A7%80-iq4xsenl",
         "/kr/post/%EC%98%81%ED%98%B8%EB%8A%94-%EC%84%B1%EA%B2%A9-%EC%B0%90-%EC%9D%B8%EC%A6%9D%EC%9D%B4%EB%84%A4-z35ibpe3",
         "/kr/post/%EC%98%81%ED%98%B8%EB%8A%94-%EC%85%8B-%EB%AA%A8%EB%91%90%EC%97%90%EA%B2%8C-%EA%B4%80%EC%8B%AC%EC%9D%B4-%EC%97%86%EB%84%A4-ta4zovza",
+        "/kr/post/%EC%98%81%ED%98%B8%EB%8A%94-%EC%88%9C%EC%9E%90%EB%8D%B0%EB%A6%AC%EA%B3%A0-5%EC%9D%BC%EB%8F%99%EC%95%88-%EA%B9%9D%EC%B6%94%EB%8B%A4%EA%B0%80-azva78p1",
         "/kr/post/%EC%98%81%ED%98%B8%EB%8A%94-%EC%88%9C%EC%9E%90%EB%B3%B4%EB%8B%A4-%ED%98%84%EC%88%99-%EC%A2%8B%EC%95%84%ED%95%98%EB%8A%94-%EA%B1%B0-%EA%B0%99%EC%9D%80%EB%8D%B0-jttlatgs",
         "/kr/post/%EC%98%81%ED%98%B8%EB%8A%94-%EC%88%9C%EC%9E%90-%EC%97%B0%EC%9D%B8%EA%B8%89%EC%9C%BC%EB%A1%9C%EC%83%9D%EA%B0%81%EB%8F%84%EC%95%88%ED%95%98%EB%8A%94%EB%8D%B0-yvv0ztzd",
         "/kr/post/%EC%98%81%ED%98%B8%EB%8A%94-%EC%88%9C%EC%9E%90-%ED%98%84%EC%88%99-%EC%B5%9C%EC%A2%85-%EC%84%A0%ED%83%9D-%EC%95%88%ED%95%A0-%EB%93%AF-ht86anil",
