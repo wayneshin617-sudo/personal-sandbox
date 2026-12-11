@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T19:27:55+00:00",
+  "updatedAt": "2026-12-11T19:29:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2309756,6 +2309756,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T19:27:55+00:00",
       "isSeed": false
+    },
+    {
+      "id": 214329,
+      "source": "dc",
+      "externalId": "cmt-11105714",
+      "title": "유럽 컨퍼런스도 자주 가나 보던데 인재는 맞는듯",
+      "excerpt": "영호가 진짜 ucl공대면 나솔급이 아니긴 함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770176&page=6#cmt_11105714",
+      "postedLabel": "12.12 00:31:02",
+      "postedAt": "2026-12-12T00:31:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T19:29:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214330,
+      "source": "dc",
+      "externalId": "cmt-11106162",
+      "title": "몸에 무게중심이 여자보다 높아서 무릎 붙이면 좌우로 불안정함. 그냥 예의 없는게 아님.",
+      "excerpt": "남자들은 왜 이렇게 쩍벌하는거야?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.33",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770437&page=1#cmt_11106162",
+      "postedLabel": "12.12 03:43:08",
+      "postedAt": "2026-12-12T03:43:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T19:29:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214331,
+      "source": "dc",
+      "externalId": "6770486",
+      "title": "영철이 연애 20번 구라였노",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.238",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770486&page=1",
+      "postedLabel": "04:28",
+      "postedAt": "2026-12-12T04:28:28+09:00",
+      "views": 7,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T19:29:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2309940,7 +2309999,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T04:25:56+09:00"
+      "slowAt": "2026-12-12T04:29:21+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2344598,7 +2344657,8 @@
         "6770477",
         "6770478",
         "6770482",
-        "6770483"
+        "6770483",
+        "6770485"
       ]
     },
     "blind": {
