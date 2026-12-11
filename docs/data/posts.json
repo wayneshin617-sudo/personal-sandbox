@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T16:03:48+00:00",
+  "updatedAt": "2026-12-11T16:05:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2297617,6 +2297617,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T16:03:48+00:00",
       "isSeed": false
+    },
+    {
+      "id": 213710,
+      "source": "dc",
+      "externalId": "6770236",
+      "title": "34순자는 글래머가 아니라 그냥 살찐거 아님?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770236&page=1",
+      "postedLabel": "01:04",
+      "postedAt": "2026-12-12T01:04:00+09:00",
+      "views": 19,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T16:05:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213711,
+      "source": "qoo",
+      "externalId": "4434623246",
+      "title": "영철 마지막 날 영자한테 아침 차려주고 비타민챙겨준건 여지 아님?",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4434623246",
+      "postedLabel": "01:04",
+      "postedAt": "2026-12-12T01:04:00+09:00",
+      "views": 3,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T16:05:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213712,
+      "source": "dc",
+      "externalId": "cmt-11105801",
+      "title": "존잘은 맞는데 급식외모이기도 함",
+      "excerpt": "아니 영철이한테 얼마나 열폭을하는거임?? ㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770233&page=1#cmt_11105801",
+      "postedLabel": "12.12 01:04:47",
+      "postedAt": "2026-12-12T01:04:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T16:05:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213713,
+      "source": "blind",
+      "externalId": "cmt-465004281",
+      "title": "그니까...30대면 정신 좀 차려야죠...에혀",
+      "excerpt": "나는 영자가 너무 멋져 보이더라",
+      "author": "서*******",
+      "company": "이도",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EB%8A%94-%EC%98%81%EC%9E%90%EA%B0%80-%EB%84%88%EB%AC%B4-%EB%A9%8B%EC%A0%B8-%EB%B3%B4%EC%9D%B4%EB%8D%94%EB%9D%BC-7cv0uf8k#465004281",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-12T01:05:00+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T16:05:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2297728,7 +2297806,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-12T01:02:04+09:00"
+      "slowAt": "2026-12-12T01:05:00+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2332332,7 +2332410,8 @@
         "6770219",
         "6770220",
         "6770225",
-        "6770229"
+        "6770229",
+        "6770233"
       ]
     },
     "blind": {
@@ -2354371,7 +2354450,8 @@
         "4434568132",
         "4434573350",
         "4434598170",
-        "4434610137"
+        "4434610137",
+        "4434623246"
       ]
     },
     "keep": "v2",
