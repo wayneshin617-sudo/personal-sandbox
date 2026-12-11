@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T21:55:51+00:00",
+  "updatedAt": "2026-12-11T21:57:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2312704,6 +2312704,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T21:55:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 214479,
+      "source": "dc",
+      "externalId": "cmt-11106235",
+      "title": "젊어 보이는 엄마랑 고딩아들 사진",
+      "excerpt": "아니 너무 이모님같은데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770465&page=2#cmt_11106235",
+      "postedLabel": "12.12 04:09:33",
+      "postedAt": "2026-12-12T04:09:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T21:57:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214480,
+      "source": "dc",
+      "externalId": "6770542",
+      "title": "영호 건대 맞냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "175.211",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770542&page=1",
+      "postedLabel": "06:56",
+      "postedAt": "2026-12-12T06:56:34+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T21:57:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214481,
+      "source": "dc",
+      "externalId": "cmt-11106370",
+      "title": "일본 여행은 개나소나 가도 흙은 못가네",
+      "excerpt": "연차 안쓰고도 일본여행을 다녀온 출연자",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770541&page=1#cmt_11106370",
+      "postedLabel": "12.12 06:56:36",
+      "postedAt": "2026-12-12T06:56:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T21:57:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2312888,7 +2312947,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T06:54:07+09:00"
+      "slowAt": "2026-12-12T06:56:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2347545,6 +2347604,7 @@
         "6770461",
         "6770462",
         "6770464",
+        "6770465",
         "6770466",
         "6770467",
         "6770470",
@@ -2347574,7 +2347634,8 @@
         "6770531",
         "6770533",
         "6770537",
-        "6770538"
+        "6770538",
+        "6770541"
       ]
     },
     "blind": {
