@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T17:13:55+00:00",
+  "updatedAt": "2026-12-11T17:15:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2301734,6 +2301734,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T17:13:55+00:00",
       "isSeed": false
+    },
+    {
+      "id": 213920,
+      "source": "dc",
+      "externalId": "cmt-11105966",
+      "title": "아이고 광활하네",
+      "excerpt": "34영철이 이마깐모습 찾았다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770322&page=1#cmt_11105966",
+      "postedLabel": "12.12 02:13:46",
+      "postedAt": "2026-12-12T02:13:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T17:15:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213921,
+      "source": "dc",
+      "externalId": "6770325",
+      "title": "아이고 영철이 이마까란 말 취소한다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770325&page=1",
+      "postedLabel": "02:14",
+      "postedAt": "2026-12-12T02:14:01+09:00",
+      "views": 11,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T17:15:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213922,
+      "source": "dc",
+      "externalId": "6770326",
+      "title": "34영철 이거 입툭튀 케이윌 아님??",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770326&page=1",
+      "postedLabel": "02:14",
+      "postedAt": "2026-12-12T02:14:07+09:00",
+      "views": 17,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T17:15:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213923,
+      "source": "dc",
+      "externalId": "6770327",
+      "title": "근데 북커버 그냥 요즘 딸깍 아니아?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.221",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770327&page=1",
+      "postedLabel": "02:14",
+      "postedAt": "2026-12-12T02:14:07+09:00",
+      "views": 9,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T17:15:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213924,
+      "source": "dc",
+      "externalId": "cmt-11105967",
+      "title": "뭘 많이도 했나보네 근데 ㅋ - dc App",
+      "excerpt": "34영철이 이마깐모습 찾았다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.79",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770322&page=1#cmt_11105967",
+      "postedLabel": "12.12 02:14:09",
+      "postedAt": "2026-12-12T02:14:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T17:15:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2301845,7 +2301942,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-12T02:12:12+09:00"
+      "slowAt": "2026-12-12T02:15:03+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2336486,7 +2336583,8 @@
         "6770306",
         "6770310",
         "6770318",
-        "6770321"
+        "6770321",
+        "6770322"
       ]
     },
     "blind": {
