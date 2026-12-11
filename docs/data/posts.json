@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T02:23:31+00:00",
+  "updatedAt": "2026-12-11T02:24:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2232148,6 +2232148,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T02:23:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210360,
+      "source": "dc",
+      "externalId": "6768479",
+      "title": "pd가 드디어 미친듯ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "49.161",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768479&page=1",
+      "postedLabel": "11:23",
+      "postedAt": "2026-12-11T11:23:25+09:00",
+      "views": 40,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-11T02:24:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210361,
+      "source": "dc",
+      "externalId": "cmt-11102790",
+      "title": "누구냐?",
+      "excerpt": "pd가 드디어 미친듯ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "author": "딸랑딸랑고추",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768479&page=1#cmt_11102790",
+      "postedLabel": "12.11 11:24:24",
+      "postedAt": "2026-12-11T11:24:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T02:24:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210362,
+      "source": "blind",
+      "externalId": "cmt-464899875",
+      "title": "back수",
+      "excerpt": "그래서 영철 직업이 뭐임 지금?",
+      "author": "l*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B7%B8%EB%9E%98%EC%84%9C-%EC%98%81%EC%B2%A0-%EC%A7%81%EC%97%85%EC%9D%B4-%EB%AD%90%EC%9E%84-%EC%A7%80%EA%B8%88-qrs0stht#464899875",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-11T11:24:33+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T02:24:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2232332,7 +2232391,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T11:21:53+09:00"
+      "slowAt": "2026-12-11T11:24:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2266208,7 +2266267,8 @@
         "6768453",
         "6768454",
         "6768461",
-        "6768467"
+        "6768467",
+        "6768479"
       ]
     },
     "blind": {
