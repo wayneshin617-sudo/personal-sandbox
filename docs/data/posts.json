@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T18:47:24+00:00",
+  "updatedAt": "2026-12-11T18:48:24+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2307387,6 +2307387,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T18:47:24+00:00",
       "isSeed": false
+    },
+    {
+      "id": 214209,
+      "source": "dc",
+      "externalId": "cmt-11105350",
+      "title": "34기는 이틀뒤면 아웃임",
+      "excerpt": "31기얘기 그나마 적어진건",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769993&page=8#cmt_11105350",
+      "postedLabel": "12.11 22:54:08",
+      "postedAt": "2026-12-11T22:54:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T18:48:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214210,
+      "source": "dc",
+      "externalId": "6770457",
+      "title": "34영호 백합",
+      "excerpt": "",
+      "author": "ㅁㅇㄹ스굉ㄹ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770457&page=1",
+      "postedLabel": "03:47",
+      "postedAt": "2026-12-12T03:47:30+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T18:48:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214211,
+      "source": "dc",
+      "externalId": "cmt-11106176",
+      "title": "도대체 누가 그런 소리했다고 새벽에 한을 처먹었노 흑철이라 떠들어놓고",
+      "excerpt": "영철단들 영철이 돈 영호랑 비슷하게 번다더니",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770456&page=1#cmt_11106176",
+      "postedLabel": "12.12 03:47:38",
+      "postedAt": "2026-12-12T03:47:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T18:48:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2307571,7 +2307630,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T03:44:41+09:00"
+      "slowAt": "2026-12-12T03:48:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2342029,6 +2342088,7 @@
         "6769988",
         "6769990",
         "6769991",
+        "6769993",
         "6769994",
         "6769997",
         "6770001",
@@ -2342203,7 +2342263,8 @@
         "6770446",
         "6770449",
         "6770452",
-        "6770454"
+        "6770454",
+        "6770456"
       ]
     },
     "blind": {
