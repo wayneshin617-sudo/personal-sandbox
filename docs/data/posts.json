@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T08:16:50+00:00",
+  "updatedAt": "2026-12-11T08:17:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2262687,6 +2262687,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T08:16:50+00:00",
       "isSeed": false
+    },
+    {
+      "id": 211922,
+      "source": "dc",
+      "externalId": "6769283",
+      "title": "제일 개노잼인새기가 인플을 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.151",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769283&page=1",
+      "postedLabel": "17:16",
+      "postedAt": "2026-12-11T17:16:50+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T08:17:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 211923,
+      "source": "dc",
+      "externalId": "cmt-11104249",
+      "title": "김지원은 아니고 15순자 엄정화 닮음",
+      "excerpt": "34옥순은 딥플로우랑 김지원 섞어놓은 거처럼 생김",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769279&page=1#cmt_11104249",
+      "postedLabel": "12.11 17:17:08",
+      "postedAt": "2026-12-11T17:17:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T08:17:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 211924,
+      "source": "dc",
+      "externalId": "cmt-11104252",
+      "title": "웃기잖아 덩치는 산만한게 ㅋㅋ",
+      "excerpt": "남규홍은 짝때부터 1호한테 뻑간거 같더라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769278&page=1#cmt_11104252",
+      "postedLabel": "12.11 17:17:22",
+      "postedAt": "2026-12-11T17:17:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T08:17:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2262871,7 +2262930,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T17:14:30+09:00"
+      "slowAt": "2026-12-11T17:17:34+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2297039,7 +2297098,9 @@
         "6769260",
         "6769264",
         "6769265",
-        "6769272"
+        "6769272",
+        "6769278",
+        "6769279"
       ]
     },
     "blind": {
