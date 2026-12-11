@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T08:14:47+00:00",
+  "updatedAt": "2026-12-11T08:15:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2262453,6 +2262453,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T08:14:47+00:00",
       "isSeed": false
+    },
+    {
+      "id": 211910,
+      "source": "dc",
+      "externalId": "cmt-11104241",
+      "title": "ㅋㅋㅋ고릴라",
+      "excerpt": "이사람 너무 징그러운데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769272&page=1#cmt_11104241",
+      "postedLabel": "12.11 17:15:04",
+      "postedAt": "2026-12-11T17:15:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T08:15:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 211911,
+      "source": "dc",
+      "externalId": "6769276",
+      "title": "예쁜 사진으로 갤 정화하자.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.201",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769276&page=1",
+      "postedLabel": "17:15",
+      "postedAt": "2026-12-11T17:15:10+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T08:15:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 211912,
+      "source": "dc",
+      "externalId": "6769278",
+      "title": "남규홍은 짝때부터 1호한테 뻑간거 같더라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769278&page=1",
+      "postedLabel": "17:15",
+      "postedAt": "2026-12-11T17:15:30+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T08:15:50+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2296804,7 +2296862,8 @@
         "6769259",
         "6769260",
         "6769264",
-        "6769265"
+        "6769265",
+        "6769272"
       ]
     },
     "blind": {
