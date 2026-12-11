@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T01:10:10+00:00",
+  "updatedAt": "2026-12-11T01:11:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2228808,6 +2228808,84 @@
       "firstSeenAt": "2026-12-11T01:10:10+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 210189,
+      "source": "dc",
+      "externalId": "6768391",
+      "title": "옥순이 먹버당할 정도로",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768391&page=1",
+      "postedLabel": "10:10",
+      "postedAt": "2026-12-11T10:10:12+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:11:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210190,
+      "source": "dc",
+      "externalId": "cmt-11102626",
+      "title": "이게 노괴들이 막장드라마 쳐보는 이유",
+      "excerpt": "영자가 이때 모든거 다 내려놓고 영철에게",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768389&page=1#cmt_11102626",
+      "postedLabel": "12.11 10:10:31",
+      "postedAt": "2026-12-11T10:10:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:11:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210191,
+      "source": "dc",
+      "externalId": "6768392",
+      "title": "영철이 안햇을듯",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768392&page=1",
+      "postedLabel": "10:10",
+      "postedAt": "2026-12-11T10:10:48+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:11:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210192,
+      "source": "blind",
+      "externalId": "cmt-464891263",
+      "title": "영식이랑 잘되면 좋았을텐데 ㅜㅜ",
+      "excerpt": "순자 보면서 안타까웠던 점",
+      "author": "i******",
+      "company": "세무사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%88%9C%EC%9E%90-%EB%B3%B4%EB%A9%B4%EC%84%9C-%EC%95%88%ED%83%80%EA%B9%8C%EC%9B%A0%EB%8D%98-%EC%A0%90-colfr4o5#464891263",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-11T10:11:07+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:11:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2262835,7 +2262913,8 @@
         "6768375",
         "6768380",
         "6768386",
-        "6768387"
+        "6768387",
+        "6768389"
       ]
     },
     "blind": {
