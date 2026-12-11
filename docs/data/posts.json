@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T11:08:28+00:00",
+  "updatedAt": "2026-12-11T11:09:54+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2278185,6 +2278185,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T11:08:28+00:00",
       "isSeed": false
+    },
+    {
+      "id": 212717,
+      "source": "dc",
+      "externalId": "cmt-11104657",
+      "title": "진짜라면 무섭군요",
+      "excerpt": "망도가 너무 걱정됨",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769582&page=3#cmt_11104657",
+      "postedLabel": "12.11 19:17:47",
+      "postedAt": "2026-12-11T19:17:47+09:00",
+      "views": null,
+      "recommends": 7,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T11:09:54+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212718,
+      "source": "dc",
+      "externalId": "cmt-11104659",
+      "title": "근데진짜 일거같음",
+      "excerpt": "망도가 너무 걱정됨",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769582&page=3#cmt_11104659",
+      "postedLabel": "12.11 19:18:03",
+      "postedAt": "2026-12-11T19:18:03+09:00",
+      "views": null,
+      "recommends": 7,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T11:09:54+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212719,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%83%81%EC%B2%A0%EC%9D%80-%ED%95%98%EB%8B%89%EB%8B%A4%EB%8B%88%EB%8A%94%EB%8D%B0-kg17gpgh",
+      "title": "상철은 하닉다니는데",
+      "excerpt": "왜케 멍청함?? 학벌안보나 하이닉스",
+      "author": "l********",
+      "company": "서울특별시",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%83%81%EC%B2%A0%EC%9D%80-%ED%95%98%EB%8B%89%EB%8B%A4%EB%8B%88%EB%8A%94%EB%8D%B0-kg17gpgh",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-11T20:09:37+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-11T11:09:54+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2278369,7 +2278428,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T20:06:42+09:00"
+      "slowAt": "2026-12-11T20:09:37+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2312693,7 +2312752,8 @@
         "6769700",
         "6769708",
         "6769713",
-        "6769716"
+        "6769716",
+        "6769728"
       ]
     },
     "blind": {
