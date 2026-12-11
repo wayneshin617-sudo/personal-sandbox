@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T04:01:56+00:00",
+  "updatedAt": "2026-12-11T04:03:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2239783,6 +2239783,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T04:01:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210751,
+      "source": "dc",
+      "externalId": "6768698",
+      "title": "키 존나게 크고 노잼인 인간 하면",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768698&page=1",
+      "postedLabel": "13:01",
+      "postedAt": "2026-12-11T13:01:59+09:00",
+      "views": 24,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T04:03:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210752,
+      "source": "dc",
+      "externalId": "cmt-11103159",
+      "title": "썩다리빌라는 그렇게 안비쌈",
+      "excerpt": "근데 영숙은 돈 하나도 안모으고 머리 텅텅 이미지처럼 말하드니 반전인데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768695&page=1#cmt_11103159",
+      "postedLabel": "12.11 13:02:00",
+      "postedAt": "2026-12-11T13:02:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T04:03:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210753,
+      "source": "dc",
+      "externalId": "6768699",
+      "title": "가카를 바보로아는거냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768699&page=1",
+      "postedLabel": "13:02",
+      "postedAt": "2026-12-11T13:02:54+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T04:03:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210754,
+      "source": "blind",
+      "externalId": "cmt-464910545",
+      "title": "살뿌터 빼",
+      "excerpt": "이젠 결혼을 하고 싶당 무물",
+      "author": "!*********",
+      "company": "NEOPLE",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9D%B4%EC%A0%A0-%EA%B2%B0%ED%98%BC%EC%9D%84-%ED%95%98%EA%B3%A0-%EC%8B%B6%EB%8B%B9-%EB%AC%B4%EB%AC%BC-2sa500y7#464910545",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-11T13:03:04+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T04:03:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2239894,7 +2239972,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T13:00:14+09:00"
+      "slowAt": "2026-12-11T13:03:04+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2273889,6 +2273967,7 @@
         "6768541",
         "6768542",
         "6768546",
+        "6768551",
         "6768555",
         "6768557",
         "6768564",
@@ -2273917,7 +2273996,8 @@
         "6768674",
         "6768677",
         "6768685",
-        "6768687"
+        "6768687",
+        "6768695"
       ]
     },
     "blind": {
