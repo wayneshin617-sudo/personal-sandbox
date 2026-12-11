@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T17:01:02+00:00",
+  "updatedAt": "2026-12-11T17:02:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2300852,6 +2300852,86 @@
       "firstSeenAt": "2026-12-11T17:01:02+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 213875,
+      "source": "dc",
+      "externalId": "cmt-11105802",
+      "title": "쟤나 너나 어지간하다",
+      "excerpt": "순자 아니고 순천지겠지?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770231&page=2#cmt_11105802",
+      "postedLabel": "12.12 01:04:55",
+      "postedAt": "2026-12-12T01:04:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T17:02:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213876,
+      "source": "dc",
+      "externalId": "cmt-11105933",
+      "title": "어묵이다 어묵",
+      "excerpt": "영철이 2023년도 모습",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "112.133",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770304&page=1#cmt_11105933",
+      "postedLabel": "12.12 02:01:30",
+      "postedAt": "2026-12-12T02:01:30+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T17:02:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213877,
+      "source": "dc",
+      "externalId": "cmt-11105936",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "영철이 2023년도 모습",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770304&page=1#cmt_11105936",
+      "postedLabel": "12.12 02:01:44",
+      "postedAt": "2026-12-12T02:01:44+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T17:02:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213878,
+      "source": "dc",
+      "externalId": "cmt-11105938",
+      "title": "뭐지???",
+      "excerpt": "영철이 2023년도 모습",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770304&page=1#cmt_11105938",
+      "postedLabel": "12.12 02:02:03",
+      "postedAt": "2026-12-12T02:02:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T17:02:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2301036,7 +2301116,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T01:59:08+09:00"
+      "slowAt": "2026-12-12T02:02:09+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2335580,6 +2335660,7 @@
         "6770220",
         "6770225",
         "6770229",
+        "6770231",
         "6770233",
         "6770236",
         "6770246",
