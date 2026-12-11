@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T01:01:59+00:00",
+  "updatedAt": "2026-12-11T01:03:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2228341,6 +2228341,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T01:01:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210165,
+      "source": "blind",
+      "externalId": "cmt-464890243",
+      "title": "멍이 왜이리 많소?",
+      "excerpt": "나 여잔데",
+      "author": "H*****",
+      "company": "삼성디스플레이",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98-%EC%97%AC%EC%9E%94%EB%8D%B0-88cejcy8#464890243",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-11T10:01:53+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:03:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210166,
+      "source": "dc",
+      "externalId": "6768378",
+      "title": "근데 데프콘 맹기상 왤케 띄워준거임?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.88",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768378&page=1",
+      "postedLabel": "10:01",
+      "postedAt": "2026-12-11T10:01:55+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:03:11+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2228525,7 +2228564,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T10:00:22+09:00"
+      "slowAt": "2026-12-11T10:02:53+09:00"
     },
     "dc": {
       "doneIds": [
