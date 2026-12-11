@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T18:27:08+00:00",
+  "updatedAt": "2026-12-11T18:29:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2306427,6 +2306427,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T18:27:08+00:00",
       "isSeed": false
+    },
+    {
+      "id": 214160,
+      "source": "dc",
+      "externalId": "cmt-11106013",
+      "title": "인기많아도 노잼이라 분량 많이 없었던 이유지",
+      "excerpt": "34 영호가 신중한데 너무 재미없더라고 ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770346&page=2#cmt_11106013",
+      "postedLabel": "12.12 02:32:37",
+      "postedAt": "2026-12-12T02:32:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T18:29:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214161,
+      "source": "dc",
+      "externalId": "6770436",
+      "title": "흙철이도 죄가 아예 없지는 않네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.222",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770436&page=1",
+      "postedLabel": "03:26",
+      "postedAt": "2026-12-12T03:26:59+09:00",
+      "views": 14,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T18:29:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214162,
+      "source": "dc",
+      "externalId": "cmt-11106136",
+      "title": "좀봐줘라 장딴지땜에 읹는것됴 힘들대",
+      "excerpt": "34기 지하철 쩍벌남",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770432&page=1#cmt_11106136",
+      "postedLabel": "12.12 03:27:13",
+      "postedAt": "2026-12-12T03:27:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T18:29:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2306538,7 +2306597,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-12T03:24:54+09:00"
+      "slowAt": "2026-12-12T03:28:43+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2341210,6 +2341269,7 @@
         "6770340",
         "6770341",
         "6770344",
+        "6770346",
         "6770348",
         "6770349",
         "6770351",
@@ -2341229,7 +2341289,8 @@
         "6770408",
         "6770414",
         "6770424",
-        "6770427"
+        "6770427",
+        "6770432"
       ]
     },
     "blind": {
