@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T03:43:19+00:00",
+  "updatedAt": "2026-12-11T03:44:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2238309,6 +2238309,102 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T03:43:19+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210675,
+      "source": "dc",
+      "externalId": "6768648",
+      "title": "생물학적 끌림",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768648&page=1",
+      "postedLabel": "12:43",
+      "postedAt": "2026-12-11T12:43:09+09:00",
+      "views": 33,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-11T03:44:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210676,
+      "source": "dc",
+      "externalId": "cmt-11103096",
+      "title": "34기 최고의 명장면 대 옥 순 ㅋㅋ",
+      "excerpt": "생물학적 끌림",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768648&page=1#cmt_11103096",
+      "postedLabel": "12.11 12:43:35",
+      "postedAt": "2026-12-11T12:43:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T03:44:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210677,
+      "source": "qoo",
+      "externalId": "4434106118",
+      "title": "나솔 단체카톡방이 있다했지? 27상철이 34현숙 팔로우 했네",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4434106118",
+      "postedLabel": "12:44",
+      "postedAt": "2026-12-11T12:44:00+09:00",
+      "views": 10,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T03:44:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210678,
+      "source": "dc",
+      "externalId": "6768649",
+      "title": "한국이 미안합니다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768649&page=1",
+      "postedLabel": "12:44",
+      "postedAt": "2026-12-11T12:44:23+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T03:44:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210679,
+      "source": "dc",
+      "externalId": "6768650",
+      "title": "영수야 테토란 이런것이다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768650&page=1",
+      "postedLabel": "12:44",
+      "postedAt": "2026-12-11T12:44:34+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T03:44:50+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2238493,7 +2238589,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T12:41:39+09:00"
+      "slowAt": "2026-12-11T12:44:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2272427,7 +2272523,8 @@
         "6768631",
         "6768633",
         "6768639",
-        "6768642"
+        "6768642",
+        "6768648"
       ]
     },
     "blind": {
@@ -2294344,7 +2294441,8 @@
         "4434012458",
         "4434025823",
         "4434035473",
-        "4434101090"
+        "4434101090",
+        "4434106118"
       ]
     },
     "keep": "v2",
