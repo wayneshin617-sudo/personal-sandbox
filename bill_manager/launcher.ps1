@@ -7,6 +7,10 @@ function Find-Python {
     $cmd = Get-Command python -ErrorAction SilentlyContinue
     # WindowsApps 안의 python.exe는 설치 안내용 가짜 파일이다
     if ($cmd -and $cmd.Source -notlike "*WindowsApps*") { return @($cmd.Source) }
+    # 방금 설치해서 PATH에 아직 없는 경우
+    $found = Get-ChildItem "$env:LOCALAPPDATA\Programs\Python\Python3*\python.exe", "$env:ProgramFiles\Python3*\python.exe" -ErrorAction SilentlyContinue |
+        Sort-Object FullName -Descending | Select-Object -First 1
+    if ($found) { return @($found.FullName) }
     return $null
 }
 
