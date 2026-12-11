@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T09:38:26+00:00",
+  "updatedAt": "2026-12-11T09:39:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2270981,6 +2270981,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T09:38:26+00:00",
       "isSeed": false
+    },
+    {
+      "id": 212347,
+      "source": "dc",
+      "externalId": "6769510",
+      "title": "\"성공하면 31순자 실패하면 34영자 아입니꺼\"",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "37.19",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769510&page=1",
+      "postedLabel": "18:38",
+      "postedAt": "2026-12-11T18:38:41+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-11T09:39:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212348,
+      "source": "dc",
+      "externalId": "cmt-11104522",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 개웃기노",
+      "excerpt": "\"성공하면 31순자 실패하면 34영자 아입니꺼\"",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "27.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769510&page=1#cmt_11104522",
+      "postedLabel": "12.11 18:39:22",
+      "postedAt": "2026-12-11T18:39:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T09:39:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2271092,7 +2271131,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T18:36:51+09:00"
+      "slowAt": "2026-12-11T18:39:27+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2305385,6 +2305424,7 @@
         "6769339",
         "6769340",
         "6769347",
+        "6769348",
         "6769354",
         "6769356",
         "6769365",
@@ -2305420,7 +2305460,8 @@
         "6769494",
         "6769495",
         "6769502",
-        "6769506"
+        "6769506",
+        "6769510"
       ]
     },
     "blind": {
