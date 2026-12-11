@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T18:35:53+00:00",
+  "updatedAt": "2026-12-11T18:37:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2306678,6 +2306678,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T18:35:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 214173,
+      "source": "dc",
+      "externalId": "cmt-11106151",
+      "title": "면사무소 직원인가보네 - dc App",
+      "excerpt": "영철이 작년 7월에 7급 승진했네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770439&page=1#cmt_11106151",
+      "postedLabel": "12.12 03:35:38",
+      "postedAt": "2026-12-12T03:35:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T18:37:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214174,
+      "source": "dc",
+      "externalId": "cmt-11106152",
+      "title": "9급으로 들어간게 맞구만 갤에 어떤 새끼가 7급 합격한거라고 구라 쳐온겨",
+      "excerpt": "영철이 작년 7월에 7급 승진했네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770439&page=1#cmt_11106152",
+      "postedLabel": "12.12 03:36:20",
+      "postedAt": "2026-12-12T03:36:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T18:37:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214175,
+      "source": "dc",
+      "externalId": "6770446",
+      "title": "흙철쿤 본명 이니셜이 hc네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770446&page=1",
+      "postedLabel": "03:36",
+      "postedAt": "2026-12-12T03:36:22+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T18:37:06+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2341485,6 +2341544,7 @@
         "6770432",
         "6770437",
         "6770438",
+        "6770439",
         "6770442"
       ]
     },
