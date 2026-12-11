@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T14:14:44+00:00",
+  "updatedAt": "2026-12-11T14:15:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2289687,6 +2289687,105 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T14:14:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 213305,
+      "source": "blind",
+      "externalId": "cmt-464981735",
+      "title": "첫화하고 하지않았을까",
+      "excerpt": "나솔 출연자들 성형 협찬..?",
+      "author": "i*********",
+      "company": "동아ST",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94-%EC%B6%9C%EC%97%B0%EC%9E%90%EB%93%A4-%EC%84%B1%ED%98%95-%ED%98%91%EC%B0%AC-t8g03u8n#464981735",
+      "postedLabel": "47분",
+      "postedAt": "2026-12-11T22:28:29+09:00",
+      "views": null,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:15:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213306,
+      "source": "blind",
+      "externalId": "cmt-464985142",
+      "title": "+ 본인 한의사라 붓기 잘빠지는 호박 이런거 잘 달여먹었을듯 ㅋㅋㅋㅋ",
+      "excerpt": "나솔 출연자들 성형 협찬..?",
+      "author": "서*******",
+      "company": "이도",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94-%EC%B6%9C%EC%97%B0%EC%9E%90%EB%93%A4-%EC%84%B1%ED%98%95-%ED%98%91%EC%B0%AC-t8g03u8n#464985142",
+      "postedLabel": "26분",
+      "postedAt": "2026-12-11T22:49:29+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:15:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213307,
+      "source": "blind",
+      "externalId": "cmt-464985056",
+      "title": "찝은거라 붓기 잘 빠진듯하고 지금도 붓기 조금 남아보이긴 해",
+      "excerpt": "나솔 출연자들 성형 협찬..?",
+      "author": "서*******",
+      "company": "이도",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94-%EC%B6%9C%EC%97%B0%EC%9E%90%EB%93%A4-%EC%84%B1%ED%98%95-%ED%98%91%EC%B0%AC-t8g03u8n#464985056",
+      "postedLabel": "26분",
+      "postedAt": "2026-12-11T22:49:30+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:15:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213308,
+      "source": "dc",
+      "externalId": "6770046",
+      "title": "의사는 대학보다 수련병원이 어디인지가 더 중요함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770046&page=1",
+      "postedLabel": "23:15",
+      "postedAt": "2026-12-11T23:15:13+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:15:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213309,
+      "source": "dc",
+      "externalId": "cmt-11105432",
+      "title": "맨날 허수아비 패는곳ㅜㅜ",
+      "excerpt": "순자까는글이 갤 99%인데 뭔 순천지를 찾냐 ㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770045&page=1#cmt_11105432",
+      "postedLabel": "12.11 23:15:17",
+      "postedAt": "2026-12-11T23:15:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:15:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2289871,7 +2289970,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T23:12:22+09:00"
+      "slowAt": "2026-12-11T23:15:30+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2324323,7 +2324422,8 @@
         "6770029",
         "6770032",
         "6770034",
-        "6770038"
+        "6770038",
+        "6770045"
       ]
     },
     "blind": {
