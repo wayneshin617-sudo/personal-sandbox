@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T00:19:31+00:00",
+  "updatedAt": "2026-12-11T00:20:30+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2225896,6 +2225896,45 @@
       "firstSeenAt": "2026-12-11T00:19:31+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 210041,
+      "source": "dc",
+      "externalId": "6768340",
+      "title": "영자가 현숙보다 예쁜거 같은데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768340&page=1",
+      "postedLabel": "09:19",
+      "postedAt": "2026-12-11T09:19:23+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T00:20:30+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 210042,
+      "source": "dc",
+      "externalId": "cmt-11102549",
+      "title": "빌런까진 모르겠지만 그냥 이상했고 불쾌했음 - dc App",
+      "excerpt": "근데 맹기상행님도 본방때 빌런이었음?",
+      "author": "oo2",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768335&page=1#cmt_11102549",
+      "postedLabel": "12.11 09:19:36",
+      "postedAt": "2026-12-11T09:19:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T00:20:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2226080,7 +2226119,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T09:16:46+09:00"
+      "slowAt": "2026-12-11T09:20:11+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2259902,7 +2259941,8 @@
         "6768320",
         "6768324",
         "6768329",
-        "6768334"
+        "6768334",
+        "6768335"
       ]
     },
     "blind": {
