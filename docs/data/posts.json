@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T09:52:42+00:00",
+  "updatedAt": "2026-12-11T09:54:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2272383,6 +2272383,105 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T09:52:42+00:00",
       "isSeed": false
+    },
+    {
+      "id": 212419,
+      "source": "dc",
+      "externalId": "cmt-11104397",
+      "title": "누가 꼬이느냐가 중요한거라 꼬이는 부류 한단계 업글하는게 어려움",
+      "excerpt": "남자들이 옥순이 좋아하는 이유가 이뻐서이기도 한데",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769224&page=6#cmt_11104397",
+      "postedLabel": "12.11 17:59:42",
+      "postedAt": "2026-12-11T17:59:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T09:54:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212420,
+      "source": "dc",
+      "externalId": "cmt-11104447",
+      "title": "영수 긁혔네",
+      "excerpt": "남자들이 옥순이 좋아하는 이유가 이뻐서이기도 한데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.29",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769224&page=6#cmt_11104447",
+      "postedLabel": "12.11 18:18:17",
+      "postedAt": "2026-12-11T18:18:17+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T09:54:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212421,
+      "source": "dc",
+      "externalId": "cmt-11104562",
+      "title": "연예인병 아직도 못고침?? 거의불치병이네",
+      "excerpt": "벙식이는 연예인 하고 싶나보다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.245",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769541&page=1#cmt_11104562",
+      "postedLabel": "12.11 18:52:27",
+      "postedAt": "2026-12-11T18:52:27+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T09:54:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212422,
+      "source": "dc",
+      "externalId": "6769548",
+      "title": "근데 여자들한테 첫인상 먹히는건",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.79",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769548&page=1",
+      "postedLabel": "18:53",
+      "postedAt": "2026-12-11T18:53:09+09:00",
+      "views": 11,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T09:54:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212423,
+      "source": "dc",
+      "externalId": "cmt-11104563",
+      "title": "못고치지 유송준 봐라 평생을 못 고침",
+      "excerpt": "벙식이는 연예인 하고 싶나보다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769541&page=1#cmt_11104563",
+      "postedLabel": "12.11 18:53:43",
+      "postedAt": "2026-12-11T18:53:43+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T09:54:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2272567,7 +2272666,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T18:51:08+09:00"
+      "slowAt": "2026-12-11T18:53:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2306837,7 +2306936,8 @@
         "6769522",
         "6769528",
         "6769531",
-        "6769539"
+        "6769539",
+        "6769541"
       ]
     },
     "blind": {
