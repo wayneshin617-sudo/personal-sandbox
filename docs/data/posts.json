@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T01:30:19+00:00",
+  "updatedAt": "2026-12-11T01:32:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2229590,6 +2229590,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T01:30:19+00:00",
       "isSeed": false
+    },
+    {
+      "id": 210229,
+      "source": "blind",
+      "externalId": "cmt-464892608",
+      "title": "한글인데 한글같지가 않은 문장",
+      "excerpt": "34기 마지막 화 충격",
+      "author": "R*******",
+      "company": "녹십자",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EB%A7%88%EC%A7%80%EB%A7%89-%ED%99%94-%EC%B6%A9%EA%B2%A9-vdy7d6ia#464892608",
+      "postedLabel": "9분",
+      "postedAt": "2026-12-11T10:22:43+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:32:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210230,
+      "source": "blind",
+      "externalId": "cmt-464893042",
+      "title": "누가 그랬지?",
+      "excerpt": "34기 마지막 화 충격",
+      "author": "뾰****",
+      "company": "대한적십자사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EB%A7%88%EC%A7%80%EB%A7%89-%ED%99%94-%EC%B6%A9%EA%B2%A9-vdy7d6ia#464893042",
+      "postedLabel": "5분",
+      "postedAt": "2026-12-11T10:26:43+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:32:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210231,
+      "source": "dc",
+      "externalId": "cmt-11102660",
+      "title": "옥순이 똑띤데 논산공무원을 왜 만나?",
+      "excerpt": "옥순이가 안사귄다는데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768411&page=1#cmt_11102660",
+      "postedLabel": "12.11 10:30:37",
+      "postedAt": "2026-12-11T10:30:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:32:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 210232,
+      "source": "dc",
+      "externalId": "6768412",
+      "title": "백합이 한짓 34영호 그 이상이다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768412&page=1",
+      "postedLabel": "10:30",
+      "postedAt": "2026-12-11T10:30:56+09:00",
+      "views": 18,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T01:32:01+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2229701,7 +2229780,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-11T10:28:19+09:00"
+      "slowAt": "2026-12-11T10:31:43+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2263628,7 +2263707,8 @@
         "6768398",
         "6768400",
         "6768401",
-        "6768408"
+        "6768408",
+        "6768411"
       ]
     },
     "blind": {
