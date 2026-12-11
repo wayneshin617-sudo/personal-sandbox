@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T14:52:51+00:00",
+  "updatedAt": "2026-12-11T14:53:54+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2292681,6 +2292681,102 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T14:52:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 213458,
+      "source": "dc",
+      "externalId": "6770116",
+      "title": "남자는 34기 여자는 35기가 외모가",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770116&page=1",
+      "postedLabel": "23:52",
+      "postedAt": "2026-12-11T23:52:41+09:00",
+      "views": 10,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:53:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213459,
+      "source": "dc",
+      "externalId": "6770117",
+      "title": "순천지들 역시 지적인 커플이라며 박수치고 변호사는 무식하다고",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770117&page=1",
+      "postedLabel": "23:53",
+      "postedAt": "2026-12-11T23:53:09+09:00",
+      "views": 5,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:53:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213460,
+      "source": "dc",
+      "externalId": "6770118",
+      "title": "영철이 공무원 관둔거 맞다면 왜 그랬는지 이해된다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "101.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770118&page=1",
+      "postedLabel": "23:53",
+      "postedAt": "2026-12-11T23:53:19+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:53:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213461,
+      "source": "dc",
+      "externalId": "cmt-11105563",
+      "title": "17.6인가 최고점 글치 않았나",
+      "excerpt": "순자 팔로우 1만명은 떨어진거지?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770115&page=1#cmt_11105563",
+      "postedLabel": "12.11 23:53:23",
+      "postedAt": "2026-12-11T23:53:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:53:54+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213462,
+      "source": "dc",
+      "externalId": "6770119",
+      "title": "여성스러우면 이쁘게 보이는건 있음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770119&page=1",
+      "postedLabel": "23:53",
+      "postedAt": "2026-12-11T23:53:32+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:53:54+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2292865,7 +2292961,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T23:50:27+09:00"
+      "slowAt": "2026-12-11T23:53:36+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2327319,6 +2327415,7 @@
         "6769994",
         "6769997",
         "6770001",
+        "6770005",
         "6770008",
         "6770018",
         "6770020",
@@ -2327342,7 +2327439,8 @@
         "6770100",
         "6770104",
         "6770110",
-        "6770111"
+        "6770111",
+        "6770115"
       ]
     },
     "blind": {
