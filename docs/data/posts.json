@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T08:41:37+00:00",
+  "updatedAt": "2026-12-11T08:42:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2265408,6 +2265408,123 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T08:41:37+00:00",
       "isSeed": false
+    },
+    {
+      "id": 212061,
+      "source": "dc",
+      "externalId": "cmt-11103933",
+      "title": "잘생겨서 좋아하는거잖아.",
+      "excerpt": "나도 맹기상 꽤 좋아하는 편",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6768924&page=8#cmt_11103933",
+      "postedLabel": "12.11 16:06:36",
+      "postedAt": "2026-12-11T16:06:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T08:42:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212062,
+      "source": "dc",
+      "externalId": "cmt-11104084",
+      "title": "역시 이쁘니까 존잘 연하남 만나네",
+      "excerpt": "짭숙이 아직도 인기 많네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "27.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769185&page=3#cmt_11104084",
+      "postedLabel": "12.11 16:43:04",
+      "postedAt": "2026-12-11T16:43:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T08:42:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212063,
+      "source": "dc",
+      "externalId": "cmt-11104154",
+      "title": "그만큼 미친년놈들이 많은거지",
+      "excerpt": "짭숙이 아직도 인기 많네",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769185&page=3#cmt_11104154",
+      "postedLabel": "12.11 16:56:32",
+      "postedAt": "2026-12-11T16:56:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T08:42:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 212064,
+      "source": "dc",
+      "externalId": "6769354",
+      "title": "다신 영철이한테 흙철이라고 하지마랔ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769354&page=1",
+      "postedLabel": "17:41",
+      "postedAt": "2026-12-11T17:41:27+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-11T08:42:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212065,
+      "source": "dc",
+      "externalId": "6769355",
+      "title": "영호 욕해봤자",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.79",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769355&page=1",
+      "postedLabel": "17:41",
+      "postedAt": "2026-12-11T17:41:28+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T08:42:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 212066,
+      "source": "dc",
+      "externalId": "6769357",
+      "title": "영호가 외국생활도 성실건전하게 한건 욕할게 못됨",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6769357&page=1",
+      "postedLabel": "17:42",
+      "postedAt": "2026-12-11T17:42:05+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T08:42:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2265592,7 +2265709,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-11T17:39:18+09:00"
+      "slowAt": "2026-12-11T17:42:21+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2299757,6 +2299874,7 @@
         "6769177",
         "6769180",
         "6769182",
+        "6769185",
         "6769194",
         "6769200",
         "6769210",
@@ -2299793,7 +2299911,8 @@
         "6769328",
         "6769338",
         "6769340",
-        "6769347"
+        "6769347",
+        "6769356"
       ]
     },
     "blind": {
