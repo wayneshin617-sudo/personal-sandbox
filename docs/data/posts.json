@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-11T14:44:29+00:00",
+  "updatedAt": "2026-12-11T14:45:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2292015,6 +2292015,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-11T14:44:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 213424,
+      "source": "dc",
+      "externalId": "6770101",
+      "title": "전문직이고 나발이고 남자든여자든 외모다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "203.251",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770101&page=1",
+      "postedLabel": "23:44",
+      "postedAt": "2026-12-11T23:44:20+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:45:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 213425,
+      "source": "dc",
+      "externalId": "cmt-11105533",
+      "title": "남자한테 해달란 소리가 아님ㅋㅋ - dc App",
+      "excerpt": "요즘 여자들 자긴 행복하기 아주 쉽다는 말 자주하더라?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770100&page=1#cmt_11105533",
+      "postedLabel": "12.11 23:44:59",
+      "postedAt": "2026-12-11T23:44:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:45:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 213426,
+      "source": "dc",
+      "externalId": "6770102",
+      "title": "영숙이 팔로우 남출들",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770102&page=1",
+      "postedLabel": "23:45",
+      "postedAt": "2026-12-11T23:45:10+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-11T14:45:33+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2326669,7 +2326727,8 @@
         "6770077",
         "6770079",
         "6770085",
-        "6770095"
+        "6770095",
+        "6770100"
       ]
     },
     "blind": {
