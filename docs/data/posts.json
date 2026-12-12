@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T08:07:55+00:00",
+  "updatedAt": "2026-12-12T08:10:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2336354,6 +2336354,65 @@
       "firstSeenAt": "2026-12-12T08:07:55+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 215689,
+      "source": "dc",
+      "externalId": "cmt-11107364",
+      "title": "여자가 다가와 주길 바라는 것 같더라고",
+      "excerpt": "34 상철이 하이닉스면 ㅆㅅㅌㅊ 연봉남인대",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.219",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771170&page=2#cmt_11107364",
+      "postedLabel": "12.12 16:17:01",
+      "postedAt": "2026-12-12T16:17:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T08:10:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215690,
+      "source": "dc",
+      "externalId": "6771227",
+      "title": "34영숙인스스 34영철이랑 캐미발산중",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.85",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771227&page=1",
+      "postedLabel": "17:08",
+      "postedAt": "2026-12-12T17:08:56+09:00",
+      "views": 17,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T08:10:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215691,
+      "source": "dc",
+      "externalId": "cmt-11107489",
+      "title": "영철도 음침하잖아 영자한테 하는말, 영수상철한테 하는말 다르게 말함",
+      "excerpt": "영숙이 욕먹어도 그렇게 나쁘게 안봤는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771225&page=1#cmt_11107489",
+      "postedLabel": "12.12 17:09:16",
+      "postedAt": "2026-12-12T17:09:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T08:10:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2336538,7 +2336597,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T17:05:37+09:00"
+      "slowAt": "2026-12-12T17:09:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2371478,7 +2371537,8 @@
         "6771202",
         "6771209",
         "6771214",
-        "6771222"
+        "6771222",
+        "6771225"
       ]
     },
     "blind": {
