@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T08:17:12+00:00",
+  "updatedAt": "2026-12-12T08:18:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2336960,6 +2336960,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T08:17:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215720,
+      "source": "qoo",
+      "externalId": "cmt-4434859087",
+      "title": "남여 바꿔서 생각해보면... 근데 영철도 계속 여지주고 넘 하긴 했어 영자 영철 둘 다 질림",
+      "excerpt": "영자 좀 질린다",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4434817523#4434859087",
+      "postedLabel": "",
+      "postedAt": "2026-12-12T16:17:25+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T08:18:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215721,
+      "source": "dc",
+      "externalId": "6771246",
+      "title": "맹기상은 나솔 전체 친목모임에 잘 안가네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "124.80",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771246&page=1",
+      "postedLabel": "17:17",
+      "postedAt": "2026-12-12T17:17:15+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T08:18:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215722,
+      "source": "dc",
+      "externalId": "6771248",
+      "title": "설거지맨 ㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나솔",
+      "company": "",
+      "ip": "119.203",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771248&page=1",
+      "postedLabel": "17:17",
+      "postedAt": "2026-12-12T17:17:29+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T08:18:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215723,
+      "source": "dc",
+      "externalId": "6771249",
+      "title": "상철 닮은꼴",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771249&page=1",
+      "postedLabel": "17:17",
+      "postedAt": "2026-12-12T17:17:32+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T08:18:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2337144,7 +2337221,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T17:15:29+09:00"
+      "slowAt": "2026-12-12T17:18:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2372089,7 +2372166,8 @@
         "6771225",
         "6771235",
         "6771239",
-        "6771244"
+        "6771244",
+        "6771245"
       ]
     },
     "blind": {
