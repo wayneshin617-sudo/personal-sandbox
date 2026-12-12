@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T05:24:34+00:00",
+  "updatedAt": "2026-12-12T05:26:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2330166,6 +2330166,65 @@
       "firstSeenAt": "2026-12-12T05:24:34+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 215373,
+      "source": "dc",
+      "externalId": "cmt-11107029",
+      "title": "얼굴이 크구나",
+      "excerpt": "34영호 10년전",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770960&page=2#cmt_11107029",
+      "postedLabel": "12.12 13:29:43",
+      "postedAt": "2026-12-12T13:29:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T05:26:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215374,
+      "source": "dc",
+      "externalId": "cmt-11107077",
+      "title": "똑같네 지금이랑",
+      "excerpt": "34영호 10년전",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770960&page=2#cmt_11107077",
+      "postedLabel": "12.12 13:45:19",
+      "postedAt": "2026-12-12T13:45:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T05:26:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215375,
+      "source": "dc",
+      "externalId": "6771065",
+      "title": "츄 섹시 큐트",
+      "excerpt": "",
+      "author": "에드워드",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771065&page=1",
+      "postedLabel": "14:25",
+      "postedAt": "2026-12-12T14:25:05+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T05:26:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2330350,7 +2330409,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T14:22:49+09:00"
+      "slowAt": "2026-12-12T14:25:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2365199,6 +2365258,7 @@
         "6770953",
         "6770957",
         "6770959",
+        "6770960",
         "6770968",
         "6770969",
         "6770972",
