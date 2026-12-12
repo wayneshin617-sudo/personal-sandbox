@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T12:05:40+00:00",
+  "updatedAt": "2026-12-12T12:06:47+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2347057,6 +2347057,45 @@
       "firstSeenAt": "2026-12-12T12:05:40+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 216235,
+      "source": "dc",
+      "externalId": "6771503",
+      "title": "고우시다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.213",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771503&page=1",
+      "postedLabel": "21:05",
+      "postedAt": "2026-12-12T21:05:58+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T12:06:47+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216236,
+      "source": "dc",
+      "externalId": "cmt-11108008",
+      "title": "그거 영철이 특징 아님?",
+      "excerpt": "난 일본남자 정신병 있는거 같애",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771502&page=1#cmt_11108008",
+      "postedLabel": "12.12 21:06:06",
+      "postedAt": "2026-12-12T21:06:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T12:06:47+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2347242,7 +2347281,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T21:03:17+09:00"
+      "slowAt": "2026-12-12T21:06:31+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2382305,7 +2382344,8 @@
         "6771479",
         "6771488",
         "6771490",
-        "6771494"
+        "6771494",
+        "6771502"
       ]
     },
     "blind": {
