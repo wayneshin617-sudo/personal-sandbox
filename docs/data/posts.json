@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T04:22:52+00:00",
+  "updatedAt": "2026-12-12T04:24:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2327400,6 +2327400,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T04:22:52+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215231,
+      "source": "qoo",
+      "externalId": "cmt-4434753799",
+      "title": "출연진은 당연히 많지 ㅎㅎ @2 이거마따 ㅋㅋ",
+      "excerpt": "뻘하게 궁금한데 이때까지 모든 기수중에 딱히 욕 안먹고 평좋앗던 출연진도 잇어?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4434751277#4434753799",
+      "postedLabel": "",
+      "postedAt": "2026-12-12T12:23:59+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T04:24:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215232,
+      "source": "dc",
+      "externalId": "6770956",
+      "title": "얼빠여자들은 자존심이라는게 없는거 같음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770956&page=1",
+      "postedLabel": "13:22",
+      "postedAt": "2026-12-12T13:22:45+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T04:24:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215233,
+      "source": "dc",
+      "externalId": "6770957",
+      "title": "솔로리액션 선배의참견 이런건 출연료 줌???",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.239",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770957&page=1",
+      "postedLabel": "13:22",
+      "postedAt": "2026-12-12T13:22:53+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-12T04:24:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215234,
+      "source": "dc",
+      "externalId": "cmt-11107015",
+      "title": "안주지. 유튜브 제작은 돈 벌기 어렵다. 조회수 몇만 나온다고",
+      "excerpt": "솔로리액션 선배의참견 이런건 출연료 줌???",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770957&page=1#cmt_11107015",
+      "postedLabel": "12.12 13:23:33",
+      "postedAt": "2026-12-12T13:23:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T04:24:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2327511,7 +2327589,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-12T13:21:10+09:00"
+      "slowAt": "2026-12-12T13:23:58+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2362417,7 +2362495,8 @@
         "6770934",
         "6770939",
         "6770948",
-        "6770953"
+        "6770953",
+        "6770957"
       ]
     },
     "blind": {
