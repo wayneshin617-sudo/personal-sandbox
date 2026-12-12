@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T07:15:35+00:00",
+  "updatedAt": "2026-12-12T07:17:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2334296,6 +2334296,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T07:15:35+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215584,
+      "source": "dc",
+      "externalId": "6771175",
+      "title": "진지) 나는 나솔 보면서 자격지심 열등감 느끼는거 같아",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "210.216",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771175&page=1",
+      "postedLabel": "16:16",
+      "postedAt": "2026-12-12T16:16:06+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T07:17:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215585,
+      "source": "dc",
+      "externalId": "6771176",
+      "title": "나도 속았네 이상한 캡쳐로 헛소리한거구나",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771176&page=1",
+      "postedLabel": "16:16",
+      "postedAt": "2026-12-12T16:16:09+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T07:17:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215586,
+      "source": "blind",
+      "externalId": "cmt-465073468",
+      "title": "마지막 화까지 진짜 꼴보기 싫음. 착각하고 센척하다가 안되니까 진주가 빠져나가느니 내 세상이 되어줘서 고마웠다느니 되도않는 순정남 멘트.",
+      "excerpt": "난 상철이 진짜 비호감",
+      "author": "d******",
+      "company": "SK가스",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%9C-%EC%83%81%EC%B2%A0%EC%9D%B4-%EC%A7%84%EC%A7%9C-%EB%B9%84%ED%98%B8%EA%B0%90-h270ejwl#465073468",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-12T16:16:43+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T07:17:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215587,
+      "source": "dc",
+      "externalId": "cmt-11107363",
+      "title": "뭔데",
+      "excerpt": "순자가 여기 신경 쓰지 않는 이유",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771171&page=1#cmt_11107363",
+      "postedLabel": "12.12 16:16:43",
+      "postedAt": "2026-12-12T16:16:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T07:17:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215588,
+      "source": "blind",
+      "externalId": "cmt-465073451",
+      "title": "ㅋㅋㅋ아니 영자근데 깝쳐서 재밋으면 ㄱㅌ한데 지긋지긋해서 나도끔 ㅠ근데저거 이뻐져서 그런게아니라 사회성이좀없는거같어",
+      "excerpt": "나솔 라방 보는데 짜증나서 껐다",
+      "author": "띠********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94-%EB%9D%BC%EB%B0%A9-%EB%B3%B4%EB%8A%94%EB%8D%B0-%EC%A7%9C%EC%A6%9D%EB%82%98%EC%84%9C-%EA%BB%90%EB%8B%A4-hhuytwvl#465073451",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-12T16:16:44+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T07:17:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2334407,7 +2334505,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-12T16:13:50+09:00"
+      "slowAt": "2026-12-12T16:16:44+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2369403,7 +2369501,8 @@
         "6771161",
         "6771164",
         "6771167",
-        "6771170"
+        "6771170",
+        "6771171"
       ]
     },
     "blind": {
