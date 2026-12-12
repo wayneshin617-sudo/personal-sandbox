@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T09:30:39+00:00",
+  "updatedAt": "2026-12-12T09:32:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2339824,6 +2339824,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T09:30:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215867,
+      "source": "dc",
+      "externalId": "cmt-11107541",
+      "title": "독거",
+      "excerpt": "한국여자아니면 누구랑 결혼해야돼?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771268&page=2#cmt_11107541",
+      "postedLabel": "12.12 17:34:19",
+      "postedAt": "2026-12-12T17:34:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T09:32:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215868,
+      "source": "dc",
+      "externalId": "6771361",
+      "title": "경순은 죄다 개발리는 구나 ㅜ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771361&page=1",
+      "postedLabel": "18:30",
+      "postedAt": "2026-12-12T18:30:43+09:00",
+      "views": 18,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T09:32:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215869,
+      "source": "dc",
+      "externalId": "6771362",
+      "title": "경순이 경주로 신행가면 흙거지들이라 놀림받지만",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771362&page=1",
+      "postedLabel": "18:30",
+      "postedAt": "2026-12-12T18:30:48+09:00",
+      "views": 29,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-12T09:32:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215870,
+      "source": "dc",
+      "externalId": "6771364",
+      "title": "변호사 영상 보니까 비주류 ㅈ된것 같던데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771364&page=1",
+      "postedLabel": "18:31",
+      "postedAt": "2026-12-12T18:31:50+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T09:32:31+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2340008,7 +2340085,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T18:28:28+09:00"
+      "slowAt": "2026-12-12T18:32:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2374970,6 +2375047,7 @@
         "6771260",
         "6771263",
         "6771264",
+        "6771268",
         "6771272",
         "6771279",
         "6771287",
@@ -2374989,7 +2375067,8 @@
         "6771339",
         "6771341",
         "6771346",
-        "6771357"
+        "6771357",
+        "6771362"
       ]
     },
     "blind": {
