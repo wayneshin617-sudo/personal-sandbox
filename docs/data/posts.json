@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T12:44:01+00:00",
+  "updatedAt": "2026-12-12T12:45:09+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2348708,6 +2348708,45 @@
       "comments": 0,
       "firstSeenAt": "2026-12-12T12:44:01+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216319,
+      "source": "dc",
+      "externalId": "cmt-11108080",
+      "title": "최종선택이 썸도 아니고 밖에서 소개팅해보는거라는게 허탈 - dc App",
+      "excerpt": "34기는 현커가 없어서 아쉽다",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771539&page=1#cmt_11108080",
+      "postedLabel": "12.12 21:44:09",
+      "postedAt": "2026-12-12T21:44:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T12:45:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216320,
+      "source": "dc",
+      "externalId": "6771541",
+      "title": "이 영상내용 봐라 변호사들 댓글도",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771541&page=1",
+      "postedLabel": "21:44",
+      "postedAt": "2026-12-12T21:44:49+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T12:45:09+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2348893,7 +2348932,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T21:42:06+09:00"
+      "slowAt": "2026-12-12T21:44:52+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2383980,7 +2384019,8 @@
         "6771528",
         "6771531",
         "6771533",
-        "6771534"
+        "6771534",
+        "6771539"
       ]
     },
     "blind": {
@@ -2394146,6 +2394186,7 @@
         "/kr/post/%EC%9D%B4%EA%B1%B0-%EC%88%98%EC%88%A0-%EC%95%84%EB%8B%98-rnbcc5ip",
         "/kr/post/%EC%9D%B4%EA%B1%B0-%EC%97%AC%EC%B4%88%EC%97%90%EC%84%9C-%EB%82%9C%EB%A6%AC-%EC%95%88%EC%B9%98%EB%83%90-%E3%85%8B%E3%85%8B-noga4tre",
         "/kr/post/%EC%9D%B4%EA%B1%B0-%EC%97%AC%EC%B6%9C%EB%BF%90%EB%A7%8C-%EC%95%84%EB%8B%88%EB%9D%BC-%EB%82%A8%EC%B6%9C%EB%93%A4%EB%8F%84-%EC%A6%90%EA%B2%9C%ED%95%98%EA%B2%8C-%EB%90%98%EC%9E%96%EC%95%84-vfcd2was",
+        "/kr/post/%EC%9D%B4%EA%B1%B0-%EC%98%81%EC%9E%90%EB%A7%9E%EC%A7%80-1c5y6io5",
         "/kr/post/%EC%9D%B4%EA%B1%B0-%EC%98%A4%EB%8A%98%EC%9D%80-oyqbmmzr",
         "/kr/post/%EC%9D%B4%EA%B1%B0-%EC%98%AC-%EC%B4%88%EC%97%90-%EC%B0%8D%EC%9D%80%EA%B1%B0%EA%B2%A0%EC%A7%80-vmh275cz",
         "/kr/post/%EC%9D%B4%EA%B1%B0-%EC%99%9C%EC%9D%B4%EB%A0%87%EA%B0%9C-%EC%9E%91%EC%97%85-%EA%B0%99%EC%A7%80-epvk062h",
