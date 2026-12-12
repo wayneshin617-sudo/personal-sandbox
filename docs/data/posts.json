@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T16:59:50+00:00",
+  "updatedAt": "2026-12-12T17:03:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2359025,6 +2359025,45 @@
       "firstSeenAt": "2026-12-12T16:59:50+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 216846,
+      "source": "dc",
+      "externalId": "cmt-11108542",
+      "title": "붙어있어 - dc App",
+      "excerpt": "너네들 평소에 혀가 어디에 있음?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771775&page=1#cmt_11108542",
+      "postedLabel": "12.13 01:07:27",
+      "postedAt": "2026-12-13T01:07:27+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T17:03:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216847,
+      "source": "dc",
+      "externalId": "6771815",
+      "title": "34순자 협찬 받고싶나봐 ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "125.132",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771815&page=1",
+      "postedLabel": "02:02",
+      "postedAt": "2026-12-13T02:02:53+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T17:03:14+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2359210,7 +2359249,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T01:59:32+09:00"
+      "slowAt": "2026-12-13T02:02:55+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2394409,6 +2394448,7 @@
         "6771772",
         "6771773",
         "6771774",
+        "6771775",
         "6771777",
         "6771780",
         "6771784",
@@ -2394423,7 +2394463,8 @@
         "6771803",
         "6771805",
         "6771810",
-        "6771812"
+        "6771812",
+        "6771814"
       ]
     },
     "blind": {
