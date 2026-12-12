@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T17:42:05+00:00",
+  "updatedAt": "2026-12-12T17:43:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2360975,6 +2360975,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T17:42:05+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216945,
+      "source": "dc",
+      "externalId": "6771850",
+      "title": "아까 밖에서 영철이 과사 생각나서 웃참함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.187",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771850&page=1",
+      "postedLabel": "02:41",
+      "postedAt": "2026-12-13T02:41:48+09:00",
+      "views": 12,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T17:43:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216946,
+      "source": "dc",
+      "externalId": "6771851",
+      "title": "풍자 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771851&page=1",
+      "postedLabel": "02:42",
+      "postedAt": "2026-12-13T02:42:05+09:00",
+      "views": 14,
+      "recommends": 3,
+      "comments": 1,
+      "firstSeenAt": "2026-12-12T17:43:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216947,
+      "source": "dc",
+      "externalId": "6771852",
+      "title": "34 현숙이 현명한 선택 아니냐??",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771852&page=1",
+      "postedLabel": "02:42",
+      "postedAt": "2026-12-13T02:42:22+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T17:43:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216948,
+      "source": "dc",
+      "externalId": "cmt-11108835",
+      "title": "똑같네",
+      "excerpt": "풍자 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771851&page=1#cmt_11108835",
+      "postedLabel": "12.13 02:42:36",
+      "postedAt": "2026-12-13T02:42:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T17:43:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2396396,7 +2396473,8 @@
         "6771841",
         "6771844",
         "6771846",
-        "6771848"
+        "6771848",
+        "6771851"
       ]
     },
     "blind": {
