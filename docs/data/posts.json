@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T15:09:31+00:00",
+  "updatedAt": "2026-12-12T15:10:35+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2354758,6 +2354758,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T15:09:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216628,
+      "source": "dc",
+      "externalId": "6771701",
+      "title": "난 서울사는게 싫고 회사근처에 살고싶은데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771701&page=1",
+      "postedLabel": "00:09",
+      "postedAt": "2026-12-13T00:09:43+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T15:10:35+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2354943,7 +2354962,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T00:07:08+09:00"
+      "slowAt": "2026-12-13T00:10:17+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2390071,6 +2390090,7 @@
         "6771616",
         "6771618",
         "6771619",
+        "6771620",
         "6771621",
         "6771624",
         "6771631",
