@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T13:06:37+00:00",
+  "updatedAt": "2026-12-12T13:07:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2349742,6 +2349742,46 @@
       "firstSeenAt": "2026-12-12T13:06:37+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 216372,
+      "source": "dc",
+      "externalId": "cmt-11108147",
+      "title": "존잘됐네",
+      "excerpt": "피클 같은 소리하지마",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771570&page=1#cmt_11108147",
+      "postedLabel": "12.12 22:07:08",
+      "postedAt": "2026-12-12T22:07:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T13:07:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216373,
+      "source": "blind",
+      "externalId": "cmt-465113853",
+      "title": "ㅇㅇ그니까..그냥 없는건데..",
+      "excerpt": "마치 영호가 없었다면 달랐을 것처럼",
+      "author": "j********* 작성자",
+      "company": "ex-삼정KPMG",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%A7%88%EC%B9%98-%EC%98%81%ED%98%B8%EA%B0%80-%EC%97%86%EC%97%88%EB%8B%A4%EB%A9%B4-%EB%8B%AC%EB%9E%90%EC%9D%84-%EA%B2%83%EC%B2%98%EB%9F%BC-zci5ybk8#465113853",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-12T22:07:28+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T13:07:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2349927,7 +2349967,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T22:04:13+09:00"
+      "slowAt": "2026-12-12T22:07:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2385024,7 +2385064,8 @@
         "6771556",
         "6771558",
         "6771561",
-        "6771567"
+        "6771567",
+        "6771570"
       ]
     },
     "blind": {
