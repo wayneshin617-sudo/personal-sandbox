@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T06:44:53+00:00",
+  "updatedAt": "2026-12-12T06:46:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2333450,6 +2333450,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T06:44:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215541,
+      "source": "dc",
+      "externalId": "cmt-11107191",
+      "title": "하닉 삼성 다니다 못버티고 나가는 사람 엄청 많던데",
+      "excerpt": "아 여자소개받았는데 직업 삼전이라해서 달려들었는데",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771099&page=2#cmt_11107191",
+      "postedLabel": "12.12 14:50:08",
+      "postedAt": "2026-12-12T14:50:08+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T06:46:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215542,
+      "source": "dc",
+      "externalId": "cmt-11107201",
+      "title": "ㄹㅇ 주위에도 삼전 하닉 힘들어서 포기하고 그냥 의전원 간 사람 꽤 있음",
+      "excerpt": "아 여자소개받았는데 직업 삼전이라해서 달려들었는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771099&page=2#cmt_11107201",
+      "postedLabel": "12.12 14:52:11",
+      "postedAt": "2026-12-12T14:52:11+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T06:46:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215543,
+      "source": "blind",
+      "externalId": "cmt-465070053",
+      "title": "인생이걸럈을수있야",
+      "excerpt": "나솔 보면 항상 느끼는건데",
+      "author": "d*********",
+      "company": "기아",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94-%EB%B3%B4%EB%A9%B4-%ED%95%AD%EC%83%81-%EB%8A%90%EB%81%BC%EB%8A%94%EA%B1%B4%EB%8D%B0-1j2t2a4s#465070053",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-12T15:45:00+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T06:46:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2333634,7 +2333694,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T15:43:11+09:00"
+      "slowAt": "2026-12-12T15:46:00+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2368532,6 +2368592,7 @@
         "6771086",
         "6771094",
         "6771096",
+        "6771099",
         "6771102",
         "6771108",
         "6771109",
@@ -2368545,7 +2368606,8 @@
         "6771141",
         "6771145",
         "6771147",
-        "6771149"
+        "6771149",
+        "6771152"
       ]
     },
     "blind": {
