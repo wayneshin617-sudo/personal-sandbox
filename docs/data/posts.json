@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T09:38:09+00:00",
+  "updatedAt": "2026-12-12T09:40:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2340252,6 +2340252,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T09:38:09+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215889,
+      "source": "dc",
+      "externalId": "cmt-11107560",
+      "title": "너같으면 면전에서 내가좋아하는 외모아니고 아이돌좋아한다그러면 안깨냐",
+      "excerpt": "장미는 근데 왜 영철 버린거냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771284&page=2#cmt_11107560",
+      "postedLabel": "12.12 17:42:51",
+      "postedAt": "2026-12-12T17:42:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T09:40:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215890,
+      "source": "dc",
+      "externalId": "6771377",
+      "title": "둘 몸매도 잘어울려",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771377&page=1",
+      "postedLabel": "18:39",
+      "postedAt": "2026-12-12T18:39:28+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T09:40:01+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2340436,7 +2340475,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T18:35:56+09:00"
+      "slowAt": "2026-12-12T18:39:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2375403,6 +2375442,7 @@
         "6771272",
         "6771273",
         "6771279",
+        "6771284",
         "6771287",
         "6771288",
         "6771293",
