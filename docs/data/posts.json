@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T10:26:16+00:00",
+  "updatedAt": "2026-12-12T10:27:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2342265,6 +2342265,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T10:26:16+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215992,
+      "source": "dc",
+      "externalId": "6771424",
+      "title": "아니 그래서 영철 옥순 사귀는거임? 아님?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771424&page=1",
+      "postedLabel": "19:26",
+      "postedAt": "2026-12-12T19:26:50+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T10:27:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215993,
+      "source": "dc",
+      "externalId": "6771425",
+      "title": "31기 34기 막방 시청률 어느게 높아?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771425&page=1",
+      "postedLabel": "19:27",
+      "postedAt": "2026-12-12T19:27:01+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T10:27:48+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2342449,7 +2342487,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T19:24:29+09:00"
+      "slowAt": "2026-12-12T19:27:31+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2377447,6 +2377485,7 @@
         "6771346",
         "6771347",
         "6771353",
+        "6771355",
         "6771357",
         "6771362",
         "6771367",
