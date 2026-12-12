@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T06:14:04+00:00",
+  "updatedAt": "2026-12-12T06:15:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2332426,6 +2332426,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T06:14:04+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215489,
+      "source": "dc",
+      "externalId": "cmt-11107143",
+      "title": "단두형..",
+      "excerpt": "영호는 얼굴이 너무 넙대대한 느낌",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.56",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771051&page=2#cmt_11107143",
+      "postedLabel": "12.12 14:17:23",
+      "postedAt": "2026-12-12T14:17:23+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T06:15:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215490,
+      "source": "dc",
+      "externalId": "cmt-11107146",
+      "title": "영철은",
+      "excerpt": "영호는 얼굴이 너무 넙대대한 느낌",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771051&page=2#cmt_11107146",
+      "postedLabel": "12.12 14:17:45",
+      "postedAt": "2026-12-12T14:17:45+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T06:15:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2332537,7 +2332577,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-12T15:11:50+09:00"
+      "slowAt": "2026-12-12T15:15:41+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2367491,6 +2367531,7 @@
         "6771042",
         "6771047",
         "6771048",
+        "6771051",
         "6771055",
         "6771058",
         "6771061",
