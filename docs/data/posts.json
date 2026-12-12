@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T03:21:13+00:00",
+  "updatedAt": "2026-12-12T03:22:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2324130,6 +2324130,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T03:21:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215064,
+      "source": "blind",
+      "externalId": "cmt-465049083",
+      "title": "좀 모지란애들이 꺼드럭됨",
+      "excerpt": "원래 남자들은 꺼드럭이 베이스임?",
+      "author": "l*********",
+      "company": "현대모비스",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9B%90%EB%9E%98-%EB%82%A8%EC%9E%90%EB%93%A4%EC%9D%80-%EA%BA%BC%EB%93%9C%EB%9F%AD%EC%9D%B4-%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9E%84-4874kb07#465049083",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-12T12:20:57+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T03:22:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215065,
+      "source": "dc",
+      "externalId": "cmt-11106863",
+      "title": "얘는 정확하게 말하면 방송 후잖아 병신아 ㅋㅋ",
+      "excerpt": "나솔 출연 의료인 중 최고의 아웃풋",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770852&page=1#cmt_11106863",
+      "postedLabel": "12.12 12:21:26",
+      "postedAt": "2026-12-12T12:21:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T03:22:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215066,
+      "source": "dc",
+      "externalId": "cmt-11106865",
+      "title": "아직 면허 없으시지만 조만간 그리 될건 인정",
+      "excerpt": "나솔 출연 의료인 중 최고의 아웃풋",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.201",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770852&page=1#cmt_11106865",
+      "postedLabel": "12.12 12:21:45",
+      "postedAt": "2026-12-12T12:21:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T03:22:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2324314,7 +2324374,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T12:18:47+09:00"
+      "slowAt": "2026-12-12T12:21:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2359112,7 +2359172,8 @@
         "6770831",
         "6770832",
         "6770835",
-        "6770843"
+        "6770843",
+        "6770852"
       ]
     },
     "blind": {
