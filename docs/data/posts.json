@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T15:55:46+00:00",
+  "updatedAt": "2026-12-12T15:56:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2357021,6 +2357021,45 @@
       "firstSeenAt": "2026-12-12T15:55:46+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 216744,
+      "source": "dc",
+      "externalId": "6771772",
+      "title": "자영업 하다 회사 들어왔는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771772&page=1",
+      "postedLabel": "00:56",
+      "postedAt": "2026-12-13T00:56:06+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-12T15:56:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216745,
+      "source": "dc",
+      "externalId": "cmt-11108525",
+      "title": "자영업도 힘들지 않어??",
+      "excerpt": "자영업 하다 회사 들어왔는데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771772&page=1#cmt_11108525",
+      "postedLabel": "12.13 00:56:26",
+      "postedAt": "2026-12-13T00:56:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T15:56:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2357133,7 +2357172,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-13T00:53:11+09:00"
+      "slowAt": "2026-12-13T00:56:28+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2392385,7 +2392424,8 @@
         "6771758",
         "6771763",
         "6771766",
-        "6771770"
+        "6771770",
+        "6771772"
       ]
     },
     "blind": {
