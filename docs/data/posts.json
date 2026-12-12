@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T17:31:07+00:00",
+  "updatedAt": "2026-12-12T17:32:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2360287,6 +2360287,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T17:31:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216910,
+      "source": "dc",
+      "externalId": "cmt-11108783",
+      "title": "당나귀같노",
+      "excerpt": "영호는 라방 샵 협찬도 안받은 모양이던데",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771834&page=1#cmt_11108783",
+      "postedLabel": "12.13 02:31:08",
+      "postedAt": "2026-12-13T02:31:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T17:32:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216911,
+      "source": "dc",
+      "externalId": "6771835",
+      "title": "34 현커 없는게 아쉽다 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771835&page=1",
+      "postedLabel": "02:31",
+      "postedAt": "2026-12-13T02:31:15+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T17:32:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216912,
+      "source": "dc",
+      "externalId": "cmt-11108784",
+      "title": "존잘이노 ㅋㅋ",
+      "excerpt": "영호는 라방 샵 협찬도 안받은 모양이던데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771834&page=1#cmt_11108784",
+      "postedLabel": "12.13 02:31:45",
+      "postedAt": "2026-12-13T02:31:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T17:32:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216913,
+      "source": "dc",
+      "externalId": "6771836",
+      "title": "말상들은 라미하면 안될듯",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771836&page=1",
+      "postedLabel": "02:31",
+      "postedAt": "2026-12-13T02:31:53+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T17:32:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216914,
+      "source": "dc",
+      "externalId": "cmt-11108785",
+      "title": "영호? 그래수 역시나 트로트가수마냥 꾸몄구나 ㅠ 그래서 라방에섬 영철이 더 잘생가ㅓ보인듯 - dc App",
+      "excerpt": "영호는 라방 샵 협찬도 안받은 모양이던데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771834&page=1#cmt_11108785",
+      "postedLabel": "12.13 02:32:00",
+      "postedAt": "2026-12-13T02:32:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T17:32:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2360472,7 +2360570,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T02:29:26+09:00"
+      "slowAt": "2026-12-13T02:32:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2395700,7 +2395798,8 @@
         "6771825",
         "6771827",
         "6771828",
-        "6771833"
+        "6771833",
+        "6771834"
       ]
     },
     "blind": {
