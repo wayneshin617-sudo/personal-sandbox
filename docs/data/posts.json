@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T17:28:26+00:00",
+  "updatedAt": "2026-12-12T17:29:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2360190,6 +2360190,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T17:28:26+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216905,
+      "source": "dc",
+      "externalId": "cmt-11108616",
+      "title": "왜 항상 말하고 혀를 낼름?",
+      "excerpt": "아 이런식으로 추파 날리는건 개 별로..",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "125.249",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771728&page=2#cmt_11108616",
+      "postedLabel": "12.13 01:39:33",
+      "postedAt": "2026-12-13T01:39:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T17:29:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216906,
+      "source": "dc",
+      "externalId": "6771832",
+      "title": "영식이가 관계 깊어지기 전에 잘 끊었네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.88",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771832&page=1",
+      "postedLabel": "02:28",
+      "postedAt": "2026-12-13T02:28:19+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-12T17:29:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216907,
+      "source": "dc",
+      "externalId": "6771833",
+      "title": "하닉좌 너무 비굴하던데",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771833&page=1",
+      "postedLabel": "02:28",
+      "postedAt": "2026-12-13T02:28:31+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-12T17:29:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216908,
+      "source": "dc",
+      "externalId": "cmt-11108777",
+      "title": "ㅉㅉㅉㅉㅉㅉㅉ",
+      "excerpt": "하닉좌 너무 비굴하던데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771833&page=1#cmt_11108777",
+      "postedLabel": "12.13 02:28:55",
+      "postedAt": "2026-12-13T02:28:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T17:29:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2360375,7 +2360453,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T02:26:51+09:00"
+      "slowAt": "2026-12-13T02:29:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2395602,7 +2395680,8 @@
         "6771824",
         "6771825",
         "6771827",
-        "6771828"
+        "6771828",
+        "6771833"
       ]
     },
     "blind": {
