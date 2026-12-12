@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T13:19:43+00:00",
+  "updatedAt": "2026-12-12T13:20:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2350132,6 +2350132,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T13:19:43+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216392,
+      "source": "dc",
+      "externalId": "cmt-11108173",
+      "title": "아님",
+      "excerpt": "난 나솔보면서 데프콘이 다시보이더라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771582&page=1#cmt_11108173",
+      "postedLabel": "12.12 22:19:54",
+      "postedAt": "2026-12-12T22:19:54+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T13:20:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216393,
+      "source": "dc",
+      "externalId": "cmt-11108174",
+      "title": "그럼 콜라? - dc App",
+      "excerpt": "난 나솔보면서 데프콘이 다시보이더라",
+      "author": "찬의타티스",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771582&page=1#cmt_11108174",
+      "postedLabel": "12.12 22:20:09",
+      "postedAt": "2026-12-12T22:20:09+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T13:20:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2350317,7 +2350357,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T22:17:20+09:00"
+      "slowAt": "2026-12-12T22:20:34+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2385400,6 +2385440,7 @@
         "6771507",
         "6771508",
         "6771510",
+        "6771513",
         "6771515",
         "6771517",
         "6771518",
@@ -2385418,7 +2385459,8 @@
         "6771567",
         "6771570",
         "6771572",
-        "6771580"
+        "6771580",
+        "6771582"
       ]
     },
     "blind": {
