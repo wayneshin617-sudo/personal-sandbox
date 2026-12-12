@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T13:16:27+00:00",
+  "updatedAt": "2026-12-12T13:17:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2350074,6 +2350074,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T13:16:27+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216389,
+      "source": "dc",
+      "externalId": "6771581",
+      "title": "언행이 경솔한사람이 먼 심리상담이여",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.164",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771581&page=1",
+      "postedLabel": "22:16",
+      "postedAt": "2026-12-12T22:16:45+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T13:17:37+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2350259,7 +2350278,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T22:14:03+09:00"
+      "slowAt": "2026-12-12T22:17:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2385359,7 +2385378,8 @@
         "6771561",
         "6771567",
         "6771570",
-        "6771572"
+        "6771572",
+        "6771580"
       ]
     },
     "blind": {
