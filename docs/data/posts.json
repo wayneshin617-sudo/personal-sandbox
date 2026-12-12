@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T10:39:38+00:00",
+  "updatedAt": "2026-12-12T10:41:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2343028,6 +2343028,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T10:39:38+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216031,
+      "source": "dc",
+      "externalId": "cmt-11107716",
+      "title": "유쾌하잖아 ㅎㅎㅎ",
+      "excerpt": "제작진이 영수 존나 멕이노 ㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "61.85",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771378&page=2#cmt_11107716",
+      "postedLabel": "12.12 18:40:50",
+      "postedAt": "2026-12-12T18:40:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T10:41:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216032,
+      "source": "dc",
+      "externalId": "6771444",
+      "title": "나솔 새로운 이름들도 나왔으면 좋겠어",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771444&page=1",
+      "postedLabel": "19:40",
+      "postedAt": "2026-12-12T19:40:50+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T10:41:05+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2343139,7 +2343178,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-12T19:37:52+09:00"
+      "slowAt": "2026-12-12T19:40:49+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2378222,6 +2378261,7 @@
         "6771372",
         "6771374",
         "6771375",
+        "6771378",
         "6771381",
         "6771382",
         "6771385",
