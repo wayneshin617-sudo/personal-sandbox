@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T08:54:01+00:00",
+  "updatedAt": "2026-12-12T08:55:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2338520,6 +2338520,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T08:54:01+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215800,
+      "source": "qoo",
+      "externalId": "cmt-4434874044",
+      "title": "남출이 저랬으면 난리났음",
+      "excerpt": "영자 좀 질린다",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4434817523#4434874044",
+      "postedLabel": "",
+      "postedAt": "2026-12-12T16:54:18+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T08:55:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215801,
+      "source": "dc",
+      "externalId": "6771308",
+      "title": "근데, 사람들.이 연애 프로그램.을 보면서,",
+      "excerpt": "",
+      "author": "예쁘고1이쁘고2귀엽고3사랑스러워",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771308&page=1",
+      "postedLabel": "17:54",
+      "postedAt": "2026-12-12T17:54:08+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T08:55:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215802,
+      "source": "dc",
+      "externalId": "6771309",
+      "title": "34기 커다란 빌린없다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771309&page=1",
+      "postedLabel": "17:55",
+      "postedAt": "2026-12-12T17:55:01+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T08:55:25+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2338704,7 +2338762,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T17:52:18+09:00"
+      "slowAt": "2026-12-12T17:55:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2373666,7 +2373724,8 @@
         "6771288",
         "6771293",
         "6771295",
-        "6771300"
+        "6771300",
+        "6771307"
       ]
     },
     "blind": {
