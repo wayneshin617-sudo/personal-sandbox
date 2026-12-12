@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T01:54:47+00:00",
+  "updatedAt": "2026-12-12T01:56:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2320073,6 +2320073,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T01:54:47+00:00",
       "isSeed": false
+    },
+    {
+      "id": 214856,
+      "source": "dc",
+      "externalId": "6770723",
+      "title": "여기가 개판인 커뮤여도 가끔보면 똑똑한 애들 보임 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770723&page=1",
+      "postedLabel": "10:54",
+      "postedAt": "2026-12-12T10:54:35+09:00",
+      "views": 7,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T01:56:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214857,
+      "source": "dc",
+      "externalId": "6770724",
+      "title": "순자가 순천지한테 고마워안해도 됨",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770724&page=1",
+      "postedLabel": "10:54",
+      "postedAt": "2026-12-12T10:54:52+09:00",
+      "views": 15,
+      "recommends": 3,
+      "comments": 1,
+      "firstSeenAt": "2026-12-12T01:56:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214858,
+      "source": "dc",
+      "externalId": "cmt-11106700",
+      "title": "옥순이가 의사랑 연결되니 배아픈거잖어",
+      "excerpt": "순자가 순천지한테 고마워안해도 됨",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770724&page=1#cmt_11106700",
+      "postedLabel": "12.12 10:55:37",
+      "postedAt": "2026-12-12T10:55:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T01:56:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2320257,7 +2320315,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T10:52:50+09:00"
+      "slowAt": "2026-12-12T10:56:12+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2355014,7 +2355072,8 @@
         "6770696",
         "6770705",
         "6770712",
-        "6770715"
+        "6770715",
+        "6770724"
       ]
     },
     "blind": {
