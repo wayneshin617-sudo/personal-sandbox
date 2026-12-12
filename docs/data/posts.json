@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T00:48:00+00:00",
+  "updatedAt": "2026-12-12T00:50:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2317201,6 +2317201,83 @@
       "firstSeenAt": "2026-12-12T00:48:00+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 214709,
+      "source": "dc",
+      "externalId": "6770647",
+      "title": "순자가 젤 인기많았던 이유가 있었네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770647&page=1",
+      "postedLabel": "09:48",
+      "postedAt": "2026-12-12T09:48:58+09:00",
+      "views": 16,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T00:50:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214710,
+      "source": "dc",
+      "externalId": "6770648",
+      "title": "상철이인스타보니 마이콜 사진 올렸던데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770648&page=1",
+      "postedLabel": "09:48",
+      "postedAt": "2026-12-12T09:48:59+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T00:50:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214711,
+      "source": "dc",
+      "externalId": "6770649",
+      "title": "지금 옥순 무리 그들의 행태가 대거 편집된 것으로 보이죠",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.201",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770649&page=1",
+      "postedLabel": "09:49",
+      "postedAt": "2026-12-12T09:49:23+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T00:50:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214712,
+      "source": "dc",
+      "externalId": "cmt-11106615",
+      "title": "어떤 똥이냐 두고 경쟁 붙이는거야?",
+      "excerpt": "탁형이 아무리 쌈마이라도 리섭보단 품위있음",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770593&page=1#cmt_11106615",
+      "postedLabel": "12.12 09:49:34",
+      "postedAt": "2026-12-12T09:49:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T00:50:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2317385,7 +2317462,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T09:46:32+09:00"
+      "slowAt": "2026-12-12T09:49:55+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2352106,6 +2352183,7 @@
         "6770588",
         "6770590",
         "6770591",
+        "6770593",
         "6770602",
         "6770609",
         "6770613",
