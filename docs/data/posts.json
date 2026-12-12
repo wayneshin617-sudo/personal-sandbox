@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T00:45:48+00:00",
+  "updatedAt": "2026-12-12T00:46:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2317123,6 +2317123,45 @@
       "firstSeenAt": "2026-12-12T00:45:48+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 214705,
+      "source": "dc",
+      "externalId": "6770645",
+      "title": "턱형 별루인제",
+      "excerpt": "",
+      "author": "ㅎㅎ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770645&page=1",
+      "postedLabel": "09:46",
+      "postedAt": "2026-12-12T09:46:19+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T00:46:49+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214706,
+      "source": "dc",
+      "externalId": "cmt-11106605",
+      "title": "뭐야 용인외대가아니었어?",
+      "excerpt": "34영철 ucl공대에서 수학 한건 사실인가 보네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770644&page=1#cmt_11106605",
+      "postedLabel": "12.12 09:46:20",
+      "postedAt": "2026-12-12T09:46:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T00:46:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2317307,7 +2317346,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T09:43:09+09:00"
+      "slowAt": "2026-12-12T09:46:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2351998,6 +2352037,7 @@
         "6770529",
         "6770531",
         "6770533",
+        "6770535",
         "6770537",
         "6770538",
         "6770539",
