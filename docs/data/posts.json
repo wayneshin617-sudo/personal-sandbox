@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T08:59:40+00:00",
+  "updatedAt": "2026-12-12T09:01:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2338637,6 +2338637,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T08:59:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215806,
+      "source": "dc",
+      "externalId": "cmt-11107616",
+      "title": "한국에 유학오는 동남아 애들이 뭐 돈있어서 오는애가 얼마나 돠겠냐. 해외학생한테는 장학금이나 프로그램같은거 많이있음",
+      "excerpt": "미국 학부 유학 우습게 보는 애들 왜케 많냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.221",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771312&page=1#cmt_11107616",
+      "postedLabel": "12.12 18:00:09",
+      "postedAt": "2026-12-12T18:00:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T09:01:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215807,
+      "source": "dc",
+      "externalId": "cmt-11107618",
+      "title": "어쩌라고",
+      "excerpt": "미국 학부 유학 우습게 보는 애들 왜케 많냐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771312&page=1#cmt_11107618",
+      "postedLabel": "12.12 18:00:22",
+      "postedAt": "2026-12-12T18:00:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T09:01:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2338821,7 +2338861,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T17:57:57+09:00"
+      "slowAt": "2026-12-12T18:00:45+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2373766,6 +2373806,7 @@
         "6771204",
         "6771209",
         "6771214",
+        "6771215",
         "6771222",
         "6771225",
         "6771235",
@@ -2373785,7 +2373826,8 @@
         "6771295",
         "6771300",
         "6771307",
-        "6771309"
+        "6771309",
+        "6771312"
       ]
     },
     "blind": {
