@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T16:32:17+00:00",
+  "updatedAt": "2026-12-12T16:33:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2357983,6 +2357983,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T16:32:17+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216793,
+      "source": "dc",
+      "externalId": "cmt-11108320",
+      "title": "오 대박났네",
+      "excerpt": "2026년도에는 34기가 시청률이 제일 높네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771645&page=3#cmt_11108320",
+      "postedLabel": "12.12 23:40:30",
+      "postedAt": "2026-12-12T23:40:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T16:33:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216794,
+      "source": "dc",
+      "externalId": "cmt-11108379",
+      "title": "넷플독점한것도 큰거같음",
+      "excerpt": "2026년도에는 34기가 시청률이 제일 높네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771645&page=3#cmt_11108379",
+      "postedLabel": "12.12 23:57:32",
+      "postedAt": "2026-12-12T23:57:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T16:33:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216795,
+      "source": "dc",
+      "externalId": "6771792",
+      "title": "근데 34영숙 대략 3억전세금+월급 다 써버린다고 해도",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771792&page=1",
+      "postedLabel": "01:32",
+      "postedAt": "2026-12-13T01:32:23+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T16:33:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216796,
+      "source": "dc",
+      "externalId": "6771793",
+      "title": "연애 영상 만들 때 Ai 뮤즈 토큰 넉넉하게 쓰는 법",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.112",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771793&page=1",
+      "postedLabel": "01:32",
+      "postedAt": "2026-12-13T01:32:35+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T16:33:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216797,
+      "source": "dc",
+      "externalId": "cmt-11108595",
+      "title": "그럼 웃어",
+      "excerpt": "부자동내에서 알바하다가 가난한 동내랑 차이심한듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "27.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771791&page=1#cmt_11108595",
+      "postedLabel": "12.13 01:32:54",
+      "postedAt": "2026-12-13T01:32:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T16:33:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2358168,7 +2358266,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T01:29:48+09:00"
+      "slowAt": "2026-12-13T01:33:06+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2393311,6 +2393409,7 @@
         "6771639",
         "6771640",
         "6771643",
+        "6771645",
         "6771647",
         "6771648",
         "6771650",
@@ -2393364,7 +2393463,8 @@
         "6771780",
         "6771784",
         "6771786",
-        "6771787"
+        "6771787",
+        "6771791"
       ]
     },
     "blind": {
