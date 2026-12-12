@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T16:56:35+00:00",
+  "updatedAt": "2026-12-12T16:58:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2358946,6 +2358946,65 @@
       "firstSeenAt": "2026-12-12T16:56:35+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 216842,
+      "source": "qoo",
+      "externalId": "cmt-4435232144",
+      "title": "촌장주점까지 챙겨본 나솔 유니버스 처돌이인 내가 쇼츠 하나 안찾아본 유일한 편",
+      "excerpt": "우리 다시는 보지 말아요~~~~~",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4434732521#4435232144",
+      "postedLabel": "",
+      "postedAt": "2026-12-13T00:58:12+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T16:58:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216843,
+      "source": "dc",
+      "externalId": "6771812",
+      "title": "솔직히 34영숙이 이상화 닮지 않음?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771812&page=1",
+      "postedLabel": "01:56",
+      "postedAt": "2026-12-13T01:56:23+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-12T16:58:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216844,
+      "source": "dc",
+      "externalId": "cmt-11108676",
+      "title": "쌍둥이 배구선수도 닮음 운동선수상인가봄",
+      "excerpt": "솔직히 34영숙이 이상화 닮지 않음?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771812&page=1#cmt_11108676",
+      "postedLabel": "12.13 01:57:14",
+      "postedAt": "2026-12-13T01:57:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T16:58:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2359058,7 +2359117,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-13T01:54:40+09:00"
+      "slowAt": "2026-12-13T01:57:54+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2394343,7 +2394402,8 @@
         "6771801",
         "6771803",
         "6771805",
-        "6771810"
+        "6771810",
+        "6771812"
       ]
     },
     "blind": {
