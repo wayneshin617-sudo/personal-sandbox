@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T14:19:32+00:00",
+  "updatedAt": "2026-12-12T14:22:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2352629,6 +2352629,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T14:19:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216519,
+      "source": "dc",
+      "externalId": "6771631",
+      "title": "순자 오늘",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771631&page=1",
+      "postedLabel": "23:21",
+      "postedAt": "2026-12-12T23:21:40+09:00",
+      "views": 20,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-12T14:22:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216520,
+      "source": "dc",
+      "externalId": "cmt-11108278",
+      "title": "위경련 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "순자 오늘",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771631&page=1#cmt_11108278",
+      "postedLabel": "12.12 23:21:58",
+      "postedAt": "2026-12-12T23:21:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T14:22:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2352814,7 +2352853,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T23:19:14+09:00"
+      "slowAt": "2026-12-12T23:22:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2387940,7 +2387979,8 @@
         "6771618",
         "6771619",
         "6771621",
-        "6771624"
+        "6771624",
+        "6771631"
       ]
     },
     "blind": {
