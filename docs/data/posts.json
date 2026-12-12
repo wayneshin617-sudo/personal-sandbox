@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T10:23:15+00:00",
+  "updatedAt": "2026-12-12T10:24:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2342188,6 +2342188,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T10:23:15+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215988,
+      "source": "dc",
+      "externalId": "cmt-11107535",
+      "title": "앞으로 만나는새끼가 있음 그냥 저능아라고 보면됨",
+      "excerpt": "그 기수 옥순 ㅈㄴ 불쌍한게",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771255&page=4#cmt_11107535",
+      "postedLabel": "12.12 17:28:25",
+      "postedAt": "2026-12-12T17:28:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T10:24:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215989,
+      "source": "dc",
+      "externalId": "6771421",
+      "title": "흙철이 스테이크 짤이 ㅈㄴ 웃긴 이유 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771421&page=1",
+      "postedLabel": "19:24",
+      "postedAt": "2026-12-12T19:24:01+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T10:24:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2342372,7 +2342411,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T19:21:28+09:00"
+      "slowAt": "2026-12-12T19:24:29+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2377333,6 +2377372,7 @@
         "6771250",
         "6771251",
         "6771253",
+        "6771255",
         "6771258",
         "6771260",
         "6771263",
@@ -2377366,6 +2377406,7 @@
         "6771339",
         "6771341",
         "6771346",
+        "6771347",
         "6771357",
         "6771362",
         "6771367",
@@ -2377382,7 +2377423,8 @@
         "6771402",
         "6771408",
         "6771412",
-        "6771415"
+        "6771415",
+        "6771417"
       ]
     },
     "blind": {
