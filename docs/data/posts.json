@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T03:11:38+00:00",
+  "updatedAt": "2026-12-12T03:12:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2323423,6 +2323423,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T03:11:38+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215028,
+      "source": "dc",
+      "externalId": "cmt-11106847",
+      "title": "존나 시술 받음",
+      "excerpt": "영철 얼굴 묘하게 달라진거 같던데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770835&page=1#cmt_11106847",
+      "postedLabel": "12.12 12:11:52",
+      "postedAt": "2026-12-12T12:11:52+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T03:12:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2323607,7 +2323627,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T12:09:09+09:00"
+      "slowAt": "2026-12-12T12:12:22+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2358401,7 +2358421,8 @@
         "6770827",
         "6770829",
         "6770831",
-        "6770832"
+        "6770832",
+        "6770835"
       ]
     },
     "blind": {
