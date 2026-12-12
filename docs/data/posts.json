@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T02:26:00+00:00",
+  "updatedAt": "2026-12-12T02:26:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2321358,6 +2321358,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T02:26:00+00:00",
       "isSeed": false
+    },
+    {
+      "id": 214922,
+      "source": "dc",
+      "externalId": "cmt-11106584",
+      "title": "지랄을 하네ㅋㅋ 스피커로 사람들 선동하는건 1900년대부터 다 하던건데",
+      "excerpt": "박정희 이 사람은 존나 옛날사람인데 대가리 존나 좋았네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770629&page=3#cmt_11106584",
+      "postedLabel": "12.12 09:32:29",
+      "postedAt": "2026-12-12T09:32:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T02:26:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214923,
+      "source": "dc",
+      "externalId": "6770769",
+      "title": "좆같은거 패주는데 리섭이면 뭐어때",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770769&page=1",
+      "postedLabel": "11:26",
+      "postedAt": "2026-12-12T11:26:09+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T02:26:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2321542,7 +2321581,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T11:23:29+09:00"
+      "slowAt": "2026-12-12T11:26:42+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2356279,6 +2356318,7 @@
         "6770624",
         "6770625",
         "6770628",
+        "6770629",
         "6770630",
         "6770633",
         "6770634",
