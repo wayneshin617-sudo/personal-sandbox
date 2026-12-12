@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T12:34:44+00:00",
+  "updatedAt": "2026-12-12T12:35:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2348377,6 +2348377,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T12:34:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216302,
+      "source": "dc",
+      "externalId": "cmt-11107991",
+      "title": "당나귀 같애",
+      "excerpt": "34영철이 데뷔할것같지않냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771483&page=1#cmt_11107991",
+      "postedLabel": "12.12 20:52:29",
+      "postedAt": "2026-12-12T20:52:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T12:35:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216303,
+      "source": "dc",
+      "externalId": "cmt-11108000",
+      "title": "요즘 먹히는 훈남이라 방송해도 됨",
+      "excerpt": "34영철이 데뷔할것같지않냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771483&page=1#cmt_11108000",
+      "postedLabel": "12.12 20:59:10",
+      "postedAt": "2026-12-12T20:59:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T12:35:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2348562,7 +2348602,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T21:32:20+09:00"
+      "slowAt": "2026-12-12T21:35:34+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2383631,6 +2383671,7 @@
         "6771479",
         "6771480",
         "6771482",
+        "6771483",
         "6771488",
         "6771490",
         "6771494",
