@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T14:18:29+00:00",
+  "updatedAt": "2026-12-12T14:19:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2352590,6 +2352590,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T14:18:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216517,
+      "source": "dc",
+      "externalId": "cmt-11108242",
+      "title": "데프콘잘하더라 재밋더라",
+      "excerpt": "난 나솔보면서 데프콘이 다시보이더라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "183.109",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771582&page=1#cmt_11108242",
+      "postedLabel": "12.12 22:54:42",
+      "postedAt": "2026-12-12T22:54:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T14:19:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216518,
+      "source": "dc",
+      "externalId": "6771628",
+      "title": "남자고여자고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771628&page=1",
+      "postedLabel": "23:19",
+      "postedAt": "2026-12-12T23:19:15+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T14:19:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2352775,7 +2352814,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T23:16:08+09:00"
+      "slowAt": "2026-12-12T23:19:14+09:00"
     },
     "dc": {
       "doneIds": [
