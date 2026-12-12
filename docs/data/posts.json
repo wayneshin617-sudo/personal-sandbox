@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T04:35:34+00:00",
+  "updatedAt": "2026-12-12T04:37:27+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2328083,6 +2328083,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T04:35:34+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215266,
+      "source": "blind",
+      "externalId": "cmt-465055813",
+      "title": "훈남 못보셨죠 님아",
+      "excerpt": "여자들 자기객관화 안된 애들 너무 많은듯....",
+      "author": "i*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%97%AC%EC%9E%90%EB%93%A4-%EC%9E%90%EA%B8%B0%EA%B0%9D%EA%B4%80%ED%99%94-%EC%95%88%EB%90%9C-%EC%95%A0%EB%93%A4-%EB%84%88%EB%AC%B4-%EB%A7%8E%EC%9D%80%EB%93%AF-dp4ajyix#465055813",
+      "postedLabel": "9분",
+      "postedAt": "2026-12-12T13:28:09+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T04:37:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215267,
+      "source": "dc",
+      "externalId": "6770978",
+      "title": "남출 여출 탑텐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770978&page=1",
+      "postedLabel": "13:35",
+      "postedAt": "2026-12-12T13:35:17+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-12T04:37:27+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215268,
+      "source": "dc",
+      "externalId": "cmt-11107061",
+      "title": "남자들 인물 뒤졌네",
+      "excerpt": "남출 여출 탑텐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "121.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770978&page=1#cmt_11107061",
+      "postedLabel": "12.12 13:37:08",
+      "postedAt": "2026-12-12T13:37:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T04:37:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2328267,7 +2328326,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T13:33:48+09:00"
+      "slowAt": "2026-12-12T13:37:09+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2363086,6 +2363145,7 @@
         "6770868",
         "6770869",
         "6770873",
+        "6770878",
         "6770880",
         "6770884",
         "6770885",
@@ -2363108,7 +2363168,8 @@
         "6770968",
         "6770969",
         "6770972",
-        "6770975"
+        "6770975",
+        "6770978"
       ]
     },
     "blind": {
