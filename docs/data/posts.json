@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T09:56:35+00:00",
+  "updatedAt": "2026-12-12T09:58:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2340932,6 +2340932,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T09:56:35+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215924,
+      "source": "dc",
+      "externalId": "cmt-11107749",
+      "title": "ㅡ,ㅡ",
+      "excerpt": "누가 더 이쁨?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771398&page=1#cmt_11107749",
+      "postedLabel": "12.12 18:57:44",
+      "postedAt": "2026-12-12T18:57:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T09:58:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2341116,7 +2341136,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T18:54:50+09:00"
+      "slowAt": "2026-12-12T18:57:45+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2376095,6 +2376115,7 @@
         "6771307",
         "6771308",
         "6771309",
+        "6771311",
         "6771312",
         "6771315",
         "6771319",
@@ -2376114,7 +2376135,8 @@
         "6771385",
         "6771388",
         "6771394",
-        "6771396"
+        "6771396",
+        "6771398"
       ]
     },
     "blind": {
