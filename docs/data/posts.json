@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T13:36:09+00:00",
+  "updatedAt": "2026-12-12T13:37:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2350802,6 +2350802,45 @@
       "firstSeenAt": "2026-12-12T13:36:09+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 216426,
+      "source": "dc",
+      "externalId": "cmt-11108193",
+      "title": "간 도 좀 재밌게 보면 뭐 ㅋㅋㅋ",
+      "excerpt": "간잽이새끼들 나솔 못나오게 해라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771592&page=1#cmt_11108193",
+      "postedLabel": "12.12 22:35:56",
+      "postedAt": "2026-12-12T22:35:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T13:37:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216427,
+      "source": "dc",
+      "externalId": "6771593",
+      "title": "34영호 솔직히 기수빨이지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "116.45",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771593&page=1",
+      "postedLabel": "22:36",
+      "postedAt": "2026-12-12T22:36:00+09:00",
+      "views": 12,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T13:37:16+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2350987,7 +2351026,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T22:33:45+09:00"
+      "slowAt": "2026-12-12T22:37:00+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2386093,7 +2386132,8 @@
         "6771572",
         "6771580",
         "6771582",
-        "6771588"
+        "6771588",
+        "6771592"
       ]
     },
     "blind": {
