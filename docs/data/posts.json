@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T03:47:47+00:00",
+  "updatedAt": "2026-12-12T03:49:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2325601,6 +2325601,85 @@
       "firstSeenAt": "2026-12-12T03:47:47+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 215139,
+      "source": "qoo",
+      "externalId": "cmt-4434740045",
+      "title": "@13 본인도 게시판 상주 중이면서 뭔 소리지",
+      "excerpt": "그냥 입장 바꿔서 여출이 남출 맘에 안 든다면서 뒷담할 거 다 하고",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4434650727#4434740045",
+      "postedLabel": "",
+      "postedAt": "2026-12-12T11:47:51+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T03:49:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215140,
+      "source": "dc",
+      "externalId": "cmt-11106911",
+      "title": "문의 많을 만 했음",
+      "excerpt": "이정도면 착장문의 많은거 이해가지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770812&page=2#cmt_11106911",
+      "postedLabel": "12.12 12:43:15",
+      "postedAt": "2026-12-12T12:43:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T03:49:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215141,
+      "source": "dc",
+      "externalId": "6770895",
+      "title": "순자는 책임간호사라고 나왔는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770895&page=1",
+      "postedLabel": "12:48",
+      "postedAt": "2026-12-12T12:48:16+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T03:49:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215142,
+      "source": "dc",
+      "externalId": "cmt-11106923",
+      "title": "링크라도 걸어봐 여기 애들 화력 되잖아",
+      "excerpt": "오랫동안 웹소설 하다 접고 이제 AI만드는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770892&page=1#cmt_11106923",
+      "postedLabel": "12.12 12:48:26",
+      "postedAt": "2026-12-12T12:48:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T03:49:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2325785,7 +2325864,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T12:46:04+09:00"
+      "slowAt": "2026-12-12T12:48:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2360580,6 +2360659,7 @@
         "6770805",
         "6770808",
         "6770810",
+        "6770812",
         "6770818",
         "6770820",
         "6770827",
@@ -2360598,7 +2360678,8 @@
         "6770880",
         "6770884",
         "6770885",
-        "6770889"
+        "6770889",
+        "6770892"
       ]
     },
     "blind": {
