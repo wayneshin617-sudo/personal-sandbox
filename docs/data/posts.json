@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T07:35:49+00:00",
+  "updatedAt": "2026-12-12T07:38:47+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2335084,6 +2335084,45 @@
       "firstSeenAt": "2026-12-12T07:35:49+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 215624,
+      "source": "dc",
+      "externalId": "cmt-11107409",
+      "title": "이건 좀 너무하더라 끝까지 간보듯이 이야기 하네 이 부분은 존나 쳐맞아야지 ㅋㅋㅋ",
+      "excerpt": "도쿄 간잽이 이녀석 버릇이 안 좋네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771188&page=1#cmt_11107409",
+      "postedLabel": "12.12 16:37:20",
+      "postedAt": "2026-12-12T16:37:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T07:38:47+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215625,
+      "source": "dc",
+      "externalId": "6771189",
+      "title": "논산이 3년 만이 뭔일이 잇엇던 거노 ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771189&page=1",
+      "postedLabel": "16:38",
+      "postedAt": "2026-12-12T16:38:25+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T07:38:47+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2335268,7 +2335307,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T16:35:31+09:00"
+      "slowAt": "2026-12-12T16:38:29+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2370197,7 +2370236,8 @@
         "6771175",
         "6771179",
         "6771185",
-        "6771187"
+        "6771187",
+        "6771188"
       ]
     },
     "blind": {
