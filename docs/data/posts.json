@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T05:23:06+00:00",
+  "updatedAt": "2026-12-12T05:24:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2330107,6 +2330107,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T05:23:06+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215370,
+      "source": "qoo",
+      "externalId": "cmt-4434781720",
+      "title": "@6 18영수는 욕 좀 먹지 않았나?? 명품 이런걸로",
+      "excerpt": "뻘하게 궁금한데 이때까지 모든 기수중에 딱히 욕 안먹고 평좋앗던 출연진도 잇어?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4434751277#4434781720",
+      "postedLabel": "",
+      "postedAt": "2026-12-12T13:24:16+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T05:24:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215371,
+      "source": "dc",
+      "externalId": "6771064",
+      "title": "내가 영철 컵으로 입가리는거 하관컴플렉스 있을거라고",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771064&page=1",
+      "postedLabel": "14:23",
+      "postedAt": "2026-12-12T14:23:35+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T05:24:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215372,
+      "source": "dc",
+      "externalId": "cmt-11107154",
+      "title": "28 그분이라던데? 다른사람이었음?",
+      "excerpt": "약킴도 들은게 있으니 공론화 하는거겠지",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771061&page=1#cmt_11107154",
+      "postedLabel": "12.12 14:24:13",
+      "postedAt": "2026-12-12T14:24:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T05:24:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2330218,7 +2330277,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-12T14:21:22+09:00"
+      "slowAt": "2026-12-12T14:24:16+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2365159,7 +2365218,8 @@
         "6771041",
         "6771048",
         "6771055",
-        "6771058"
+        "6771058",
+        "6771061"
       ]
     },
     "blind": {
