@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T09:34:21+00:00",
+  "updatedAt": "2026-12-12T09:36:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2339977,6 +2339977,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T09:34:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215875,
+      "source": "blind",
+      "externalId": "cmt-465086677",
+      "title": "근데 카푸어는 빚내서 사도 명품은 탕진하지 빚까지는 안냄 보통",
+      "excerpt": "명품 자체를 싫어하지는 않음",
+      "author": "나***",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%AA%85%ED%92%88-%EC%9E%90%EC%B2%B4%EB%A5%BC-%EC%8B%AB%EC%96%B4%ED%95%98%EC%A7%80%EB%8A%94-%EC%95%8A%EC%9D%8C-hc5nxgdz#465086677",
+      "postedLabel": "10분",
+      "postedAt": "2026-12-12T18:25:56+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T09:36:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215876,
+      "source": "dc",
+      "externalId": "cmt-11107703",
+      "title": "목이 왜 저래??",
+      "excerpt": "솔직히 순자 이길 사람은",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771367&page=1#cmt_11107703",
+      "postedLabel": "12.12 18:34:58",
+      "postedAt": "2026-12-12T18:34:58+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T09:36:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215877,
+      "source": "dc",
+      "externalId": "6771369",
+      "title": "이벤트하네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771369&page=1",
+      "postedLabel": "18:35",
+      "postedAt": "2026-12-12T18:35:19+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T09:36:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215878,
+      "source": "dc",
+      "externalId": "6771370",
+      "title": "내남편이라면 정말 자랑스럽겠다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771370&page=1",
+      "postedLabel": "18:35",
+      "postedAt": "2026-12-12T18:35:25+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T09:36:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215879,
+      "source": "dc",
+      "externalId": "cmt-11107705",
+      "title": "유전이래",
+      "excerpt": "솔직히 순자 이길 사람은",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771367&page=1#cmt_11107705",
+      "postedLabel": "12.12 18:35:43",
+      "postedAt": "2026-12-12T18:35:43+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T09:36:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2340161,7 +2340259,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T18:32:14+09:00"
+      "slowAt": "2026-12-12T18:35:56+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2375126,6 +2375224,7 @@
         "6771268",
         "6771271",
         "6771272",
+        "6771273",
         "6771279",
         "6771287",
         "6771288",
@@ -2375145,7 +2375244,8 @@
         "6771341",
         "6771346",
         "6771357",
-        "6771362"
+        "6771362",
+        "6771367"
       ]
     },
     "blind": {
