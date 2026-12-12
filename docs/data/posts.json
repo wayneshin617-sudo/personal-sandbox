@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T02:35:41+00:00",
+  "updatedAt": "2026-12-12T02:36:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2321743,6 +2321743,84 @@
       "firstSeenAt": "2026-12-12T02:35:41+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 214942,
+      "source": "dc",
+      "externalId": "6770788",
+      "title": "옥순 이거 진짜 같은 사람 맞냐???",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770788&page=1",
+      "postedLabel": "11:36",
+      "postedAt": "2026-12-12T11:36:01+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T02:36:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214943,
+      "source": "dc",
+      "externalId": "6770787",
+      "title": "영호가 간잽이 짓을 했든 뭐든지간에",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.247",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770787&page=1",
+      "postedLabel": "11:36",
+      "postedAt": "2026-12-12T11:36:02+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T02:36:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 214944,
+      "source": "dc",
+      "externalId": "cmt-11106793",
+      "title": "원래는 남자측에서 존나 따지고 여자는 우는게 기본 패턴임. 상철쪽은 그걸 노렸었는데 오히려 지가 당한거지.",
+      "excerpt": "34기 의외의 명장면은 이거임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "183.104",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770784&page=1#cmt_11106793",
+      "postedLabel": "12.12 11:36:13",
+      "postedAt": "2026-12-12T11:36:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T02:36:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214945,
+      "source": "blind",
+      "externalId": "cmt-465044354",
+      "title": "영호 상철만 보고 남자들은 간잽이가 베이스임? 이라고 하실 분",
+      "excerpt": "원래 남자들은 꺼드럭이 베이스임?",
+      "author": "R*****",
+      "company": "삼성전자",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9B%90%EB%9E%98-%EB%82%A8%EC%9E%90%EB%93%A4%EC%9D%80-%EA%BA%BC%EB%93%9C%EB%9F%AD%EC%9D%B4-%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%9E%84-4874kb07#465044354",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-12T11:36:23+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T02:36:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2321927,7 +2322005,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T11:33:09+09:00"
+      "slowAt": "2026-12-12T11:36:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2356702,7 +2356780,8 @@
         "6770759",
         "6770762",
         "6770775",
-        "6770783"
+        "6770783",
+        "6770784"
       ]
     },
     "blind": {
