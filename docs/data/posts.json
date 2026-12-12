@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T10:12:39+00:00",
+  "updatedAt": "2026-12-12T10:15:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2341894,6 +2341894,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T10:12:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215973,
+      "source": "qoo",
+      "externalId": "cmt-4434906775",
+      "title": "@5 이게 옥순까자는 글로보여? ㅋㅋ 지난주내내 영자랑 패널욕 늘었던거 그렇게밖에 안보이는데 그냥 이용당한 옥순",
+      "excerpt": "이제보니 옥순이 너무 욕먹어서 화난게 아니라",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4434894460#4434906775",
+      "postedLabel": "",
+      "postedAt": "2026-12-12T18:15:23+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T10:15:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215974,
+      "source": "dc",
+      "externalId": "cmt-11107678",
+      "title": "머리털을 누렇게 염색해서 그런지 원숭이 손오공 같이 생겼네",
+      "excerpt": "남자 1호 많이 늙었네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.219",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771330&page=2#cmt_11107678",
+      "postedLabel": "12.12 18:19:37",
+      "postedAt": "2026-12-12T18:19:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T10:15:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215975,
+      "source": "dc",
+      "externalId": "6771414",
+      "title": "광수는 인상이 선해졋네",
+      "excerpt": "",
+      "author": "미스미스터",
+      "company": "",
+      "ip": "218.146",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771414&page=1",
+      "postedLabel": "19:15",
+      "postedAt": "2026-12-12T19:15:09+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T10:15:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215976,
+      "source": "dc",
+      "externalId": "cmt-11107797",
+      "title": "응 짧아",
+      "excerpt": "맹기상 날씬해지니까 엄청 잘생겨졋네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771412&page=1#cmt_11107797",
+      "postedLabel": "12.12 19:15:10",
+      "postedAt": "2026-12-12T19:15:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T10:15:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2342078,7 +2342157,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T19:12:21+09:00"
+      "slowAt": "2026-12-12T19:15:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2377065,6 +2377144,7 @@
         "6771323",
         "6771326",
         "6771329",
+        "6771330",
         "6771331",
         "6771334",
         "6771339",
@@ -2377084,7 +2377164,8 @@
         "6771399",
         "6771401",
         "6771402",
-        "6771408"
+        "6771408",
+        "6771412"
       ]
     },
     "blind": {
