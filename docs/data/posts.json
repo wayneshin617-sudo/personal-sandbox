@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T13:04:30+00:00",
+  "updatedAt": "2026-12-12T13:05:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2349586,6 +2349586,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T13:04:30+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216364,
+      "source": "dc",
+      "externalId": "cmt-11108140",
+      "title": "옥팔계가누구여",
+      "excerpt": "옥팔계 곧 구속되겠다 캡쳐 한두건이 아니네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "183.109",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771567&page=1#cmt_11108140",
+      "postedLabel": "12.12 22:04:54",
+      "postedAt": "2026-12-12T22:04:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T13:05:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216365,
+      "source": "dc",
+      "externalId": "6771569",
+      "title": "운전병 출신이라고 하면 무조건 군캉스라고 하네 나쁜놈들이",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.152",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771569&page=1",
+      "postedLabel": "22:04",
+      "postedAt": "2026-12-12T22:04:55+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T13:05:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216366,
+      "source": "dc",
+      "externalId": "6771570",
+      "title": "피클 같은 소리하지마",
+      "excerpt": "",
+      "author": "미스미스터",
+      "company": "",
+      "ip": "218.146",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771570&page=1",
+      "postedLabel": "22:05",
+      "postedAt": "2026-12-12T22:05:15+09:00",
+      "views": 1,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T13:05:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216367,
+      "source": "blind",
+      "externalId": "cmt-465113498",
+      "title": "순자 올수도 있지. 잡도리 ㄷㄷ",
+      "excerpt": "마지막화 현숙이 영호한테 순자님 왜 왔냐고 한거 왜 한 거 같음?",
+      "author": "쿠***",
+      "company": "LG에너지솔루션",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%A7%88%EC%A7%80%EB%A7%89%ED%99%94-%ED%98%84%EC%88%99%EC%9D%B4-%EC%98%81%ED%98%B8%ED%95%9C%ED%85%8C-%EC%88%9C%EC%9E%90%EB%8B%98-%EC%99%9C-%EC%99%94%EB%83%90%EA%B3%A0-%ED%95%9C%EA%B1%B0-%EC%99%9C-%ED%95%9C-%EA%B1%B0-%EA%B0%99%EC%9D%8C-f7v2m0fe#465113498",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-12T22:05:21+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T13:05:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2384867,7 +2384945,8 @@
         "6771547",
         "6771556",
         "6771558",
-        "6771561"
+        "6771561",
+        "6771567"
       ]
     },
     "blind": {
