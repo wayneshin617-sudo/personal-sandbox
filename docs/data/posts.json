@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T05:02:31+00:00",
+  "updatedAt": "2026-12-12T05:04:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2329290,6 +2329290,105 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T05:02:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215328,
+      "source": "dc",
+      "externalId": "cmt-11106982",
+      "title": "ㅋㅋㅋㅋ",
+      "excerpt": "31순자보단 34영자가 낫다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770925&page=2#cmt_11106982",
+      "postedLabel": "12.12 13:08:53",
+      "postedAt": "2026-12-12T13:08:53+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T05:04:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215329,
+      "source": "dc",
+      "externalId": "cmt-11106986",
+      "title": "직업이 하늘과 땅차이",
+      "excerpt": "31순자보단 34영자가 낫다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770925&page=2#cmt_11106986",
+      "postedLabel": "12.12 13:09:36",
+      "postedAt": "2026-12-12T13:09:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T05:04:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215330,
+      "source": "dc",
+      "externalId": "cmt-11107006",
+      "title": "경수를 뭘로 보고.. 위경련 한방이면 선택한다",
+      "excerpt": "31순자보단 34영자가 낫다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770925&page=2#cmt_11107006",
+      "postedLabel": "12.12 13:20:05",
+      "postedAt": "2026-12-12T13:20:05+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T05:04:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215331,
+      "source": "dc",
+      "externalId": "6771033",
+      "title": "순천지가 어딨음?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771033&page=1",
+      "postedLabel": "14:03",
+      "postedAt": "2026-12-12T14:03:13+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T05:04:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215332,
+      "source": "dc",
+      "externalId": "cmt-11107106",
+      "title": "좀빌리조라거얼마대도안한걸로좀야박하노",
+      "excerpt": "와ㅡㅡ 장인이 돈 4천만원 빌려달라네ㅡㅡ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771032&page=1#cmt_11107106",
+      "postedLabel": "12.12 14:03:58",
+      "postedAt": "2026-12-12T14:03:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T05:04:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2329474,7 +2329573,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T14:00:20+09:00"
+      "slowAt": "2026-12-12T14:04:10+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2364331,7 +2364430,8 @@
         "6771005",
         "6771016",
         "6771018",
-        "6771023"
+        "6771023",
+        "6771032"
       ]
     },
     "blind": {
