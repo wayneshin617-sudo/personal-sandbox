@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T06:08:18+00:00",
+  "updatedAt": "2026-12-12T06:10:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2332232,6 +2332232,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T06:08:18+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215479,
+      "source": "blind",
+      "externalId": "cmt-465065755",
+      "title": "야!!!! 영식이 눈 이 정도로 안 크거든",
+      "excerpt": "7영식...어떻게 저렇게 생기셨지..",
+      "author": "I********",
+      "company": "스타트업",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/7%EC%98%81%EC%8B%9D%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%A0%80%EB%A0%87%EA%B2%8C-%EC%83%9D%EA%B8%B0%EC%85%A8%EC%A7%80-fba2bvch#465065755",
+      "postedLabel": "4분",
+      "postedAt": "2026-12-12T15:05:55+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T06:10:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215480,
+      "source": "dc",
+      "externalId": "6771128",
+      "title": "영자를 찾아라 누가 진짜 34영자일까?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.29",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771128&page=1",
+      "postedLabel": "15:08",
+      "postedAt": "2026-12-12T15:08:21+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T06:10:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215481,
+      "source": "dc",
+      "externalId": "cmt-11107223",
+      "title": "성형은 안함 눈코가 그대로인데 억까 지리노",
+      "excerpt": "영철이 성괴였노?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771124&page=1#cmt_11107223",
+      "postedLabel": "12.12 15:08:53",
+      "postedAt": "2026-12-12T15:08:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T06:10:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2332416,7 +2332475,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T15:06:28+09:00"
+      "slowAt": "2026-12-12T15:09:55+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2367292,6 +2367351,7 @@
         "6771032",
         "6771033",
         "6771034",
+        "6771040",
         "6771041",
         "6771048",
         "6771055",
