@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T13:07:44+00:00",
+  "updatedAt": "2026-12-12T13:08:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2349782,6 +2349782,45 @@
       "firstSeenAt": "2026-12-12T13:07:44+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 216374,
+      "source": "dc",
+      "externalId": "6771573",
+      "title": "ㅈㄴ잘어울리네 문신",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.245",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771573&page=1",
+      "postedLabel": "22:07",
+      "postedAt": "2026-12-12T22:07:37+09:00",
+      "views": 24,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T13:08:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216375,
+      "source": "dc",
+      "externalId": "cmt-11108151",
+      "title": "어디서?",
+      "excerpt": "34상철 <<< 왜 인기남인척 하는거임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771572&page=1#cmt_11108151",
+      "postedLabel": "12.12 22:08:33",
+      "postedAt": "2026-12-12T22:08:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T13:08:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2385065,7 +2385104,8 @@
         "6771558",
         "6771561",
         "6771567",
-        "6771570"
+        "6771570",
+        "6771572"
       ]
     },
     "blind": {
