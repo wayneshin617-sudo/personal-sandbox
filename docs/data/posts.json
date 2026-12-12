@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T23:00:42+00:00",
+  "updatedAt": "2026-12-12T23:02:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2365517,6 +2365517,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T23:00:42+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217175,
+      "source": "dc",
+      "externalId": "cmt-11109098",
+      "title": "ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "영철은 사람이 무해하게 보임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771918&page=1#cmt_11109098",
+      "postedLabel": "12.13 08:01:08",
+      "postedAt": "2026-12-13T08:01:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T23:02:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2365702,7 +2365722,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T07:58:30+09:00"
+      "slowAt": "2026-12-13T08:02:18+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2400981,7 +2401001,8 @@
         "6771908",
         "6771913",
         "6771914",
-        "6771917"
+        "6771917",
+        "6771918"
       ]
     },
     "blind": {
