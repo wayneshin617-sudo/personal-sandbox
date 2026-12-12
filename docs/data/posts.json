@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T15:05:21+00:00",
+  "updatedAt": "2026-12-12T15:06:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2354505,6 +2354505,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T15:05:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216615,
+      "source": "dc",
+      "externalId": "6771693",
+      "title": "근데 옥순이는 왜 영호 포기함?",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771693&page=1",
+      "postedLabel": "00:05",
+      "postedAt": "2026-12-13T00:05:02+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T15:06:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216616,
+      "source": "dc",
+      "externalId": "cmt-11108387",
+      "title": "누가 뽕패드???",
+      "excerpt": "이번기수 여출들 제일짜쳤던점",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771692&page=1#cmt_11108387",
+      "postedLabel": "12.13 00:05:14",
+      "postedAt": "2026-12-13T00:05:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T15:06:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216617,
+      "source": "dc",
+      "externalId": "cmt-11108389",
+      "title": "노.괴.질.투",
+      "excerpt": "이번기수 여출들 제일짜쳤던점",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771692&page=1#cmt_11108389",
+      "postedLabel": "12.13 00:05:30",
+      "postedAt": "2026-12-13T00:05:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T15:06:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2354617,7 +2354676,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-13T00:02:53+09:00"
+      "slowAt": "2026-12-13T00:06:03+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2389838,7 +2389897,8 @@
         "6771678",
         "6771679",
         "6771682",
-        "6771683"
+        "6771683",
+        "6771692"
       ]
     },
     "blind": {
