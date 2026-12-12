@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T15:06:21+00:00",
+  "updatedAt": "2026-12-12T15:07:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2354564,6 +2354564,84 @@
       "firstSeenAt": "2026-12-12T15:06:21+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 216618,
+      "source": "dc",
+      "externalId": "6771694",
+      "title": "엠씨고 편집이고 편파심함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771694&page=1",
+      "postedLabel": "00:06",
+      "postedAt": "2026-12-13T00:06:06+09:00",
+      "views": 9,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T15:07:26+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216619,
+      "source": "dc",
+      "externalId": "cmt-11108390",
+      "title": "영수가 말했잖아 영호는 현숙 순자 중에 고민 중이라고",
+      "excerpt": "근데 옥순이는 왜 영호 포기함?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771693&page=1#cmt_11108390",
+      "postedLabel": "12.13 00:06:14",
+      "postedAt": "2026-12-13T00:06:14+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T15:07:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216620,
+      "source": "dc",
+      "externalId": "6771695",
+      "title": "영호 김선호 느낌이라 인기 있는듯",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771695&page=1",
+      "postedLabel": "00:06",
+      "postedAt": "2026-12-13T00:06:22+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T15:07:26+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216621,
+      "source": "dc",
+      "externalId": "cmt-11108392",
+      "title": "아 그냐 ㅋㅋ땡큐",
+      "excerpt": "근데 옥순이는 왜 영호 포기함?",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771693&page=1#cmt_11108392",
+      "postedLabel": "12.13 00:06:53",
+      "postedAt": "2026-12-13T00:06:53+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T15:07:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2354749,7 +2354827,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T00:03:57+09:00"
+      "slowAt": "2026-12-13T00:07:08+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2389898,7 +2389976,8 @@
         "6771679",
         "6771682",
         "6771683",
-        "6771692"
+        "6771692",
+        "6771693"
       ]
     },
     "blind": {
