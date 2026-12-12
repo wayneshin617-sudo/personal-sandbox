@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T11:59:08+00:00",
+  "updatedAt": "2026-12-12T12:00:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2346480,6 +2346480,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T11:59:08+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216206,
+      "source": "dc",
+      "externalId": "6771498",
+      "title": "영철 치아 너무 연예인보다 더 하얗게 한거 같은데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771498&page=1",
+      "postedLabel": "20:59",
+      "postedAt": "2026-12-12T20:59:21+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T12:00:18+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216207,
+      "source": "blind",
+      "externalId": "cmt-465104161",
+      "title": "걍 보통....",
+      "excerpt": "음 뭔가",
+      "author": "i*********",
+      "company": "대한항공",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9D%8C-%EB%AD%94%EA%B0%80-ftmzjypb#465104161",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-12T21:00:01+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T12:00:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2346665,7 +2346704,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T20:56:42+09:00"
+      "slowAt": "2026-12-12T21:00:01+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2381718,6 +2381757,7 @@
         "6771451",
         "6771453",
         "6771455",
+        "6771457",
         "6771458",
         "6771459",
         "6771464",
