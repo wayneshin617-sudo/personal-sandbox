@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T09:11:56+00:00",
+  "updatedAt": "2026-12-12T09:13:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2339071,6 +2339071,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T09:11:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215828,
+      "source": "qoo",
+      "externalId": "4434905578",
+      "title": "근데 그냥 재밌어서 싸움 붙히는거 같긴한 느낌이 강하게 들긴 함",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4434905578",
+      "postedLabel": "18:12",
+      "postedAt": "2026-12-12T18:12:00+09:00",
+      "views": 8,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T09:13:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215829,
+      "source": "dc",
+      "externalId": "6771325",
+      "title": "쌍수 좆망했노",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771325&page=1",
+      "postedLabel": "18:12",
+      "postedAt": "2026-12-12T18:12:05+09:00",
+      "views": 15,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T09:13:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215830,
+      "source": "blind",
+      "externalId": "cmt-465085358",
+      "title": "오랜만에 친구들만나면 사진찍는게 국룰아님?",
+      "excerpt": "근데 나솔 출연진들",
+      "author": "l*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B7%BC%EB%8D%B0-%EB%82%98%EC%86%94-%EC%B6%9C%EC%97%B0%EC%A7%84%EB%93%A4-x2clixys#465085358",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-12T18:13:31+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T09:13:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2339255,7 +2339313,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T18:09:44+09:00"
+      "slowAt": "2026-12-12T18:13:31+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2374225,7 +2374283,8 @@
         "6771309",
         "6771312",
         "6771315",
-        "6771319"
+        "6771319",
+        "6771323"
       ]
     },
     "blind": {
@@ -2396339,7 +2396398,8 @@
         "4434826328",
         "4434888736",
         "4434894171",
-        "4434894460"
+        "4434894460",
+        "4434905578"
       ]
     },
     "keep": "v2",
