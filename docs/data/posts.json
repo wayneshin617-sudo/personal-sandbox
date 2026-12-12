@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T10:58:44+00:00",
+  "updatedAt": "2026-12-12T11:00:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2343660,6 +2343660,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T10:58:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216063,
+      "source": "dc",
+      "externalId": "6771454",
+      "title": "여자들한테 물어보자",
+      "excerpt": "",
+      "author": "우마도",
+      "company": "",
+      "ip": "211.60",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771454&page=1",
+      "postedLabel": "19:59",
+      "postedAt": "2026-12-12T19:59:10+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T11:00:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216064,
+      "source": "dc",
+      "externalId": "6771455",
+      "title": "흙철이 연애중이라고 했자나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.245",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771455&page=1",
+      "postedLabel": "19:59",
+      "postedAt": "2026-12-12T19:59:37+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-12T11:00:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216065,
+      "source": "dc",
+      "externalId": "6771456",
+      "title": "경순이 경주 놀러 갔으면 또 얼마나 까였겠노",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771456&page=1",
+      "postedLabel": "19:59",
+      "postedAt": "2026-12-12T19:59:47+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T11:00:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216066,
+      "source": "dc",
+      "externalId": "cmt-11107877",
+      "title": "십존잘",
+      "excerpt": "흙철이 연애중이라고 했자나",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771455&page=1#cmt_11107877",
+      "postedLabel": "12.12 20:00:12",
+      "postedAt": "2026-12-12T20:00:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T11:00:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2343771,7 +2343848,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-12T19:56:23+09:00"
+      "slowAt": "2026-12-12T20:00:23+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2378878,7 +2378955,8 @@
         "6771441",
         "6771449",
         "6771450",
-        "6771451"
+        "6771451",
+        "6771455"
       ]
     },
     "blind": {
