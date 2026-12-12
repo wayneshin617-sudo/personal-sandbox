@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T12:37:57+00:00",
+  "updatedAt": "2026-12-12T12:39:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2348455,6 +2348455,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T12:37:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216306,
+      "source": "qoo",
+      "externalId": "cmt-4434995078",
+      "title": "부끄러운줄알아야지",
+      "excerpt": "우리 다시는 보지 말아요~~~~~",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4434732521#4434995078",
+      "postedLabel": "",
+      "postedAt": "2026-12-12T20:38:44+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T12:39:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216307,
+      "source": "dc",
+      "externalId": "cmt-11108057",
+      "title": "벼농사?",
+      "excerpt": "와 같은 벼농들이 저런말하니 개시원",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.47",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771531&page=1#cmt_11108057",
+      "postedLabel": "12.12 21:37:41",
+      "postedAt": "2026-12-12T21:37:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T12:39:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216308,
+      "source": "dc",
+      "externalId": "6771533",
+      "title": "34기 영철이랑 옥순 현커인거지? 인스타에 티내서",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.65",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771533&page=1",
+      "postedLabel": "21:38",
+      "postedAt": "2026-12-12T21:38:16+09:00",
+      "views": 19,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T12:39:04+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2348640,7 +2348699,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T21:35:34+09:00"
+      "slowAt": "2026-12-12T21:38:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2383722,7 +2383781,8 @@
         "6771517",
         "6771518",
         "6771524",
-        "6771528"
+        "6771528",
+        "6771531"
       ]
     },
     "blind": {
