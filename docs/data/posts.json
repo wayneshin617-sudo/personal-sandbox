@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T02:05:00+00:00",
+  "updatedAt": "2026-12-12T02:07:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2320484,6 +2320484,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T02:05:00+00:00",
       "isSeed": false
+    },
+    {
+      "id": 214877,
+      "source": "blind",
+      "externalId": "cmt-465038091",
+      "title": "리플리일 수도 있다는 건 왜 생각 못해?",
+      "excerpt": "영숙에 대해 궁금한 점..",
+      "author": "i*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%88%99%EC%97%90-%EB%8C%80%ED%95%B4-%EA%B6%81%EA%B8%88%ED%95%9C-%EC%A0%90-62skls1r#465038091",
+      "postedLabel": "29분",
+      "postedAt": "2026-12-12T10:37:57+09:00",
+      "views": null,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T02:07:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 214878,
+      "source": "dc",
+      "externalId": "cmt-11106730",
+      "title": "좀아네 딱 실물 느낌 사진. 실제로 보면 이럴거야 . 조명 좋은데가면 좀더 이뻐보이고",
+      "excerpt": "34영자 실물과 가까운 사진",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "180.231",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6770733&page=1#cmt_11106730",
+      "postedLabel": "12.12 11:05:10",
+      "postedAt": "2026-12-12T11:05:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T02:07:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2320668,7 +2320708,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T11:03:01+09:00"
+      "slowAt": "2026-12-12T11:06:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2355430,7 +2355470,8 @@
         "6770724",
         "6770726",
         "6770731",
-        "6770732"
+        "6770732",
+        "6770733"
       ]
     },
     "blind": {
