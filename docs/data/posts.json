@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T16:34:33+00:00",
+  "updatedAt": "2026-12-12T16:35:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2358160,6 +2358160,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T16:34:33+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216802,
+      "source": "dc",
+      "externalId": "cmt-11108602",
+      "title": "리나리나한테 34영숙은 걍 무수리지",
+      "excerpt": "34영숙 짭숙이 대적할만함??",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771794&page=1#cmt_11108602",
+      "postedLabel": "12.13 01:34:44",
+      "postedAt": "2026-12-13T01:34:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T16:35:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216803,
+      "source": "dc",
+      "externalId": "6771795",
+      "title": "리나리나였으면 솔정사줌이랑 맞다이 떴음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771795&page=1",
+      "postedLabel": "01:35",
+      "postedAt": "2026-12-13T01:35:16+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T16:35:34+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2358272,7 +2358311,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-13T01:31:58+09:00"
+      "slowAt": "2026-12-13T01:35:16+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2393545,7 +2393584,8 @@
         "6771786",
         "6771787",
         "6771791",
-        "6771793"
+        "6771793",
+        "6771794"
       ]
     },
     "blind": {
