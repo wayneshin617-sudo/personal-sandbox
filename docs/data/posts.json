@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T16:15:40+00:00",
+  "updatedAt": "2026-12-12T16:16:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2357728,6 +2357728,45 @@
       "firstSeenAt": "2026-12-12T16:15:40+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 216780,
+      "source": "dc",
+      "externalId": "6771787",
+      "title": "치과영호 개불쌍한점",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771787&page=1",
+      "postedLabel": "01:15",
+      "postedAt": "2026-12-13T01:15:40+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T16:16:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216781,
+      "source": "dc",
+      "externalId": "cmt-11108564",
+      "title": "5억보다 더 중요한 가치가 있으니까 그렇겠지? 돈이면 다 되는게 아니란다",
+      "excerpt": "여자들은 눈앞에서 5억버는 천룡인 남자를 왜 놓칠까",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "210.117",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771786&page=1#cmt_11108564",
+      "postedLabel": "12.13 01:16:19",
+      "postedAt": "2026-12-13T01:16:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T16:16:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2357913,7 +2357952,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T01:14:00+09:00"
+      "slowAt": "2026-12-13T01:16:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2393103,7 +2393142,8 @@
         "6771774",
         "6771777",
         "6771780",
-        "6771784"
+        "6771784",
+        "6771786"
       ]
     },
     "blind": {
