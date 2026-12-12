@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T16:25:42+00:00",
+  "updatedAt": "2026-12-12T16:26:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2357905,6 +2357905,45 @@
       "firstSeenAt": "2026-12-12T16:25:42+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 216789,
+      "source": "qoo",
+      "externalId": "4435245190",
+      "title": "새기수 나오면 전기수 까맣게 잊는 사람 또 있음?",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4435245190",
+      "postedLabel": "01:25",
+      "postedAt": "2026-12-13T01:25:00+09:00",
+      "views": 4,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T16:26:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 216790,
+      "source": "dc",
+      "externalId": "cmt-11108582",
+      "title": "눈코입 구분하기 어려운 그거?",
+      "excerpt": "치과영호 개불쌍한점",
+      "author": "아가도리",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771787&page=1#cmt_11108582",
+      "postedLabel": "12.13 01:26:32",
+      "postedAt": "2026-12-13T01:26:32+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T16:26:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2358090,7 +2358129,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T01:23:06+09:00"
+      "slowAt": "2026-12-13T01:26:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2415436,7 +2415475,8 @@
         "4434915278",
         "4434941416",
         "4434949345",
-        "4435221530"
+        "4435221530",
+        "4435245190"
       ]
     },
     "keep": "v2",
