@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T06:35:07+00:00",
+  "updatedAt": "2026-12-12T06:37:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2332879,6 +2332879,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T06:35:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 215512,
+      "source": "dc",
+      "externalId": "cmt-11107197",
+      "title": "뭔소리야?",
+      "excerpt": "크리스마스 이브 때 경수의 행보에 대해 귀추가 주목되는 점",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771073&page=2#cmt_11107197",
+      "postedLabel": "12.12 14:51:07",
+      "postedAt": "2026-12-12T14:51:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T06:37:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215513,
+      "source": "dc",
+      "externalId": "6771145",
+      "title": "흙철이 면직 맞나본데??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.222",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771145&page=1",
+      "postedLabel": "15:35",
+      "postedAt": "2026-12-12T15:35:02+09:00",
+      "views": 42,
+      "recommends": 0,
+      "comments": 2,
+      "firstSeenAt": "2026-12-12T06:37:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215514,
+      "source": "dc",
+      "externalId": "6771146",
+      "title": "내가 경수를 인정하는 단 한 가지 ㅜ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771146&page=1",
+      "postedLabel": "15:35",
+      "postedAt": "2026-12-12T15:35:13+09:00",
+      "views": 19,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T06:37:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 215515,
+      "source": "dc",
+      "externalId": "cmt-11107272",
+      "title": "겸직 신청하면 안될 건 없음",
+      "excerpt": "흙철이 면직 맞나본데??",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771145&page=1#cmt_11107272",
+      "postedLabel": "12.12 15:35:38",
+      "postedAt": "2026-12-12T15:35:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T06:37:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 215516,
+      "source": "dc",
+      "externalId": "cmt-11107273",
+      "title": "벙식이는 공무원인데 개인유튜브도 하자나",
+      "excerpt": "흙철이 면직 맞나본데??",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771145&page=1#cmt_11107273",
+      "postedLabel": "12.12 15:36:02",
+      "postedAt": "2026-12-12T15:36:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T06:37:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2333063,7 +2333161,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-12T15:32:55+09:00"
+      "slowAt": "2026-12-12T15:36:45+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2367922,6 +2368020,7 @@
         "6770974",
         "6770975",
         "6770978",
+        "6770980",
         "6770984",
         "6770986",
         "6770989",
@@ -2367954,6 +2368053,7 @@
         "6771064",
         "6771070",
         "6771072",
+        "6771073",
         "6771080",
         "6771094",
         "6771102",
@@ -2367966,7 +2368066,8 @@
         "6771135",
         "6771137",
         "6771140",
-        "6771141"
+        "6771141",
+        "6771145"
       ]
     },
     "blind": {
