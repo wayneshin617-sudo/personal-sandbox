@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T22:47:55+00:00",
+  "updatedAt": "2026-12-12T22:51:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2365319,6 +2365319,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T22:47:55+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217165,
+      "source": "dc",
+      "externalId": "cmt-11109085",
+      "title": "나도 1영철 2광수",
+      "excerpt": "34기 비호감순위 ;어떻게들되냐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "121.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771917&page=1#cmt_11109085",
+      "postedLabel": "12.13 07:49:21",
+      "postedAt": "2026-12-13T07:49:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T22:51:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217166,
+      "source": "blind",
+      "externalId": "cmt-465156123",
+      "title": "인스타 좀 조신하고 그러면 쪽지 할랬더니 너무 예측 그대로라 패스했다",
+      "excerpt": "34기 영숙 핫걸이였네",
+      "author": "i*********",
+      "company": "기아",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EC%98%81%EC%88%99-%ED%95%AB%EA%B1%B8%EC%9D%B4%EC%98%80%EB%84%A4-fkhmd520#465156123",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-13T07:49:57+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T22:51:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2365504,7 +2365544,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T07:47:36+09:00"
+      "slowAt": "2026-12-13T07:50:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2400781,7 +2400821,8 @@
         "6771903",
         "6771908",
         "6771913",
-        "6771914"
+        "6771914",
+        "6771917"
       ]
     },
     "blind": {
