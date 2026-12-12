@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-12T16:41:08+00:00",
+  "updatedAt": "2026-12-12T16:42:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2358317,6 +2358317,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-12T16:41:08+00:00",
       "isSeed": false
+    },
+    {
+      "id": 216810,
+      "source": "qoo",
+      "externalId": "cmt-4435223971",
+      "title": "ㅁㅈ.. 욕해줘 하면서 올리는글 개피곤해진짜로",
+      "excerpt": "근데 그냥 재밌어서 싸움 붙히는거 같은 느낌이 강하게 들어",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4434905578#4435223971",
+      "postedLabel": "",
+      "postedAt": "2026-12-13T00:41:47+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T16:42:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216811,
+      "source": "dc",
+      "externalId": "cmt-11108621",
+      "title": "니가 신경쓸 일은 아님",
+      "excerpt": "34영숙이 술집여자발언 고소 안하면 솔직히 너무 의심되는거지",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "27.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771799&page=1#cmt_11108621",
+      "postedLabel": "12.13 01:41:40",
+      "postedAt": "2026-12-13T01:41:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-12T16:42:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 216812,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%95%84%EB%A7%8C%EB%8B%A4%EC%97%90%EC%84%9C-%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EC%9C%A0%EC%B6%9C%EB%90%90%EB%8B%A4%EA%B3%A0-%EB%A9%94%EC%9D%BC%EC%99%94%EB%8D%98%EB%8D%B0-gexyv4sg",
+      "title": "아만다에서 개인정보 유출됐다고 메일왔던데",
+      "excerpt": "올 11월에 개인정보 유출 됐다고 메일왔던데 가만히 생각해보니 내가 그 어플을 탈퇴한지가 한 5년 넘은거 같은데 내 개인정보를 왜 아직 가지고 있다가 털린거냐 짜증나게 탈퇴시에 개인정보 다 삭제하는거 아님?",
+      "author": "o*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%95%84%EB%A7%8C%EB%8B%A4%EC%97%90%EC%84%9C-%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EC%9C%A0%EC%B6%9C%EB%90%90%EB%8B%A4%EA%B3%A0-%EB%A9%94%EC%9D%BC%EC%99%94%EB%8D%98%EB%8D%B0-gexyv4sg",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-13T01:41:50+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-12T16:42:08+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2358429,7 +2358488,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-13T01:38:33+09:00"
+      "slowAt": "2026-12-13T01:41:50+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2393707,7 +2393766,8 @@
         "6771791",
         "6771793",
         "6771794",
-        "6771796"
+        "6771796",
+        "6771799"
       ]
     },
     "blind": {
