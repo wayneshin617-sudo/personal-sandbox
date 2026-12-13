@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T02:51:36+00:00",
+  "updatedAt": "2026-12-13T02:52:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2371292,6 +2371292,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T02:51:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217471,
+      "source": "dc",
+      "externalId": "cmt-11109549",
+      "title": "당연하지 이쁘고 어린애 만날듯",
+      "excerpt": "영호는 저러다 어린여자 만난다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772087&page=1#cmt_11109549",
+      "postedLabel": "12.13 11:52:09",
+      "postedAt": "2026-12-13T11:52:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T02:52:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217472,
+      "source": "dc",
+      "externalId": "6772088",
+      "title": "19정숙 34영호 둘이 맞팔한거보면 둘이 곧 사귀겟네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772088&page=1",
+      "postedLabel": "11:52",
+      "postedAt": "2026-12-13T11:52:16+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T02:52:51+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2371404,7 +2371443,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-13T11:49:06+09:00"
+      "slowAt": "2026-12-13T11:52:35+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2406833,7 +2406872,8 @@
         "6772071",
         "6772072",
         "6772073",
-        "6772074"
+        "6772074",
+        "6772087"
       ]
     },
     "blind": {
