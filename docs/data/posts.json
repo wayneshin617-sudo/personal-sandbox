@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T15:51:13+00:00",
+  "updatedAt": "2026-12-13T15:52:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2409254,6 +2409254,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T15:51:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 219409,
+      "source": "dc",
+      "externalId": "cmt-11111274",
+      "title": "안간거겟지. 34기끼리 친한걸로 충분해보여",
+      "excerpt": "작약도 송년회 갔는데 34기는 왜 못갔냐?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "14.9",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772950&page=2#cmt_11111274",
+      "postedLabel": "12.13 22:57:02",
+      "postedAt": "2026-12-13T22:57:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T15:52:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219410,
+      "source": "dc",
+      "externalId": "cmt-11111362",
+      "title": "제발 안갔으면 좋겠다",
+      "excerpt": "작약도 송년회 갔는데 34기는 왜 못갔냐?",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "118.44",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772950&page=2#cmt_11111362",
+      "postedLabel": "12.13 23:28:09",
+      "postedAt": "2026-12-13T23:28:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T15:52:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219411,
+      "source": "dc",
+      "externalId": "6773056",
+      "title": "나솔 피디 존나 음침한 거 앎? 오프닝 노래",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "99.241",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773056&page=1",
+      "postedLabel": "00:51",
+      "postedAt": "2026-12-14T00:51:38+09:00",
+      "views": 22,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T15:52:49+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2409439,7 +2409498,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T00:49:20+09:00"
+      "slowAt": "2026-12-14T00:52:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2445215,6 +2445274,7 @@
         "6772943",
         "6772946",
         "6772948",
+        "6772950",
         "6772952",
         "6772954",
         "6772956",
