@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T02:35:07+00:00",
+  "updatedAt": "2026-12-13T02:36:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2370687,6 +2370687,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T02:35:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217440,
+      "source": "dc",
+      "externalId": "cmt-11109369",
+      "title": "뭐지 방송에서 본 것 보다 10년은 지난 느낌인데?",
+      "excerpt": "존예 옥순이",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.61",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772016&page=2#cmt_11109369",
+      "postedLabel": "12.13 10:39:45",
+      "postedAt": "2026-12-13T10:39:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T02:36:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217441,
+      "source": "dc",
+      "externalId": "6772071",
+      "title": "영철이 인기 폭팔이네 ㄷㄷㄷㄷㄷ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772071&page=1",
+      "postedLabel": "11:34",
+      "postedAt": "2026-12-13T11:34:57+09:00",
+      "views": 18,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T02:36:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217442,
+      "source": "blind",
+      "externalId": "cmt-465175426",
+      "title": "라방때 모습 보면 예뻐?",
+      "excerpt": "34기 정숙 여자들눈에",
+      "author": "F***** 작성자",
+      "company": "서울특별시",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EC%A0%95%EC%88%99-%EC%97%AC%EC%9E%90%EB%93%A4%EB%88%88%EC%97%90-abjh6ya6#465175426",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-13T11:35:04+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T02:36:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217443,
+      "source": "blind",
+      "externalId": "cmt-465175498",
+      "title": "여자가봐도 ㅂㄹ 배바지처럼 입고 똥배나오게 다니는거랑 본인이 스스로 힙하다는거에 취해있는느낌 ㅠㅠ",
+      "excerpt": "34기 정숙 여자들눈에",
+      "author": "연***",
+      "company": "연세대학교의료원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34%EA%B8%B0-%EC%A0%95%EC%88%99-%EC%97%AC%EC%9E%90%EB%93%A4%EB%88%88%EC%97%90-abjh6ya6#465175498",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-13T11:36:04+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T02:36:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2370799,7 +2370878,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-13T11:32:37+09:00"
+      "slowAt": "2026-12-13T11:36:04+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2406202,6 +2406281,7 @@
         "6772007",
         "6772008",
         "6772013",
+        "6772016",
         "6772017",
         "6772020",
         "6772022",
@@ -2406220,7 +2406300,8 @@
         "6772052",
         "6772059",
         "6772066",
-        "6772068"
+        "6772068",
+        "6772070"
       ]
     },
     "blind": {
