@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T14:29:40+00:00",
+  "updatedAt": "2026-12-13T14:31:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2406463,6 +2406463,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T14:29:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 219267,
+      "source": "dc",
+      "externalId": "cmt-11111368",
+      "title": "영철이는 밖이면 솔직히..",
+      "excerpt": "근데 34기 영철이랑 옥순은 서로 맘에안들었던걸까?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.44",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772995&page=1#cmt_11111368",
+      "postedLabel": "12.13 23:29:50",
+      "postedAt": "2026-12-13T23:29:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T14:31:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219268,
+      "source": "dc",
+      "externalId": "6772996",
+      "title": "그렇게 달달한데 커플링도 안해주고",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772996&page=1",
+      "postedLabel": "23:30",
+      "postedAt": "2026-12-13T23:30:11+09:00",
+      "views": 21,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T14:31:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219269,
+      "source": "blind",
+      "externalId": "cmt-465259863",
+      "title": "못생녀가 최하위",
+      "excerpt": "먹이사슬",
+      "author": "i*********",
+      "company": "의사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%A8%B9%EC%9D%B4%EC%82%AC%EC%8A%AC-ykk45acr#465259863",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-13T23:30:52+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T14:31:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219270,
+      "source": "blind",
+      "externalId": "cmt-465259920",
+      "title": "22 나도 여기 한 표.",
+      "excerpt": "나솔은 후반부 행실이 중요한듯",
+      "author": "!*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94%EC%9D%80-%ED%9B%84%EB%B0%98%EB%B6%80-%ED%96%89%EC%8B%A4%EC%9D%B4-%EC%A4%91%EC%9A%94%ED%95%9C%EB%93%AF-1yxb1t5u#465259920",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-13T23:30:53+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T14:31:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2406648,7 +2406727,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T23:27:52+09:00"
+      "slowAt": "2026-12-13T23:30:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2442430,7 +2442509,8 @@
         "6772983",
         "6772985",
         "6772987",
-        "6772992"
+        "6772992",
+        "6772995"
       ]
     },
     "blind": {
