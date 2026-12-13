@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T03:33:32+00:00",
+  "updatedAt": "2026-12-13T03:35:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2373244,6 +2373244,84 @@
       "firstSeenAt": "2026-12-13T03:33:32+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 217570,
+      "source": "dc",
+      "externalId": "6772117",
+      "title": "미킴 45세임?? 이거 본인계좌오픈한거임??",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772117&page=1",
+      "postedLabel": "12:33",
+      "postedAt": "2026-12-13T12:33:26+09:00",
+      "views": 13,
+      "recommends": 1,
+      "comments": 2,
+      "firstSeenAt": "2026-12-13T03:35:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217571,
+      "source": "dc",
+      "externalId": "6772118",
+      "title": "그 기수 옥순자는 얼굴도 얼굴이지만 마음까지 흙",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772118&page=1",
+      "postedLabel": "12:34",
+      "postedAt": "2026-12-13T12:34:05+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T03:35:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217572,
+      "source": "dc",
+      "externalId": "cmt-11109640",
+      "title": "대AI시대인데 맘먹고주작가능",
+      "excerpt": "미킴 45세임?? 이거 본인계좌오픈한거임??",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "112.171",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772117&page=1#cmt_11109640",
+      "postedLabel": "12.13 12:34:25",
+      "postedAt": "2026-12-13T12:34:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T03:35:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217573,
+      "source": "dc",
+      "externalId": "cmt-11109642",
+      "title": "1억은 모았네",
+      "excerpt": "미킴 45세임?? 이거 본인계좌오픈한거임??",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772117&page=1#cmt_11109642",
+      "postedLabel": "12.13 12:34:43",
+      "postedAt": "2026-12-13T12:34:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T03:35:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2373429,7 +2373507,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T12:32:01+09:00"
+      "slowAt": "2026-12-13T12:34:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2408808,7 +2408886,8 @@
         "6772105",
         "6772106",
         "6772109",
-        "6772113"
+        "6772113",
+        "6772117"
       ]
     },
     "blind": {
