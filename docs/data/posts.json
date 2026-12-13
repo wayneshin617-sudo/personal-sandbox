@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T03:41:56+00:00",
+  "updatedAt": "2026-12-13T03:43:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2373577,6 +2373577,45 @@
       "firstSeenAt": "2026-12-13T03:41:56+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 217587,
+      "source": "dc",
+      "externalId": "6772125",
+      "title": "순자는 실속 못챙기는 스타일 같음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772125&page=1",
+      "postedLabel": "12:41",
+      "postedAt": "2026-12-13T12:41:50+09:00",
+      "views": 19,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-13T03:43:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217588,
+      "source": "dc",
+      "externalId": "cmt-11109665",
+      "title": "순자는 근데 좋은 사람 만날거 같음",
+      "excerpt": "순자는 실속 못챙기는 스타일 같음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772125&page=1#cmt_11109665",
+      "postedLabel": "12.13 12:43:00",
+      "postedAt": "2026-12-13T12:43:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T03:43:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2373689,7 +2373728,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-13T12:39:58+09:00"
+      "slowAt": "2026-12-13T12:43:21+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2409145,7 +2409184,8 @@
         "6772117",
         "6772119",
         "6772122",
-        "6772123"
+        "6772123",
+        "6772125"
       ]
     },
     "blind": {
