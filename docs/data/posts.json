@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T08:00:44+00:00",
+  "updatedAt": "2026-12-13T08:02:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2386853,6 +2386853,25 @@
       "firstSeenAt": "2026-12-13T08:00:44+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 218263,
+      "source": "dc",
+      "externalId": "6772391",
+      "title": "33살 넘었는데 여or남친 없으면",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "60.138",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772391&page=1",
+      "postedLabel": "17:01",
+      "postedAt": "2026-12-13T17:01:12+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T08:02:39+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2387038,7 +2387057,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T16:58:32+09:00"
+      "slowAt": "2026-12-13T17:02:22+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2422565,7 +2422584,8 @@
         "6772378",
         "6772380",
         "6772381",
-        "6772386"
+        "6772386",
+        "6772389"
       ]
     },
     "blind": {
