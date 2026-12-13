@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T12:23:06+00:00",
+  "updatedAt": "2026-12-13T12:24:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2400384,6 +2400384,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T12:23:06+00:00",
       "isSeed": false
+    },
+    {
+      "id": 218956,
+      "source": "dc",
+      "externalId": "6772828",
+      "title": "위경련 쇼 아이디어 어떻게 떠올랐는지 써본다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772828&page=1",
+      "postedLabel": "21:23",
+      "postedAt": "2026-12-13T21:23:09+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-13T12:24:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 218957,
+      "source": "dc",
+      "externalId": "6772829",
+      "title": "작약도 나솔모임 갔네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.227",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772829&page=1",
+      "postedLabel": "21:23",
+      "postedAt": "2026-12-13T21:23:17+09:00",
+      "views": 16,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T12:24:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 218958,
+      "source": "dc",
+      "externalId": "cmt-11111082",
+      "title": "순잘알이네 ㅋㅋ",
+      "excerpt": "위경련 쇼 아이디어 어떻게 떠올랐는지 써본다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772828&page=1#cmt_11111082",
+      "postedLabel": "12.13 21:23:47",
+      "postedAt": "2026-12-13T21:23:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T12:24:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2400569,7 +2400627,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T21:20:23+09:00"
+      "slowAt": "2026-12-13T21:23:50+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2436218,6 +2436276,7 @@
         "6772628",
         "6772631",
         "6772632",
+        "6772634",
         "6772635",
         "6772637",
         "6772640",
@@ -2436268,7 +2436327,8 @@
         "6772813",
         "6772819",
         "6772823",
-        "6772824"
+        "6772824",
+        "6772828"
       ]
     },
     "blind": {
