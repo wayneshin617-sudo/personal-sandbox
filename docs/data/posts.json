@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T05:03:20+00:00",
+  "updatedAt": "2026-12-13T05:05:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2378189,6 +2378189,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T05:03:20+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217822,
+      "source": "dc",
+      "externalId": "cmt-11109746",
+      "title": "글 잘 봤습니다 아우디계좌매입 얘기가 요즘 특히 많은 것 같습니다 저는 【탤@mz2817】 여기 이용 중인데 퓨전반환 관련은 여기가 낫습니다",
+      "excerpt": "슴자 이쁜건 아닌데 대화하고 싶고 스킨십 하고싶음",
+      "author": "씩씩한구름",
+      "company": "",
+      "ip": "23.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772143&page=2#cmt_11109746",
+      "postedLabel": "12.13 13:12:17",
+      "postedAt": "2026-12-13T13:12:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:05:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217823,
+      "source": "dc",
+      "externalId": "6772215",
+      "title": "34순자=영자임",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772215&page=1",
+      "postedLabel": "14:03",
+      "postedAt": "2026-12-13T14:03:11+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": 2,
+      "firstSeenAt": "2026-12-13T05:05:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217824,
+      "source": "dc",
+      "externalId": "cmt-11109893",
+      "title": "맞말 같긴해 둘다 지독한 얼빠임 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "34순자=영자임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772215&page=1#cmt_11109893",
+      "postedLabel": "12.13 14:03:36",
+      "postedAt": "2026-12-13T14:03:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:05:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217825,
+      "source": "dc",
+      "externalId": "cmt-11109895",
+      "title": "근데 영호도 좀 애매모호하게 여지 준것도 좀 사실 같고 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "34순자=영자임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772215&page=1#cmt_11109895",
+      "postedLabel": "12.13 14:04:18",
+      "postedAt": "2026-12-13T14:04:18+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:05:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2378374,7 +2378453,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T14:01:00+09:00"
+      "slowAt": "2026-12-13T14:04:59+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2413784,6 +2413863,7 @@
         "6772133",
         "6772134",
         "6772136",
+        "6772143",
         "6772145",
         "6772147",
         "6772150",
@@ -2413803,7 +2413883,8 @@
         "6772196",
         "6772197",
         "6772202",
-        "6772210"
+        "6772210",
+        "6772215"
       ]
     },
     "blind": {
