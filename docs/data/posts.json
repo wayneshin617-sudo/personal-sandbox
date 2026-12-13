@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T14:07:14+00:00",
+  "updatedAt": "2026-12-13T14:09:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2405624,6 +2405624,65 @@
       "comments": 0,
       "firstSeenAt": "2026-12-13T14:07:14+00:00",
       "isSeed": false
+    },
+    {
+      "id": 219224,
+      "source": "blind",
+      "externalId": "cmt-465244650",
+      "title": "최애를 닮아서 푹 빠졌구나 ㅋㅋㅋㅋ이해간다",
+      "excerpt": "영철 최애라는데 좋아하는 스타일 알거같아",
+      "author": "i*******",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%B2%A0-%EC%B5%9C%EC%95%A0%EB%9D%BC%EB%8A%94%EB%8D%B0-%EC%A2%8B%EC%95%84%ED%95%98%EB%8A%94-%EC%8A%A4%ED%83%80%EC%9D%BC-%EC%95%8C%EA%B1%B0%EA%B0%99%EC%95%84-oycpjv85#465244650",
+      "postedLabel": "1시간",
+      "postedAt": "2026-12-13T22:09:24+09:00",
+      "views": null,
+      "recommends": 10,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T14:09:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219225,
+      "source": "dc",
+      "externalId": "6772968",
+      "title": "순자 인터뷰장소 해명 뭔가 다른 느낌 뭐지???",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.254",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772968&page=1",
+      "postedLabel": "23:08",
+      "postedAt": "2026-12-13T23:08:23+09:00",
+      "views": 26,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T14:09:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219226,
+      "source": "blind",
+      "externalId": "cmt-465256517",
+      "title": "여긴 나솔게시판이야",
+      "excerpt": "병점",
+      "author": "i*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%B3%91%EC%A0%90-1z8bipqm#465256517",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-13T23:09:25+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T14:09:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2405809,7 +2405868,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T23:05:54+09:00"
+      "slowAt": "2026-12-13T23:09:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2441579,7 +2441638,8 @@
         "6772954",
         "6772956",
         "6772960",
-        "6772964"
+        "6772964",
+        "6772966"
       ]
     },
     "blind": {
