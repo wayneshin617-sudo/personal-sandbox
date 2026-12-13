@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T02:22:46+00:00",
+  "updatedAt": "2026-12-13T02:24:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2370239,6 +2370239,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T02:22:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217417,
+      "source": "qoo",
+      "externalId": "cmt-4435344236",
+      "title": "@2 31기 영호옥순 스토리로 꼴값 떨어서지 최근에",
+      "excerpt": "새기수 나오면 전기수 까맣게 잊는 사람 또 있음?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4435245190#4435344236",
+      "postedLabel": "",
+      "postedAt": "2026-12-13T10:23:44+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T02:24:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217418,
+      "source": "dc",
+      "externalId": "cmt-11109489",
+      "title": "포기가 아니라 차인거",
+      "excerpt": "영철이가 현숙 포기한게 현명했네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772052&page=1#cmt_11109489",
+      "postedLabel": "12.13 11:22:46",
+      "postedAt": "2026-12-13T11:22:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T02:24:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217419,
+      "source": "dc",
+      "externalId": "6772055",
+      "title": "남매인데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772055&page=1",
+      "postedLabel": "11:22",
+      "postedAt": "2026-12-13T11:22:53+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T02:24:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2370424,7 +2370483,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T11:20:33+09:00"
+      "slowAt": "2026-12-13T11:24:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2405767,7 +2405826,8 @@
         "6772045",
         "6772047",
         "6772049",
-        "6772050"
+        "6772050",
+        "6772052"
       ]
     },
     "blind": {
