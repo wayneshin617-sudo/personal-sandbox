@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T11:31:00+00:00",
+  "updatedAt": "2026-12-13T11:32:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2397318,6 +2397318,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T11:31:00+00:00",
       "isSeed": false
+    },
+    {
+      "id": 218799,
+      "source": "dc",
+      "externalId": "6772748",
+      "title": "살면서 이렇게 징그러운 냄비 본적이 없음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "98.98",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772748&page=1",
+      "postedLabel": "20:30",
+      "postedAt": "2026-12-13T20:30:49+09:00",
+      "views": 25,
+      "recommends": 5,
+      "comments": 1,
+      "firstSeenAt": "2026-12-13T11:32:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 218800,
+      "source": "dc",
+      "externalId": "cmt-11110970",
+      "title": "저게 다 구라라는게 ㅅㅂ 한준호도 한수접고 감",
+      "excerpt": "살면서 이렇게 징그러운 냄비 본적이 없음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772748&page=1#cmt_11110970",
+      "postedLabel": "12.13 20:31:55",
+      "postedAt": "2026-12-13T20:31:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T11:32:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 218801,
+      "source": "dc",
+      "externalId": "6772749",
+      "title": "리섭이랑 라이브해서 어깡티 착샷이라도 보여주지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772749&page=1",
+      "postedLabel": "20:31",
+      "postedAt": "2026-12-13T20:31:56+09:00",
+      "views": 8,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T11:32:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 218802,
+      "source": "dc",
+      "externalId": "6772750",
+      "title": "피해자가 피해현장을 다시 찾는다고?",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772750&page=1",
+      "postedLabel": "20:32",
+      "postedAt": "2026-12-13T20:32:13+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T11:32:52+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2397503,7 +2397580,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T20:28:40+09:00"
+      "slowAt": "2026-12-13T20:32:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2433146,6 +2433223,7 @@
         "6772635",
         "6772637",
         "6772640",
+        "6772644",
         "6772646",
         "6772650",
         "6772652",
@@ -2433167,7 +2433245,8 @@
         "6772730",
         "6772735",
         "6772740",
-        "6772746"
+        "6772746",
+        "6772748"
       ]
     },
     "blind": {
