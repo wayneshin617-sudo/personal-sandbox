@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T04:11:52+00:00",
+  "updatedAt": "2026-12-13T04:13:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2374993,6 +2374993,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T04:11:52+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217659,
+      "source": "dc",
+      "externalId": "cmt-11109609",
+      "title": "아 영호가 둘다한테 물어본게 아니었구나 하튼 구체적인 방안없이 일본서 어떻게 만나려고 나온건지 의뭉스러웠어 - dc App",
+      "excerpt": "34영호가 제일 싫더라",
+      "author": "나갤러4",
+      "company": "",
+      "ip": "220.79",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772047&page=2#cmt_11109609",
+      "postedLabel": "12.13 12:16:23",
+      "postedAt": "2026-12-13T12:16:23+09:00",
+      "views": null,
+      "recommends": 5,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T04:13:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217660,
+      "source": "dc",
+      "externalId": "cmt-11109745",
+      "title": "그건 개인차가 있는거지. 니가 감놔라 배놔라 할게 아님",
+      "excerpt": "순자는 본인이 정신승리 한거지 영식이 딱 인데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "14.50",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772150&page=1#cmt_11109745",
+      "postedLabel": "12.13 13:12:14",
+      "postedAt": "2026-12-13T13:12:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T04:13:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217661,
+      "source": "dc",
+      "externalId": "6772153",
+      "title": "영호가 여지 준것도 맞고 순자가 본인이 선택한것도 맞고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772153&page=1",
+      "postedLabel": "13:12",
+      "postedAt": "2026-12-13T13:12:19+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T04:13:19+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217662,
+      "source": "blind",
+      "externalId": "/kr/post/34-%EC%A0%95%EC%88%99-%EA%B7%80%EC%97%BD%EC%A7%80%EC%95%8A%EB%83%90-545padtg",
+      "title": "34 정숙 귀엽지않냐?",
+      "excerpt": "살만 좀 빼면 딱 궈여울 듯",
+      "author": "l*********",
+      "company": "NH농협은행",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/34-%EC%A0%95%EC%88%99-%EA%B7%80%EC%97%BD%EC%A7%80%EC%95%8A%EB%83%90-545padtg",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-13T13:13:02+09:00",
+      "views": 2,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-13T04:13:19+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2375178,7 +2375256,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T13:10:09+09:00"
+      "slowAt": "2026-12-13T13:13:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2410577,7 +2410655,8 @@
         "6772134",
         "6772136",
         "6772145",
-        "6772147"
+        "6772147",
+        "6772150"
       ]
     },
     "blind": {
