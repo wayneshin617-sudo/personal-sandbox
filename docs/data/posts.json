@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T08:39:21+00:00",
+  "updatedAt": "2026-12-13T08:40:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2389462,6 +2389462,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T08:39:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 218397,
+      "source": "dc",
+      "externalId": "cmt-11110121",
+      "title": "월세 몇 달 치 밀렸나 봐 ㅜ",
+      "excerpt": "리섭도 개추하노",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772297&page=4#cmt_11110121",
+      "postedLabel": "12.13 15:49:38",
+      "postedAt": "2026-12-13T15:49:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T08:40:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 218398,
+      "source": "dc",
+      "externalId": "6772478",
+      "title": "자꾸 자영업 힘들다니깐 더 돈쓰기 껄쩍지근하네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772478&page=1",
+      "postedLabel": "17:39",
+      "postedAt": "2026-12-13T17:39:19+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T08:40:37+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2389647,7 +2389686,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T17:37:49+09:00"
+      "slowAt": "2026-12-13T17:40:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2425144,6 +2425183,7 @@
         "6772290",
         "6772291",
         "6772293",
+        "6772297",
         "6772299",
         "6772301",
         "6772303",
