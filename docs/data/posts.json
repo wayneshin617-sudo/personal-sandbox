@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T10:56:16+00:00",
+  "updatedAt": "2026-12-13T10:57:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2395226,6 +2395226,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T10:56:16+00:00",
       "isSeed": false
+    },
+    {
+      "id": 218692,
+      "source": "dc",
+      "externalId": "cmt-11110834",
+      "title": "걔도 다 비싼건데",
+      "excerpt": "34 현숙은 돈도 현명하게 잘쓰더라",
+      "author": "ㅕㅕ",
+      "company": "",
+      "ip": "112.148",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772384&page=6#cmt_11110834",
+      "postedLabel": "12.13 19:47:43",
+      "postedAt": "2026-12-13T19:47:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T10:57:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 218693,
+      "source": "dc",
+      "externalId": "6772679",
+      "title": "펜션행=왕따 아닌걸 스스로 입증한거",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772679&page=1",
+      "postedLabel": "19:56",
+      "postedAt": "2026-12-13T19:56:58+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T10:57:41+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2395338,7 +2395377,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-13T19:54:34+09:00"
+      "slowAt": "2026-12-13T19:57:23+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2431051,7 +2431090,8 @@
         "6772654",
         "6772660",
         "6772665",
-        "6772674"
+        "6772674",
+        "6772678"
       ]
     },
     "blind": {
