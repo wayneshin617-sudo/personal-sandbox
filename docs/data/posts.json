@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T05:23:02+00:00",
+  "updatedAt": "2026-12-13T05:25:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2379310,6 +2379310,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T05:23:02+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217879,
+      "source": "dc",
+      "externalId": "cmt-11109948",
+      "title": "그게 낫지..군대처럼 쳐맞고 교사한테 쳐맞고 학폭으로 친구한테 쳐맞던 시절보다 지금이 낫지. - dc App",
+      "excerpt": "시대가 가면서 왜케 다들 에겐스러워지냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772233&page=1#cmt_11109948",
+      "postedLabel": "12.13 14:23:03",
+      "postedAt": "2026-12-13T14:23:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:25:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217880,
+      "source": "dc",
+      "externalId": "cmt-11109949",
+      "title": "글쓴이 영수 닮은듯",
+      "excerpt": "시대가 가면서 왜케 다들 에겐스러워지냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772233&page=1#cmt_11109949",
+      "postedLabel": "12.13 14:23:19",
+      "postedAt": "2026-12-13T14:23:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:25:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217881,
+      "source": "dc",
+      "externalId": "cmt-11109950",
+      "title": "심지어 옛날엔 교수도 의사 폭행흐고 ㅋ - dc App",
+      "excerpt": "시대가 가면서 왜케 다들 에겐스러워지냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772233&page=1#cmt_11109950",
+      "postedLabel": "12.13 14:23:20",
+      "postedAt": "2026-12-13T14:23:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:25:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217882,
+      "source": "dc",
+      "externalId": "6772234",
+      "title": "우리형이 삼육대 나와서 지방대 의전가서 의사됐는데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772234&page=1",
+      "postedLabel": "14:24",
+      "postedAt": "2026-12-13T14:24:24+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:25:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217883,
+      "source": "dc",
+      "externalId": "6772235",
+      "title": "1영호는 그동안 여친없었던이유가",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "119.192",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772235&page=1",
+      "postedLabel": "14:24",
+      "postedAt": "2026-12-13T14:24:25+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:25:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2379495,7 +2379593,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T14:20:51+09:00"
+      "slowAt": "2026-12-13T14:24:45+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2414937,7 +2415035,8 @@
         "6772221",
         "6772223",
         "6772229",
-        "6772232"
+        "6772232",
+        "6772233"
       ]
     },
     "blind": {
