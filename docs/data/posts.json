@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T01:32:40+00:00",
+  "updatedAt": "2026-12-13T01:34:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2368591,6 +2368591,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T01:32:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217333,
+      "source": "dc",
+      "externalId": "cmt-11109240",
+      "title": "넘아름다운영자니까당연",
+      "excerpt": "영자 까면 디진다 너네들",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771962&page=1#cmt_11109240",
+      "postedLabel": "12.13 09:34:27",
+      "postedAt": "2026-12-13T09:34:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T01:34:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217334,
+      "source": "dc",
+      "externalId": "6772012",
+      "title": "영철이 라미 진짜 왜 했누",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772012&page=1",
+      "postedLabel": "10:32",
+      "postedAt": "2026-12-13T10:32:30+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T01:34:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217335,
+      "source": "dc",
+      "externalId": "cmt-11109354",
+      "title": "이건 맞음 ㅋㅋ 1호기도 존나 부자고",
+      "excerpt": "쌈배가 나솔 출연자중 거의 최상급 자산가지",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "218.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772008&page=1#cmt_11109354",
+      "postedLabel": "12.13 10:33:08",
+      "postedAt": "2026-12-13T10:33:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T01:34:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217336,
+      "source": "dc",
+      "externalId": "6772014",
+      "title": "성형전 영철을 대입하면",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772014&page=1",
+      "postedLabel": "10:33",
+      "postedAt": "2026-12-13T10:33:40+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T01:34:04+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2368776,7 +2368854,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T10:30:55+09:00"
+      "slowAt": "2026-12-13T10:33:46+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2404076,6 +2404154,7 @@
         "6771951",
         "6771955",
         "6771960",
+        "6771962",
         "6771963",
         "6771967",
         "6771969",
@@ -2404094,7 +2404173,8 @@
         "6772002",
         "6772003",
         "6772006",
-        "6772007"
+        "6772007",
+        "6772008"
       ]
     },
     "blind": {
