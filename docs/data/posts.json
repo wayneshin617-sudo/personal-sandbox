@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T08:54:36+00:00",
+  "updatedAt": "2026-12-13T08:55:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2390145,6 +2390145,64 @@
       "firstSeenAt": "2026-12-13T08:54:36+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 218432,
+      "source": "dc",
+      "externalId": "6772499",
+      "title": "우리 공산주의 얼마 안남았대",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772499&page=1",
+      "postedLabel": "17:54",
+      "postedAt": "2026-12-13T17:54:28+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T08:55:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 218433,
+      "source": "dc",
+      "externalId": "6772500",
+      "title": "34순자 << 본인관련 념글 싹다 밀었음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772500&page=1",
+      "postedLabel": "17:54",
+      "postedAt": "2026-12-13T17:54:30+09:00",
+      "views": 18,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-13T08:55:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 218434,
+      "source": "dc",
+      "externalId": "cmt-11110496",
+      "title": "저 억빠글 썰어버려야지",
+      "excerpt": "34순자 << 본인관련 념글 싹다 밀었음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772500&page=1#cmt_11110496",
+      "postedLabel": "12.13 17:55:20",
+      "postedAt": "2026-12-13T17:55:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T08:55:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2390330,7 +2390388,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T17:53:02+09:00"
+      "slowAt": "2026-12-13T17:55:34+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2425886,7 +2425944,8 @@
         "6772482",
         "6772485",
         "6772487",
-        "6772493"
+        "6772493",
+        "6772500"
       ]
     },
     "blind": {
