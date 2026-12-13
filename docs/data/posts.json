@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T14:56:34+00:00",
+  "updatedAt": "2026-12-13T14:57:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2407583,6 +2407583,103 @@
       "firstSeenAt": "2026-12-13T14:56:34+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 219324,
+      "source": "dc",
+      "externalId": "cmt-11111295",
+      "title": "그냥 가격만비싼 모듬이네",
+      "excerpt": "망도랑 작약이 간 고깃집 있잖아",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772959&page=2#cmt_11111295",
+      "postedLabel": "12.13 23:04:07",
+      "postedAt": "2026-12-13T23:04:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T14:57:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219325,
+      "source": "dc",
+      "externalId": "6773021",
+      "title": "남자도 장사시작전에는 스킨쉽하고 장사 망하고 5m떨어지고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773021&page=1",
+      "postedLabel": "23:56",
+      "postedAt": "2026-12-13T23:56:23+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T14:57:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219326,
+      "source": "dc",
+      "externalId": "cmt-11111426",
+      "title": "나솔도 안나오지 주위에서 소개 엄청들어올텐데 나솔 내보낼리가없지",
+      "excerpt": "중견기업 사장딸이면 정관장가게 같은거 절때 안시킨다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773020&page=1#cmt_11111426",
+      "postedLabel": "12.13 23:56:34",
+      "postedAt": "2026-12-13T23:56:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T14:57:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219327,
+      "source": "dc",
+      "externalId": "6773022",
+      "title": "순자가 일녀랑 젤 비슷해",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.106",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773022&page=1",
+      "postedLabel": "23:56",
+      "postedAt": "2026-12-13T23:56:38+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T14:57:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219328,
+      "source": "dc",
+      "externalId": "6773023",
+      "title": "쇼츠만보고 순자편드는사람들은 다대일에서 저커플이 뭔짓한지는 모르는거지?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773023&page=1",
+      "postedLabel": "23:57",
+      "postedAt": "2026-12-13T23:57:12+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T14:57:33+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2407768,7 +2407865,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T23:53:59+09:00"
+      "slowAt": "2026-12-13T23:57:17+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2443545,6 +2443642,7 @@
         "6772954",
         "6772956",
         "6772958",
+        "6772959",
         "6772960",
         "6772964",
         "6772966",
@@ -2443562,7 +2443660,8 @@
         "6773011",
         "6773012",
         "6773013",
-        "6773016"
+        "6773016",
+        "6773020"
       ]
     },
     "blind": {
