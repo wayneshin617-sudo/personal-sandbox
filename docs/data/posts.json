@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T01:06:15+00:00",
+  "updatedAt": "2026-12-13T01:07:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2367948,6 +2367948,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T01:06:15+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217300,
+      "source": "dc",
+      "externalId": "6771990",
+      "title": "34영철 너무 잘생긴거같아",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "61.105",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771990&page=1",
+      "postedLabel": "10:06",
+      "postedAt": "2026-12-13T10:06:11+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T01:07:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217301,
+      "source": "dc",
+      "externalId": "cmt-11109294",
+      "title": "짭새가 예능나오는 나라 수준인거지",
+      "excerpt": "요즘 예능 좆망하는 이유",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771988&page=1#cmt_11109294",
+      "postedLabel": "12.13 10:07:10",
+      "postedAt": "2026-12-13T10:07:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T01:07:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2368060,7 +2368099,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-13T10:04:33+09:00"
+      "slowAt": "2026-12-13T10:07:19+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2403439,7 +2403478,8 @@
         "6771975",
         "6771979",
         "6771980",
-        "6771984"
+        "6771984",
+        "6771988"
       ]
     },
     "blind": {
