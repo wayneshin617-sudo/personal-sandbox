@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T10:12:12+00:00",
+  "updatedAt": "2026-12-13T10:13:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2393550,6 +2393550,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T10:12:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 218606,
+      "source": "dc",
+      "externalId": "6772613",
+      "title": "나솔모임 겨우 7시 반에 건전하게 모임 종료하는거니",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772613&page=1",
+      "postedLabel": "19:13",
+      "postedAt": "2026-12-13T19:13:06+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T10:13:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 218607,
+      "source": "dc",
+      "externalId": "cmt-11110725",
+      "title": "누가 저사람들한테 이성을 소개시켜줘 ㅋㅋㅋㅋ",
+      "excerpt": "애초에 나솔모임은 거기서 이성만나려고 나가는게아니야",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772612&page=1#cmt_11110725",
+      "postedLabel": "12.13 19:13:14",
+      "postedAt": "2026-12-13T19:13:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T10:13:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2393735,7 +2393774,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T19:10:30+09:00"
+      "slowAt": "2026-12-13T19:13:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2429321,6 +2429360,7 @@
         "6772516",
         "6772520",
         "6772521",
+        "6772522",
         "6772524",
         "6772526",
         "6772528",
@@ -2429344,7 +2429384,8 @@
         "6772600",
         "6772603",
         "6772607",
-        "6772609"
+        "6772609",
+        "6772612"
       ]
     },
     "blind": {
