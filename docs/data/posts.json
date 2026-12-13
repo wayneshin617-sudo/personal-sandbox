@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T13:06:38+00:00",
+  "updatedAt": "2026-12-13T13:07:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2402966,6 +2402966,84 @@
       "firstSeenAt": "2026-12-13T13:06:38+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 219088,
+      "source": "dc",
+      "externalId": "6772894",
+      "title": "고우시다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.213",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772894&page=1",
+      "postedLabel": "22:06",
+      "postedAt": "2026-12-13T22:06:25+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T13:07:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219089,
+      "source": "dc",
+      "externalId": "cmt-11111170",
+      "title": "고졸양아치들도 짭새하는데 말이야",
+      "excerpt": "한준호 장관시켜야되면 개추",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772891&page=1#cmt_11111170",
+      "postedLabel": "12.13 22:06:45",
+      "postedAt": "2026-12-13T22:06:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T13:07:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219090,
+      "source": "dc",
+      "externalId": "6772895",
+      "title": "솔직히 순자처럼 입체적인 캐릭터가 없어. 순자 얘기가 계속되는 이유",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772895&page=1",
+      "postedLabel": "22:06",
+      "postedAt": "2026-12-13T22:06:57+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T13:07:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219091,
+      "source": "blind",
+      "externalId": "cmt-465246557",
+      "title": "근데 그건 어쩔 수 없는 거 같아. 만약 누군가를 사귀다 헤어질 때도, 사귀는 동안 잘 만났더라도 끝이 더러우면 그 만남은 좋은 기억으로 남지 못하잖아. 처음도 중요하지만 끝이 더 중요한 듯.",
+      "excerpt": "나솔은 후반부 행실이 중요한듯",
+      "author": "!*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94%EC%9D%80-%ED%9B%84%EB%B0%98%EB%B6%80-%ED%96%89%EC%8B%A4%EC%9D%B4-%EC%A4%91%EC%9A%94%ED%95%9C%EB%93%AF-1yxb1t5u#465246557",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-13T22:07:22+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T13:07:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2403151,7 +2403229,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T22:04:23+09:00"
+      "slowAt": "2026-12-13T22:07:22+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2438886,7 +2438964,8 @@
         "6772872",
         "6772880",
         "6772885",
-        "6772890"
+        "6772890",
+        "6772891"
       ]
     },
     "blind": {
