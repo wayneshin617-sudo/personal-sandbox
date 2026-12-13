@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T23:28:38+00:00",
+  "updatedAt": "2026-12-13T23:30:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2415903,6 +2415903,44 @@
       "firstSeenAt": "2026-12-13T23:28:38+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 219748,
+      "source": "qoo",
+      "externalId": "4435943229",
+      "title": "나솔알못인데 본방이랑 방송올라온거랑 원래 편집 많이돼?",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4435943229",
+      "postedLabel": "08:28",
+      "postedAt": "2026-12-14T08:28:00+09:00",
+      "views": 4,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T23:30:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219749,
+      "source": "dc",
+      "externalId": "6773217",
+      "title": "한국에서.",
+      "excerpt": "",
+      "author": "경기",
+      "company": "",
+      "ip": "217.119",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773217&page=1",
+      "postedLabel": "08:29",
+      "postedAt": "2026-12-14T08:29:45+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T23:30:34+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2416015,7 +2416053,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-14T08:26:22+09:00"
+      "slowAt": "2026-12-14T08:30:19+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2451985,7 +2452023,8 @@
         "6773198",
         "6773200",
         "6773201",
-        "6773215"
+        "6773215",
+        "6773216"
       ]
     },
     "blind": {
@@ -2474221,7 +2474260,8 @@
         "4435504671",
         "4435650332",
         "4435702966",
-        "4435744452"
+        "4435744452",
+        "4435943229"
       ]
     },
     "keep": "v2",
