@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T04:54:19+00:00",
+  "updatedAt": "2026-12-13T04:55:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2377701,6 +2377701,45 @@
       "firstSeenAt": "2026-12-13T04:54:19+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 217797,
+      "source": "dc",
+      "externalId": "6772203",
+      "title": "고물상은 그냥 도태되시길...",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772203&page=1",
+      "postedLabel": "13:55",
+      "postedAt": "2026-12-13T13:55:07+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T04:55:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217798,
+      "source": "dc",
+      "externalId": "cmt-11109870",
+      "title": "자산 100억인데 경차타는데 넌 뭐임? - dc App",
+      "excerpt": "레슬러 꺼드럭 거리는거 ㅈㄴ나 어이없네ㅋㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772202&page=1#cmt_11109870",
+      "postedLabel": "12.13 13:55:20",
+      "postedAt": "2026-12-13T13:55:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T04:55:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2377813,7 +2377852,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-13T13:52:28+09:00"
+      "slowAt": "2026-12-13T13:55:29+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2413311,7 +2413350,8 @@
         "6772194",
         "6772195",
         "6772196",
-        "6772197"
+        "6772197",
+        "6772202"
       ]
     },
     "blind": {
