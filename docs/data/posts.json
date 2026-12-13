@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T13:54:54+00:00",
+  "updatedAt": "2026-12-13T13:56:56+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2405195,6 +2405195,83 @@
       "firstSeenAt": "2026-12-13T13:54:54+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 219202,
+      "source": "dc",
+      "externalId": "6772956",
+      "title": "순경 얼른 결혼 했으면 좋겠다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772956&page=1",
+      "postedLabel": "22:55",
+      "postedAt": "2026-12-13T22:55:50+09:00",
+      "views": 10,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-13T13:56:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219203,
+      "source": "dc",
+      "externalId": "6772957",
+      "title": "역시 보법이 다르네",
+      "excerpt": "",
+      "author": "O0",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772957&page=1",
+      "postedLabel": "22:56",
+      "postedAt": "2026-12-13T22:56:01+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T13:56:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219204,
+      "source": "dc",
+      "externalId": "6772958",
+      "title": "경순도 불쌍하긴 하다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772958&page=1",
+      "postedLabel": "22:56",
+      "postedAt": "2026-12-13T22:56:16+09:00",
+      "views": 7,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T13:56:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219205,
+      "source": "dc",
+      "externalId": "cmt-11111272",
+      "title": "좌석에 굴껍데기 놓으면 될듯",
+      "excerpt": "순경 얼른 결혼 했으면 좋겠다",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772956&page=1#cmt_11111272",
+      "postedLabel": "12.13 22:56:29",
+      "postedAt": "2026-12-13T22:56:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T13:56:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2405380,7 +2405457,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T22:53:34+09:00"
+      "slowAt": "2026-12-13T22:56:39+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2441147,7 +2441224,8 @@
         "6772942",
         "6772943",
         "6772946",
-        "6772954"
+        "6772954",
+        "6772956"
       ]
     },
     "blind": {
