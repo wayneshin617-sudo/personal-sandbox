@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T08:46:54+00:00",
+  "updatedAt": "2026-12-13T08:48:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2389735,6 +2389735,102 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T08:46:54+00:00",
       "isSeed": false
+    },
+    {
+      "id": 218411,
+      "source": "dc",
+      "externalId": "6772486",
+      "title": "인터뷰 나츠키 갑시다요",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.144",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772486&page=1",
+      "postedLabel": "17:47",
+      "postedAt": "2026-12-13T17:47:02+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T08:48:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 218412,
+      "source": "dc",
+      "externalId": "6772487",
+      "title": "34기 현숙은 이쁜지 몰겠던데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772487&page=1",
+      "postedLabel": "17:47",
+      "postedAt": "2026-12-13T17:47:03+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T08:48:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 218413,
+      "source": "dc",
+      "externalId": "6772488",
+      "title": "34기 나솔모임 참가자 예측",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772488&page=1",
+      "postedLabel": "17:47",
+      "postedAt": "2026-12-13T17:47:17+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T08:48:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 218414,
+      "source": "dc",
+      "externalId": "cmt-11110476",
+      "title": "봉은사 절이잖아 절 같이 갔나?",
+      "excerpt": "먹신 영수도 강남에서 나고 자란거냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772485&page=1#cmt_11110476",
+      "postedLabel": "12.13 17:47:44",
+      "postedAt": "2026-12-13T17:47:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T08:48:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 218415,
+      "source": "dc",
+      "externalId": "6772489",
+      "title": "34순자가 젤 예뻐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772489&page=1",
+      "postedLabel": "17:47",
+      "postedAt": "2026-12-13T17:47:57+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T08:48:17+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2389920,7 +2390016,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T17:45:21+09:00"
+      "slowAt": "2026-12-13T17:47:59+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2425471,7 +2425567,8 @@
         "6772460",
         "6772464",
         "6772473",
-        "6772482"
+        "6772482",
+        "6772485"
       ]
     },
     "blind": {
