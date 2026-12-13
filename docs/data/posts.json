@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T13:46:39+00:00",
+  "updatedAt": "2026-12-13T13:47:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2404746,6 +2404746,64 @@
       "firstSeenAt": "2026-12-13T13:46:39+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 219179,
+      "source": "dc",
+      "externalId": "6772941",
+      "title": "퐤강이 광고 찍게 만들어준 모쏠 조지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772941&page=1",
+      "postedLabel": "22:46",
+      "postedAt": "2026-12-13T22:46:44+09:00",
+      "views": 7,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T13:47:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219180,
+      "source": "dc",
+      "externalId": "6772942",
+      "title": "순까단은 누구보다 경수의 프로포즈를 지지합니다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772942&page=1",
+      "postedLabel": "22:46",
+      "postedAt": "2026-12-13T22:46:53+09:00",
+      "views": 6,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T13:47:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219181,
+      "source": "dc",
+      "externalId": "cmt-11111244",
+      "title": "내가 누군가의다리에 걸려 넘어진거같은데...동정..",
+      "excerpt": "순자는 영숙 뒷담함 영숙은 뒷담안함",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772940&page=1#cmt_11111244",
+      "postedLabel": "12.13 22:47:10",
+      "postedAt": "2026-12-13T22:47:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T13:47:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2404931,7 +2404989,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T22:44:17+09:00"
+      "slowAt": "2026-12-13T22:47:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2440692,7 +2440750,8 @@
         "6772932",
         "6772933",
         "6772937",
-        "6772939"
+        "6772939",
+        "6772940"
       ]
     },
     "blind": {
