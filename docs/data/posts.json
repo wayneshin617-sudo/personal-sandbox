@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T15:31:55+00:00",
+  "updatedAt": "2026-12-13T15:33:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2408843,6 +2408843,46 @@
       "firstSeenAt": "2026-12-13T15:31:55+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 219388,
+      "source": "dc",
+      "externalId": "cmt-11111241",
+      "title": "뭐만 하면 국가가 나서야한다는 좌빨스런 개소리",
+      "excerpt": "여성의 자궁을 국가가 소유하고 관리하도록 해야한다",
+      "author": "놋떼",
+      "company": "",
+      "ip": "59.9",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772926&page=2#cmt_11111241",
+      "postedLabel": "12.13 22:45:26",
+      "postedAt": "2026-12-13T22:45:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T15:33:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219389,
+      "source": "dc",
+      "externalId": "cmt-11111490",
+      "title": "진심도 좋은데 안되는건 안되는건데 영자는 자신을 먼저 사랑해야 함",
+      "excerpt": "영자 마지막 선택때 진짜 찡하더라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773040&page=1#cmt_11111490",
+      "postedLabel": "12.14 00:33:05",
+      "postedAt": "2026-12-14T00:33:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T15:33:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2409028,7 +2409068,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T00:30:01+09:00"
+      "slowAt": "2026-12-14T00:33:15+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2444791,6 +2444831,7 @@
         "6772918",
         "6772919",
         "6772921",
+        "6772926",
         "6772927",
         "6772928",
         "6772932",
