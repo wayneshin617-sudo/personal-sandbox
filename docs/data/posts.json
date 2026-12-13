@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T12:01:12+00:00",
+  "updatedAt": "2026-12-13T12:02:27+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2399170,6 +2399170,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T12:01:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 218894,
+      "source": "dc",
+      "externalId": "cmt-11111021",
+      "title": "왕따의추억",
+      "excerpt": "반박불가) 범죄자는 범죄현장에 다시 나타난다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772798&page=1#cmt_11111021",
+      "postedLabel": "12.13 21:01:33",
+      "postedAt": "2026-12-13T21:01:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T12:02:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2434897,6 +2434917,7 @@
         "6772386",
         "6772388",
         "6772389",
+        "6772390",
         "6772394",
         "6772397",
         "6772398",
@@ -2435036,7 +2435057,8 @@
         "6772777",
         "6772783",
         "6772791",
-        "6772793"
+        "6772793",
+        "6772798"
       ]
     },
     "blind": {
