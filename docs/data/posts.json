@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T07:31:01+00:00",
+  "updatedAt": "2026-12-13T07:32:27+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2385380,6 +2385380,85 @@
       "comments": 1,
       "firstSeenAt": "2026-12-13T07:31:01+00:00",
       "isSeed": false
+    },
+    {
+      "id": 218188,
+      "source": "qoo",
+      "externalId": "cmt-4435512843",
+      "title": "@2 31기 여론 반전시키려고 엄청 노력하더라 사실 순자 경수가 빌런이고 옥순은 피해자다 정희 영자 전부 피해봤다 이걸로 ㅋㅋㅋㅋ 근데 되겠냐고",
+      "excerpt": "새기수 나오면 전기수 까맣게 잊는 사람 또 있음?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4435245190#4435512843",
+      "postedLabel": "",
+      "postedAt": "2026-12-13T15:31:05+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T07:32:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 218189,
+      "source": "dc",
+      "externalId": "cmt-11110201",
+      "title": "ㅋㅋㅋㅋ",
+      "excerpt": "28공구영숙줌 낼부터 또봐야하는거야?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772242&page=3#cmt_11110201",
+      "postedLabel": "12.13 16:25:31",
+      "postedAt": "2026-12-13T16:25:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T07:32:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 218190,
+      "source": "dc",
+      "externalId": "6772355",
+      "title": "올파포 34평 24.5억 급매 당일 거래완료를 보며 드는 생각",
+      "excerpt": "",
+      "author": "JOAT",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772355&page=1",
+      "postedLabel": "16:31",
+      "postedAt": "2026-12-13T16:31:38+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T07:32:27+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 218191,
+      "source": "blind",
+      "externalId": "cmt-465202104",
+      "title": "그 사람 한평생을 최선을 다해 살아 오신 분인데 단지 외모 때문에 그렇게 까지 비하할건 아닌거 같아",
+      "excerpt": "변리사 광수가 조건 좋아도 싫은 외모야?",
+      "author": "!********* 작성자",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%B3%80%EB%A6%AC%EC%82%AC-%EA%B4%91%EC%88%98%EA%B0%80-%EC%A1%B0%EA%B1%B4-%EC%A2%8B%EC%95%84%EB%8F%84-%EC%8B%AB%EC%9D%80-%EC%99%B8%EB%AA%A8%EC%95%BC-ty5ndhtw#465202104",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-13T16:32:09+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T07:32:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2385565,7 +2385644,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T16:29:13+09:00"
+      "slowAt": "2026-12-13T16:32:09+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2421034,6 +2421113,7 @@
         "6772235",
         "6772238",
         "6772241",
+        "6772242",
         "6772244",
         "6772245",
         "6772246",
