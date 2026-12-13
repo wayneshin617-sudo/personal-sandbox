@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T14:05:09+00:00",
+  "updatedAt": "2026-12-13T14:06:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2405486,6 +2405486,26 @@
       "firstSeenAt": "2026-12-13T14:05:09+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 219217,
+      "source": "dc",
+      "externalId": "cmt-11111300",
+      "title": "이름만오마카세 그냥 가격만비싼모듬인데 심지어 8만원 더 눈탱이침",
+      "excerpt": "망도 작약 고깃집 사장 양심리스더라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772964&page=1#cmt_11111300",
+      "postedLabel": "12.13 23:04:53",
+      "postedAt": "2026-12-13T23:04:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T14:06:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2405671,7 +2405691,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T23:02:48+09:00"
+      "slowAt": "2026-12-13T23:05:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2441440,7 +2441460,8 @@
         "6772946",
         "6772954",
         "6772956",
-        "6772960"
+        "6772960",
+        "6772964"
       ]
     },
     "blind": {
