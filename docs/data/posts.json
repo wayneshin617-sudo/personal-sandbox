@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T02:07:41+00:00",
+  "updatedAt": "2026-12-13T02:09:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2369827,6 +2369827,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T02:07:41+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217396,
+      "source": "dc",
+      "externalId": "6772044",
+      "title": "상철이 진주드립은 볼때마다 터짐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772044&page=1",
+      "postedLabel": "11:07",
+      "postedAt": "2026-12-13T11:07:58+09:00",
+      "views": 23,
+      "recommends": 1,
+      "comments": 2,
+      "firstSeenAt": "2026-12-13T02:09:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217397,
+      "source": "dc",
+      "externalId": "cmt-11109436",
+      "title": "새벽감성이 영자랑 맞을지도ㅋㅋ",
+      "excerpt": "상철이 진주드립은 볼때마다 터짐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772044&page=1#cmt_11109436",
+      "postedLabel": "12.13 11:08:47",
+      "postedAt": "2026-12-13T11:08:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T02:09:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217398,
+      "source": "dc",
+      "externalId": "cmt-11109440",
+      "title": "라방서도 미련뚝뚝이던데",
+      "excerpt": "상철이 진주드립은 볼때마다 터짐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.152",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772044&page=1#cmt_11109440",
+      "postedLabel": "12.13 11:08:54",
+      "postedAt": "2026-12-13T11:08:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T02:09:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2370012,7 +2370071,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T11:05:30+09:00"
+      "slowAt": "2026-12-13T11:09:15+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2405348,7 +2405407,8 @@
         "6772032",
         "6772039",
         "6772040",
-        "6772041"
+        "6772041",
+        "6772044"
       ]
     },
     "blind": {
