@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T17:19:41+00:00",
+  "updatedAt": "2026-12-13T17:21:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2412427,6 +2412427,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T17:19:41+00:00",
       "isSeed": false
+    },
+    {
+      "id": 219570,
+      "source": "dc",
+      "externalId": "cmt-11111677",
+      "title": "진짜 어쩜 일본에서 끝내주는 인연을 만나거가 글치않아도 최소한 글쓴이 말마따나 그런 엄청난 인기 누리겠다 ㅋ",
+      "excerpt": "영호 한남입장에서 부러운게 뭐냐면",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773116&page=1#cmt_11111677",
+      "postedLabel": "12.14 02:20:30",
+      "postedAt": "2026-12-14T02:20:30+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T17:21:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219571,
+      "source": "dc",
+      "externalId": "6773117",
+      "title": "쥬베룩모임 빠진거 죄다 의료계 종사자네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773117&page=1",
+      "postedLabel": "02:20",
+      "postedAt": "2026-12-14T02:20:39+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T17:21:18+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2412612,7 +2412651,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T02:17:47+09:00"
+      "slowAt": "2026-12-14T02:21:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2448408,6 +2448447,7 @@
         "6772980",
         "6772981",
         "6772983",
+        "6772984",
         "6772985",
         "6772987",
         "6772990",
