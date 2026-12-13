@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T05:27:01+00:00",
+  "updatedAt": "2026-12-13T05:29:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2379565,6 +2379565,83 @@
       "firstSeenAt": "2026-12-13T05:27:01+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 217892,
+      "source": "dc",
+      "externalId": "6772239",
+      "title": "초창기 의전은 개나소나 들어가기도 함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772239&page=1",
+      "postedLabel": "14:26",
+      "postedAt": "2026-12-13T14:26:48+09:00",
+      "views": 12,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:29:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217893,
+      "source": "dc",
+      "externalId": "6772240",
+      "title": "여신영자",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772240&page=1",
+      "postedLabel": "14:26",
+      "postedAt": "2026-12-13T14:26:58+09:00",
+      "views": 21,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:29:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217894,
+      "source": "dc",
+      "externalId": "6772241",
+      "title": "오늘도 매일 순자 인신공격, 욕하는 순까녀 발라버렸습니다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772241&page=1",
+      "postedLabel": "14:28",
+      "postedAt": "2026-12-13T14:28:36+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:29:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217895,
+      "source": "dc",
+      "externalId": "cmt-11109965",
+      "title": "나도 내년에 세금만 5억 내게 생김... 아파트 보유세도 이제 감당해야해서 힘들다. 요즘은 연봉 20억은 벌어야 돈 걱정 없이 사는 시대인듯",
+      "excerpt": "씨발.... 현타 존나 오는게",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772238&page=1#cmt_11109965",
+      "postedLabel": "12.13 14:28:37",
+      "postedAt": "2026-12-13T14:28:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:29:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2379750,7 +2379827,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T14:24:45+09:00"
+      "slowAt": "2026-12-13T14:28:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2415195,7 +2415272,8 @@
         "6772229",
         "6772232",
         "6772233",
-        "6772235"
+        "6772235",
+        "6772238"
       ]
     },
     "blind": {
