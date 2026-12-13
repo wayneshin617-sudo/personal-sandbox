@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T05:31:40+00:00",
+  "updatedAt": "2026-12-13T05:32:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2379821,6 +2379821,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T05:31:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217905,
+      "source": "dc",
+      "externalId": "cmt-11109849",
+      "title": "뭐하는 인간이기에 이런 멍청한 생각을 할까",
+      "excerpt": "한준호 장관임명 동의하면 개추",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "110.14",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772177&page=2#cmt_11109849",
+      "postedLabel": "12.13 13:44:54",
+      "postedAt": "2026-12-13T13:44:54+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:32:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217906,
+      "source": "dc",
+      "externalId": "cmt-11109858",
+      "title": "죄명이",
+      "excerpt": "한준호 장관임명 동의하면 개추",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "211.48",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772177&page=2#cmt_11109858",
+      "postedLabel": "12.13 13:49:22",
+      "postedAt": "2026-12-13T13:49:22+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:32:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217907,
+      "source": "dc",
+      "externalId": "cmt-11109971",
+      "title": "삼성하닉은 생산직도 많이 받는데 그들도 공부 잘한거냐? 아깝긴 하겠지만 꼬우면 그만두고 재벌되든가 하층민 되든다 - dc App",
+      "excerpt": "씨발.... 현타 존나 오는게",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772238&page=1#cmt_11109971",
+      "postedLabel": "12.13 14:31:43",
+      "postedAt": "2026-12-13T14:31:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:32:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217908,
+      "source": "dc",
+      "externalId": "6772243",
+      "title": "88년생 독거노인인데 식사 이렇게 하는데 어떤거같음????",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772243&page=1",
+      "postedLabel": "14:32",
+      "postedAt": "2026-12-13T14:32:08+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:32:40+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2380006,7 +2380085,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T14:28:54+09:00"
+      "slowAt": "2026-12-13T14:32:22+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2415434,6 +2415513,7 @@
         "6772172",
         "6772174",
         "6772176",
+        "6772177",
         "6772180",
         "6772181",
         "6772185",
