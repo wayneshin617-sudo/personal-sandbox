@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T22:29:23+00:00",
+  "updatedAt": "2026-12-13T22:31:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2415280,6 +2415280,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T22:29:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 219716,
+      "source": "dc",
+      "externalId": "cmt-11111812",
+      "title": "의료정보 해킹하면 아빠 금방 찾겠다",
+      "excerpt": "필리핀 무비자 입국하면 코피노들 많이 들어오겠네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773191&page=1#cmt_11111812",
+      "postedLabel": "12.14 07:29:41",
+      "postedAt": "2026-12-14T07:29:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T22:31:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2415465,7 +2415485,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T07:27:35+09:00"
+      "slowAt": "2026-12-14T07:30:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2451350,7 +2451370,8 @@
         "6773169",
         "6773171",
         "6773174",
-        "6773175"
+        "6773175",
+        "6773191"
       ]
     },
     "blind": {
