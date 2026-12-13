@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T03:04:35+00:00",
+  "updatedAt": "2026-12-13T03:05:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2371999,6 +2371999,86 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T03:04:35+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217507,
+      "source": "qoo",
+      "externalId": "cmt-4435365941",
+      "title": "심리대화만 봄",
+      "excerpt": "얘드라 너넨 나솔리뷰도 찾아봐?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4435310211#4435365941",
+      "postedLabel": "",
+      "postedAt": "2026-12-13T11:05:41+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T03:05:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217508,
+      "source": "dc",
+      "externalId": "cmt-11109481",
+      "title": "다 편집의 힘이다 초반에 욕먹게한거부터 후반에 이미지 회복시킨거",
+      "excerpt": "34기 근데 웃기긴함",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "118.219",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772041&page=2#cmt_11109481",
+      "postedLabel": "12.13 11:20:40",
+      "postedAt": "2026-12-13T11:20:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T03:05:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217509,
+      "source": "dc",
+      "externalId": "cmt-11109582",
+      "title": "라미협찬 받고 글 3개 올린게 공무원은 금지행위임",
+      "excerpt": "블라에서 영철 면직했다는 댓글들은 뭐임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772099&page=1#cmt_11109582",
+      "postedLabel": "12.13 12:05:04",
+      "postedAt": "2026-12-13T12:05:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T03:05:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217510,
+      "source": "blind",
+      "externalId": "cmt-465178577",
+      "title": "ㅇㅇ그냥 소프트렌즈랑 똑같아 착용감은",
+      "excerpt": "여자들아",
+      "author": "O*****",
+      "company": "스타트업",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%97%AC%EC%9E%90%EB%93%A4%EC%95%84-r52sqsva#465178577",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-13T12:05:31+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T03:05:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2407548,7 +2407628,8 @@
         "6772074",
         "6772087",
         "6772092",
-        "6772096"
+        "6772096",
+        "6772099"
       ]
     },
     "blind": {
