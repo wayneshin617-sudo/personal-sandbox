@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T08:44:23+00:00",
+  "updatedAt": "2026-12-13T08:45:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2389677,6 +2389677,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T08:44:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 218408,
+      "source": "dc",
+      "externalId": "cmt-11110470",
+      "title": "자업자득",
+      "excerpt": "경수도 연말모임 존나 나가고 싶어 할텐데 ㅜ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772482&page=1#cmt_11110470",
+      "postedLabel": "12.13 17:44:33",
+      "postedAt": "2026-12-13T17:44:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T08:45:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2389862,7 +2389882,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T17:42:50+09:00"
+      "slowAt": "2026-12-13T17:45:21+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2425412,7 +2425432,8 @@
         "6772458",
         "6772460",
         "6772464",
-        "6772473"
+        "6772473",
+        "6772482"
       ]
     },
     "blind": {
