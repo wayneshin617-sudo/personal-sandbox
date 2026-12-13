@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T19:52:09+00:00",
+  "updatedAt": "2026-12-13T19:53:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2414600,6 +2414600,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T19:52:09+00:00",
       "isSeed": false
+    },
+    {
+      "id": 219681,
+      "source": "dc",
+      "externalId": "cmt-11111754",
+      "title": "부끄러움은 나의 몫인가",
+      "excerpt": "문신순자도 얼빠라서 답없음",
+      "author": "ㅇㅇㅇㅇ",
+      "company": "",
+      "ip": "211.107",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773155&page=1#cmt_11111754",
+      "postedLabel": "12.14 04:18:09",
+      "postedAt": "2026-12-14T04:18:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T19:53:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2450660,6 +2450680,7 @@
         "6773148",
         "6773149",
         "6773153",
+        "6773155",
         "6773158",
         "6773162"
       ]
