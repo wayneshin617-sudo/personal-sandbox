@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T12:45:55+00:00",
+  "updatedAt": "2026-12-13T12:47:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2401788,6 +2401788,45 @@
       "firstSeenAt": "2026-12-13T12:45:55+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 219028,
+      "source": "dc",
+      "externalId": "6772868",
+      "title": "성탄 이브 때 경수가 이걸 극복해야 할텐데 과연",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772868&page=1",
+      "postedLabel": "21:46",
+      "postedAt": "2026-12-13T21:46:04+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T12:47:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219029,
+      "source": "dc",
+      "externalId": "cmt-11111133",
+      "title": "촬영지 간거보면 둘이 똑같음",
+      "excerpt": "나솔역대최대 미스테리는 경수의선택",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772865&page=1#cmt_11111133",
+      "postedLabel": "12.13 21:46:20",
+      "postedAt": "2026-12-13T21:46:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T12:47:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2401973,7 +2402012,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T21:43:56+09:00"
+      "slowAt": "2026-12-13T21:47:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2437696,7 +2437735,8 @@
         "6772849",
         "6772855",
         "6772859",
-        "6772862"
+        "6772862",
+        "6772865"
       ]
     },
     "blind": {
