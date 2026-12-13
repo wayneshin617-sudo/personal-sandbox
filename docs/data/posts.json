@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T16:38:08+00:00",
+  "updatedAt": "2026-12-13T16:39:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2410730,6 +2410730,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T16:38:08+00:00",
       "isSeed": false
+    },
+    {
+      "id": 219484,
+      "source": "dc",
+      "externalId": "cmt-11111608",
+      "title": "창순이랑 17영식 봐라 신은 다 주지 않는듯",
+      "excerpt": "34 영호 왕이 있어야 잼있는데 영호 자체는 노잼이야",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773085&page=1#cmt_11111608",
+      "postedLabel": "12.14 01:38:51",
+      "postedAt": "2026-12-14T01:38:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T16:39:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2410915,7 +2410935,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T01:35:36+09:00"
+      "slowAt": "2026-12-14T01:38:52+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2446747,7 +2446767,8 @@
         "6773075",
         "6773077",
         "6773079",
-        "6773082"
+        "6773082",
+        "6773085"
       ]
     },
     "blind": {
