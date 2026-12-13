@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T12:39:11+00:00",
+  "updatedAt": "2026-12-13T12:40:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2401456,6 +2401456,84 @@
       "firstSeenAt": "2026-12-13T12:39:11+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 219011,
+      "source": "blind",
+      "externalId": "cmt-465242159",
+      "title": "축구도 후반전에 선전하는게 중요하고 방송 연말 시상식도 하반기 히트쳐야 상받음",
+      "excerpt": "나솔은 후반부 행실이 중요한듯",
+      "author": "i********",
+      "company": "한국전력공사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94%EC%9D%80-%ED%9B%84%EB%B0%98%EB%B6%80-%ED%96%89%EC%8B%A4%EC%9D%B4-%EC%A4%91%EC%9A%94%ED%95%9C%EB%93%AF-1yxb1t5u#465242159",
+      "postedLabel": "2분",
+      "postedAt": "2026-12-13T21:38:32+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T12:40:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219012,
+      "source": "dc",
+      "externalId": "6772859",
+      "title": "이거봐 경수가 시외운거랑 지랑 뭔상관이냐고 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772859&page=1",
+      "postedLabel": "21:38",
+      "postedAt": "2026-12-13T21:38:56+09:00",
+      "views": 26,
+      "recommends": 5,
+      "comments": 1,
+      "firstSeenAt": "2026-12-13T12:40:49+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219013,
+      "source": "dc",
+      "externalId": "6772860",
+      "title": "ㅋㅋㅋ 순천지들 화력 떨어지니까 다시 불태우려고 가는거지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772860&page=1",
+      "postedLabel": "21:39",
+      "postedAt": "2026-12-13T21:39:28+09:00",
+      "views": 9,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T12:40:49+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219014,
+      "source": "dc",
+      "externalId": "cmt-11111125",
+      "title": "저때도 부담 오지게 줬지 ㅋㅋ 누가보면 옆에서 컨닝페이퍼라도 준줄 알겠음",
+      "excerpt": "이거봐 경수가 시외운거랑 지랑 뭔상관이냐고 ㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772859&page=1#cmt_11111125",
+      "postedLabel": "12.13 21:40:21",
+      "postedAt": "2026-12-13T21:40:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T12:40:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2401641,7 +2401719,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T21:36:41+09:00"
+      "slowAt": "2026-12-13T21:40:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2437361,7 +2437439,8 @@
         "6772843",
         "6772845",
         "6772849",
-        "6772855"
+        "6772855",
+        "6772859"
       ]
     },
     "blind": {
