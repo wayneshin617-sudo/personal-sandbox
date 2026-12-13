@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T04:36:44+00:00",
+  "updatedAt": "2026-12-13T04:38:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2376502,6 +2376502,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T04:36:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217736,
+      "source": "dc",
+      "externalId": "6772184",
+      "title": "영철이 3년전이 지금보다 괜찮은데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772184&page=1",
+      "postedLabel": "13:36",
+      "postedAt": "2026-12-13T13:36:52+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T04:38:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217737,
+      "source": "dc",
+      "externalId": "6772185",
+      "title": "요즘은 도쿄 사는 남자들이 인기임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772185&page=1",
+      "postedLabel": "13:37",
+      "postedAt": "2026-12-13T13:37:06+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-13T04:38:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217738,
+      "source": "dc",
+      "externalId": "6772186",
+      "title": "34 현숙이 현명한거야",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772186&page=1",
+      "postedLabel": "13:37",
+      "postedAt": "2026-12-13T13:37:42+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T04:38:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217739,
+      "source": "dc",
+      "externalId": "cmt-11109822",
+      "title": "그래",
+      "excerpt": "요즘은 도쿄 사는 남자들이 인기임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772185&page=1#cmt_11109822",
+      "postedLabel": "12.13 13:37:54",
+      "postedAt": "2026-12-13T13:37:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T04:38:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2376614,7 +2376691,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-13T13:35:00+09:00"
+      "slowAt": "2026-12-13T13:37:56+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2412102,7 +2412179,8 @@
         "6772172",
         "6772174",
         "6772180",
-        "6772181"
+        "6772181",
+        "6772185"
       ]
     },
     "blind": {
