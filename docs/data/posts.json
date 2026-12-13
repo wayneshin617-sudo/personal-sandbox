@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T03:01:06+00:00",
+  "updatedAt": "2026-12-13T03:02:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2371723,6 +2371723,45 @@
       "firstSeenAt": "2026-12-13T03:01:06+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 217493,
+      "source": "dc",
+      "externalId": "cmt-11109569",
+      "title": "ㅇㅇ 특히 남자는 나이가 적든 많든 여자 외모만 봄",
+      "excerpt": "외모가 제일 중요한 것 같아",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "14.50",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772096&page=1#cmt_11109569",
+      "postedLabel": "12.13 12:00:55",
+      "postedAt": "2026-12-13T12:00:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T03:02:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217494,
+      "source": "dc",
+      "externalId": "6772098",
+      "title": "나솔로 인플루언서 되려는게 젤 웃긴짓임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.140",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772098&page=1",
+      "postedLabel": "12:01",
+      "postedAt": "2026-12-13T12:01:40+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T03:02:21+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2407271,7 +2407310,8 @@
         "6772073",
         "6772074",
         "6772087",
-        "6772092"
+        "6772092",
+        "6772096"
       ]
     },
     "blind": {
