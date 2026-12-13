@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T13:25:03+00:00",
+  "updatedAt": "2026-12-13T13:27:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2403985,6 +2403985,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T13:25:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 219140,
+      "source": "dc",
+      "externalId": "cmt-11110957",
+      "title": "피해호소인 ㅋㅋㅋ",
+      "excerpt": "a4들고 대국민한테 너무 힘들었다고 호소하지 않았어?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772737&page=4#cmt_11110957",
+      "postedLabel": "12.13 20:27:23",
+      "postedAt": "2026-12-13T20:27:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T13:27:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219141,
+      "source": "qoo",
+      "externalId": "cmt-4435721453",
+      "title": "@2 같은 기수들 모임이 많았을듯",
+      "excerpt": "영식영숙은 나가서 따로 만나긴했어??",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4435465466#4435721453",
+      "postedLabel": "",
+      "postedAt": "2026-12-13T21:26:29+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T13:27:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219142,
+      "source": "dc",
+      "externalId": "6772918",
+      "title": "검스 여자",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "115.140",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772918&page=1",
+      "postedLabel": "22:25",
+      "postedAt": "2026-12-13T22:25:59+09:00",
+      "views": 14,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-13T13:27:08+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2439859,6 +2439918,7 @@
         "6772730",
         "6772732",
         "6772735",
+        "6772737",
         "6772740",
         "6772742",
         "6772744",
@@ -2439917,7 +2439977,8 @@
         "6772901",
         "6772908",
         "6772913",
-        "6772915"
+        "6772915",
+        "6772918"
       ]
     },
     "blind": {
