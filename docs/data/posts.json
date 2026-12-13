@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T11:55:17+00:00",
+  "updatedAt": "2026-12-13T11:56:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2398742,6 +2398742,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T11:55:17+00:00",
       "isSeed": false
+    },
+    {
+      "id": 218872,
+      "source": "dc",
+      "externalId": "cmt-11110739",
+      "title": "잘생김",
+      "excerpt": "경수 와꾸로는 못까지 잘생김",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772587&page=4#cmt_11110739",
+      "postedLabel": "12.13 19:17:08",
+      "postedAt": "2026-12-13T19:17:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T11:56:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 218873,
+      "source": "dc",
+      "externalId": "6772788",
+      "title": "31 얘기는 절대 안 끝날거다 ㅋㅋㅋ 근데 재밌는거 알려줘?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772788&page=1",
+      "postedLabel": "20:55",
+      "postedAt": "2026-12-13T20:55:37+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T11:56:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 218874,
+      "source": "dc",
+      "externalId": "6772789",
+      "title": "바다야~~~",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.221",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772789&page=1",
+      "postedLabel": "20:56",
+      "postedAt": "2026-12-13T20:56:08+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T11:56:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2398927,7 +2398985,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T20:52:46+09:00"
+      "slowAt": "2026-12-13T20:56:15+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2434551,6 +2434609,7 @@
         "6772581",
         "6772582",
         "6772585",
+        "6772587",
         "6772588",
         "6772590",
         "6772591",
@@ -2434602,7 +2434661,8 @@
         "6772755",
         "6772768",
         "6772774",
-        "6772777"
+        "6772777",
+        "6772783"
       ]
     },
     "blind": {
