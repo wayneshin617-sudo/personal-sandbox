@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T17:22:58+00:00",
+  "updatedAt": "2026-12-13T17:24:35+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2412545,6 +2412545,64 @@
       "firstSeenAt": "2026-12-13T17:22:58+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 219576,
+      "source": "dc",
+      "externalId": "6773119",
+      "title": "34현숙 까이는이유",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773119&page=1",
+      "postedLabel": "02:23",
+      "postedAt": "2026-12-14T02:23:00+09:00",
+      "views": 25,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-13T17:24:35+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219577,
+      "source": "dc",
+      "externalId": "6773120",
+      "title": "34 현숙이는 장거리 부담스러워 했지 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773120&page=1",
+      "postedLabel": "02:23",
+      "postedAt": "2026-12-14T02:23:41+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T17:24:35+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219578,
+      "source": "dc",
+      "externalId": "cmt-11111684",
+      "title": "뭐 그럴수도 있지 불안한 해외거주자 장거리 연애 자신이 없다는 거지 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "34현숙 까이는이유",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773119&page=1#cmt_11111684",
+      "postedLabel": "12.14 02:24:15",
+      "postedAt": "2026-12-14T02:24:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T17:24:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2412730,7 +2412788,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T02:21:02+09:00"
+      "slowAt": "2026-12-14T02:24:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2448581,7 +2448639,8 @@
         "6773101",
         "6773110",
         "6773116",
-        "6773118"
+        "6773118",
+        "6773119"
       ]
     },
     "blind": {
