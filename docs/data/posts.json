@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T00:46:10+00:00",
+  "updatedAt": "2026-12-13T00:47:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2367560,6 +2367560,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T00:46:10+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217280,
+      "source": "dc",
+      "externalId": "6771977",
+      "title": "34영식영숙 야스 투표",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771977&page=1",
+      "postedLabel": "09:46",
+      "postedAt": "2026-12-13T09:46:08+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T00:47:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217281,
+      "source": "dc",
+      "externalId": "cmt-11109265",
+      "title": "근데 팩트자나",
+      "excerpt": "영철이 뒷담까는거 ㅈㄴ 추접하긴했어",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771975&page=1#cmt_11109265",
+      "postedLabel": "12.13 09:47:14",
+      "postedAt": "2026-12-13T09:47:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T00:47:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2367745,7 +2367784,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T09:44:08+09:00"
+      "slowAt": "2026-12-13T09:47:37+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2403047,7 +2403086,8 @@
         "6771967",
         "6771969",
         "6771972",
-        "6771974"
+        "6771974",
+        "6771975"
       ]
     },
     "blind": {
