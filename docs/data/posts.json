@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T23:40:38+00:00",
+  "updatedAt": "2026-12-13T23:44:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2415961,6 +2415961,65 @@
       "firstSeenAt": "2026-12-13T23:40:38+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 219751,
+      "source": "dc",
+      "externalId": "cmt-11111870",
+      "title": "이런 고급 인재들이 또 몇기수가 더 지나가야 나올까 귀하디 귀하다",
+      "excerpt": "34 영호 현숙이 역대급에 가까운 이유",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773130&page=2#cmt_11111870",
+      "postedLabel": "12.14 08:22:27",
+      "postedAt": "2026-12-14T08:22:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T23:44:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219752,
+      "source": "dc",
+      "externalId": "6773221",
+      "title": "안경점 장사가 잘되진 않나 보네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773221&page=1",
+      "postedLabel": "08:43",
+      "postedAt": "2026-12-14T08:43:48+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-13T23:44:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219753,
+      "source": "dc",
+      "externalId": "cmt-11111906",
+      "title": "한번 사면 안사자나 안경은\\",
+      "excerpt": "안경점 장사가 잘되진 않나 보네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773221&page=1#cmt_11111906",
+      "postedLabel": "12.14 08:44:11",
+      "postedAt": "2026-12-14T08:44:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T23:44:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2416146,7 +2416205,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T08:40:20+09:00"
+      "slowAt": "2026-12-14T08:44:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2452045,7 +2452104,8 @@
         "6773201",
         "6773215",
         "6773216",
-        "6773218"
+        "6773218",
+        "6773221"
       ]
     },
     "blind": {
