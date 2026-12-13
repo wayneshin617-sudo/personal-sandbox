@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T08:58:23+00:00",
+  "updatedAt": "2026-12-13T08:59:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2390261,6 +2390261,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T08:58:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 218438,
+      "source": "dc",
+      "externalId": "cmt-11110505",
+      "title": "빠는건지 멕이는건지",
+      "excerpt": "솔직히 영호가 키얼굴연봉 다 영철이 이기는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772502&page=1#cmt_11110505",
+      "postedLabel": "12.13 17:58:50",
+      "postedAt": "2026-12-13T17:58:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T08:59:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 218439,
+      "source": "dc",
+      "externalId": "6772503",
+      "title": "40살 하정우 부인",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772503&page=1",
+      "postedLabel": "17:59",
+      "postedAt": "2026-12-13T17:59:04+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T08:59:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2390373,7 +2390412,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-13T17:56:49+09:00"
+      "slowAt": "2026-12-13T17:59:21+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2426004,7 +2426043,8 @@
         "6772485",
         "6772487",
         "6772493",
-        "6772500"
+        "6772500",
+        "6772502"
       ]
     },
     "blind": {
