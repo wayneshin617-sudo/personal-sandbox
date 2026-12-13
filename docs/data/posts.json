@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T09:47:37+00:00",
+  "updatedAt": "2026-12-13T09:49:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2392353,6 +2392353,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T09:47:37+00:00",
       "isSeed": false
+    },
+    {
+      "id": 218545,
+      "source": "dc",
+      "externalId": "cmt-11110555",
+      "title": "엥 둘이 아는 사이임?",
+      "excerpt": "여기도 얼굴에서 흙내 부내가 갈리네",
+      "author": "아가도리",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772493&page=2#cmt_11110555",
+      "postedLabel": "12.13 18:18:46",
+      "postedAt": "2026-12-13T18:18:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T09:49:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 218546,
+      "source": "dc",
+      "externalId": "6772577",
+      "title": "9영숙 내조 진짜 잘하는듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772577&page=1",
+      "postedLabel": "18:48",
+      "postedAt": "2026-12-13T18:48:47+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T09:49:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 218547,
+      "source": "dc",
+      "externalId": "cmt-11110634",
+      "title": "너무 심하다",
+      "excerpt": "34기 여출들 캐리커처 올라왓네 ㅋㅋ 겁나웃김",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772572&page=1#cmt_11110634",
+      "postedLabel": "12.13 18:48:47",
+      "postedAt": "2026-12-13T18:48:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T09:49:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2392465,7 +2392524,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-13T18:45:37+09:00"
+      "slowAt": "2026-12-13T18:49:04+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2428129,7 +2428188,8 @@
         "6772551",
         "6772561",
         "6772565",
-        "6772566"
+        "6772566",
+        "6772572"
       ]
     },
     "blind": {
