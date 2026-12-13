@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T05:19:09+00:00",
+  "updatedAt": "2026-12-13T05:21:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2379154,6 +2379154,84 @@
       "firstSeenAt": "2026-12-13T05:19:09+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 217871,
+      "source": "dc",
+      "externalId": "cmt-11109800",
+      "title": "옛날사진보니 숱많음",
+      "excerpt": "영호 가발 아닌거 맞나",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "116.126",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772165&page=2#cmt_11109800",
+      "postedLabel": "12.13 13:33:33",
+      "postedAt": "2026-12-13T13:33:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:21:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217872,
+      "source": "dc",
+      "externalId": "cmt-11109873",
+      "title": "가발이겠냐 ㅂㅅ아",
+      "excerpt": "영호 가발 아닌거 맞나",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772165&page=2#cmt_11109873",
+      "postedLabel": "12.13 13:56:06",
+      "postedAt": "2026-12-13T13:56:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:21:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217873,
+      "source": "qoo",
+      "externalId": "4435465466",
+      "title": "영식영숙은 나가서 따로 만나긴했어??",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4435465466",
+      "postedLabel": "14:19",
+      "postedAt": "2026-12-13T14:19:00+09:00",
+      "views": 7,
+      "recommends": null,
+      "comments": 1,
+      "firstSeenAt": "2026-12-13T05:21:05+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217874,
+      "source": "dc",
+      "externalId": "6772231",
+      "title": "35살까지 모솔이면 연애하기 틀렸다고 봐야하나",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "210.216",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772231&page=1",
+      "postedLabel": "14:19",
+      "postedAt": "2026-12-13T14:19:31+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T05:21:05+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2379339,7 +2379417,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T14:16:54+09:00"
+      "slowAt": "2026-12-13T14:20:51+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2414760,6 +2414838,7 @@
         "6772152",
         "6772154",
         "6772160",
+        "6772165",
         "6772169",
         "6772172",
         "6772174",
@@ -2436964,7 +2437043,8 @@
         "4435221530",
         "4435245190",
         "4435310211",
-        "4435429113"
+        "4435429113",
+        "4435465466"
       ]
     },
     "keep": "v2",
