@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T01:49:25+00:00",
+  "updatedAt": "2026-12-13T01:50:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2369261,6 +2369261,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T01:49:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217367,
+      "source": "qoo",
+      "externalId": "cmt-4435330962",
+      "title": "심리대화 보는데 이번에 자기가 영호순자 예측하다 틀렸더니 좀 폭주해서 웃기더라 ㅋㅋㅋ",
+      "excerpt": "얘드라 너넨 나솔리뷰도 찾아봐?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4435310211#4435330962",
+      "postedLabel": "",
+      "postedAt": "2026-12-13T09:50:13+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T01:50:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 217368,
+      "source": "dc",
+      "externalId": "cmt-11109380",
+      "title": "얘도 성형 티가 나긴 하지 ㅋㅋ",
+      "excerpt": "34옥순은 나이들면 징그러운 인상이 될 확률이 높음",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772028&page=1#cmt_11109380",
+      "postedLabel": "12.13 10:49:32",
+      "postedAt": "2026-12-13T10:49:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T01:50:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2369446,7 +2369486,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T10:47:35+09:00"
+      "slowAt": "2026-12-13T10:50:30+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2404774,7 +2404814,8 @@
         "6772020",
         "6772022",
         "6772023",
-        "6772025"
+        "6772025",
+        "6772028"
       ]
     },
     "blind": {
