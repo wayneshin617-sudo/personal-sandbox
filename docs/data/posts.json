@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T07:22:23+00:00",
+  "updatedAt": "2026-12-13T07:23:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2384937,6 +2384937,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T07:22:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 218165,
+      "source": "dc",
+      "externalId": "6772336",
+      "title": "나솔 나오면 라방전에 성형 시술같은거 연결해줘?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772336&page=1",
+      "postedLabel": "16:22",
+      "postedAt": "2026-12-13T16:22:18+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T07:23:49+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 218166,
+      "source": "dc",
+      "externalId": "cmt-11110195",
+      "title": "영철이가 주인공이지 갤만 봐도 온통 영철이 글 밖에 없노 관심 쩐다ㆍ",
+      "excerpt": "34기 영철 안나왔으면 폭망임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6772334&page=1#cmt_11110195",
+      "postedLabel": "12.13 16:23:26",
+      "postedAt": "2026-12-13T16:23:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T07:23:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2385122,7 +2385161,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T16:20:40+09:00"
+      "slowAt": "2026-12-13T16:23:31+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2420626,7 +2420665,8 @@
         "6772321",
         "6772327",
         "6772328",
-        "6772331"
+        "6772331",
+        "6772334"
       ]
     },
     "blind": {
