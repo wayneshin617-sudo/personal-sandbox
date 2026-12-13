@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-13T01:14:32+00:00",
+  "updatedAt": "2026-12-13T01:17:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2368163,6 +2368163,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-13T01:14:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 217311,
+      "source": "dc",
+      "externalId": "6771997",
+      "title": "34기 후유증 은근 쎄네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771997&page=1",
+      "postedLabel": "10:16",
+      "postedAt": "2026-12-13T10:16:02+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-13T01:17:19+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217312,
+      "source": "dc",
+      "externalId": "6771998",
+      "title": "영철이 라미를 저렇게 잔뜩 할거면",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771998&page=1",
+      "postedLabel": "10:16",
+      "postedAt": "2026-12-13T10:16:17+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T01:17:19+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217313,
+      "source": "dc",
+      "externalId": "6771999",
+      "title": "영자는 자연산 영숙은 수술코",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771999&page=1",
+      "postedLabel": "10:16",
+      "postedAt": "2026-12-13T10:16:41+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T01:17:19+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 217314,
+      "source": "dc",
+      "externalId": "cmt-11109312",
+      "title": "별로 빨리 35 시작 했으면 좋겠다",
+      "excerpt": "34기 후유증 은근 쎄네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "119.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6771997&page=1#cmt_11109312",
+      "postedLabel": "12.13 10:16:54",
+      "postedAt": "2026-12-13T10:16:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-13T01:17:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2368348,7 +2368425,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-13T10:14:14+09:00"
+      "slowAt": "2026-12-13T10:17:00+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2403659,7 +2403736,8 @@
         "6771984",
         "6771988",
         "6771991",
-        "6771993"
+        "6771993",
+        "6771997"
       ]
     },
     "blind": {
