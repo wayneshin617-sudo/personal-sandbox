@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T21:13:15+00:00",
+  "updatedAt": "2026-12-14T21:14:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2478617,6 +2478617,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T21:13:15+00:00",
       "isSeed": false
+    },
+    {
+      "id": 222969,
+      "source": "dc",
+      "externalId": "cmt-11114579",
+      "title": "딸도 키 중요한데 먼소리야 아무리 작아도 160은 넘어야지 이것도 평균보단 작은건데",
+      "excerpt": "남자가 키 큰 여자 원하는 심리",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775381&page=1#cmt_11114579",
+      "postedLabel": "12.15 06:13:07",
+      "postedAt": "2026-12-15T06:13:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T21:14:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 222970,
+      "source": "dc",
+      "externalId": "6775383",
+      "title": "한 5년전부터 40대 남자들, 태국가서 못누린거 누리고 살던데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "59.14",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775383&page=1",
+      "postedLabel": "06:13",
+      "postedAt": "2026-12-15T06:13:14+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T21:14:33+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2478802,7 +2478841,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T06:11:38+09:00"
+      "slowAt": "2026-12-15T06:14:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2515397,7 +2515436,8 @@
         "6775366",
         "6775371",
         "6775372",
-        "6775375"
+        "6775375",
+        "6775381"
       ]
     },
     "blind": {
