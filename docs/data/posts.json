@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T12:34:54+00:00",
+  "updatedAt": "2026-12-14T12:35:54+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2456125,6 +2456125,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T12:34:54+00:00",
       "isSeed": false
+    },
+    {
+      "id": 221808,
+      "source": "dc",
+      "externalId": "cmt-11113768",
+      "title": "영호야",
+      "excerpt": "순자는 주제파악을 해야지 영수가 딱인데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774122&page=5#cmt_11113768",
+      "postedLabel": "12.14 20:57:38",
+      "postedAt": "2026-12-14T20:57:38+09:00",
+      "views": null,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T12:35:54+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221809,
+      "source": "dc",
+      "externalId": "6774380",
+      "title": "김수현 맞히고 난리났던 곳, 새 예언 있음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774380&page=1",
+      "postedLabel": "21:34",
+      "postedAt": "2026-12-14T21:34:43+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T12:35:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221810,
+      "source": "dc",
+      "externalId": "6774381",
+      "title": "아무한테나 엄마라고 부르는 결핍덩어리 누추한년들 걸러야해",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774381&page=1",
+      "postedLabel": "21:35",
+      "postedAt": "2026-12-14T21:35:05+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T12:35:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221811,
+      "source": "dc",
+      "externalId": "6774382",
+      "title": "남매 ㅋㅋㅋㅋㅋㅋ ㅅㅂㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774382&page=1",
+      "postedLabel": "21:35",
+      "postedAt": "2026-12-14T21:35:16+09:00",
+      "views": 12,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T12:35:54+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2456310,7 +2456387,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T21:32:29+09:00"
+      "slowAt": "2026-12-14T21:35:36+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2492653,7 +2492730,8 @@
         "6774348",
         "6774352",
         "6774353",
-        "6774373"
+        "6774373",
+        "6774379"
       ]
     },
     "blind": {
