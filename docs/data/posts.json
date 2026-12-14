@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T16:32:50+00:00",
+  "updatedAt": "2026-12-14T16:34:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2474580,6 +2474580,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T16:32:50+00:00",
       "isSeed": false
+    },
+    {
+      "id": 222762,
+      "source": "dc",
+      "externalId": "6775203",
+      "title": "노괴들이 1호 까는게 존나 웃긴게",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775203&page=1",
+      "postedLabel": "01:33",
+      "postedAt": "2026-12-15T01:33:46+09:00",
+      "views": 2,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T16:34:12+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2474765,7 +2474784,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T01:30:02+09:00"
+      "slowAt": "2026-12-15T01:33:55+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2511278,7 +2511297,8 @@
         "6775175",
         "6775181",
         "6775185",
-        "6775197"
+        "6775197",
+        "6775202"
       ]
     },
     "blind": {
