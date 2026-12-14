@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T06:38:34+00:00",
+  "updatedAt": "2026-12-14T06:40:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2435661,6 +2435661,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T06:38:34+00:00",
       "isSeed": false
+    },
+    {
+      "id": 220758,
+      "source": "qoo",
+      "externalId": "cmt-4436182739",
+      "title": "@18 ㅁㅈ 끝까지 예의없음ㅋㅋㅋ 순자가 지칠대로 지쳤고 눈치 빨라서 알아들은거지 배려해서 거절했는지도 모를ㅋㅋ ㅈㄴ비겁하고 하남자같음",
+      "excerpt": "영호 진짜 자기중심적이다",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4436102071#4436182739",
+      "postedLabel": "",
+      "postedAt": "2026-12-14T14:39:46+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T06:40:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220759,
+      "source": "dc",
+      "externalId": "6773753",
+      "title": "은행원분들 뭣 좀 물어보자.",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "49.174",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773753&page=1",
+      "postedLabel": "15:38",
+      "postedAt": "2026-12-14T15:38:31+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-14T06:40:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220760,
+      "source": "dc",
+      "externalId": "6773754",
+      "title": "라방에서 현숙 남친 생겼다니까 영호",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "111.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773754&page=1",
+      "postedLabel": "15:39",
+      "postedAt": "2026-12-14T15:39:05+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T06:40:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220761,
+      "source": "dc",
+      "externalId": "cmt-11113011",
+      "title": "텔⡄레⡄B⡄K⡄j⡄9⡄0⡄8 여기로 오셔서 인생역전 함께하시죠 금⡄융권 상담사",
+      "excerpt": "은행원분들 뭣 좀 물어보자.",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "49.174",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773753&page=1#cmt_11113011",
+      "postedLabel": "12.14 15:39:31",
+      "postedAt": "2026-12-14T15:39:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T06:40:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2435846,7 +2435924,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T15:36:47+09:00"
+      "slowAt": "2026-12-14T15:39:46+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2471971,7 +2472049,8 @@
         "6773742",
         "6773744",
         "6773746",
-        "6773748"
+        "6773748",
+        "6773753"
       ]
     },
     "blind": {
