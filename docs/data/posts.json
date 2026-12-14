@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T04:27:32+00:00",
+  "updatedAt": "2026-12-14T04:28:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2426904,6 +2426904,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T04:27:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 220312,
+      "source": "blind",
+      "externalId": "cmt-465323589",
+      "title": "남의 얼굴을 논하는 글보다는 더 아름다운 글을 쓰면 좋겠다!",
+      "excerpt": "동일인물아니지?",
+      "author": "q******",
+      "company": "LG디스플레이",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%8F%99%EC%9D%BC%EC%9D%B8%EB%AC%BC%EC%95%84%EB%8B%88%EC%A7%80-jst0zzph#465323589",
+      "postedLabel": "5분",
+      "postedAt": "2026-12-14T13:23:14+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T04:28:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220313,
+      "source": "dc",
+      "externalId": "6773569",
+      "title": "31경수 허리춤에 저거 차키는 아니겠지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.29",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773569&page=1",
+      "postedLabel": "13:27",
+      "postedAt": "2026-12-14T13:27:52+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T04:28:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220314,
+      "source": "dc",
+      "externalId": "cmt-11112550",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "치과의사 만나서 9영이 안부러운 롤스로이현",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773568&page=1#cmt_11112550",
+      "postedLabel": "12.14 13:27:58",
+      "postedAt": "2026-12-14T13:27:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T04:28:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2427016,7 +2427075,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-14T13:25:08+09:00"
+      "slowAt": "2026-12-14T13:28:14+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2463123,7 +2463182,8 @@
         "6773550",
         "6773551",
         "6773555",
-        "6773560"
+        "6773560",
+        "6773568"
       ]
     },
     "blind": {
