@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T07:45:22+00:00",
+  "updatedAt": "2026-12-14T07:46:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2438946,6 +2438946,103 @@
       "firstSeenAt": "2026-12-14T07:45:22+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 220926,
+      "source": "dc",
+      "externalId": "cmt-11113105",
+      "title": "잘생긴거아님",
+      "excerpt": "이사진보고 영철이 잘생긴거 체감함",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "218.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773764&page=2#cmt_11113105",
+      "postedLabel": "12.14 16:23:53",
+      "postedAt": "2026-12-14T16:23:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T07:46:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220927,
+      "source": "dc",
+      "externalId": "6773844",
+      "title": "어기 글 보면 도태 노괴들 사회실험장임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773844&page=1",
+      "postedLabel": "16:45",
+      "postedAt": "2026-12-14T16:45:08+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T07:46:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220928,
+      "source": "dc",
+      "externalId": "cmt-11113150",
+      "title": "얼빠짓 하다가 들어가는 거 같다 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "어장에 들어간 여자가 문제임. 능지문제",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773842&page=1#cmt_11113150",
+      "postedLabel": "12.14 16:45:21",
+      "postedAt": "2026-12-14T16:45:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T07:46:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220929,
+      "source": "dc",
+      "externalId": "6773845",
+      "title": "영자는 올려치고 영철이는 내려치고",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773845&page=1",
+      "postedLabel": "16:45",
+      "postedAt": "2026-12-14T16:45:42+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T07:46:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220930,
+      "source": "dc",
+      "externalId": "6773846",
+      "title": "34영호랑 28이야기영수랑 비교하면서 까네 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.85",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773846&page=1",
+      "postedLabel": "16:45",
+      "postedAt": "2026-12-14T16:45:54+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T07:46:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2439131,7 +2439228,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T16:43:50+09:00"
+      "slowAt": "2026-12-14T16:46:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2475275,6 +2475372,7 @@
         "6773757",
         "6773760",
         "6773762",
+        "6773764",
         "6773771",
         "6773776",
         "6773781",
@@ -2475294,7 +2475392,8 @@
         "6773831",
         "6773832",
         "6773833",
-        "6773841"
+        "6773841",
+        "6773842"
       ]
     },
     "blind": {
