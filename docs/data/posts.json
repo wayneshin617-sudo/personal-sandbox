@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T11:15:22+00:00",
+  "updatedAt": "2026-12-14T11:16:53+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2450623,6 +2450623,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T11:15:22+00:00",
       "isSeed": false
+    },
+    {
+      "id": 221525,
+      "source": "dc",
+      "externalId": "6774196",
+      "title": "외모 조건 다 따졌을때 34기는 현숙이 제일 낫고 그다음 정숙임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774196&page=1",
+      "postedLabel": "20:15",
+      "postedAt": "2026-12-14T20:15:29+09:00",
+      "views": 17,
+      "recommends": 1,
+      "comments": 2,
+      "firstSeenAt": "2026-12-14T11:16:53+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221526,
+      "source": "dc",
+      "externalId": "cmt-11113629",
+      "title": "현숙은 퀸이 맞노 ㅋㅋㅋㅋㅋ",
+      "excerpt": "외모 조건 다 따졌을때 34기는 현숙이 제일 낫고 그다음 정숙임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774196&page=1#cmt_11113629",
+      "postedLabel": "12.14 20:15:51",
+      "postedAt": "2026-12-14T20:15:51+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T11:16:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221527,
+      "source": "dc",
+      "externalId": "cmt-11113631",
+      "title": "외모도 현숙이 제일 나아",
+      "excerpt": "외모 조건 다 따졌을때 34기는 현숙이 제일 낫고 그다음 정숙임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774196&page=1#cmt_11113631",
+      "postedLabel": "12.14 20:16:14",
+      "postedAt": "2026-12-14T20:16:14+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T11:16:53+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2450808,7 +2450867,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T20:13:33+09:00"
+      "slowAt": "2026-12-14T20:16:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2487094,7 +2487153,8 @@
         "6774175",
         "6774179",
         "6774184",
-        "6774187"
+        "6774187",
+        "6774196"
       ]
     },
     "blind": {
