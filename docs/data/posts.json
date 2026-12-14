@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T11:39:49+00:00",
+  "updatedAt": "2026-12-14T11:41:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2452445,6 +2452445,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T11:39:49+00:00",
       "isSeed": false
+    },
+    {
+      "id": 221619,
+      "source": "dc",
+      "externalId": "6774260",
+      "title": "장영란 남편도 한의산데 폐업함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774260&page=1",
+      "postedLabel": "20:39",
+      "postedAt": "2026-12-14T20:39:57+09:00",
+      "views": 20,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T11:41:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221620,
+      "source": "dc",
+      "externalId": "6774261",
+      "title": "한방병원은 실비로 존나 타먹을수 있으니까",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774261&page=1",
+      "postedLabel": "20:41",
+      "postedAt": "2026-12-14T20:41:00+09:00",
+      "views": 11,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T11:41:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221621,
+      "source": "dc",
+      "externalId": "cmt-11113718",
+      "title": "21세기에 하늘천 따지 배우는 곳ㅋㅋㅋㅋㅋ",
+      "excerpt": "정상인이면 한의대 들어가도 중간에 자퇴함",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "110.11",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774258&page=1#cmt_11113718",
+      "postedLabel": "12.14 20:41:23",
+      "postedAt": "2026-12-14T20:41:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T11:41:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221622,
+      "source": "blind",
+      "externalId": "/kr/post/%EA%B3%84%EA%B2%B0-%EC%96%B4%EB%94%94%EC%84%9C-%EB%B3%B8%EB%B0%A9-%EB%B4%90-771zehhq",
+      "title": "계결 어디서 본방 봐?",
+      "excerpt": "한번도 본적이 없어서 본방 보고싶음(집에 티비있음) 채널 몇번이야?",
+      "author": "j*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B3%84%EA%B2%B0-%EC%96%B4%EB%94%94%EC%84%9C-%EB%B3%B8%EB%B0%A9-%EB%B4%90-771zehhq",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-14T20:41:32+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-14T11:41:50+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2452630,7 +2452707,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T20:37:30+09:00"
+      "slowAt": "2026-12-14T20:41:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2488936,7 +2489013,8 @@
         "6774233",
         "6774241",
         "6774243",
-        "6774247"
+        "6774247",
+        "6774258"
       ]
     },
     "blind": {
