@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T06:19:15+00:00",
+  "updatedAt": "2026-12-14T06:20:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2434517,6 +2434517,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T06:19:15+00:00",
       "isSeed": false
+    },
+    {
+      "id": 220700,
+      "source": "dc",
+      "externalId": "6773736",
+      "title": "34옥순도 그 귀여운얼굴",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773736&page=1",
+      "postedLabel": "15:19",
+      "postedAt": "2026-12-14T15:19:22+09:00",
+      "views": 19,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-14T06:20:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220701,
+      "source": "dc",
+      "externalId": "cmt-11112966",
+      "title": "슬슬 무너질때긴 해",
+      "excerpt": "34옥순도 그 귀여운얼굴",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773736&page=1#cmt_11112966",
+      "postedLabel": "12.14 15:20:00",
+      "postedAt": "2026-12-14T15:20:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T06:20:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2434629,7 +2434668,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-14T15:17:27+09:00"
+      "slowAt": "2026-12-14T15:20:26+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2470814,7 +2470853,8 @@
         "6773717",
         "6773724",
         "6773729",
-        "6773734"
+        "6773734",
+        "6773736"
       ]
     },
     "blind": {
