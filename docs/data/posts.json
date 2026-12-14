@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T13:47:16+00:00",
+  "updatedAt": "2026-12-14T13:48:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2460992,6 +2460992,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T13:47:16+00:00",
       "isSeed": false
+    },
+    {
+      "id": 222058,
+      "source": "dc",
+      "externalId": "cmt-11114032",
+      "title": "쟤 패션칰임",
+      "excerpt": "한화팬이네 합격",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774560&page=1#cmt_11114032",
+      "postedLabel": "12.14 22:47:27",
+      "postedAt": "2026-12-14T22:47:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T13:48:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2461177,7 +2461197,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T22:44:50+09:00"
+      "slowAt": "2026-12-14T22:47:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2497579,7 +2497599,8 @@
         "6774492",
         "6774497",
         "6774513",
-        "6774530"
+        "6774530",
+        "6774560"
       ]
     },
     "blind": {
