@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T03:49:13+00:00",
+  "updatedAt": "2026-12-14T03:50:54+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2425067,6 +2425067,102 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T03:49:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 220218,
+      "source": "dc",
+      "externalId": "6773517",
+      "title": "노숙중입니다ㅠㅠ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "123.248",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773517&page=1",
+      "postedLabel": "12:49",
+      "postedAt": "2026-12-14T12:49:37+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-14T03:50:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220219,
+      "source": "qoo",
+      "externalId": "4436102071",
+      "title": "영호 진짜 자기중심적이다",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4436102071",
+      "postedLabel": "12:50",
+      "postedAt": "2026-12-14T12:50:00+09:00",
+      "views": 2,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:50:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220220,
+      "source": "dc",
+      "externalId": "6773518",
+      "title": "명박이 옷 구리다고 까인거 개긁혓노",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773518&page=1",
+      "postedLabel": "12:50",
+      "postedAt": "2026-12-14T12:50:02+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:50:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220221,
+      "source": "dc",
+      "externalId": "6773519",
+      "title": "짝 예전 남출 지날달에 kbs 아나운서하고 결혼했네 ㅎㄷㄷ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773519&page=1",
+      "postedLabel": "12:50",
+      "postedAt": "2026-12-14T12:50:19+09:00",
+      "views": 7,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:50:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220222,
+      "source": "dc",
+      "externalId": "cmt-11112441",
+      "title": "2년전에도 똑같은글 ㅋㅋ",
+      "excerpt": "노숙중입니다ㅠㅠ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773517&page=1#cmt_11112441",
+      "postedLabel": "12.14 12:50:36",
+      "postedAt": "2026-12-14T12:50:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:50:54+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2425179,7 +2425275,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-14T12:47:11+09:00"
+      "slowAt": "2026-12-14T12:50:39+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2461262,7 +2461358,8 @@
         "6773495",
         "6773500",
         "6773503",
-        "6773510"
+        "6773510",
+        "6773517"
       ]
     },
     "blind": {
@@ -2483510,7 +2483607,8 @@
         "4435744452",
         "4435943229",
         "4436052704",
-        "4436059624"
+        "4436059624",
+        "4436102071"
       ]
     },
     "keep": "v2",
