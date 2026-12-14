@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T05:34:41+00:00",
+  "updatedAt": "2026-12-14T05:36:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2431709,6 +2431709,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T05:34:41+00:00",
       "isSeed": false
+    },
+    {
+      "id": 220557,
+      "source": "qoo",
+      "externalId": "cmt-4436133238",
+      "title": "쥬베룩에서 협찬을 해준거야? ㄷㅂ..",
+      "excerpt": "송년회 열어주는 이상한 시술브랜드나 가는 애들이나 다 이상함",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4436052704#4436133238",
+      "postedLabel": "",
+      "postedAt": "2026-12-14T13:35:32+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T05:36:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220558,
+      "source": "dc",
+      "externalId": "cmt-11112597",
+      "title": "글을 ㅂㅅ처럼 써서 추리 불가능",
+      "excerpt": "이거 누구임???? 추리해보자",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773577&page=2#cmt_11112597",
+      "postedLabel": "12.14 13:37:20",
+      "postedAt": "2026-12-14T13:37:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T05:36:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220559,
+      "source": "dc",
+      "externalId": "6773675",
+      "title": "경수-순자 사실혼 관계 아니냐",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773675&page=1",
+      "postedLabel": "14:35",
+      "postedAt": "2026-12-14T14:35:28+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T05:36:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2431894,7 +2431953,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T14:32:50+09:00"
+      "slowAt": "2026-12-14T14:35:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2467956,6 +2468015,7 @@
         "6773573",
         "6773575",
         "6773576",
+        "6773577",
         "6773579",
         "6773580",
         "6773581",
