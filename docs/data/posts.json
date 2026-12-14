@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T12:00:36+00:00",
+  "updatedAt": "2026-12-14T12:01:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2453878,6 +2453878,64 @@
       "firstSeenAt": "2026-12-14T12:00:36+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 221693,
+      "source": "dc",
+      "externalId": "6774312",
+      "title": "쥐우성 남대문 열린거 넘웃기네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "101.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774312&page=1",
+      "postedLabel": "21:00",
+      "postedAt": "2026-12-14T21:00:26+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-14T12:01:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221694,
+      "source": "dc",
+      "externalId": "6774313",
+      "title": "ㅋㅋㅋ 34기 언팔",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774313&page=1",
+      "postedLabel": "21:00",
+      "postedAt": "2026-12-14T21:00:58+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T12:01:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221695,
+      "source": "dc",
+      "externalId": "cmt-11113778",
+      "title": "검색하면 나옴",
+      "excerpt": "쥐우성 남대문 열린거 넘웃기네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774312&page=1#cmt_11113778",
+      "postedLabel": "12.14 21:01:04",
+      "postedAt": "2026-12-14T21:01:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T12:01:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2454063,7 +2454121,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T20:57:54+09:00"
+      "slowAt": "2026-12-14T21:01:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2490380,7 +2490438,8 @@
         "6774287",
         "6774292",
         "6774302",
-        "6774310"
+        "6774310",
+        "6774312"
       ]
     },
     "blind": {
