@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T08:18:33+00:00",
+  "updatedAt": "2026-12-14T08:20:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2441151,6 +2441151,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T08:18:33+00:00",
       "isSeed": false
+    },
+    {
+      "id": 221039,
+      "source": "qoo",
+      "externalId": "cmt-4436258422",
+      "title": "오 영자 노래 잘하는구나",
+      "excerpt": "영자 인스타에 밴드부시절 영상 올라왔는데",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4436219266#4436258422",
+      "postedLabel": "",
+      "postedAt": "2026-12-14T16:19:59+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T08:20:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221040,
+      "source": "dc",
+      "externalId": "cmt-11113099",
+      "title": "해야지",
+      "excerpt": "안경 이빨이랑 결혼할 수도 있음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "149.88",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773809&page=2#cmt_11113099",
+      "postedLabel": "12.14 16:22:14",
+      "postedAt": "2026-12-14T16:22:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T08:20:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2441263,7 +2441303,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-14T17:16:30+09:00"
+      "slowAt": "2026-12-14T17:20:01+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2477500,6 +2477540,7 @@
         "6773804",
         "6773806",
         "6773808",
+        "6773809",
         "6773810",
         "6773815",
         "6773819",
