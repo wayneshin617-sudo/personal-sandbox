@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T12:12:03+00:00",
+  "updatedAt": "2026-12-14T12:13:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2454503,6 +2454503,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T12:12:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 221725,
+      "source": "dc",
+      "externalId": "cmt-11113804",
+      "title": "그림은 둘이젤낫다 그담옥순 - dc App",
+      "excerpt": "현숙영철이 잘어울리네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774326&page=1#cmt_11113804",
+      "postedLabel": "12.14 21:11:52",
+      "postedAt": "2026-12-14T21:11:52+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T12:13:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221726,
+      "source": "dc",
+      "externalId": "6774329",
+      "title": "방송중에 인스타 공개한 사람은",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "14.41",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774329&page=1",
+      "postedLabel": "21:11",
+      "postedAt": "2026-12-14T21:11:54+09:00",
+      "views": 20,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T12:13:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221727,
+      "source": "dc",
+      "externalId": "cmt-11113805",
+      "title": "ㄹㅇ그림이 제일 잘어울림 얼굴만봤을때",
+      "excerpt": "현숙영철이 잘어울리네",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774326&page=1#cmt_11113805",
+      "postedLabel": "12.14 21:12:21",
+      "postedAt": "2026-12-14T21:12:21+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T12:13:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221728,
+      "source": "blind",
+      "externalId": "cmt-465382912",
+      "title": "엉 여친이랑",
+      "excerpt": "아 ㅋㅋㅋ 담주 물어보살에",
+      "author": "i********* 작성자",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%95%84-%E3%85%8B%E3%85%8B%E3%85%8B-%EB%8B%B4%EC%A3%BC-%EB%AC%BC%EC%96%B4%EB%B3%B4%EC%82%B4%EC%97%90-l4om23un#465382912",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-14T21:12:49+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T12:13:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2491012,7 +2491091,8 @@
         "6774312",
         "6774316",
         "6774319",
-        "6774325"
+        "6774325",
+        "6774326"
       ]
     },
     "blind": {
