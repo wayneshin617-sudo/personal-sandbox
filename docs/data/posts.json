@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T02:09:28+00:00",
+  "updatedAt": "2026-12-14T02:12:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2419352,6 +2419352,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T02:09:28+00:00",
       "isSeed": false
+    },
+    {
+      "id": 219925,
+      "source": "dc",
+      "externalId": "cmt-11112085",
+      "title": "팩트는 명박이가 여자였다면 존예였다는거지",
+      "excerpt": "명박이라고 부르지마세요",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773295&page=1#cmt_11112085",
+      "postedLabel": "12.14 10:22:23",
+      "postedAt": "2026-12-14T10:22:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T02:12:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219926,
+      "source": "dc",
+      "externalId": "6773342",
+      "title": "재미는 진짜 재능의 영역임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773342&page=1",
+      "postedLabel": "11:10",
+      "postedAt": "2026-12-14T11:10:55+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T02:12:28+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2419537,7 +2419576,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T11:09:11+09:00"
+      "slowAt": "2026-12-14T11:12:11+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2455483,6 +2455522,7 @@
         "6773285",
         "6773287",
         "6773290",
+        "6773295",
         "6773298",
         "6773302",
         "6773307",
