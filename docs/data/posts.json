@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T05:05:21+00:00",
+  "updatedAt": "2026-12-14T05:06:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2429745,6 +2429745,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T05:05:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 220457,
+      "source": "dc",
+      "externalId": "6773631",
+      "title": "현숙이는 영호 애매하게 호감 상태로 최커되서 그래",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773631&page=1",
+      "postedLabel": "14:05",
+      "postedAt": "2026-12-14T14:05:10+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-14T05:06:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220458,
+      "source": "dc",
+      "externalId": "6773632",
+      "title": "지금 여초에서 완전 난리난 고아성vs김수민 사건",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773632&page=1",
+      "postedLabel": "14:05",
+      "postedAt": "2026-12-14T14:05:11+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T05:06:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220459,
+      "source": "dc",
+      "externalId": "cmt-11112704",
+      "title": "해외거주자",
+      "excerpt": "현숙이는 영호 애매하게 호감 상태로 최커되서 그래",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773631&page=1#cmt_11112704",
+      "postedLabel": "12.14 14:06:01",
+      "postedAt": "2026-12-14T14:06:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T05:06:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2429857,7 +2429915,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-14T14:02:53+09:00"
+      "slowAt": "2026-12-14T14:06:03+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2465997,7 +2466055,8 @@
         "6773619",
         "6773620",
         "6773622",
-        "6773626"
+        "6773626",
+        "6773631"
       ]
     },
     "blind": {
