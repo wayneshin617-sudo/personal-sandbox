@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T10:53:52+00:00",
+  "updatedAt": "2026-12-14T10:55:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2449419,6 +2449419,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T10:53:52+00:00",
       "isSeed": false
+    },
+    {
+      "id": 221463,
+      "source": "dc",
+      "externalId": "cmt-11113446",
+      "title": "저항없이 빵 터지네ㅋㅋㅋ - dc App",
+      "excerpt": "오이지 순자 닮은 꼴",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774050&page=2#cmt_11113446",
+      "postedLabel": "12.14 18:57:53",
+      "postedAt": "2026-12-14T18:57:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T10:55:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221464,
+      "source": "dc",
+      "externalId": "cmt-11113556",
+      "title": "영호맘인지, 영호 현숙 커플러인지는 몰겠지만 선좀 지켜라.",
+      "excerpt": "순자야 누가봐도 넌 영호랑 안어울려",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.87",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774152&page=1#cmt_11113556",
+      "postedLabel": "12.14 19:54:06",
+      "postedAt": "2026-12-14T19:54:06+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T10:55:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221465,
+      "source": "dc",
+      "externalId": "cmt-11113559",
+      "title": "안어울린다는 말이 선지키라는 소리 들을 말은 아니지않나..?",
+      "excerpt": "순자야 누가봐도 넌 영호랑 안어울려",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "119.207",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774152&page=1#cmt_11113559",
+      "postedLabel": "12.14 19:55:00",
+      "postedAt": "2026-12-14T19:55:00+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T10:55:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2449604,7 +2449664,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T19:52:05+09:00"
+      "slowAt": "2026-12-14T19:55:05+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2485854,6 +2485914,7 @@
         "6774038",
         "6774042",
         "6774048",
+        "6774050",
         "6774058",
         "6774059",
         "6774063",
@@ -2485876,7 +2485937,8 @@
         "6774143",
         "6774145",
         "6774149",
-        "6774150"
+        "6774150",
+        "6774152"
       ]
     },
     "blind": {
