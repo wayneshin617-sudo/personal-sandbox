@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T03:13:21+00:00",
+  "updatedAt": "2026-12-14T03:14:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2422587,6 +2422587,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T03:13:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 220091,
+      "source": "dc",
+      "externalId": "6773449",
+      "title": "서울여자가 결혼잘함 지방여자가 결혼잘함??",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "203.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773449&page=1",
+      "postedLabel": "12:13",
+      "postedAt": "2026-12-14T12:13:50+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:14:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220092,
+      "source": "dc",
+      "externalId": "cmt-11112336",
+      "title": "어장 속으로 들어오는 물고기들을 굳이 막을 이유가",
+      "excerpt": "34영호는 노잼 뿐만아니라 역대급 어장남 이었음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773447&page=1#cmt_11112336",
+      "postedLabel": "12.14 12:13:50",
+      "postedAt": "2026-12-14T12:13:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:14:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2422772,7 +2422811,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T12:11:48+09:00"
+      "slowAt": "2026-12-14T12:14:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2458762,7 +2458801,8 @@
         "6773427",
         "6773433",
         "6773435",
-        "6773441"
+        "6773441",
+        "6773447"
       ]
     },
     "blind": {
