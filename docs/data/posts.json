@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T17:10:23+00:00",
+  "updatedAt": "2026-12-14T17:11:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2476058,6 +2476058,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T17:10:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 222838,
+      "source": "dc",
+      "externalId": "cmt-11114414",
+      "title": "할매취향들로 계속섭외 - dc App",
+      "excerpt": "나솔갤은 노괴들이 90프로라 어쩔 수 없음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775260&page=1#cmt_11114414",
+      "postedLabel": "12.15 02:10:13",
+      "postedAt": "2026-12-15T02:10:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T17:11:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2476243,7 +2476263,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T02:08:44+09:00"
+      "slowAt": "2026-12-15T02:11:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2512781,6 +2512801,7 @@
         "6775253",
         "6775255",
         "6775256",
+        "6775260",
         "6775261"
       ]
     },
