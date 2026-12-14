@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T22:20:38+00:00",
+  "updatedAt": "2026-12-14T22:24:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2478982,6 +2478982,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T22:20:38+00:00",
       "isSeed": false
+    },
+    {
+      "id": 222988,
+      "source": "dc",
+      "externalId": "cmt-11114608",
+      "title": "30대초반넘으면 아줌마지 머어쩌란겨",
+      "excerpt": "누가 우리 순자한테 아줌마 같다 그랬냐 누가",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "211.248",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775371&page=1#cmt_11114608",
+      "postedLabel": "12.15 07:21:24",
+      "postedAt": "2026-12-15T07:21:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T22:24:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 222989,
+      "source": "dc",
+      "externalId": "cmt-11114610",
+      "title": "나는도태 ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "나는 솔로 볼때마다 좀 바꿀게 많아보임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.226",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775403&page=1#cmt_11114610",
+      "postedLabel": "12.15 07:23:42",
+      "postedAt": "2026-12-15T07:23:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T22:24:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2479167,7 +2479207,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T07:20:19+09:00"
+      "slowAt": "2026-12-15T07:23:56+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2515768,7 +2515808,8 @@
         "6775381",
         "6775390",
         "6775395",
-        "6775401"
+        "6775401",
+        "6775403"
       ]
     },
     "blind": {
