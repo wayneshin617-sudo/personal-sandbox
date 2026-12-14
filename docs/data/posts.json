@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T17:57:51+00:00",
+  "updatedAt": "2026-12-14T18:01:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2477002,6 +2477002,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T17:57:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 222886,
+      "source": "qoo",
+      "externalId": "4436614057",
+      "title": "34기 은근 힐링기수. 내용 스포 O 최종선택 스포 X",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "후기",
+      "url": "https://theqoo.net/iamsolo/4436614057",
+      "postedLabel": "03:00",
+      "postedAt": "2026-12-15T03:00:00+09:00",
+      "views": 5,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T18:01:48+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2477187,7 +2477206,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T02:57:33+09:00"
+      "slowAt": "2026-12-15T03:01:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2536109,7 +2536128,8 @@
         "4436549252",
         "4436551072",
         "4436552563",
-        "4436585366"
+        "4436585366",
+        "4436614057"
       ]
     },
     "keep": "v2",
