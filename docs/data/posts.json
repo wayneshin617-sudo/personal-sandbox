@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T01:52:56+00:00",
+  "updatedAt": "2026-12-14T01:54:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2418926,6 +2418926,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T01:52:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 219903,
+      "source": "dc",
+      "externalId": "6773325",
+      "title": "40대랑 30대를 비교하냐 40대녀는 남성인데 여성이 아니고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773325&page=1",
+      "postedLabel": "10:53",
+      "postedAt": "2026-12-14T10:53:15+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T01:54:26+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219904,
+      "source": "dc",
+      "externalId": "cmt-11112133",
+      "title": "우웩",
+      "excerpt": "나솔 장카설",
+      "author": "justdoit",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773324&page=1#cmt_11112133",
+      "postedLabel": "12.14 10:53:32",
+      "postedAt": "2026-12-14T10:53:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T01:54:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219905,
+      "source": "dc",
+      "externalId": "6773326",
+      "title": "순자님 발레 회원들과의 송년회 사진",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.201",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773326&page=1",
+      "postedLabel": "10:53",
+      "postedAt": "2026-12-14T10:53:44+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T01:54:26+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2419111,7 +2419169,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T10:51:09+09:00"
+      "slowAt": "2026-12-14T10:54:09+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2455060,7 +2455118,8 @@
         "6773307",
         "6773309",
         "6773315",
-        "6773322"
+        "6773322",
+        "6773324"
       ]
     },
     "blind": {
