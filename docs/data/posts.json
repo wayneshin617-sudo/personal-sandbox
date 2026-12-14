@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T01:55:57+00:00",
+  "updatedAt": "2026-12-14T01:57:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2419042,6 +2419042,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T01:55:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 219909,
+      "source": "dc",
+      "externalId": "cmt-11112138",
+      "title": "대단하다 입에 침한번 안바르고 구라가 술술",
+      "excerpt": "순자님 발레 회원들과의 송년회 사진",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773326&page=1#cmt_11112138",
+      "postedLabel": "12.14 10:56:06",
+      "postedAt": "2026-12-14T10:56:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T01:57:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2419227,7 +2419247,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T10:54:09+09:00"
+      "slowAt": "2026-12-14T10:57:12+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2455177,7 +2455197,8 @@
         "6773309",
         "6773315",
         "6773322",
-        "6773324"
+        "6773324",
+        "6773326"
       ]
     },
     "blind": {
