@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T13:11:28+00:00",
+  "updatedAt": "2026-12-14T13:13:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2458084,6 +2458084,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T13:11:28+00:00",
       "isSeed": false
+    },
+    {
+      "id": 221908,
+      "source": "dc",
+      "externalId": "cmt-11113959",
+      "title": "왜??",
+      "excerpt": "라방보고 슴자 옥슴 둘다 놔주기로 함...",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774444&page=1#cmt_11113959",
+      "postedLabel": "12.14 22:12:09",
+      "postedAt": "2026-12-14T22:12:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T13:13:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2458269,7 +2458289,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T22:09:37+09:00"
+      "slowAt": "2026-12-14T22:12:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2494645,7 +2494665,8 @@
         "6774425",
         "6774434",
         "6774437",
-        "6774439"
+        "6774439",
+        "6774444"
       ]
     },
     "blind": {
