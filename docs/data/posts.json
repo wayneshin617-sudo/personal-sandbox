@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T02:51:03+00:00",
+  "updatedAt": "2026-12-14T02:52:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2421539,6 +2421539,65 @@
       "firstSeenAt": "2026-12-14T02:51:03+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 220037,
+      "source": "dc",
+      "externalId": "cmt-11112165",
+      "title": "아무도 안 불러준대ㅠ",
+      "excerpt": "경순 커플은 연말모임 결혼식 왜 안감?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773323&page=2#cmt_11112165",
+      "postedLabel": "12.14 11:15:35",
+      "postedAt": "2026-12-14T11:15:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T02:52:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220038,
+      "source": "dc",
+      "externalId": "cmt-11112260",
+      "title": "맥락맹",
+      "excerpt": "영호가 지금까지 바르게 살아온건 맞지만",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773403&page=1#cmt_11112260",
+      "postedLabel": "12.14 11:51:27",
+      "postedAt": "2026-12-14T11:51:27+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T02:52:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220039,
+      "source": "dc",
+      "externalId": "6773405",
+      "title": "34영호랑 11영철이랑 붙으면 ㄹㅇ 볼만하겠는데?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773405&page=1",
+      "postedLabel": "11:51",
+      "postedAt": "2026-12-14T11:51:56+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T02:52:20+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2421724,7 +2421783,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T11:49:28+09:00"
+      "slowAt": "2026-12-14T11:52:01+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2457685,6 +2457744,7 @@
         "6773315",
         "6773319",
         "6773322",
+        "6773323",
         "6773324",
         "6773326",
         "6773329",
