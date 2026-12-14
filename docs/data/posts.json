@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T03:21:51+00:00",
+  "updatedAt": "2026-12-14T03:23:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2423230,6 +2423230,122 @@
       "firstSeenAt": "2026-12-14T03:21:51+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 220124,
+      "source": "dc",
+      "externalId": "cmt-11111895",
+      "title": "경수 짝짜기눈으로 저렇게 쳐다볼때마다 섬뜩",
+      "excerpt": "31경수 돌문어해물탕 비싸니까 가성비 연포탕 시키는거 보소",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773215&page=5#cmt_11111895",
+      "postedLabel": "12.14 08:35:59",
+      "postedAt": "2026-12-14T08:35:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:23:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220125,
+      "source": "dc",
+      "externalId": "6773468",
+      "title": "나솔 남출 탑4",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773468&page=1",
+      "postedLabel": "12:21",
+      "postedAt": "2026-12-14T12:21:38+09:00",
+      "views": 13,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:23:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220126,
+      "source": "dc",
+      "externalId": "6773469",
+      "title": "윤광진 \"그래서 안볼거야?\"",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773469&page=1",
+      "postedLabel": "12:21",
+      "postedAt": "2026-12-14T12:21:52+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:23:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220127,
+      "source": "dc",
+      "externalId": "cmt-11112352",
+      "title": "현숙이 편지 주니까 얼굴 표정부터 달라진거 보면 첨부터 현숙은 맞을꺼야",
+      "excerpt": "영호가 옥순이랑 영자한테 대화신청 한적도 없어",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773465&page=1#cmt_11112352",
+      "postedLabel": "12.14 12:22:04",
+      "postedAt": "2026-12-14T12:22:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:23:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220128,
+      "source": "dc",
+      "externalId": "6773470",
+      "title": "공무원인데 누군가는 날 ai컨닝범으로 생각할테니 슬프다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773470&page=1",
+      "postedLabel": "12:22",
+      "postedAt": "2026-12-14T12:22:25+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:23:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220129,
+      "source": "dc",
+      "externalId": "6773471",
+      "title": "영호 욕하는 년들 하나만 해라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773471&page=1",
+      "postedLabel": "12:22",
+      "postedAt": "2026-12-14T12:22:28+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:23:07+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2423415,7 +2423531,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T12:20:18+09:00"
+      "slowAt": "2026-12-14T12:22:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2459411,7 +2459527,8 @@
         "6773441",
         "6773447",
         "6773449",
-        "6773459"
+        "6773459",
+        "6773465"
       ]
     },
     "blind": {
