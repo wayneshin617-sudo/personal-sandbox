@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T05:44:06+00:00",
+  "updatedAt": "2026-12-14T05:45:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2432258,6 +2432258,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T05:44:06+00:00",
       "isSeed": false
+    },
+    {
+      "id": 220585,
+      "source": "dc",
+      "externalId": "6773689",
+      "title": "걍 딱 결론 말해준다. 여자력 빙고 5줄 못채우면 결혼감이 아님",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773689&page=1",
+      "postedLabel": "14:44",
+      "postedAt": "2026-12-14T14:44:03+09:00",
+      "views": 7,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T05:45:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220586,
+      "source": "dc",
+      "externalId": "6773690",
+      "title": "34현숙 오히려 순자보다 눈치 빠른거 같은데?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773690&page=1",
+      "postedLabel": "14:44",
+      "postedAt": "2026-12-14T14:44:13+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-14T05:45:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220587,
+      "source": "dc",
+      "externalId": "cmt-11112837",
+      "title": "순자 헛똑똑이 현숙 역시 고대 퀸 ㅋㅋㅋ",
+      "excerpt": "34현숙 오히려 순자보다 눈치 빠른거 같은데?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773690&page=1#cmt_11112837",
+      "postedLabel": "12.14 14:44:44",
+      "postedAt": "2026-12-14T14:44:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T05:45:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220588,
+      "source": "dc",
+      "externalId": "6773691",
+      "title": "현숙이 영호한테 따진 것",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773691&page=1",
+      "postedLabel": "14:44",
+      "postedAt": "2026-12-14T14:44:59+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T05:45:40+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2432443,7 +2432520,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T14:42:14+09:00"
+      "slowAt": "2026-12-14T14:45:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2468537,7 +2468614,8 @@
         "6773672",
         "6773676",
         "6773678",
-        "6773681"
+        "6773681",
+        "6773690"
       ]
     },
     "blind": {
