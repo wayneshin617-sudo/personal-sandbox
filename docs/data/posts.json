@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T23:20:31+00:00",
+  "updatedAt": "2026-12-14T23:25:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2479627,6 +2479627,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T23:20:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223021,
+      "source": "dc",
+      "externalId": "6775424",
+      "title": "아니 이분 방송당시 35세였음??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775424&page=1",
+      "postedLabel": "08:24",
+      "postedAt": "2026-12-15T08:24:06+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T23:25:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223022,
+      "source": "dc",
+      "externalId": "cmt-11114663",
+      "title": "남상인 둣. 34영철 닮음.",
+      "excerpt": "13현숙 얼굴이 점점 이분 닮아가네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "39.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775417&page=1#cmt_11114663",
+      "postedLabel": "12.15 08:24:21",
+      "postedAt": "2026-12-15T08:24:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T23:25:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2479812,7 +2479851,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T08:21:41+09:00"
+      "slowAt": "2026-12-15T08:24:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2516420,7 +2516459,8 @@
         "6775403",
         "6775404",
         "6775406",
-        "6775413"
+        "6775413",
+        "6775417"
       ]
     },
     "blind": {
