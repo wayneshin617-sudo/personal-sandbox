@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T14:00:01+00:00",
+  "updatedAt": "2026-12-14T14:01:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2463540,6 +2463540,104 @@
       "firstSeenAt": "2026-12-14T14:00:01+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 222191,
+      "source": "dc",
+      "externalId": "cmt-11113935",
+      "title": "왜?? 능력있잖음 한의사 개쩔어 - dc App",
+      "excerpt": "영철이보고 영자 사귀라는건 너무한듯",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "115.21",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774424&page=5#cmt_11113935",
+      "postedLabel": "12.14 22:06:43",
+      "postedAt": "2026-12-14T22:06:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T14:01:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 222192,
+      "source": "dc",
+      "externalId": "cmt-11113947",
+      "title": "코에 손대고 살짝 떠는거 존나 웃김 진짜 본능적인 생물학적 거부감ㅋㅋㅋ",
+      "excerpt": "영철이보고 영자 사귀라는건 너무한듯",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774424&page=5#cmt_11113947",
+      "postedLabel": "12.14 22:09:54",
+      "postedAt": "2026-12-14T22:09:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T14:01:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 222193,
+      "source": "dc",
+      "externalId": "cmt-11113995",
+      "title": "영철이는 진짜 왤케 보는 재미가 있냐 귀여워",
+      "excerpt": "영철이보고 영자 사귀라는건 너무한듯",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774424&page=5#cmt_11113995",
+      "postedLabel": "12.14 22:26:32",
+      "postedAt": "2026-12-14T22:26:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T14:01:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 222194,
+      "source": "dc",
+      "externalId": "6774685",
+      "title": "옥순이 인내심 쩌네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774685&page=1",
+      "postedLabel": "23:00",
+      "postedAt": "2026-12-14T23:00:19+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T14:01:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 222195,
+      "source": "dc",
+      "externalId": "6774686",
+      "title": "으악 더러워",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "123.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774686&page=1",
+      "postedLabel": "23:00",
+      "postedAt": "2026-12-14T23:00:35+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T14:01:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2463725,7 +2463823,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T22:57:25+09:00"
+      "slowAt": "2026-12-14T23:00:44+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2500139,7 +2500237,8 @@
         "6774613",
         "6774620",
         "6774659",
-        "6774669"
+        "6774669",
+        "6774684"
       ]
     },
     "blind": {
@@ -2522452,7 +2522551,9 @@
         "4436510028",
         "4436510657",
         "4436510992",
-        "4436511080"
+        "4436511080",
+        "4436512630",
+        "4436512745"
       ]
     },
     "keep": "v2",
