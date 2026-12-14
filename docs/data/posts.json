@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T05:18:59+00:00",
+  "updatedAt": "2026-12-14T05:20:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2430450,6 +2430450,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T05:18:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 220493,
+      "source": "qoo",
+      "externalId": "cmt-4436122097",
+      "title": "@9 ㅇㅇ 남출들한테 말한 것 처럼만 말했어도 소신으로 보였을텐데 현숙이 몰아세우니깐 거짓말한건 별로 아무리 순자가 눈치챈거 영호도 알고 순자도 알았어도 본인이 정리안한건 팩트인데 말야",
+      "excerpt": "영호 진짜 자기중심적이다",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4436102071#4436122097",
+      "postedLabel": "",
+      "postedAt": "2026-12-14T13:20:14+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T05:20:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220494,
+      "source": "dc",
+      "externalId": "cmt-11112753",
+      "title": "하나같이 비호들만 모여놨네",
+      "excerpt": "역대 나솔 회장 리스트",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773648&page=1#cmt_11112753",
+      "postedLabel": "12.14 14:19:36",
+      "postedAt": "2026-12-14T14:19:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T05:20:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2430635,7 +2430675,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T14:17:07+09:00"
+      "slowAt": "2026-12-14T14:20:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2466711,7 +2466751,8 @@
         "6773634",
         "6773642",
         "6773644",
-        "6773647"
+        "6773647",
+        "6773648"
       ]
     },
     "blind": {
