@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T17:39:32+00:00",
+  "updatedAt": "2026-12-14T17:41:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2476688,6 +2476688,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T17:39:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 222870,
+      "source": "dc",
+      "externalId": "cmt-11114392",
+      "title": "1호한테 34영숙 붙여놨으면 재밌을거 같은데 이미 지나가서 아쉽네",
+      "excerpt": "미서도 언젠간 나오긴 할거 같은데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "113.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775212&page=2#cmt_11114392",
+      "postedLabel": "12.15 01:50:05",
+      "postedAt": "2026-12-15T01:50:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T17:41:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 222871,
+      "source": "dc",
+      "externalId": "cmt-11114453",
+      "title": "경리 ㅈㄴ소름돋을듯",
+      "excerpt": "1호 경리 찐으로 좋아하나봐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.245",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775288&page=1#cmt_11114453",
+      "postedLabel": "12.15 02:40:57",
+      "postedAt": "2026-12-15T02:40:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T17:41:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2476800,7 +2476840,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-15T02:37:24+09:00"
+      "slowAt": "2026-12-15T02:41:03+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2513434,7 +2513474,8 @@
         "6775283",
         "6775284",
         "6775286",
-        "6775287"
+        "6775287",
+        "6775288"
       ]
     },
     "blind": {
