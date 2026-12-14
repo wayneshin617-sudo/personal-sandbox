@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T01:31:46+00:00",
+  "updatedAt": "2026-12-14T01:33:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2418300,6 +2418300,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T01:31:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 219871,
+      "source": "dc",
+      "externalId": "cmt-11112097",
+      "title": "그런가봐",
+      "excerpt": "맨날 까이는 순자가 이사람임?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773307&page=1#cmt_11112097",
+      "postedLabel": "12.14 10:32:17",
+      "postedAt": "2026-12-14T10:32:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T01:33:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219872,
+      "source": "blind",
+      "externalId": "/kr/post/%EB%82%98%EC%86%94%EC%9D%B4%EB%9E%91-%EB%B8%94%EB%9D%BC-%EA%B4%B4%EB%A6%AC%EA%B0%90-%EB%84%88%EB%AC%B4%ED%81%AC%EB%8B%A4-7fvbc8zb",
+      "title": "나솔이랑 블라 괴리감 너무크다",
+      "excerpt": "블라에서 신 취급받는 하닉생산직은 9출 지방공무원선에서 컷 그리고 그 공무원을 사랑하는 한의사.. 또 블라사람들 서울밖으로 나가면 죽는줄 아는데 모든여성출연자 한국도아닌 도쿄직장인 픽 ㅋㅋ",
+      "author": "y*****",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94%EC%9D%B4%EB%9E%91-%EB%B8%94%EB%9D%BC-%EA%B4%B4%EB%A6%AC%EA%B0%90-%EB%84%88%EB%AC%B4%ED%81%AC%EB%8B%A4-7fvbc8zb",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-14T10:32:58+09:00",
+      "views": 12,
+      "recommends": 1,
+      "comments": 0,
+      "firstSeenAt": "2026-12-14T01:33:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2418485,7 +2418524,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T10:30:01+09:00"
+      "slowAt": "2026-12-14T10:32:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2454427,7 +2454466,8 @@
         "6773285",
         "6773287",
         "6773298",
-        "6773302"
+        "6773302",
+        "6773307"
       ]
     },
     "blind": {
