@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T09:24:16+00:00",
+  "updatedAt": "2026-12-14T09:25:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2444415,6 +2444415,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T09:24:16+00:00",
       "isSeed": false
+    },
+    {
+      "id": 221206,
+      "source": "qoo",
+      "externalId": "cmt-4436302325",
+      "title": "현숙이 뭘 어쨌다고;",
+      "excerpt": "내기준 영호랑 현숙 둘다",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4436300576#4436302325",
+      "postedLabel": "",
+      "postedAt": "2026-12-14T17:25:35+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T09:25:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221207,
+      "source": "dc",
+      "externalId": "6774000",
+      "title": "34영철 근데 와꾸는 레전드다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "119.192",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774000&page=1",
+      "postedLabel": "18:24",
+      "postedAt": "2026-12-14T18:24:49+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-14T09:25:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221208,
+      "source": "dc",
+      "externalId": "6774002",
+      "title": "34정숙 너무 이쁘다 원탑 확정",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774002&page=1",
+      "postedLabel": "18:25",
+      "postedAt": "2026-12-14T18:25:07+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T09:25:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221209,
+      "source": "dc",
+      "externalId": "cmt-11113384",
+      "title": "영철이가 입술만 빼면 외적으로 깔 곳이 없긴해",
+      "excerpt": "34영철 근데 와꾸는 레전드다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774000&page=1#cmt_11113384",
+      "postedLabel": "12.14 18:25:27",
+      "postedAt": "2026-12-14T18:25:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T09:25:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221210,
+      "source": "dc",
+      "externalId": "6774003",
+      "title": "34현숙이는 더늦기전에 빨리 결혼해야할듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774003&page=1",
+      "postedLabel": "18:25",
+      "postedAt": "2026-12-14T18:25:36+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T09:25:55+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2444527,7 +2444624,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-14T18:22:21+09:00"
+      "slowAt": "2026-12-14T18:25:37+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2480801,6 +2480898,7 @@
         "6773899",
         "6773903",
         "6773904",
+        "6773912",
         "6773914",
         "6773917",
         "6773919",
@@ -2480817,7 +2480915,8 @@
         "6773982",
         "6773986",
         "6773991",
-        "6773996"
+        "6773996",
+        "6774000"
       ]
     },
     "blind": {
