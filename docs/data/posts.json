@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T23:42:14+00:00",
+  "updatedAt": "2026-12-14T23:44:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2479858,6 +2479858,46 @@
       "firstSeenAt": "2026-12-14T23:42:14+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 223033,
+      "source": "dc",
+      "externalId": "cmt-11114687",
+      "title": "진짜 미친년들은 글못쓰게해야... - dc App",
+      "excerpt": "1호 괜히 심효정 좋으면서",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775409&page=1#cmt_11114687",
+      "postedLabel": "12.15 08:41:36",
+      "postedAt": "2026-12-15T08:41:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T23:44:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223034,
+      "source": "dc",
+      "externalId": "cmt-11114690",
+      "title": "저건 그냥 정서불안 수준인데 지들끼리 뭘 올려치고있어 - dc App",
+      "excerpt": "승무원짐 저럴수 있는게",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775430&page=1#cmt_11114690",
+      "postedLabel": "12.15 08:43:44",
+      "postedAt": "2026-12-15T08:43:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T23:44:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2480043,7 +2480083,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T08:40:00+09:00"
+      "slowAt": "2026-12-15T08:43:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2516651,6 +2516691,7 @@
         "6775403",
         "6775404",
         "6775406",
+        "6775409",
         "6775413",
         "6775417",
         "6775430"
