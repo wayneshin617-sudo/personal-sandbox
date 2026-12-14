@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T03:09:52+00:00",
+  "updatedAt": "2026-12-14T03:11:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2422432,6 +2422432,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T03:09:52+00:00",
       "isSeed": false
+    },
+    {
+      "id": 220083,
+      "source": "dc",
+      "externalId": "6773442",
+      "title": "누구 과사가 더 웃김?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773442&page=1",
+      "postedLabel": "12:09",
+      "postedAt": "2026-12-14T12:09:48+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:11:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220084,
+      "source": "dc",
+      "externalId": "6773444",
+      "title": "연매출 400억인 비슷한회사 영업이익이 얼만지 제발 찾아보고 말해",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773444&page=1",
+      "postedLabel": "12:10",
+      "postedAt": "2026-12-14T12:10:28+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:11:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220085,
+      "source": "dc",
+      "externalId": "cmt-11112323",
+      "title": "순자에 빙의해서 그럼",
+      "excerpt": "영호 인터뷰에 죄다 악플이네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773441&page=1#cmt_11112323",
+      "postedLabel": "12.14 12:10:35",
+      "postedAt": "2026-12-14T12:10:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:11:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2458605,7 +2458663,8 @@
         "6773423",
         "6773427",
         "6773433",
-        "6773435"
+        "6773435",
+        "6773441"
       ]
     },
     "blind": {
