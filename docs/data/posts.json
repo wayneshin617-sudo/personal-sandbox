@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T11:18:26+00:00",
+  "updatedAt": "2026-12-14T11:20:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2450816,6 +2450816,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T11:18:26+00:00",
       "isSeed": false
+    },
+    {
+      "id": 221535,
+      "source": "dc",
+      "externalId": "cmt-11113382",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "순자 새로한 치아 근황",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "27.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773995&page=4#cmt_11113382",
+      "postedLabel": "12.14 18:22:34",
+      "postedAt": "2026-12-14T18:22:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T11:20:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221536,
+      "source": "dc",
+      "externalId": "6774204",
+      "title": "근데 자연에서는 수컷외모가 더 중요하다고함",
+      "excerpt": "",
+      "author": "종건준구",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774204&page=1",
+      "postedLabel": "20:18",
+      "postedAt": "2026-12-14T20:18:53+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T11:20:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221537,
+      "source": "dc",
+      "externalId": "6774205",
+      "title": "영자가 평생을 공부하고 이루어 쟁취하려했던 그남자 영철은",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "119.192",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774205&page=1",
+      "postedLabel": "20:18",
+      "postedAt": "2026-12-14T20:18:59+09:00",
+      "views": 13,
+      "recommends": 3,
+      "comments": 1,
+      "firstSeenAt": "2026-12-14T11:20:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221538,
+      "source": "dc",
+      "externalId": "cmt-11113643",
+      "title": "시벌 그만해 슬프다 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "영자가 평생을 공부하고 이루어 쟁취하려했던 그남자 영철은",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774205&page=1#cmt_11113643",
+      "postedLabel": "12.14 20:19:14",
+      "postedAt": "2026-12-14T20:19:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T11:20:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221539,
+      "source": "dc",
+      "externalId": "6774206",
+      "title": "이사진보면 성형 아무리 해도 ㅠㅠ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774206&page=1",
+      "postedLabel": "20:19",
+      "postedAt": "2026-12-14T20:19:27+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T11:20:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2451001,7 +2451098,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T20:16:35+09:00"
+      "slowAt": "2026-12-14T20:19:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2487236,6 +2487333,7 @@
         "6773984",
         "6773986",
         "6773991",
+        "6773995",
         "6773996",
         "6774000",
         "6774004",
@@ -2487289,7 +2487387,8 @@
         "6774184",
         "6774187",
         "6774196",
-        "6774200"
+        "6774200",
+        "6774205"
       ]
     },
     "blind": {
