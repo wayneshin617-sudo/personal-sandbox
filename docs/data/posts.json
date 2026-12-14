@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T14:55:43+00:00",
+  "updatedAt": "2026-12-14T14:57:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2470635,6 +2470635,85 @@
       "firstSeenAt": "2026-12-14T14:55:43+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 222559,
+      "source": "qoo",
+      "externalId": "cmt-4436508918",
+      "title": "개저맞음",
+      "excerpt": "아재 왜 저래 개저같음",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4436508100#4436508918",
+      "postedLabel": "",
+      "postedAt": "2026-12-14T22:55:41+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T14:57:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 222560,
+      "source": "dc",
+      "externalId": "cmt-11114183",
+      "title": "이건 인정ㅋ 대다내다ㅋㅋ",
+      "excerpt": "시청률 1위찍으려면 아무리봐도 얘네밖에 없다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.147",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775003&page=1#cmt_11114183",
+      "postedLabel": "12.14 23:56:13",
+      "postedAt": "2026-12-14T23:56:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T14:57:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 222561,
+      "source": "dc",
+      "externalId": "6775009",
+      "title": "믿거조 나온이유",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775009&page=1",
+      "postedLabel": "23:56",
+      "postedAt": "2026-12-14T23:56:19+09:00",
+      "views": 43,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T14:57:19+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 222562,
+      "source": "dc",
+      "externalId": "cmt-11114185",
+      "title": "여친 생겼다며 ㅋㅋㅋ",
+      "excerpt": "시청률 1위찍으려면 아무리봐도 얘네밖에 없다",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "182.216",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775003&page=1#cmt_11114185",
+      "postedLabel": "12.14 23:56:43",
+      "postedAt": "2026-12-14T23:56:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T14:57:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2470820,7 +2470899,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T23:53:52+09:00"
+      "slowAt": "2026-12-14T23:57:00+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2507282,7 +2507361,9 @@
         "6774986",
         "6774989",
         "6774992",
-        "6774999"
+        "6774999",
+        "6775003",
+        "6775007"
       ]
     },
     "blind": {
