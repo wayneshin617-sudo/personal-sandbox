@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T11:12:20+00:00",
+  "updatedAt": "2026-12-14T11:13:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2450411,6 +2450411,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T11:12:20+00:00",
       "isSeed": false
+    },
+    {
+      "id": 221514,
+      "source": "qoo",
+      "externalId": "cmt-4436364720",
+      "title": "얼굴팔리는데 인플 노리고 나오는거야 이제는 거의",
+      "excerpt": "아 근데 나는 공구 시작하면 깸",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4436355229#4436364720",
+      "postedLabel": "",
+      "postedAt": "2026-12-14T19:12:26+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T11:13:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221515,
+      "source": "dc",
+      "externalId": "cmt-11113468",
+      "title": "형제는 또뭔데",
+      "excerpt": "경수는 ㄹㅇ 고민되긴 할듯",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "61.254",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774083&page=2#cmt_11113468",
+      "postedLabel": "12.14 19:14:05",
+      "postedAt": "2026-12-14T19:14:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T11:13:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221516,
+      "source": "dc",
+      "externalId": "cmt-11113617",
+      "title": "얼굴도 안쳐다보더라ㅋㅋ",
+      "excerpt": "옥순 영철이라고 생각하는 이유가",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774184&page=1#cmt_11113617",
+      "postedLabel": "12.14 20:12:20",
+      "postedAt": "2026-12-14T20:12:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T11:13:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221517,
+      "source": "dc",
+      "externalId": "6774185",
+      "title": "경수가 크리스마스때 키스 할 입",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "186.247",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774185&page=1",
+      "postedLabel": "20:12",
+      "postedAt": "2026-12-14T20:12:43+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T11:13:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221518,
+      "source": "dc",
+      "externalId": "6774186",
+      "title": "내일 아침에 신논현에서 안 타면 5002 못 탈까?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "175.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774186&page=1",
+      "postedLabel": "20:12",
+      "postedAt": "2026-12-14T20:12:53+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T11:13:51+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2450596,7 +2450694,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T20:10:33+09:00"
+      "slowAt": "2026-12-14T20:13:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2486857,6 +2486955,7 @@
         "6774074",
         "6774081",
         "6774082",
+        "6774083",
         "6774085",
         "6774091",
         "6774097",
@@ -2486879,7 +2486978,8 @@
         "6774159",
         "6774170",
         "6774175",
-        "6774179"
+        "6774179",
+        "6774184"
       ]
     },
     "blind": {
