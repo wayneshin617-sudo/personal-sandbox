@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T03:30:37+00:00",
+  "updatedAt": "2026-12-14T03:31:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2423871,6 +2423871,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T03:30:37+00:00",
       "isSeed": false
+    },
+    {
+      "id": 220157,
+      "source": "dc",
+      "externalId": "cmt-11112111",
+      "title": "ㅇㅇ질투",
+      "excerpt": "맨날 까이는 순자가 이사람임?",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "218.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773307&page=4#cmt_11112111",
+      "postedLabel": "12.14 10:40:01",
+      "postedAt": "2026-12-14T10:40:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:31:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220158,
+      "source": "dc",
+      "externalId": "cmt-11112116",
+      "title": "순자 못잃어",
+      "excerpt": "맨날 까이는 순자가 이사람임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773307&page=4#cmt_11112116",
+      "postedLabel": "12.14 10:41:33",
+      "postedAt": "2026-12-14T10:41:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:31:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220159,
+      "source": "dc",
+      "externalId": "cmt-11112372",
+      "title": "아줌마들은 왜 싫어함?",
+      "excerpt": "영호는 여자들이 싫어하는게 아니라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "135.136",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773480&page=1#cmt_11112372",
+      "postedLabel": "12.14 12:30:48",
+      "postedAt": "2026-12-14T12:30:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:31:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2424056,7 +2424116,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T12:27:51+09:00"
+      "slowAt": "2026-12-14T12:31:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2460056,7 +2460116,8 @@
         "6773449",
         "6773459",
         "6773465",
-        "6773470"
+        "6773470",
+        "6773480"
       ]
     },
     "blind": {
