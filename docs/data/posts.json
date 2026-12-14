@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T03:57:50+00:00",
+  "updatedAt": "2026-12-14T03:59:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2425434,6 +2425434,84 @@
       "firstSeenAt": "2026-12-14T03:57:50+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 220237,
+      "source": "dc",
+      "externalId": "6773533",
+      "title": "34영호는 부모님께 배려는 말보다 행동이라배웠다면서",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773533&page=1",
+      "postedLabel": "12:58",
+      "postedAt": "2026-12-14T12:58:26+09:00",
+      "views": 14,
+      "recommends": 3,
+      "comments": 1,
+      "firstSeenAt": "2026-12-14T03:59:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220238,
+      "source": "dc",
+      "externalId": "cmt-11112461",
+      "title": "이해력딸리는 뇬",
+      "excerpt": "34영호는 부모님께 배려는 말보다 행동이라배웠다면서",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773533&page=1#cmt_11112461",
+      "postedLabel": "12.14 12:59:00",
+      "postedAt": "2026-12-14T12:59:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:59:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220239,
+      "source": "dc",
+      "externalId": "6773534",
+      "title": "남자는 여자 선택하는데 시간이 많이 필요치가 않음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773534&page=1",
+      "postedLabel": "12:59",
+      "postedAt": "2026-12-14T12:59:13+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:59:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220240,
+      "source": "blind",
+      "externalId": "cmt-465320676",
+      "title": "개소리하네. 저 연령때 사회적으로는 여자들이 더 보호받고 크지않앗나? 미투 운통부터해서ㅎ",
+      "excerpt": "다둥이 특집",
+      "author": "I********",
+      "company": "한국가스공사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%8B%A4%EB%91%A5%EC%9D%B4-%ED%8A%B9%EC%A7%91-6jdbjfkp#465320676",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-14T12:59:16+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:59:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2425619,7 +2425697,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T12:55:48+09:00"
+      "slowAt": "2026-12-14T12:59:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2461634,7 +2461712,8 @@
         "6773510",
         "6773517",
         "6773519",
-        "6773520"
+        "6773520",
+        "6773533"
       ]
     },
     "blind": {
