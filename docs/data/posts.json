@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T02:07:58+00:00",
+  "updatedAt": "2026-12-14T02:09:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2419313,6 +2419313,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T02:07:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 219923,
+      "source": "dc",
+      "externalId": "cmt-11112153",
+      "title": "미녀3총사네",
+      "excerpt": "맹기상 이번에는 보뽀한대",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773338&page=1#cmt_11112153",
+      "postedLabel": "12.14 11:07:53",
+      "postedAt": "2026-12-14T11:07:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T02:09:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219924,
+      "source": "dc",
+      "externalId": "6773341",
+      "title": "촌장 인터뷰 ) 영호는 잘생겼는데, 인터뷰도 재미없네 ㅋㅋㅋㅋㅋ 짧게 끝나노₩₩",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773341&page=1",
+      "postedLabel": "11:08",
+      "postedAt": "2026-12-14T11:08:23+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T02:09:28+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2419498,7 +2419537,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T11:06:12+09:00"
+      "slowAt": "2026-12-14T11:09:11+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2455443,6 +2455482,7 @@
         "6773283",
         "6773285",
         "6773287",
+        "6773290",
         "6773298",
         "6773302",
         "6773307",
@@ -2455453,7 +2455493,8 @@
         "6773326",
         "6773329",
         "6773336",
-        "6773337"
+        "6773337",
+        "6773338"
       ]
     },
     "blind": {
