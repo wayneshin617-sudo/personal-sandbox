@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T03:56:06+00:00",
+  "updatedAt": "2026-12-14T03:57:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2425376,6 +2425376,64 @@
       "firstSeenAt": "2026-12-14T03:56:06+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 220234,
+      "source": "dc",
+      "externalId": "6773529",
+      "title": "영호영상은 안보고 댓글만 훑고 왔는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773529&page=1",
+      "postedLabel": "12:56",
+      "postedAt": "2026-12-14T12:56:07+09:00",
+      "views": 14,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:57:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220235,
+      "source": "dc",
+      "externalId": "6773530",
+      "title": "삼성 다니는 20대녀 V로그가 화제인 이유",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773530&page=1",
+      "postedLabel": "12:56",
+      "postedAt": "2026-12-14T12:56:24+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:57:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220236,
+      "source": "dc",
+      "externalId": "cmt-11112458",
+      "title": "귀가얇아 거실에서 영호가 현숙이 나한테 호감표시 안했다니까 신나서 다시 재도전! ㅋㅋ영수가 현숙이 부담스러워할텐데 왜아침먹냐 타박하니까 취소!",
+      "excerpt": "영철인 현숙이가 2:1 데이트때",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "113.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773520&page=1#cmt_11112458",
+      "postedLabel": "12.14 12:57:25",
+      "postedAt": "2026-12-14T12:57:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:57:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2425488,7 +2425546,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-14T12:54:05+09:00"
+      "slowAt": "2026-12-14T12:57:32+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2461575,7 +2461633,8 @@
         "6773503",
         "6773510",
         "6773517",
-        "6773519"
+        "6773519",
+        "6773520"
       ]
     },
     "blind": {
