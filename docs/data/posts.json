@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T15:14:36+00:00",
+  "updatedAt": "2026-12-14T15:16:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2471692,6 +2471692,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T15:14:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 222613,
+      "source": "dc",
+      "externalId": "6775059",
+      "title": "미스황 스트레인저때는 순수했는데 남자때가 많이탄듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775059&page=1",
+      "postedLabel": "00:15",
+      "postedAt": "2026-12-15T00:15:06+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T15:16:08+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 222614,
+      "source": "dc",
+      "externalId": "cmt-11114217",
+      "title": "남규홍",
+      "excerpt": "나솔 출연자라는데 누구야?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "125.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775056&page=1#cmt_11114217",
+      "postedLabel": "12.15 00:15:28",
+      "postedAt": "2026-12-15T00:15:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T15:16:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 222615,
+      "source": "blind",
+      "externalId": "cmt-465414702",
+      "title": "우와 늘은거야 원래 그런거야",
+      "excerpt": "나솔",
+      "author": "p*****",
+      "company": "대한항공",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94-e6u5okf7#465414702",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-15T00:15:48+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T15:16:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2471877,7 +2471936,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T00:12:45+09:00"
+      "slowAt": "2026-12-15T00:15:50+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2508351,7 +2508410,8 @@
         "6775035",
         "6775038",
         "6775049",
-        "6775051"
+        "6775051",
+        "6775056"
       ]
     },
     "blind": {
