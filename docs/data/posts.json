@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T00:51:36+00:00",
+  "updatedAt": "2026-12-14T00:53:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2417340,6 +2417340,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T00:51:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 219822,
+      "source": "dc",
+      "externalId": "6773283",
+      "title": "앙큼한년 혼자 키커보이려고ㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "180.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773283&page=1",
+      "postedLabel": "09:52",
+      "postedAt": "2026-12-14T09:52:00+09:00",
+      "views": 12,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T00:53:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219823,
+      "source": "dc",
+      "externalId": "6773284",
+      "title": "안녕하세요 이현이에요",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773284&page=1",
+      "postedLabel": "09:52",
+      "postedAt": "2026-12-14T09:52:32+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T00:53:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2417525,7 +2417563,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T09:49:45+09:00"
+      "slowAt": "2026-12-14T09:52:51+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2453438,6 +2453476,7 @@
         "6773222",
         "6773223",
         "6773224",
+        "6773225",
         "6773227",
         "6773230",
         "6773233",
