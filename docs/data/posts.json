@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T03:01:21+00:00",
+  "updatedAt": "2026-12-14T03:02:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2421943,6 +2421943,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T03:01:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 220058,
+      "source": "dc",
+      "externalId": "6773428",
+      "title": "34영호같은애들이 시간이 흐를수록 매력없어서 여자들이 도망가는 상이지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "221.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773428&page=1",
+      "postedLabel": "12:01",
+      "postedAt": "2026-12-14T12:01:20+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:02:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220059,
+      "source": "dc",
+      "externalId": "cmt-11112304",
+      "title": "영철, 영자가 임팩트 개 쎄긴 했지",
+      "excerpt": "34에서 길이길이 회자될 애들 누구냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773427&page=1#cmt_11112304",
+      "postedLabel": "12.14 12:01:55",
+      "postedAt": "2026-12-14T12:01:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:02:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220060,
+      "source": "blind",
+      "externalId": "cmt-465314379",
+      "title": "지겹다 그냥 35기나 보자",
+      "excerpt": "나솔 34기 다시하면 우째될거같음?",
+      "author": "뉴****",
+      "company": "현대건설",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94-34%EA%B8%B0-%EB%8B%A4%EC%8B%9C%ED%95%98%EB%A9%B4-%EC%9A%B0%EC%A7%B8%EB%90%A0%EA%B1%B0%EA%B0%99%EC%9D%8C-savwig7f#465314379",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-14T12:02:19+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T03:02:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2422128,7 +2422187,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T11:59:47+09:00"
+      "slowAt": "2026-12-14T12:02:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2458111,7 +2458170,8 @@
         "6773409",
         "6773414",
         "6773417",
-        "6773423"
+        "6773423",
+        "6773427"
       ]
     },
     "blind": {
