@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T13:02:08+00:00",
+  "updatedAt": "2026-12-14T13:03:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2457496,6 +2457496,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T13:02:08+00:00",
       "isSeed": false
+    },
+    {
+      "id": 221878,
+      "source": "dc",
+      "externalId": "cmt-11113924",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "영철이보고 영자 사귀라는건 너무한듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774424&page=1#cmt_11113924",
+      "postedLabel": "12.14 22:01:53",
+      "postedAt": "2026-12-14T22:01:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T13:03:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221879,
+      "source": "dc",
+      "externalId": "6774425",
+      "title": "영호는 라방에 맛난것도 챙겨오고 진짜 훈남이네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774425&page=1",
+      "postedLabel": "22:03",
+      "postedAt": "2026-12-14T22:03:09+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T13:03:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221880,
+      "source": "blind",
+      "externalId": "cmt-465391350",
+      "title": "머델들인가 좋네",
+      "excerpt": "두부상 vs 아랍상",
+      "author": "l*********",
+      "company": "서울시설공단",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%91%90%EB%B6%80%EC%83%81-vs-%EC%95%84%EB%9E%8D%EC%83%81-wjqox6oo#465391350",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-14T22:03:23+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T13:03:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2457681,7 +2457740,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T22:00:41+09:00"
+      "slowAt": "2026-12-14T22:03:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2494049,7 +2494108,8 @@
         "6774409",
         "6774412",
         "6774421",
-        "6774422"
+        "6774422",
+        "6774424"
       ]
     },
     "blind": {
@@ -2516333,7 +2516393,8 @@
         "4436381539",
         "4436384881",
         "4436396054",
-        "4436429604"
+        "4436429604",
+        "4436471068"
       ]
     },
     "keep": "v2",
