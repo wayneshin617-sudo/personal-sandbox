@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T10:56:55+00:00",
+  "updatedAt": "2026-12-14T10:58:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2449576,6 +2449576,103 @@
       "firstSeenAt": "2026-12-14T10:56:55+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 221471,
+      "source": "qoo",
+      "externalId": "cmt-4436356921",
+      "title": "나두..근데 요즘 세상에 조용히 본업만 하고 사는 출연자가 더 대단한거가태",
+      "excerpt": "아 근데 나는 공구 시작하면 깸",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4436355229#4436356921",
+      "postedLabel": "",
+      "postedAt": "2026-12-14T18:57:24+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T10:58:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221472,
+      "source": "dc",
+      "externalId": "cmt-11113564",
+      "title": "이왜진",
+      "excerpt": "영호랑 옥순이 최소 썸이상인 이유",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774155&page=1#cmt_11113564",
+      "postedLabel": "12.14 19:57:02",
+      "postedAt": "2026-12-14T19:57:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T10:58:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221473,
+      "source": "dc",
+      "externalId": "6774158",
+      "title": "현숙이 영호랑 현커 아닌게 다행인게",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774158&page=1",
+      "postedLabel": "19:57",
+      "postedAt": "2026-12-14T19:57:11+09:00",
+      "views": 20,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T10:58:26+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221474,
+      "source": "dc",
+      "externalId": "6774159",
+      "title": "34영호 자기소개때 맘에드는 여자3명",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774159&page=1",
+      "postedLabel": "19:57",
+      "postedAt": "2026-12-14T19:57:32+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T10:58:26+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221475,
+      "source": "dc",
+      "externalId": "6774160",
+      "title": "정보글) 앱테크의 세계에 대해 알아보자",
+      "excerpt": "",
+      "author": "익명",
+      "company": "",
+      "ip": "211.253",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774160&page=1",
+      "postedLabel": "19:57",
+      "postedAt": "2026-12-14T19:57:47+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T10:58:26+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2449761,7 +2449858,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T19:55:05+09:00"
+      "slowAt": "2026-12-14T19:58:08+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2486037,7 +2486134,8 @@
         "6774149",
         "6774150",
         "6774152",
-        "6774153"
+        "6774153",
+        "6774155"
       ]
     },
     "blind": {
