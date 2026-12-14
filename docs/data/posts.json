@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T16:51:30+00:00",
+  "updatedAt": "2026-12-14T16:52:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2475342,6 +2475342,124 @@
       "firstSeenAt": "2026-12-14T16:51:30+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 222801,
+      "source": "dc",
+      "externalId": "cmt-11114161",
+      "title": "누군데??",
+      "excerpt": "조만간 이사람도 또 나오겠네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774974&page=5#cmt_11114161",
+      "postedLabel": "12.14 23:52:59",
+      "postedAt": "2026-12-14T23:52:59+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T16:52:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 222802,
+      "source": "dc",
+      "externalId": "cmt-11114170",
+      "title": "ㅇㅇ",
+      "excerpt": "조만간 이사람도 또 나오겠네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "116.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774974&page=5#cmt_11114170",
+      "postedLabel": "12.14 23:53:54",
+      "postedAt": "2026-12-14T23:53:54+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T16:52:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 222803,
+      "source": "dc",
+      "externalId": "cmt-11114192",
+      "title": "누구야?;",
+      "excerpt": "조만간 이사람도 또 나오겠네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774974&page=5#cmt_11114192",
+      "postedLabel": "12.15 00:00:49",
+      "postedAt": "2026-12-15T00:00:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T16:52:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 222804,
+      "source": "dc",
+      "externalId": "cmt-11114396",
+      "title": "무직일순 없으니까 자기건물에서 취미생활하는 수준같은데 - dc App",
+      "excerpt": "일호가 대단한 이유",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775228&page=1#cmt_11114396",
+      "postedLabel": "12.15 01:52:14",
+      "postedAt": "2026-12-15T01:52:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T16:52:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 222805,
+      "source": "dc",
+      "externalId": "6775232",
+      "title": "노괴들이 1호 내려치는거 개웃기네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775232&page=1",
+      "postedLabel": "01:52",
+      "postedAt": "2026-12-15T01:52:19+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T16:52:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 222806,
+      "source": "dc",
+      "externalId": "6775233",
+      "title": "나도 좀 생긴 편인데 1호 형처럼",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775233&page=1",
+      "postedLabel": "01:52",
+      "postedAt": "2026-12-15T01:52:27+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T16:52:50+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2475527,7 +2475645,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T01:49:51+09:00"
+      "slowAt": "2026-12-15T01:52:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2511996,6 +2512114,7 @@
         "6774935",
         "6774942",
         "6774946",
+        "6774974",
         "6774981",
         "6774986",
         "6774989",
@@ -2512053,7 +2512172,8 @@
         "6775212",
         "6775217",
         "6775223",
-        "6775225"
+        "6775225",
+        "6775228"
       ]
     },
     "blind": {
