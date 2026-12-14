@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T14:28:30+00:00",
+  "updatedAt": "2026-12-14T14:29:29+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2467508,6 +2467508,63 @@
       "firstSeenAt": "2026-12-14T14:28:30+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 222397,
+      "source": "dc",
+      "externalId": "6774862",
+      "title": "mbc 우결 부활했네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "116.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774862&page=1",
+      "postedLabel": "23:28",
+      "postedAt": "2026-12-14T23:28:43+09:00",
+      "views": 19,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T14:29:29+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 222398,
+      "source": "qoo",
+      "externalId": "4436533157",
+      "title": "엥?? 지롤",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "onair",
+      "url": "https://theqoo.net/iamsolo/4436533157",
+      "postedLabel": "23:29",
+      "postedAt": "2026-12-14T23:29:00+09:00",
+      "views": 3,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T14:29:29+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 222399,
+      "source": "blind",
+      "externalId": "/kr/post/%EB%AD%90%EC%95%BC%E2%80%A6%EB%AC%BC%EB%B2%94%EC%9D%B4%EB%9E%91-%EC%98%A4%EB%B2%84%EB%9E%A9%EB%90%98%EB%84%A4%E2%80%A6-8ykf8z4m",
+      "title": "뭐야….물범이랑 오버랩되네…..",
+      "excerpt": "저렇게 순종적인 상대방 원하는 애들만 남피디 보석함에 들어갈 수 있는건가",
+      "author": "i*********",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%AD%90%EC%95%BC%E2%80%A6%EB%AC%BC%EB%B2%94%EC%9D%B4%EB%9E%91-%EC%98%A4%EB%B2%84%EB%9E%A9%EB%90%98%EB%84%A4%E2%80%A6-8ykf8z4m",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-14T23:29:13+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-14T14:29:29+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2467693,7 +2467750,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T23:25:57+09:00"
+      "slowAt": "2026-12-14T23:29:13+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2526469,7 +2526526,8 @@
         "4436520553",
         "4436522906",
         "4436524665",
-        "4436526958"
+        "4436526958",
+        "4436533157"
       ]
     },
     "keep": "v2",
