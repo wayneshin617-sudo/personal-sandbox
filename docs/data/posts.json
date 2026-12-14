@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T08:08:29+00:00",
+  "updatedAt": "2026-12-14T08:09:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2440387,6 +2440387,102 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T08:08:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 221000,
+      "source": "dc",
+      "externalId": "6773886",
+      "title": "G우성 인터뷰 보고왔다 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773886&page=1",
+      "postedLabel": "17:08",
+      "postedAt": "2026-12-14T17:08:12+09:00",
+      "views": 29,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-14T08:09:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221001,
+      "source": "dc",
+      "externalId": "6773887",
+      "title": "88.166 저주받은 어미죽고 날뛰는거 가엾네",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773887&page=1",
+      "postedLabel": "17:08",
+      "postedAt": "2026-12-14T17:08:23+09:00",
+      "views": 4,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T08:09:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221002,
+      "source": "dc",
+      "externalId": "6773888",
+      "title": "필독!) 오이지 순자의 미모 체감",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773888&page=1",
+      "postedLabel": "17:08",
+      "postedAt": "2026-12-14T17:08:36+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T08:09:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221003,
+      "source": "dc",
+      "externalId": "cmt-11113193",
+      "title": "우는거 아니지?",
+      "excerpt": "G우성 인터뷰 보고왔다 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773886&page=1#cmt_11113193",
+      "postedLabel": "12.14 17:09:01",
+      "postedAt": "2026-12-14T17:09:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T08:09:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221004,
+      "source": "dc",
+      "externalId": "6773889",
+      "title": "쥐우성 인터뷰 비공개로 바뀜",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773889&page=1",
+      "postedLabel": "17:09",
+      "postedAt": "2026-12-14T17:09:15+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T08:09:45+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2440572,7 +2440668,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T17:06:53+09:00"
+      "slowAt": "2026-12-14T17:09:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2476749,7 +2476845,8 @@
         "6773867",
         "6773870",
         "6773871",
-        "6773878"
+        "6773878",
+        "6773886"
       ]
     },
     "blind": {
