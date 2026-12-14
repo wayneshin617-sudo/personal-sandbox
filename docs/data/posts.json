@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T02:12:28+00:00",
+  "updatedAt": "2026-12-14T02:14:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2419391,6 +2419391,105 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T02:12:28+00:00",
       "isSeed": false
+    },
+    {
+      "id": 219927,
+      "source": "dc",
+      "externalId": "6773343",
+      "title": "9영숙 의사 사모님이 되더니 세련되졌네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773343&page=1",
+      "postedLabel": "11:12",
+      "postedAt": "2026-12-14T11:12:57+09:00",
+      "views": 20,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T02:14:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219928,
+      "source": "dc",
+      "externalId": "cmt-11112160",
+      "title": "어쩌라고 시발련아 니선생 얘기를 왜 여따해",
+      "excerpt": "재미는 진짜 재능의 영역임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773342&page=1#cmt_11112160",
+      "postedLabel": "12.14 11:13:08",
+      "postedAt": "2026-12-14T11:13:08+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T02:14:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219929,
+      "source": "dc",
+      "externalId": "cmt-11112161",
+      "title": "어 심기를 건드렸다면 미안하다",
+      "excerpt": "재미는 진짜 재능의 영역임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773342&page=1#cmt_11112161",
+      "postedLabel": "12.14 11:13:38",
+      "postedAt": "2026-12-14T11:13:38+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T02:14:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219930,
+      "source": "blind",
+      "externalId": "cmt-465309452",
+      "title": "외모 포기 가능한 여자는 이미 다 결혼했어 그게 진짜 이유",
+      "excerpt": "나솔이랑 블라 괴리감 너무크다",
+      "author": "C*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94%EC%9D%B4%EB%9E%91-%EB%B8%94%EB%9D%BC-%EA%B4%B4%EB%A6%AC%EA%B0%90-%EB%84%88%EB%AC%B4%ED%81%AC%EB%8B%A4-7fvbc8zb#465309452",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-14T11:13:49+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T02:14:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219931,
+      "source": "blind",
+      "externalId": "cmt-465309499",
+      "title": "도쿄직장인이 외모가 가장 괜찮잖아 직업이 몬소용이야 사랑하고싶은 생각이 안드는데..",
+      "excerpt": "나솔이랑 블라 괴리감 너무크다",
+      "author": "I*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%82%98%EC%86%94%EC%9D%B4%EB%9E%91-%EB%B8%94%EB%9D%BC-%EA%B4%B4%EB%A6%AC%EA%B0%90-%EB%84%88%EB%AC%B4%ED%81%AC%EB%8B%A4-7fvbc8zb#465309499",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-14T11:13:50+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T02:14:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2419503,7 +2419602,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-14T11:10:41+09:00"
+      "slowAt": "2026-12-14T11:13:50+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2455534,7 +2455633,8 @@
         "6773329",
         "6773336",
         "6773337",
-        "6773338"
+        "6773338",
+        "6773342"
       ]
     },
     "blind": {
