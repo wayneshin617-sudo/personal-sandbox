@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T10:50:52+00:00",
+  "updatedAt": "2026-12-14T10:52:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2449203,6 +2449203,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T10:50:52+00:00",
       "isSeed": false
+    },
+    {
+      "id": 221452,
+      "source": "qoo",
+      "externalId": "cmt-4436353926",
+      "title": "이성적이고 머릿속으로 계산이 빨리되는 타입같긴 했음 순딩하게 생겼지만 결코 허술하게 보면 안되는",
+      "excerpt": "내기준 영호랑 현숙 둘다",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4436300576#4436353926",
+      "postedLabel": "",
+      "postedAt": "2026-12-14T18:51:40+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T10:52:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221453,
+      "source": "dc",
+      "externalId": "cmt-11113545",
+      "title": "밝기랑 대비 손뎀 ㅇㅇ",
+      "excerpt": "이짤 하나는 나솔 탑인데?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.146",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774149&page=1#cmt_11113545",
+      "postedLabel": "12.14 19:51:13",
+      "postedAt": "2026-12-14T19:51:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T10:52:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221454,
+      "source": "dc",
+      "externalId": "cmt-11113547",
+      "title": "존잘은 맞어",
+      "excerpt": "이짤 하나는 나솔 탑인데?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774149&page=1#cmt_11113547",
+      "postedLabel": "12.14 19:51:28",
+      "postedAt": "2026-12-14T19:51:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T10:52:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221455,
+      "source": "dc",
+      "externalId": "6774150",
+      "title": "34솔로리액션 보니",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774150&page=1",
+      "postedLabel": "19:52",
+      "postedAt": "2026-12-14T19:52:02+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T10:52:21+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2449388,7 +2449467,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T19:49:01+09:00"
+      "slowAt": "2026-12-14T19:52:05+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2485657,7 +2485736,8 @@
         "6774136",
         "6774139",
         "6774143",
-        "6774145"
+        "6774145",
+        "6774149"
       ]
     },
     "blind": {
@@ -2507932,7 +2508012,8 @@
         "4436335619",
         "4436355229",
         "4436375335",
-        "4436381539"
+        "4436381539",
+        "4436384881"
       ]
     },
     "keep": "v2",
