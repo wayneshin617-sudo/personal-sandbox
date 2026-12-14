@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T16:24:13+00:00",
+  "updatedAt": "2026-12-14T16:26:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2474329,6 +2474329,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T16:24:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 222749,
+      "source": "dc",
+      "externalId": "6775185",
+      "title": "현숙안티가 싫어할 게시글.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.173",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775185&page=1",
+      "postedLabel": "01:24",
+      "postedAt": "2026-12-15T01:24:15+09:00",
+      "views": 38,
+      "recommends": 2,
+      "comments": 4,
+      "firstSeenAt": "2026-12-14T16:26:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 222750,
+      "source": "dc",
+      "externalId": "cmt-11114326",
+      "title": "퀸 현숙",
+      "excerpt": "현숙안티가 싫어할 게시글.",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775185&page=1#cmt_11114326",
+      "postedLabel": "12.15 01:24:43",
+      "postedAt": "2026-12-15T01:24:43+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T16:26:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 222751,
+      "source": "dc",
+      "externalId": "cmt-11114331",
+      "title": "웅니 존예",
+      "excerpt": "현숙안티가 싫어할 게시글.",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775185&page=1#cmt_11114331",
+      "postedLabel": "12.15 01:25:04",
+      "postedAt": "2026-12-15T01:25:04+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T16:26:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 222752,
+      "source": "dc",
+      "externalId": "6775188",
+      "title": "나솔 유명인 탑5",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775188&page=1",
+      "postedLabel": "01:25",
+      "postedAt": "2026-12-15T01:25:57+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T16:26:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2474514,7 +2474592,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T01:21:52+09:00"
+      "slowAt": "2026-12-15T01:25:56+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2511025,7 +2511103,8 @@
         "6775164",
         "6775171",
         "6775175",
-        "6775181"
+        "6775181",
+        "6775185"
       ]
     },
     "blind": {
