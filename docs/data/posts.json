@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T02:04:59+00:00",
+  "updatedAt": "2026-12-14T02:06:29+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2419216,6 +2419216,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T02:04:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 219918,
+      "source": "dc",
+      "externalId": "6773336",
+      "title": "채식순자는 라방때 왜 이 옷 선택한거야??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773336&page=1",
+      "postedLabel": "11:04",
+      "postedAt": "2026-12-14T11:04:48+09:00",
+      "views": 20,
+      "recommends": 0,
+      "comments": 2,
+      "firstSeenAt": "2026-12-14T02:06:29+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 219919,
+      "source": "dc",
+      "externalId": "cmt-11112147",
+      "title": "가지잖아 십련아",
+      "excerpt": "채식순자는 라방때 왜 이 옷 선택한거야??",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773336&page=1#cmt_11112147",
+      "postedLabel": "12.14 11:05:33",
+      "postedAt": "2026-12-14T11:05:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T02:06:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219920,
+      "source": "dc",
+      "externalId": "cmt-11112148",
+      "title": "이쁜데? 치마가 에러네",
+      "excerpt": "채식순자는 라방때 왜 이 옷 선택한거야??",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773336&page=1#cmt_11112148",
+      "postedLabel": "12.14 11:05:45",
+      "postedAt": "2026-12-14T11:05:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T02:06:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 219921,
+      "source": "dc",
+      "externalId": "6773338",
+      "title": "맹기상 이번에는 보뽀한대",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773338&page=1",
+      "postedLabel": "11:05",
+      "postedAt": "2026-12-14T11:05:56+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T02:06:29+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2419401,7 +2419479,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T11:03:12+09:00"
+      "slowAt": "2026-12-14T11:06:12+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2455354,7 +2455432,8 @@
         "6773322",
         "6773324",
         "6773326",
-        "6773329"
+        "6773329",
+        "6773336"
       ]
     },
     "blind": {
