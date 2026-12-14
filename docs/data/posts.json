@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T19:31:41+00:00",
+  "updatedAt": "2026-12-14T19:39:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2477894,6 +2477894,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T19:31:41+00:00",
       "isSeed": false
+    },
+    {
+      "id": 222932,
+      "source": "dc",
+      "externalId": "cmt-11114528",
+      "title": "부모봉양...",
+      "excerpt": "1호 경리 찐으로 좋아하나봐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.157",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775288&page=2#cmt_11114528",
+      "postedLabel": "12.15 04:03:03",
+      "postedAt": "2026-12-15T04:03:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T19:39:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 222933,
+      "source": "dc",
+      "externalId": "6775355",
+      "title": "아이유 닮았다고 난리난 옆프로 출연자",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "116.33",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775355&page=1",
+      "postedLabel": "04:38",
+      "postedAt": "2026-12-15T04:38:11+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-14T19:39:19+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 222934,
+      "source": "dc",
+      "externalId": "cmt-11114542",
+      "title": "85프로 정도 닮은 것 같음. 옆프로 인기녀임",
+      "excerpt": "아이유 닮았다고 난리난 옆프로 출연자",
+      "author": "나갤러",
+      "company": "",
+      "ip": "116.33",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775355&page=1#cmt_11114542",
+      "postedLabel": "12.15 04:38:48",
+      "postedAt": "2026-12-15T04:38:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T19:39:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2478079,7 +2478138,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T04:35:55+09:00"
+      "slowAt": "2026-12-15T04:39:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2514658,7 +2514717,8 @@
         "6775333",
         "6775339",
         "6775345",
-        "6775346"
+        "6775346",
+        "6775355"
       ]
     },
     "blind": {
