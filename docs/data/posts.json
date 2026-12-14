@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T07:18:07+00:00",
+  "updatedAt": "2026-12-14T07:20:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2437441,6 +2437441,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T07:18:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 220849,
+      "source": "dc",
+      "externalId": "cmt-11112970",
+      "title": "남녀 불문 35살 때 확 꺽인다 그게 먼 생물학적으로 팍 늙는 시기래",
+      "excerpt": "34옥순도 그 귀여운얼굴",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "111.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773736&page=2#cmt_11112970",
+      "postedLabel": "12.14 15:21:21",
+      "postedAt": "2026-12-14T15:21:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T07:20:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220850,
+      "source": "dc",
+      "externalId": "cmt-11112976",
+      "title": "이미 갔던데",
+      "excerpt": "34옥순도 그 귀여운얼굴",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "59.20",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773736&page=2#cmt_11112976",
+      "postedLabel": "12.14 15:22:10",
+      "postedAt": "2026-12-14T15:22:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T07:20:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2437626,7 +2437666,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T16:15:48+09:00"
+      "slowAt": "2026-12-14T16:19:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2473775,7 +2473815,8 @@
         "6773794",
         "6773795",
         "6773801",
-        "6773804"
+        "6773804",
+        "6773808"
       ]
     },
     "blind": {
