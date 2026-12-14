@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T12:53:42+00:00",
+  "updatedAt": "2026-12-14T12:54:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2457223,6 +2457223,64 @@
       "firstSeenAt": "2026-12-14T12:53:42+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 221864,
+      "source": "dc",
+      "externalId": "cmt-11113792",
+      "title": "좀 뜨끔하겠더라",
+      "excerpt": "막방 리액션 간잽이 가면벗겨진거 웃기네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774296&page=3#cmt_11113792",
+      "postedLabel": "12.14 21:05:20",
+      "postedAt": "2026-12-14T21:05:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T12:54:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221865,
+      "source": "dc",
+      "externalId": "6774416",
+      "title": "영철아 영자랑 사겨라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774416&page=1",
+      "postedLabel": "21:54",
+      "postedAt": "2026-12-14T21:54:13+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T12:54:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221866,
+      "source": "dc",
+      "externalId": "6774417",
+      "title": "팀한준호",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774417&page=1",
+      "postedLabel": "21:54",
+      "postedAt": "2026-12-14T21:54:17+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T12:54:44+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2457408,7 +2457466,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T21:51:16+09:00"
+      "slowAt": "2026-12-14T21:54:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2493747,6 +2493805,7 @@
         "6774289",
         "6774292",
         "6774294",
+        "6774296",
         "6774302",
         "6774310",
         "6774312",
