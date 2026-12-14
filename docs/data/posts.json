@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T04:44:13+00:00",
+  "updatedAt": "2026-12-14T04:45:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2428081,6 +2428081,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-14T04:44:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 220372,
+      "source": "dc",
+      "externalId": "cmt-11112423",
+      "title": "책읽는 사람은 지혜롭다",
+      "excerpt": "아오이 순자 책읽는 사진이 컨셉 아닌 이유",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773506&page=2#cmt_11112423",
+      "postedLabel": "12.14 12:45:42",
+      "postedAt": "2026-12-14T12:45:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T04:45:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220373,
+      "source": "dc",
+      "externalId": "cmt-11112427",
+      "title": "어? 맨밑에 샌들 크록스2만원짜리 단종된거네 저거 되게 편한데",
+      "excerpt": "아오이 순자 책읽는 사진이 컨셉 아닌 이유",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773506&page=2#cmt_11112427",
+      "postedLabel": "12.14 12:46:24",
+      "postedAt": "2026-12-14T12:46:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T04:45:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220374,
+      "source": "dc",
+      "externalId": "6773592",
+      "title": "영호 개노잼에 영수 상철이",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773592&page=1",
+      "postedLabel": "13:44",
+      "postedAt": "2026-12-14T13:44:01+09:00",
+      "views": 8,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T04:45:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220375,
+      "source": "dc",
+      "externalId": "6773593",
+      "title": "흙철이는 아직도 현숙이 못 잊음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773593&page=1",
+      "postedLabel": "13:44",
+      "postedAt": "2026-12-14T13:44:04+09:00",
+      "views": 20,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T04:45:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220376,
+      "source": "dc",
+      "externalId": "cmt-11112633",
+      "title": "나이묵고 전문직 대기업 만날수 있는 기회가 흔치않어",
+      "excerpt": "나솔모임 나가는 여출들은 근데 남자에 미친년 맞지않음?",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773590&page=1#cmt_11112633",
+      "postedLabel": "12.14 13:44:48",
+      "postedAt": "2026-12-14T13:44:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T04:45:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2428266,7 +2428364,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T13:41:52+09:00"
+      "slowAt": "2026-12-14T13:45:06+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2464291,6 +2464389,7 @@
         "6773500",
         "6773503",
         "6773504",
+        "6773506",
         "6773510",
         "6773517",
         "6773519",
@@ -2464314,7 +2464413,8 @@
         "6773579",
         "6773580",
         "6773581",
-        "6773584"
+        "6773584",
+        "6773590"
       ]
     },
     "blind": {
