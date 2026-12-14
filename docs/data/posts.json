@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T04:19:11+00:00",
+  "updatedAt": "2026-12-14T04:20:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2426237,6 +2426237,104 @@
       "firstSeenAt": "2026-12-14T04:19:11+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 220278,
+      "source": "dc",
+      "externalId": "cmt-11112357",
+      "title": "그니깐 어장남이지",
+      "excerpt": "영호가 옥순이랑 영자한테 대화신청 한적도 없어",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773465&page=2#cmt_11112357",
+      "postedLabel": "12.14 12:23:53",
+      "postedAt": "2026-12-14T12:23:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T04:20:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220279,
+      "source": "dc",
+      "externalId": "6773555",
+      "title": "영철 실물은 진짜 잘생일수도",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "101.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773555&page=1",
+      "postedLabel": "13:18",
+      "postedAt": "2026-12-14T13:18:59+09:00",
+      "views": 7,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T04:20:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220280,
+      "source": "dc",
+      "externalId": "6773557",
+      "title": "아아 그리운 왕따의 추억이여~~!!!",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773557&page=1",
+      "postedLabel": "13:19",
+      "postedAt": "2026-12-14T13:19:22+09:00",
+      "views": 8,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T04:20:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 220281,
+      "source": "dc",
+      "externalId": "cmt-11112513",
+      "title": "그 5분도 좆노잼이야",
+      "excerpt": "촌장도 빡친듯 인터뷰 5분컷이네ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6773551&page=1#cmt_11112513",
+      "postedLabel": "12.14 13:19:23",
+      "postedAt": "2026-12-14T13:19:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T04:20:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 220282,
+      "source": "blind",
+      "externalId": "cmt-465323101",
+      "title": "너무 당황스런 글이라 그래..^^",
+      "excerpt": "동일인물아니지?",
+      "author": "q******",
+      "company": "LG디스플레이",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%8F%99%EC%9D%BC%EC%9D%B8%EB%AC%BC%EC%95%84%EB%8B%88%EC%A7%80-jst0zzph#465323101",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-14T13:19:58+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T04:20:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2426422,7 +2426520,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-14T13:16:52+09:00"
+      "slowAt": "2026-12-14T13:19:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2462450,7 +2462548,8 @@
         "6773542",
         "6773546",
         "6773549",
-        "6773550"
+        "6773550",
+        "6773551"
       ]
     },
     "blind": {
