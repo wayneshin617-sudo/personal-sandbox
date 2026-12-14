@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T14:10:29+00:00",
+  "updatedAt": "2026-12-14T14:11:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2464930,6 +2464930,101 @@
       "firstSeenAt": "2026-12-14T14:10:29+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 222263,
+      "source": "qoo",
+      "externalId": "4436520204",
+      "title": "옥순 왤케 성격좋아?",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "onair",
+      "url": "https://theqoo.net/iamsolo/4436520204",
+      "postedLabel": "23:10",
+      "postedAt": "2026-12-14T23:10:00+09:00",
+      "views": 8,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T14:11:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 222264,
+      "source": "dc",
+      "externalId": "6774754",
+      "title": "아주 ㅅㅂ 염병을 해라 진짜 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "116.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774754&page=1",
+      "postedLabel": "23:10",
+      "postedAt": "2026-12-14T23:10:20+09:00",
+      "views": 17,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T14:11:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 222265,
+      "source": "dc",
+      "externalId": "6774757",
+      "title": "아니 메이크업 누가했냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "116.43",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774757&page=1",
+      "postedLabel": "23:10",
+      "postedAt": "2026-12-14T23:10:36+09:00",
+      "views": 23,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T14:11:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 222266,
+      "source": "dc",
+      "externalId": "6774759",
+      "title": "둘다 걍 연애상대로 판단한듯",
+      "excerpt": "",
+      "author": "사과맛제리뽀",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774759&page=1",
+      "postedLabel": "23:10",
+      "postedAt": "2026-12-14T23:10:59+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T14:11:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 222267,
+      "source": "qoo",
+      "externalId": "4436520553",
+      "title": "남자상태 또 이상한거 같아서 하차함",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "onair",
+      "url": "https://theqoo.net/iamsolo/4436520553",
+      "postedLabel": "23:11",
+      "postedAt": "2026-12-14T23:11:00+09:00",
+      "views": 5,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T14:11:33+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2465042,7 +2465137,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-14T23:08:05+09:00"
+      "slowAt": "2026-12-14T23:11:17+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2501539,7 +2501634,9 @@
         "6774717",
         "6774726",
         "6774738",
-        "6774740"
+        "6774740",
+        "6774752",
+        "6774755"
       ]
     },
     "blind": {
@@ -2523864,7 +2523961,9 @@
         "4436515151",
         "4436517223",
         "4436518519",
-        "4436519065"
+        "4436519065",
+        "4436520204",
+        "4436520553"
       ]
     },
     "keep": "v2",
