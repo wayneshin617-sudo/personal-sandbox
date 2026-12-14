@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-14T12:04:47+00:00",
+  "updatedAt": "2026-12-14T12:05:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2454130,6 +2454130,64 @@
       "comments": 0,
       "firstSeenAt": "2026-12-14T12:04:47+00:00",
       "isSeed": false
+    },
+    {
+      "id": 221706,
+      "source": "dc",
+      "externalId": "cmt-11113789",
+      "title": "그니까ㅋㅋㅋ - dc App",
+      "excerpt": "물어보살 손풍기좌 나오네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "116.42",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774319&page=1#cmt_11113789",
+      "postedLabel": "12.14 21:04:30",
+      "postedAt": "2026-12-14T21:04:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T12:05:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 221707,
+      "source": "dc",
+      "externalId": "6774320",
+      "title": "귀티 부티 그 자체 대현숙 jpg",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6774320&page=1",
+      "postedLabel": "21:04",
+      "postedAt": "2026-12-14T21:04:31+09:00",
+      "views": 19,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T12:05:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 221708,
+      "source": "qoo",
+      "externalId": "4436429604",
+      "title": "손풍기 영수 담주 아내랑 무불 나온다",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4436429604",
+      "postedLabel": "21:05",
+      "postedAt": "2026-12-14T21:05:00+09:00",
+      "views": 1,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-14T12:05:48+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2454242,7 +2454300,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-14T21:02:24+09:00"
+      "slowAt": "2026-12-14T21:05:32+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2490635,7 +2490693,8 @@
         "6774302",
         "6774310",
         "6774312",
-        "6774316"
+        "6774316",
+        "6774319"
       ]
     },
     "blind": {
@@ -2495971,6 +2496030,7 @@
         "/kr/post/%EC%95%84-%E3%85%88-%E3%84%B9-%EB%B6%88%EC%8C%8D%ED%95%98%EB%84%A4%E3%85%A0-bmsnqpsj",
         "/kr/post/%EC%95%84-%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B-4d4na4ou",
         "/kr/post/%EC%95%84-%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B-y0dzyal0",
+        "/kr/post/%EC%95%84-%E3%85%8B%E3%85%8B%E3%85%8B-%EB%8B%B4%EC%A3%BC-%EB%AC%BC%EC%96%B4%EB%B3%B4%EC%82%B4%EC%97%90-l4om23un",
         "/kr/post/%EC%95%84-%E3%85%8B%E3%85%8B-71js0ec2",
         "/kr/post/%EC%95%84-%EA%B0%9C%ED%8C%A8%EA%B3%A0%EC%8B%B6%EB%84%A4%EC%A7%84%EC%A7%9C-%E3%85%8B%E3%85%8B-qpo36em5",
         "/kr/post/%EC%95%84-%EA%B4%91%EC%88%98%E2%80%A6-fsp5r0p8",
@@ -2512915,7 +2512975,8 @@
         "4436375335",
         "4436381539",
         "4436384881",
-        "4436396054"
+        "4436396054",
+        "4436429604"
       ]
     },
     "keep": "v2",
