@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T07:32:47+00:00",
+  "updatedAt": "2026-12-15T07:34:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2498104,6 +2498104,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T07:32:47+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223970,
+      "source": "dc",
+      "externalId": "cmt-11115738",
+      "title": "주제파악을 못해 자기가 이뻐서 떴다고 착각 미쳤나봐",
+      "excerpt": "순자가 컨셉을 잘못잡았음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776118&page=1#cmt_11115738",
+      "postedLabel": "12.15 16:32:47",
+      "postedAt": "2026-12-15T16:32:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T07:34:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223971,
+      "source": "blind",
+      "externalId": "cmt-465496283",
+      "title": "너는 그럼 희고 투명한 피부 선호 안하나..? 핑크가 몸에 멜라닌 색소가 적어서 생기는건데 피부 뽀얀사람이 핑크이다보니 핑크=곱게자란인형같은 느낌인거지 까무잡잡한 피부에 핑크는 없어",
+      "excerpt": "왜 남자들은 핑크에 환장할까..",
+      "author": "t*********",
+      "company": "삼성전자",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%99%9C-%EB%82%A8%EC%9E%90%EB%93%A4%EC%9D%80-%ED%95%91%ED%81%AC%EC%97%90-%ED%99%98%EC%9E%A5%ED%95%A0%EA%B9%8C-yo2ly71q#465496283",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-15T16:34:10+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T07:34:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2498289,7 +2498329,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T16:30:47+09:00"
+      "slowAt": "2026-12-15T16:34:10+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2535120,6 +2535160,7 @@
         "6776017",
         "6776018",
         "6776026",
+        "6776028",
         "6776030",
         "6776040",
         "6776041",
@@ -2535138,7 +2535179,8 @@
         "6776105",
         "6776106",
         "6776109",
-        "6776115"
+        "6776115",
+        "6776118"
       ]
     },
     "blind": {
