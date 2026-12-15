@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T06:56:47+00:00",
+  "updatedAt": "2026-12-15T06:57:47+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2496579,6 +2496579,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T06:56:47+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223892,
+      "source": "dc",
+      "externalId": "6776075",
+      "title": "나르순자가 대화를 피하는 이유",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776075&page=1",
+      "postedLabel": "15:56",
+      "postedAt": "2026-12-15T15:56:42+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T06:57:47+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223893,
+      "source": "dc",
+      "externalId": "cmt-11115682",
+      "title": "223.38도 오셨구요ㅋㅋ",
+      "excerpt": "우리경수님 독서하는 사진 좀 봐주세요",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776067&page=1#cmt_11115682",
+      "postedLabel": "12.15 15:56:53",
+      "postedAt": "2026-12-15T15:56:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T06:57:47+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223894,
+      "source": "dc",
+      "externalId": "cmt-11115683",
+      "title": "전문대 가기전에 읽었어야지",
+      "excerpt": "우리경수님 독서하는 사진 좀 봐주세요",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776067&page=1#cmt_11115683",
+      "postedLabel": "12.15 15:57:26",
+      "postedAt": "2026-12-15T15:57:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T06:57:47+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2496764,7 +2496823,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T15:54:10+09:00"
+      "slowAt": "2026-12-15T15:57:31+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2533595,7 +2533654,8 @@
         "6776041",
         "6776054",
         "6776057",
-        "6776064"
+        "6776064",
+        "6776067"
       ]
     },
     "blind": {
