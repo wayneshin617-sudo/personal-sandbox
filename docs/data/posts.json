@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T04:45:19+00:00",
+  "updatedAt": "2026-12-15T04:46:56+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2490895,6 +2490895,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T04:45:19+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223600,
+      "source": "dc",
+      "externalId": "6775857",
+      "title": "산후조리원에서 뛰쳐나온 출연자 두명",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775857&page=1",
+      "postedLabel": "13:45",
+      "postedAt": "2026-12-15T13:45:08+09:00",
+      "views": 25,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T04:46:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223601,
+      "source": "dc",
+      "externalId": "cmt-11115380",
+      "title": "이쁘니까 애낳고 잘 사는 거지",
+      "excerpt": "솔직히 시집안간 30대 후반 여자보다, 40대 주부가 더 이쁨",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775856&page=1#cmt_11115380",
+      "postedLabel": "12.15 13:45:56",
+      "postedAt": "2026-12-15T13:45:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T04:46:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223602,
+      "source": "dc",
+      "externalId": "6775858",
+      "title": "40대 주부 페라리 퀸옥순보다 롤스로이현",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775858&page=1",
+      "postedLabel": "13:45",
+      "postedAt": "2026-12-15T13:45:57+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T04:46:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223603,
+      "source": "dc",
+      "externalId": "6775859",
+      "title": "순자는 영호와 시장데이트에서 쐐기박으려 했으나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775859&page=1",
+      "postedLabel": "13:46",
+      "postedAt": "2026-12-15T13:46:11+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T04:46:56+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2491080,7 +2491157,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T13:43:32+09:00"
+      "slowAt": "2026-12-15T13:46:40+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2527828,7 +2527905,8 @@
         "6775837",
         "6775842",
         "6775846",
-        "6775851"
+        "6775851",
+        "6775856"
       ]
     },
     "blind": {
