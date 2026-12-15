@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T05:12:25+00:00",
+  "updatedAt": "2026-12-15T05:14:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2492095,6 +2492095,63 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T05:12:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223662,
+      "source": "dc",
+      "externalId": "6775910",
+      "title": "이런 얼굴 예쁘다는 생각이 1도 안드는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.122",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775910&page=1",
+      "postedLabel": "14:12",
+      "postedAt": "2026-12-15T14:12:21+09:00",
+      "views": 28,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-15T05:14:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223663,
+      "source": "dc",
+      "externalId": "6775911",
+      "title": "나솔 60기 정도 되면 여출들 나이 50대겠노",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775911&page=1",
+      "postedLabel": "14:12",
+      "postedAt": "2026-12-15T14:12:31+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-15T05:14:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223664,
+      "source": "dc",
+      "externalId": "6775912",
+      "title": "또 이쁘다고 주입시키기 시작됐네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775912&page=1",
+      "postedLabel": "14:13",
+      "postedAt": "2026-12-15T14:13:36+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T05:14:04+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2492280,7 +2492337,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T14:10:38+09:00"
+      "slowAt": "2026-12-15T14:13:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2529045,7 +2529102,8 @@
         "6775900",
         "6775902",
         "6775905",
-        "6775906"
+        "6775906",
+        "6775911"
       ]
     },
     "blind": {
