@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T16:09:12+00:00",
+  "updatedAt": "2026-12-15T16:10:47+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2520194,6 +2520194,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T16:09:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225104,
+      "source": "dc",
+      "externalId": "6776859",
+      "title": "34영철이 인기 보면 경수가 존나 지레 겁먹은게 있긴하지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776859&page=1",
+      "postedLabel": "01:10",
+      "postedAt": "2026-12-16T01:10:01+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T16:10:47+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225105,
+      "source": "dc",
+      "externalId": "cmt-11116783",
+      "title": "언제까지 기다려ㅋ 징역 간다며ㅋㅋㅋ 3개월후에 또 기다리라고 하는건아니지??ㅋ",
+      "excerpt": "리섭 고소건은 3개월 기다리면 됨",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776855&page=1#cmt_11116783",
+      "postedLabel": "12.16 01:10:06",
+      "postedAt": "2026-12-16T01:10:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T16:10:47+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225106,
+      "source": "blind",
+      "externalId": "/kr/post/%EA%B3%84%EA%B2%B0-%EC%B6%9C%EC%97%B0%EC%9E%90%EB%93%A4%EC%9D%98-%EB%AC%B8%EC%A0%9C%EC%A0%90-z54sevqy",
+      "title": "계결 출연자들의 문제점",
+      "excerpt": "일단 남자1호는 사고가 20대에 딱 멈춰있어 보임 금수저라 물려받은게 많아서 하고싶은거 다 하면서 살다보니 사회생활 하면서 얻는 여러가지 경험들이 부족함 그러니 타인을 배려 안하고 오로지 본인만 생각하고 이성이 자신에게 맞추길 원함 젋은 시절엔 좋은 피지컬과 재력으로 연애는 쉽게 했지만 40 중반에 저런 애같은 정신상태로 결혼까지 이어지기가 쉽지가 않음 남자 1호 인터뷰에 따르면 항상 여자친구가 먼저 헤어지자고 했다고 함 재력도 좋고 알파남 같지만 결혼을 하기엔 여자들 입장에선 쉽지 읺은 선택지임 평생을 참고 살아야할테니 말야",
+      "author": "!*********",
+      "company": "NEOPLE",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B3%84%EA%B2%B0-%EC%B6%9C%EC%97%B0%EC%9E%90%EB%93%A4%EC%9D%98-%EB%AC%B8%EC%A0%9C%EC%A0%90-z54sevqy",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-16T01:10:28+09:00",
+      "views": 3,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-15T16:10:47+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2520379,7 +2520437,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T01:07:10+09:00"
+      "slowAt": "2026-12-16T01:10:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2557484,7 +2557542,8 @@
         "6776842",
         "6776845",
         "6776851",
-        "6776854"
+        "6776854",
+        "6776855"
       ]
     },
     "blind": {
