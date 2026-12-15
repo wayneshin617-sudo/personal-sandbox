@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T09:31:57+00:00",
+  "updatedAt": "2026-12-15T09:32:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2502580,6 +2502580,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T09:31:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224200,
+      "source": "dc",
+      "externalId": "6776280",
+      "title": "88.166(vpn) 더글로리대대장 어미 발인하는거 깜빡함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776280&page=1",
+      "postedLabel": "18:32",
+      "postedAt": "2026-12-15T18:32:32+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T09:32:58+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2502765,7 +2502784,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T18:29:21+09:00"
+      "slowAt": "2026-12-15T18:32:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2539659,6 +2539678,7 @@
         "6776191",
         "6776192",
         "6776194",
+        "6776196",
         "6776201",
         "6776203",
         "6776206",
