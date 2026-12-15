@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T14:19:02+00:00",
+  "updatedAt": "2026-12-15T14:20:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2515449,6 +2515449,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T14:19:02+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224861,
+      "source": "blind",
+      "externalId": "cmt-465553769",
+      "title": "그런가보다 .. 빠이다ㅜㅜ 고마워",
+      "excerpt": "8살 연상 남자",
+      "author": "j********* 작성자",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/8%EC%82%B4-%EC%97%B0%EC%83%81-%EB%82%A8%EC%9E%90-e706w78j#465553769",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-15T23:19:17+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T14:20:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224862,
+      "source": "dc",
+      "externalId": "cmt-11116508",
+      "title": "상철이 민사와 2차가해 ㅂㅅ 드립 노리고 고소때린거 이미 갤에 퍼졌는데 아직도 상황파악 못하는 게이는 뭐냐",
+      "excerpt": "순천지 대장 리섭이 1차전 대승했는데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776714&page=1#cmt_11116508",
+      "postedLabel": "12.15 23:19:18",
+      "postedAt": "2026-12-15T23:19:18+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T14:20:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224863,
+      "source": "dc",
+      "externalId": "6776717",
+      "title": "이제 X신 변호사님한테 누가 의뢰를 맡김?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.239",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776717&page=1",
+      "postedLabel": "23:19",
+      "postedAt": "2026-12-15T23:19:28+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T14:20:36+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2515634,7 +2515693,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T23:17:10+09:00"
+      "slowAt": "2026-12-15T23:20:17+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2552684,7 +2552743,8 @@
         "6776702",
         "6776705",
         "6776708",
-        "6776710"
+        "6776710",
+        "6776714"
       ]
     },
     "blind": {
