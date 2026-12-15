@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T08:08:29+00:00",
+  "updatedAt": "2026-12-15T08:10:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2499312,6 +2499312,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T08:08:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224032,
+      "source": "dc",
+      "externalId": "cmt-11115784",
+      "title": "저분이 이상한거야 - dc App",
+      "excerpt": "손풍기 여친이 13살 연하면 91년생이라는건데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.77",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776168&page=1#cmt_11115784",
+      "postedLabel": "12.15 17:08:58",
+      "postedAt": "2026-12-15T17:08:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T08:10:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2499497,7 +2499517,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T17:06:40+09:00"
+      "slowAt": "2026-12-15T17:09:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2536366,7 +2536386,8 @@
         "6776148",
         "6776157",
         "6776160",
-        "6776162"
+        "6776162",
+        "6776168"
       ]
     },
     "blind": {
