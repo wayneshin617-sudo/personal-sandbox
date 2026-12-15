@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T07:01:11+00:00",
+  "updatedAt": "2026-12-15T07:02:54+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2496836,6 +2496836,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T07:01:11+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223905,
+      "source": "dc",
+      "externalId": "cmt-11115633",
+      "title": "긁혔노 ㅋㅋㅋㅋ",
+      "excerpt": "34순자도 악플러에는 맞대응 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775776&page=5#cmt_11115633",
+      "postedLabel": "12.15 15:24:23",
+      "postedAt": "2026-12-15T15:24:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T07:02:54+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223906,
+      "source": "dc",
+      "externalId": "cmt-11115688",
+      "title": "경수가 얼마나 못참겠으면 합합 ㅋㅋㅋ",
+      "excerpt": "순자가 나솔촬영때 활짝 웃은 이유",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776079&page=1#cmt_11115688",
+      "postedLabel": "12.15 16:01:41",
+      "postedAt": "2026-12-15T16:01:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T07:02:54+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223907,
+      "source": "dc",
+      "externalId": "6776080",
+      "title": "요즘 알고리즘 타써25만회뷰 나인뮤지스와일드 해외반응도좋음",
+      "excerpt": "",
+      "author": "ㅁㅁ",
+      "company": "",
+      "ip": "211.244",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776080&page=1",
+      "postedLabel": "16:01",
+      "postedAt": "2026-12-15T16:01:46+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T07:02:54+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2496948,7 +2497007,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-15T15:58:45+09:00"
+      "slowAt": "2026-12-15T16:02:38+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2533855,7 +2533914,8 @@
         "6776057",
         "6776064",
         "6776067",
-        "6776076"
+        "6776076",
+        "6776079"
       ]
     },
     "blind": {
