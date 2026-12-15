@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T16:49:58+00:00",
+  "updatedAt": "2026-12-15T16:52:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2521697,6 +2521697,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T16:49:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225181,
+      "source": "dc",
+      "externalId": "6776910",
+      "title": "위암이엇고 위경련후 몇시간후에 농구 러닝 피티 다함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "210.108",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776910&page=1",
+      "postedLabel": "01:50",
+      "postedAt": "2026-12-16T01:50:08+09:00",
+      "views": 12,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-15T16:52:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225182,
+      "source": "dc",
+      "externalId": "6776911",
+      "title": "이제 결혼하러 나오는사람없네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776911&page=1",
+      "postedLabel": "01:50",
+      "postedAt": "2026-12-16T01:50:14+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T16:52:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225183,
+      "source": "dc",
+      "externalId": "cmt-11116832",
+      "title": "무슨 위경련이 위암보다 심한줄아냐? - dc App",
+      "excerpt": "위암이엇고 위경련후 몇시간후에 농구 러닝 피티 다함",
+      "author": "나갤러",
+      "company": "",
+      "ip": "210.108",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776910&page=1#cmt_11116832",
+      "postedLabel": "12.16 01:50:31",
+      "postedAt": "2026-12-16T01:50:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T16:52:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225184,
+      "source": "dc",
+      "externalId": "6776912",
+      "title": "난 존나 기대되는게 경수의 결말임 ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776912&page=1",
+      "postedLabel": "01:50",
+      "postedAt": "2026-12-16T01:50:37+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T16:52:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2521882,7 +2521959,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T01:47:34+09:00"
+      "slowAt": "2026-12-16T01:51:44+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2559003,7 +2559080,8 @@
         "6776891",
         "6776897",
         "6776903",
-        "6776906"
+        "6776906",
+        "6776910"
       ]
     },
     "blind": {
