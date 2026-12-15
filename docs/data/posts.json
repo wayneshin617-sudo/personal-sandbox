@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T10:17:55+00:00",
+  "updatedAt": "2026-12-15T10:19:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2505457,6 +2505457,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T10:17:55+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224348,
+      "source": "dc",
+      "externalId": "cmt-11115907",
+      "title": "마지막에 혀는 왜 낼름하는거야 ;;;;",
+      "excerpt": "나 근데 진짜 물어볼까?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776251&page=3#cmt_11115907",
+      "postedLabel": "12.15 18:21:49",
+      "postedAt": "2026-12-15T18:21:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T10:19:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224349,
+      "source": "dc",
+      "externalId": "6776384",
+      "title": "리섭 숨쉬듯 긁는거 ㅈㄴ웃김ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776384&page=1",
+      "postedLabel": "19:18",
+      "postedAt": "2026-12-15T19:18:46+09:00",
+      "views": 10,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-15T10:19:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224350,
+      "source": "dc",
+      "externalId": "6776385",
+      "title": "송 해나 한 혜진 페미",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "204.8",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776385&page=1",
+      "postedLabel": "19:18",
+      "postedAt": "2026-12-15T19:18:49+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T10:19:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224351,
+      "source": "blind",
+      "externalId": "cmt-465515418",
+      "title": "아니면 어쩔 건데 너가 만날 것도 아니고 ㅋㅋ",
+      "excerpt": "옥순 성형 한거야?",
+      "author": "B*****",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C-%EC%84%B1%ED%98%95-%ED%95%9C%EA%B1%B0%EC%95%BC-1i2oevo2#465515418",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-15T19:19:17+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T10:19:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224352,
+      "source": "dc",
+      "externalId": "cmt-11116026",
+      "title": "스카프는 34영철같은애들이 팔아야지",
+      "excerpt": "리섭 숨쉬듯 긁는거 ㅈㄴ웃김ㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776384&page=1#cmt_11116026",
+      "postedLabel": "12.15 19:19:17",
+      "postedAt": "2026-12-15T19:19:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T10:19:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2505642,7 +2505740,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T19:15:58+09:00"
+      "slowAt": "2026-12-15T19:19:17+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2542557,6 +2542655,7 @@
         "6776245",
         "6776249",
         "6776250",
+        "6776251",
         "6776254",
         "6776260",
         "6776265",
@@ -2542582,7 +2542681,8 @@
         "6776362",
         "6776365",
         "6776367",
-        "6776380"
+        "6776380",
+        "6776384"
       ]
     },
     "blind": {
