@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T03:11:54+00:00",
+  "updatedAt": "2026-12-15T03:13:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2486333,6 +2486333,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T03:11:54+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223366,
+      "source": "dc",
+      "externalId": "cmt-11115121",
+      "title": "근거있는 얘기임? 일반기수 아니면 왜? 이해좀 시켜줘",
+      "excerpt": "31순자는 31기한테 피해줬고 34기 35기한테도 피해줌",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775700&page=1#cmt_11115121",
+      "postedLabel": "12.15 12:11:48",
+      "postedAt": "2026-12-15T12:11:48+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T03:13:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223367,
+      "source": "dc",
+      "externalId": "6775703",
+      "title": "34영철이 34영호보다 나은이유",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.73",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775703&page=1",
+      "postedLabel": "12:12",
+      "postedAt": "2026-12-15T12:12:29+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T03:13:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223368,
+      "source": "dc",
+      "externalId": "6775704",
+      "title": "한준호장관 우석고 후배입니다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.230",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775704&page=1",
+      "postedLabel": "12:12",
+      "postedAt": "2026-12-15T12:12:30+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T03:13:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223369,
+      "source": "dc",
+      "externalId": "6775705",
+      "title": "인생은 나르를 알고 모르고의 차이로 갈린다고 보면 된다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775705&page=1",
+      "postedLabel": "12:12",
+      "postedAt": "2026-12-15T12:12:40+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T03:13:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223370,
+      "source": "dc",
+      "externalId": "cmt-11115124",
+      "title": "원래 34기가 일반기수였는데 31기 사건여파로 급하게 다둥이로 편성했대 - dc App",
+      "excerpt": "31순자는 31기한테 피해줬고 34기 35기한테도 피해줌",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.52",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775700&page=1#cmt_11115124",
+      "postedLabel": "12.15 12:12:42",
+      "postedAt": "2026-12-15T12:12:42+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T03:13:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2486445,7 +2486542,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-15T12:10:21+09:00"
+      "slowAt": "2026-12-15T12:12:51+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2523210,7 +2523307,8 @@
         "6775669",
         "6775682",
         "6775687",
-        "6775696"
+        "6775696",
+        "6775700"
       ]
     },
     "blind": {
