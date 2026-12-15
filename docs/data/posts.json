@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T13:34:04+00:00",
+  "updatedAt": "2026-12-15T13:36:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2513385,6 +2513385,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T13:34:04+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224755,
+      "source": "dc",
+      "externalId": "cmt-11116320",
+      "title": "순자 요즘 넘 예쁨 ㅋ - dc App",
+      "excerpt": "순자 드레스투어할때",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776571&page=2#cmt_11116320",
+      "postedLabel": "12.15 22:01:33",
+      "postedAt": "2026-12-15T22:01:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T13:36:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224756,
+      "source": "dc",
+      "externalId": "6776649",
+      "title": "9영숙으로 여기 노괴들 긁기 재미있는 알파남들은 개추",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776649&page=1",
+      "postedLabel": "22:35",
+      "postedAt": "2026-12-15T22:35:03+09:00",
+      "views": 8,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T13:36:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224757,
+      "source": "dc",
+      "externalId": "6776652",
+      "title": "남자1호는 83년생이라면서 혼자살아라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "114.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776652&page=1",
+      "postedLabel": "22:35",
+      "postedAt": "2026-12-15T22:35:41+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T13:36:04+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2513570,7 +2513628,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T22:31:46+09:00"
+      "slowAt": "2026-12-15T22:35:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2550591,6 +2550649,7 @@
         "6776561",
         "6776565",
         "6776567",
+        "6776571",
         "6776579",
         "6776584",
         "6776589",
