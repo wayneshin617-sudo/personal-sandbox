@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T14:40:55+00:00",
+  "updatedAt": "2026-12-15T14:42:30+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2516526,6 +2516526,105 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T14:40:55+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224916,
+      "source": "blind",
+      "externalId": "cmt-465552283",
+      "title": "개징그러움",
+      "excerpt": "아 계결",
+      "author": "씻****",
+      "company": "한화",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%95%84-%EA%B3%84%EA%B2%B0-8cp35vgq#465552283",
+      "postedLabel": "32분",
+      "postedAt": "2026-12-15T23:10:11+09:00",
+      "views": null,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T14:42:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224917,
+      "source": "blind",
+      "externalId": "cmt-465552675",
+      "title": "어흥은머얔",
+      "excerpt": "아 계결",
+      "author": "i********* 작성자",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%95%84-%EA%B3%84%EA%B2%B0-8cp35vgq#465552675",
+      "postedLabel": "29분",
+      "postedAt": "2026-12-15T23:13:11+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T14:42:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224918,
+      "source": "dc",
+      "externalId": "cmt-11116543",
+      "title": "중간은 없냐",
+      "excerpt": "1호같은근돼 vs 삐쩍마른멸치",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776738&page=1#cmt_11116543",
+      "postedLabel": "12.15 23:41:01",
+      "postedAt": "2026-12-15T23:41:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T14:42:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224919,
+      "source": "dc",
+      "externalId": "6776741",
+      "title": "옥퇘지 십색갸",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776741&page=1",
+      "postedLabel": "23:41",
+      "postedAt": "2026-12-15T23:41:17+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T14:42:30+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224920,
+      "source": "dc",
+      "externalId": "cmt-11116544",
+      "title": "ㅇㅇ 여자들이 좋아함 대체로",
+      "excerpt": "1호같은근돼 vs 삐쩍마른멸치",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776738&page=1#cmt_11116544",
+      "postedLabel": "12.15 23:41:37",
+      "postedAt": "2026-12-15T23:41:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T14:42:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2516711,7 +2516810,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T23:39:04+09:00"
+      "slowAt": "2026-12-15T23:42:11+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2553774,7 +2553873,8 @@
         "6776725",
         "6776726",
         "6776734",
-        "6776737"
+        "6776737",
+        "6776738"
       ]
     },
     "blind": {
