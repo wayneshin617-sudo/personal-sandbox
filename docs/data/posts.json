@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T11:45:08+00:00",
+  "updatedAt": "2026-12-15T11:46:47+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2509180,6 +2509180,85 @@
       "firstSeenAt": "2026-12-15T11:45:08+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 224539,
+      "source": "dc",
+      "externalId": "cmt-11116195",
+      "title": "그래서 데이트때도 순자 안쳐다보자나",
+      "excerpt": "경수까지 마라",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776503&page=1#cmt_11116195",
+      "postedLabel": "12.15 20:45:28",
+      "postedAt": "2026-12-15T20:45:28+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T11:46:47+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224540,
+      "source": "blind",
+      "externalId": "cmt-465527261",
+      "title": "그시절 그 뽀샤시효과로 찍은 그런 사진으로는 웬만하면 다 이쁨",
+      "excerpt": "옥순 성형 한거야?",
+      "author": "v***",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C-%EC%84%B1%ED%98%95-%ED%95%9C%EA%B1%B0%EC%95%BC-1i2oevo2#465527261",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-15T20:45:30+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T11:46:47+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224541,
+      "source": "dc",
+      "externalId": "6776504",
+      "title": "진짜 똑똑한 여자는 하향혼 한다.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.159",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776504&page=1",
+      "postedLabel": "20:45",
+      "postedAt": "2026-12-15T20:45:31+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T11:46:47+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224542,
+      "source": "dc",
+      "externalId": "cmt-11116197",
+      "title": "조용히해 꼭 얼굴까지 봐야해?",
+      "excerpt": "경수까지 마라",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776503&page=1#cmt_11116197",
+      "postedLabel": "12.15 20:46:01",
+      "postedAt": "2026-12-15T20:46:01+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T11:46:47+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2509365,7 +2509444,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T20:43:23+09:00"
+      "slowAt": "2026-12-15T20:46:30+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2546358,7 +2546437,8 @@
         "6776490",
         "6776493",
         "6776499",
-        "6776502"
+        "6776502",
+        "6776503"
       ]
     },
     "blind": {
