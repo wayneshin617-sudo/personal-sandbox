@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T09:54:07+00:00",
+  "updatedAt": "2026-12-15T09:55:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2504171,6 +2504171,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T09:54:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224282,
+      "source": "dc",
+      "externalId": "cmt-11115979",
+      "title": "인스타 하네?",
+      "excerpt": "1호할배 경리 찐덕후인가벼 인스 올린것봐봐라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776340&page=1#cmt_11115979",
+      "postedLabel": "12.15 18:54:32",
+      "postedAt": "2026-12-15T18:54:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T09:55:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224283,
+      "source": "dc",
+      "externalId": "6776345",
+      "title": "결정사 여자 유튜버들은 다들 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776345&page=1",
+      "postedLabel": "18:54",
+      "postedAt": "2026-12-15T18:54:35+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T09:55:16+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2541176,6 +2541215,7 @@
         "6775973",
         "6775975",
         "6775976",
+        "6775978",
         "6775979",
         "6775980",
         "6775987",
@@ -2541282,7 +2541322,8 @@
         "6776314",
         "6776323",
         "6776324",
-        "6776330"
+        "6776330",
+        "6776340"
       ]
     },
     "blind": {
