@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T16:37:22+00:00",
+  "updatedAt": "2026-12-15T16:39:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2521385,6 +2521385,45 @@
       "firstSeenAt": "2026-12-15T16:37:22+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 225165,
+      "source": "dc",
+      "externalId": "cmt-11116805",
+      "title": "자기가 누구입니까? - dc App",
+      "excerpt": "아.. 밤.이 늦어서.. 샤워.를 안 하려고",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.75",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776814&page=2#cmt_11116805",
+      "postedLabel": "12.16 01:23:08",
+      "postedAt": "2026-12-16T01:23:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T16:39:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225166,
+      "source": "dc",
+      "externalId": "6776900",
+      "title": "34정숙님 너무 이뻐욧!",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776900&page=1",
+      "postedLabel": "01:39",
+      "postedAt": "2026-12-16T01:39:04+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T16:39:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2521570,7 +2521609,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T01:34:58+09:00"
+      "slowAt": "2026-12-16T01:39:21+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2558667,6 +2558706,7 @@
         "6776805",
         "6776808",
         "6776810",
+        "6776814",
         "6776816",
         "6776817",
         "6776820",
@@ -2558687,7 +2558727,8 @@
         "6776878",
         "6776884",
         "6776890",
-        "6776891"
+        "6776891",
+        "6776897"
       ]
     },
     "blind": {
