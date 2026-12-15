@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T12:47:41+00:00",
+  "updatedAt": "2026-12-15T12:49:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2511793,6 +2511793,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T12:47:41+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224673,
+      "source": "dc",
+      "externalId": "cmt-11116285",
+      "title": "으음...",
+      "excerpt": "순저리는 34영자한테도 정리 당함ㅋㅋㅋㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776589&page=1#cmt_11116285",
+      "postedLabel": "12.15 21:47:28",
+      "postedAt": "2026-12-15T21:47:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T12:49:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224674,
+      "source": "dc",
+      "externalId": "6776591",
+      "title": "리섭 정말 말잘한다 ㅋㅋㅋ 집단괴롭힘 제대로 걸려들엇네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776591&page=1",
+      "postedLabel": "21:48",
+      "postedAt": "2026-12-15T21:48:17+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T12:49:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224675,
+      "source": "dc",
+      "externalId": "cmt-11116287",
+      "title": "34영자는 피해자코스프레하면서 동기들 담궈버리지도 않앗음 - dc App",
+      "excerpt": "순저리는 34영자한테도 정리 당함ㅋㅋㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776589&page=1#cmt_11116287",
+      "postedLabel": "12.15 21:48:36",
+      "postedAt": "2026-12-15T21:48:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T12:49:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2511978,7 +2512037,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T21:45:51+09:00"
+      "slowAt": "2026-12-15T21:48:55+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2548992,7 +2549051,8 @@
         "6776565",
         "6776567",
         "6776579",
-        "6776584"
+        "6776584",
+        "6776589"
       ]
     },
     "blind": {
