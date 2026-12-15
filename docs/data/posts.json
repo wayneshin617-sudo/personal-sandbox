@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T05:49:50+00:00",
+  "updatedAt": "2026-12-15T05:51:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2493453,6 +2493453,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T05:49:50+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223732,
+      "source": "dc",
+      "externalId": "6775972",
+      "title": "나솔 출연자가 밝힌 나솔 전쳬 친목모임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775972&page=1",
+      "postedLabel": "14:50",
+      "postedAt": "2026-12-15T14:50:02+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T05:51:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223733,
+      "source": "dc",
+      "externalId": "6775973",
+      "title": "손잡자니까 유교보이 빙의한 영철이 개웃겨 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775973&page=1",
+      "postedLabel": "14:50",
+      "postedAt": "2026-12-15T14:50:22+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T05:51:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223734,
+      "source": "dc",
+      "externalId": "cmt-11115580",
+      "title": "느낌있지 않냐?",
+      "excerpt": "나솔에 이런 여출 어떠냐? 외모는 좀 그렇지만 능력 좋은",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "210.95",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775969&page=1#cmt_11115580",
+      "postedLabel": "12.15 14:51:10",
+      "postedAt": "2026-12-15T14:51:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T05:51:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223735,
+      "source": "blind",
+      "externalId": "cmt-465484444",
+      "title": "여기 화면에 있는 여자들 다 제정신아님 채널주인포함",
+      "excerpt": "30대 여자를 만나면 남자에게 피해인이유",
+      "author": "a********",
+      "company": "가톨릭중앙의료원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/30%EB%8C%80-%EC%97%AC%EC%9E%90%EB%A5%BC-%EB%A7%8C%EB%82%98%EB%A9%B4-%EB%82%A8%EC%9E%90%EC%97%90%EA%B2%8C-%ED%94%BC%ED%95%B4%EC%9D%B8%EC%9D%B4%EC%9C%A0-77ewp5c0#465484444",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-15T14:51:28+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T05:51:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2493638,7 +2493716,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T14:47:38+09:00"
+      "slowAt": "2026-12-15T14:51:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2530424,7 +2530502,8 @@
         "6775943",
         "6775950",
         "6775952",
-        "6775963"
+        "6775963",
+        "6775969"
       ]
     },
     "blind": {
