@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T13:09:14+00:00",
+  "updatedAt": "2026-12-15T13:10:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2512593,6 +2512593,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T13:09:14+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224714,
+      "source": "dc",
+      "externalId": "cmt-11116240",
+      "title": "간잽이 표본",
+      "excerpt": "엉가남 진짜 특",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.70",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776531&page=2#cmt_11116240",
+      "postedLabel": "12.15 21:18:46",
+      "postedAt": "2026-12-15T21:18:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T13:10:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224715,
+      "source": "blind",
+      "externalId": "cmt-465538165",
+      "title": "재력이 부러움",
+      "excerpt": "아 계결",
+      "author": "!*********",
+      "company": "NEOPLE",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%95%84-%EA%B3%84%EA%B2%B0-8cp35vgq#465538165",
+      "postedLabel": "18분",
+      "postedAt": "2026-12-15T21:52:28+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T13:10:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224716,
+      "source": "dc",
+      "externalId": "6776617",
+      "title": "옛버릇 못고침. 결혼해도 여유생기면",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "154.90",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776617&page=1",
+      "postedLabel": "22:09",
+      "postedAt": "2026-12-15T22:09:15+09:00",
+      "views": 10,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T13:10:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224717,
+      "source": "dc",
+      "externalId": "6776619",
+      "title": "네이버에 뜬 1호 사진보고 놀랬음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776619&page=1",
+      "postedLabel": "22:10",
+      "postedAt": "2026-12-15T22:10:21+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T13:10:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2512778,7 +2512856,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T22:07:25+09:00"
+      "slowAt": "2026-12-15T22:10:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2549786,6 +2549864,7 @@
         "6776523",
         "6776525",
         "6776530",
+        "6776531",
         "6776537",
         "6776543",
         "6776548",
