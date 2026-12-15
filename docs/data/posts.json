@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T12:08:48+00:00",
+  "updatedAt": "2026-12-15T12:10:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2510340,6 +2510340,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T12:08:48+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224598,
+      "source": "dc",
+      "externalId": "6776529",
+      "title": "남규는 1호 경리 자리 한번 만들어줘야하는거 아닌가",
+      "excerpt": "",
+      "author": "미스미스터",
+      "company": "",
+      "ip": "218.146",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776529&page=1",
+      "postedLabel": "21:08",
+      "postedAt": "2026-12-15T21:08:40+09:00",
+      "views": 19,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-15T12:10:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224599,
+      "source": "blind",
+      "externalId": "cmt-465530829",
+      "title": "영수 사업 파산해서 못 나오지 않을까 나오면 좋겠긴 하다",
+      "excerpt": "뜬금없지만 이야기영수 잘생기긴 하지 않음?",
+      "author": "l*********",
+      "company": "ex-LG에너지솔루션",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%9C%AC%EA%B8%88%EC%97%86%EC%A7%80%EB%A7%8C-%EC%9D%B4%EC%95%BC%EA%B8%B0%EC%98%81%EC%88%98-%EC%9E%98%EC%83%9D%EA%B8%B0%EA%B8%B4-%ED%95%98%EC%A7%80-%EC%95%8A%EC%9D%8C-n5kv6068#465530829",
+      "postedLabel": "1분",
+      "postedAt": "2026-12-15T21:09:27+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T12:10:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224600,
+      "source": "dc",
+      "externalId": "6776531",
+      "title": "엉가남 진짜 특",
+      "excerpt": "",
+      "author": "바벨로우280kg",
+      "company": "",
+      "ip": "58.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776531&page=1",
+      "postedLabel": "21:10",
+      "postedAt": "2026-12-15T21:10:07+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T12:10:45+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2510525,7 +2510583,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T21:06:33+09:00"
+      "slowAt": "2026-12-15T21:10:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2547527,7 +2547585,8 @@
         "6776510",
         "6776516",
         "6776522",
-        "6776525"
+        "6776525",
+        "6776530"
       ]
     },
     "blind": {
