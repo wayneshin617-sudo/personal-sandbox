@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T11:40:30+00:00",
+  "updatedAt": "2026-12-15T11:42:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2509063,6 +2509063,45 @@
       "firstSeenAt": "2026-12-15T11:40:30+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 224533,
+      "source": "dc",
+      "externalId": "cmt-11116188",
+      "title": "빨간목도리만 믿은듯 순천지의힘",
+      "excerpt": "경수 생각해보니까 웃기네 ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776499&page=1#cmt_11116188",
+      "postedLabel": "12.15 20:41:15",
+      "postedAt": "2026-12-15T20:41:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T11:42:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224534,
+      "source": "dc",
+      "externalId": "6776501",
+      "title": "송.해나 한.혜진 페.미",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "204.8",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776501&page=1",
+      "postedLabel": "20:41",
+      "postedAt": "2026-12-15T20:41:47+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T11:42:11+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2509175,7 +2509214,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-15T20:38:39+09:00"
+      "slowAt": "2026-12-15T20:41:54+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2546239,7 +2546278,8 @@
         "6776484",
         "6776486",
         "6776490",
-        "6776493"
+        "6776493",
+        "6776499"
       ]
     },
     "blind": {
