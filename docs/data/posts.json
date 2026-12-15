@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T01:33:49+00:00",
+  "updatedAt": "2026-12-15T01:35:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2482500,6 +2482500,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T01:33:49+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223169,
+      "source": "dc",
+      "externalId": "6775547",
+      "title": "1호는 효정이 빠삭하게 알던데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.52",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775547&page=1",
+      "postedLabel": "10:33",
+      "postedAt": "2026-12-15T10:33:57+09:00",
+      "views": 18,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T01:35:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223170,
+      "source": "dc",
+      "externalId": "cmt-11114882",
+      "title": "약오른건 비주류고 렉카는 조회수만 빨면 그만",
+      "excerpt": "리섭 너무 저러니까 약발 올라서 그러는거 같잖어",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775544&page=1#cmt_11114882",
+      "postedLabel": "12.15 10:34:01",
+      "postedAt": "2026-12-15T10:34:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T01:35:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2482612,7 +2482651,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-15T10:31:33+09:00"
+      "slowAt": "2026-12-15T10:35:34+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2519327,7 +2519366,8 @@
         "6775518",
         "6775528",
         "6775535",
-        "6775539"
+        "6775539",
+        "6775544"
       ]
     },
     "blind": {
