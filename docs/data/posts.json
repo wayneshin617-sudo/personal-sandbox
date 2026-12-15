@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T01:40:06+00:00",
+  "updatedAt": "2026-12-15T01:41:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2482752,6 +2482752,25 @@
       "firstSeenAt": "2026-12-15T01:40:06+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 223182,
+      "source": "dc",
+      "externalId": "6775558",
+      "title": "현숙이 성형전이 더이쁜데?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775558&page=1",
+      "postedLabel": "10:40",
+      "postedAt": "2026-12-15T10:40:32+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T01:41:22+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2482937,7 +2482956,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T10:37:33+09:00"
+      "slowAt": "2026-12-15T10:41:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2519581,7 +2519600,8 @@
         "6775535",
         "6775539",
         "6775544",
-        "6775555"
+        "6775555",
+        "6775557"
       ]
     },
     "blind": {
