@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T16:18:57+00:00",
+  "updatedAt": "2026-12-15T16:20:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2520601,6 +2520601,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T16:18:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225125,
+      "source": "dc",
+      "externalId": "cmt-11116803",
+      "title": "ㅋㅋ",
+      "excerpt": "흙팔계야 블라인드계정도 좀 사라 닉변하다걸리지말고",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776874&page=1#cmt_11116803",
+      "postedLabel": "12.16 01:19:56",
+      "postedAt": "2026-12-16T01:19:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T16:20:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225126,
+      "source": "dc",
+      "externalId": "6776876",
+      "title": "네이버 순자 여론",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776876&page=1",
+      "postedLabel": "01:19",
+      "postedAt": "2026-12-16T01:19:59+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T16:20:31+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2520786,7 +2520825,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T01:17:06+09:00"
+      "slowAt": "2026-12-16T01:20:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2557896,7 +2557935,8 @@
         "6776854",
         "6776855",
         "6776859",
-        "6776872"
+        "6776872",
+        "6776874"
       ]
     },
     "blind": {
