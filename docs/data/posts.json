@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T01:49:05+00:00",
+  "updatedAt": "2026-12-15T01:50:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2483060,6 +2483060,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T01:49:05+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223198,
+      "source": "dc",
+      "externalId": "cmt-11114934",
+      "title": "아무도 관심 없는거랑 조용한거랑 잘 못 알고 있는거 아니냐",
+      "excerpt": "근데 이분은 본방에서 욕먹은거 치고 조용히 살지 않냐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "222.112",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775573&page=1#cmt_11114934",
+      "postedLabel": "12.15 10:49:04",
+      "postedAt": "2026-12-15T10:49:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T01:50:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223199,
+      "source": "dc",
+      "externalId": "cmt-11114937",
+      "title": "못생겨서 나솔갤 노괴 타겟에서 아웃됨",
+      "excerpt": "근데 이분은 본방에서 욕먹은거 치고 조용히 살지 않냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775573&page=1#cmt_11114937",
+      "postedLabel": "12.15 10:49:19",
+      "postedAt": "2026-12-15T10:49:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T01:50:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223200,
+      "source": "dc",
+      "externalId": "6775577",
+      "title": "1호 방배동집은 구리네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775577&page=1",
+      "postedLabel": "10:49",
+      "postedAt": "2026-12-15T10:49:38+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T01:50:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223201,
+      "source": "dc",
+      "externalId": "6775578",
+      "title": "리섭 더글로리 패주니까 호감이노",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775578&page=1",
+      "postedLabel": "10:49",
+      "postedAt": "2026-12-15T10:49:51+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T01:50:23+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2483172,7 +2483250,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-15T10:47:32+09:00"
+      "slowAt": "2026-12-15T10:50:08+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2519894,7 +2519972,8 @@
         "6775557",
         "6775560",
         "6775565",
-        "6775566"
+        "6775566",
+        "6775573"
       ]
     },
     "blind": {
