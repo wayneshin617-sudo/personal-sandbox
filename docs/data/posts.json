@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T06:49:40+00:00",
+  "updatedAt": "2026-12-15T06:50:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2496270,6 +2496270,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T06:49:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223876,
+      "source": "dc",
+      "externalId": "cmt-11115642",
+      "title": "ㅋㅋ귀여워",
+      "excerpt": "손잡자니까 유교보이 빙의한 영철이 개웃겨 ㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "123.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775973&page=2#cmt_11115642",
+      "postedLabel": "12.15 15:32:44",
+      "postedAt": "2026-12-15T15:32:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T06:50:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223877,
+      "source": "dc",
+      "externalId": "6776062",
+      "title": "안경수 대단한 점",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "187.15",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776062&page=1",
+      "postedLabel": "15:49",
+      "postedAt": "2026-12-15T15:49:21+09:00",
+      "views": 18,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T06:50:49+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2496455,7 +2496494,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T15:47:15+09:00"
+      "slowAt": "2026-12-15T15:50:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2533268,6 +2533307,7 @@
         "6775963",
         "6775969",
         "6775971",
+        "6775973",
         "6775975",
         "6775976",
         "6775980",
