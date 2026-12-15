@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T07:56:05+00:00",
+  "updatedAt": "2026-12-15T07:57:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2498942,6 +2498942,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T07:56:05+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224013,
+      "source": "dc",
+      "externalId": "cmt-11115686",
+      "title": "ㄹㅇ ㅋㅋ",
+      "excerpt": "나르순자가 대화를 피하는 이유",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776075&page=2#cmt_11115686",
+      "postedLabel": "12.15 16:00:55",
+      "postedAt": "2026-12-15T16:00:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T07:57:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224014,
+      "source": "dc",
+      "externalId": "6776158",
+      "title": "본방 리액션 떳네 ㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776158&page=1",
+      "postedLabel": "16:56",
+      "postedAt": "2026-12-15T16:56:19+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T07:57:37+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2499127,7 +2499166,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T16:54:08+09:00"
+      "slowAt": "2026-12-15T16:57:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2535971,6 +2536010,7 @@
         "6776064",
         "6776067",
         "6776072",
+        "6776075",
         "6776076",
         "6776079",
         "6776083",
