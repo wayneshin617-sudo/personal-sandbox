@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T09:28:38+00:00",
+  "updatedAt": "2026-12-15T09:29:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2502387,6 +2502387,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T09:28:38+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224190,
+      "source": "dc",
+      "externalId": "6776271",
+      "title": "34 영철이 갑자기 왜 동정받냐?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776271&page=1",
+      "postedLabel": "18:28",
+      "postedAt": "2026-12-15T18:28:43+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-15T09:29:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224191,
+      "source": "dc",
+      "externalId": "cmt-11115921",
+      "title": "범죄짭새들도 빨아주는 나라수준인거지",
+      "excerpt": "34 영철이 갑자기 왜 동정받냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776271&page=1#cmt_11115921",
+      "postedLabel": "12.15 18:29:08",
+      "postedAt": "2026-12-15T18:29:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T09:29:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2502572,7 +2502611,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T18:26:01+09:00"
+      "slowAt": "2026-12-15T18:29:21+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2539479,7 +2539518,8 @@
         "6776250",
         "6776254",
         "6776260",
-        "6776265"
+        "6776265",
+        "6776271"
       ]
     },
     "blind": {
