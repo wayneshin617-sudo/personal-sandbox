@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T09:34:07+00:00",
+  "updatedAt": "2026-12-15T09:35:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2502677,6 +2502677,45 @@
       "firstSeenAt": "2026-12-15T09:34:07+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 224205,
+      "source": "dc",
+      "externalId": "cmt-11115933",
+      "title": "170 55라는데?ㅋ",
+      "excerpt": "31옥순 vs 34 영숙",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776281&page=1#cmt_11115933",
+      "postedLabel": "12.15 18:34:39",
+      "postedAt": "2026-12-15T18:34:39+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T09:35:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224206,
+      "source": "dc",
+      "externalId": "6776286",
+      "title": "88.166(vpn) 더글로리대대장 다른커뮤는 벌벌떨려서못감",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776286&page=1",
+      "postedLabel": "18:34",
+      "postedAt": "2026-12-15T18:34:47+09:00",
+      "views": 1,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T09:35:17+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2539773,7 +2539812,8 @@
         "6776260",
         "6776265",
         "6776271",
-        "6776279"
+        "6776279",
+        "6776281"
       ]
     },
     "blind": {
