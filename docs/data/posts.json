@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T01:31:49+00:00",
+  "updatedAt": "2026-12-15T01:33:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2482424,6 +2482424,82 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T01:31:49+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223165,
+      "source": "dc",
+      "externalId": "6775541",
+      "title": "옥돼순",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775541&page=1",
+      "postedLabel": "10:31",
+      "postedAt": "2026-12-15T10:31:39+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T01:33:49+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223166,
+      "source": "dc",
+      "externalId": "6775543",
+      "title": "1호 188은 30대 까지겠고",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775543&page=1",
+      "postedLabel": "10:33",
+      "postedAt": "2026-12-15T10:33:06+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T01:33:49+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223167,
+      "source": "dc",
+      "externalId": "6775544",
+      "title": "리섭 너무 저러니까 약발 올라서 그러는거 같잖어",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.52",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775544&page=1",
+      "postedLabel": "10:33",
+      "postedAt": "2026-12-15T10:33:07+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T01:33:49+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223168,
+      "source": "dc",
+      "externalId": "6775546",
+      "title": "1호가 경리보다 더 원하는 승무원 출신 여출연자",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775546&page=1",
+      "postedLabel": "10:33",
+      "postedAt": "2026-12-15T10:33:28+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T01:33:49+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2482609,7 +2482685,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T10:29:22+09:00"
+      "slowAt": "2026-12-15T10:33:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2519250,7 +2519326,8 @@
         "6775515",
         "6775518",
         "6775528",
-        "6775535"
+        "6775535",
+        "6775539"
       ]
     },
     "blind": {
