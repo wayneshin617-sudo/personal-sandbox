@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T05:15:35+00:00",
+  "updatedAt": "2026-12-15T05:17:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2492171,6 +2492171,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T05:15:35+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223666,
+      "source": "dc",
+      "externalId": "cmt-11115306",
+      "title": "182",
+      "excerpt": "투표)1호 키는 본인 주장대로 188일까?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "110.47",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775791&page=3#cmt_11115306",
+      "postedLabel": "12.15 13:19:45",
+      "postedAt": "2026-12-15T13:19:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T05:17:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223667,
+      "source": "dc",
+      "externalId": "cmt-11115314",
+      "title": "182",
+      "excerpt": "투표)1호 키는 본인 주장대로 188일까?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.168",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775791&page=3#cmt_11115314",
+      "postedLabel": "12.15 13:22:23",
+      "postedAt": "2026-12-15T13:22:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T05:17:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223668,
+      "source": "dc",
+      "externalId": "6775914",
+      "title": "1호 결혼조건엔 통쾌한 맛이있음 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "113.60",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775914&page=1",
+      "postedLabel": "14:15",
+      "postedAt": "2026-12-15T14:15:30+09:00",
+      "views": 15,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T05:17:05+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223669,
+      "source": "dc",
+      "externalId": "cmt-11115483",
+      "title": "야그리고 60기면 대충 5년 뒤인데 어케 50이냐 씨발아 산수 떨어지냐? ㅋㅋ",
+      "excerpt": "나솔 60기 정도 되면 여출들 나이 50대겠노",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775911&page=1#cmt_11115483",
+      "postedLabel": "12.15 14:16:15",
+      "postedAt": "2026-12-15T14:16:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T05:17:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2492356,7 +2492435,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T14:13:47+09:00"
+      "slowAt": "2026-12-15T14:16:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2529097,6 +2529176,7 @@
         "6775786",
         "6775787",
         "6775790",
+        "6775791",
         "6775795",
         "6775800",
         "6775803",
