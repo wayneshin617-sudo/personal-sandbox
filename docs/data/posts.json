@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T11:07:52+00:00",
+  "updatedAt": "2026-12-15T11:09:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2507696,6 +2507696,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T11:07:52+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224463,
+      "source": "dc",
+      "externalId": "6776461",
+      "title": "솔직히 지금은 34순자가 제일 이쁨",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.220",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776461&page=1",
+      "postedLabel": "20:07",
+      "postedAt": "2026-12-15T20:07:54+09:00",
+      "views": 18,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T11:09:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224464,
+      "source": "dc",
+      "externalId": "cmt-11116111",
+      "title": "너 고딩이야?",
+      "excerpt": "사실 그 유튜버 봊될건 이미 예정되어 있었음",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "14.50",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776458&page=1#cmt_11116111",
+      "postedLabel": "12.15 20:08:46",
+      "postedAt": "2026-12-15T20:08:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T11:09:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224465,
+      "source": "dc",
+      "externalId": "6776462",
+      "title": "34순자가 제일 이쁘긴 함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776462&page=1",
+      "postedLabel": "20:08",
+      "postedAt": "2026-12-15T20:08:58+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T11:09:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224466,
+      "source": "dc",
+      "externalId": "6776463",
+      "title": "옥팔계만 없었으면 글로리는 안생겼어",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776463&page=1",
+      "postedLabel": "20:09",
+      "postedAt": "2026-12-15T20:09:04+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T11:09:28+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2507808,7 +2507885,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-15T20:06:08+09:00"
+      "slowAt": "2026-12-15T20:09:12+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2544851,7 +2544928,8 @@
         "6776448",
         "6776450",
         "6776453",
-        "6776457"
+        "6776457",
+        "6776458"
       ]
     },
     "blind": {
