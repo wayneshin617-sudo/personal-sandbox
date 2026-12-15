@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T05:33:40+00:00",
+  "updatedAt": "2026-12-15T05:35:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2493028,6 +2493028,45 @@
       "firstSeenAt": "2026-12-15T05:33:40+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 223710,
+      "source": "dc",
+      "externalId": "cmt-11115533",
+      "title": "공중변소 이거레알",
+      "excerpt": "연애 경험 있던 여자랑 결혼 하는 남자들은 비위가 좋네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "121.168",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775943&page=1#cmt_11115533",
+      "postedLabel": "12.15 14:33:48",
+      "postedAt": "2026-12-15T14:33:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T05:35:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223711,
+      "source": "dc",
+      "externalId": "6775949",
+      "title": "남자1호 원래 헬스장 하던 사람임?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775949&page=1",
+      "postedLabel": "14:34",
+      "postedAt": "2026-12-15T14:34:01+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T05:35:11+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2493213,7 +2493252,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T14:31:52+09:00"
+      "slowAt": "2026-12-15T14:34:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2529991,7 +2530030,8 @@
         "6775931",
         "6775932",
         "6775938",
-        "6775940"
+        "6775940",
+        "6775943"
       ]
     },
     "blind": {
