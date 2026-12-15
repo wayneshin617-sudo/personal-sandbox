@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T04:51:26+00:00",
+  "updatedAt": "2026-12-15T04:52:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2491244,6 +2491244,44 @@
       "firstSeenAt": "2026-12-15T04:51:26+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 223618,
+      "source": "dc",
+      "externalId": "6775872",
+      "title": "롤스로이현이 뭔데?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775872&page=1",
+      "postedLabel": "13:52",
+      "postedAt": "2026-12-15T13:52:07+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T04:52:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223619,
+      "source": "dc",
+      "externalId": "6775873",
+      "title": "1호가 기싸움했다는년들은 긁힌아줌마들뿐임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "119.192",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775873&page=1",
+      "postedLabel": "13:52",
+      "postedAt": "2026-12-15T13:52:17+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T04:52:55+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2491429,7 +2491467,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T13:49:39+09:00"
+      "slowAt": "2026-12-15T13:52:39+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2528181,7 +2528219,8 @@
         "6775856",
         "6775858",
         "6775862",
-        "6775864"
+        "6775864",
+        "6775869"
       ]
     },
     "blind": {
