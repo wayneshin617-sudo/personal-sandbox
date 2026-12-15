@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T15:53:14+00:00",
+  "updatedAt": "2026-12-15T15:54:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2519552,6 +2519552,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T15:53:14+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225071,
+      "source": "dc",
+      "externalId": "cmt-11116464",
+      "title": "남친있다며",
+      "excerpt": "내일이 수요일인데 아가현숙을 볼수 없다는게 너무 슬퍼",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776683&page=3#cmt_11116464",
+      "postedLabel": "12.15 22:58:41",
+      "postedAt": "2026-12-15T22:58:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T15:54:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225072,
+      "source": "dc",
+      "externalId": "6776829",
+      "title": "감정호소 변호사 지 로톡리뷰에서도 고객이랑 기싸움",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776829&page=1",
+      "postedLabel": "00:53",
+      "postedAt": "2026-12-16T00:53:49+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T15:54:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225073,
+      "source": "dc",
+      "externalId": "6776830",
+      "title": "출근하자마자 지방가라한게 지원임??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776830&page=1",
+      "postedLabel": "00:54",
+      "postedAt": "2026-12-16T00:54:26+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T15:54:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2519737,7 +2519795,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T00:51:24+09:00"
+      "slowAt": "2026-12-16T00:54:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2556789,6 +2556847,7 @@
         "6776669",
         "6776673",
         "6776674",
+        "6776683",
         "6776685",
         "6776689",
         "6776692",
@@ -2556831,7 +2556890,8 @@
         "6776817",
         "6776820",
         "6776822",
-        "6776824"
+        "6776824",
+        "6776827"
       ]
     },
     "blind": {
