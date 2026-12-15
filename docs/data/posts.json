@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T05:35:11+00:00",
+  "updatedAt": "2026-12-15T05:36:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2493067,6 +2493067,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T05:35:11+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223712,
+      "source": "dc",
+      "externalId": "6775950",
+      "title": "1호 좋다는사람들은 다 남자임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.172",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775950&page=1",
+      "postedLabel": "14:34",
+      "postedAt": "2026-12-15T14:34:58+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-15T05:36:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223713,
+      "source": "dc",
+      "externalId": "cmt-11115538",
+      "title": "그러기엔 이쁜여자들하고 쉬지않고 연애를...",
+      "excerpt": "1호 좋다는사람들은 다 남자임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "59.14",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775950&page=1#cmt_11115538",
+      "postedLabel": "12.15 14:35:39",
+      "postedAt": "2026-12-15T14:35:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T05:36:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223714,
+      "source": "dc",
+      "externalId": "6775951",
+      "title": "1호 마운자로때매 헬스장 잘안되겠지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775951&page=1",
+      "postedLabel": "14:35",
+      "postedAt": "2026-12-15T14:35:50+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T05:36:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223715,
+      "source": "blind",
+      "externalId": "cmt-465482597",
+      "title": "대한항공은 퇴사하고 하이에아인가 거기서 휴직중이라는데",
+      "excerpt": "본인이 '아무나' 라고 생각은 안드나봄",
+      "author": "i*****",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%B3%B8%EC%9D%B8%EC%9D%B4-%EC%95%84%EB%AC%B4%EB%82%98-%EB%9D%BC%EA%B3%A0-%EC%83%9D%EA%B0%81%EC%9D%80-%EC%95%88%EB%93%9C%EB%82%98%EB%B4%84-f3ye8ovt#465482597",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-15T14:36:25+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T05:36:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2493179,7 +2493257,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-15T14:33:23+09:00"
+      "slowAt": "2026-12-15T14:36:25+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2530031,7 +2530109,8 @@
         "6775932",
         "6775938",
         "6775940",
-        "6775943"
+        "6775943",
+        "6775950"
       ]
     },
     "blind": {
