@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T08:23:51+00:00",
+  "updatedAt": "2026-12-15T08:25:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2499781,6 +2499781,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T08:23:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224056,
+      "source": "dc",
+      "externalId": "6776186",
+      "title": "솔직히 좀글치않냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776186&page=1",
+      "postedLabel": "17:23",
+      "postedAt": "2026-12-15T17:23:38+09:00",
+      "views": 22,
+      "recommends": 1,
+      "comments": 2,
+      "firstSeenAt": "2026-12-15T08:25:26+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224057,
+      "source": "dc",
+      "externalId": "cmt-11115804",
+      "title": "나솔 출연하면 다들 이렇게 되는거냐, 이런애들이 나솔 나오는거냐. 어째 다들 관종되어서",
+      "excerpt": "솔직히 좀글치않냐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.252",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776186&page=1#cmt_11115804",
+      "postedLabel": "12.15 17:24:36",
+      "postedAt": "2026-12-15T17:24:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T08:25:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224058,
+      "source": "dc",
+      "externalId": "cmt-11115806",
+      "title": "아 ㅆ 내눈",
+      "excerpt": "솔직히 좀글치않냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "14.42",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776186&page=1#cmt_11115806",
+      "postedLabel": "12.15 17:25:01",
+      "postedAt": "2026-12-15T17:25:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T08:25:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2499966,7 +2500025,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T17:22:01+09:00"
+      "slowAt": "2026-12-15T17:25:08+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2536826,6 +2536885,7 @@
         "6776105",
         "6776106",
         "6776109",
+        "6776114",
         "6776115",
         "6776118",
         "6776120",
@@ -2536839,7 +2536899,8 @@
         "6776162",
         "6776168",
         "6776172",
-        "6776180"
+        "6776180",
+        "6776186"
       ]
     },
     "blind": {
