@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T11:09:28+00:00",
+  "updatedAt": "2026-12-15T11:10:56+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2507773,6 +2507773,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T11:09:28+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224467,
+      "source": "blind",
+      "externalId": "cmt-465520950",
+      "title": "문신 없어본 사람은 죽었다깨나도 알수없을 심리인듯",
+      "excerpt": "순자가 문신많은 이유가 코로나때문이라는게 신기했음.",
+      "author": "서*******",
+      "company": "이도",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%88%9C%EC%9E%90%EA%B0%80-%EB%AC%B8%EC%8B%A0%EB%A7%8E%EC%9D%80-%EC%9D%B4%EC%9C%A0%EA%B0%80-%EC%BD%94%EB%A1%9C%EB%82%98%EB%95%8C%EB%AC%B8%EC%9D%B4%EB%9D%BC%EB%8A%94%EA%B2%8C-%EC%8B%A0%EA%B8%B0%ED%96%88%EC%9D%8C-pt60zpao#465520950",
+      "postedLabel": "7분",
+      "postedAt": "2026-12-15T20:03:40+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T11:10:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224468,
+      "source": "dc",
+      "externalId": "6776464",
+      "title": "리섭 좆되든 말든 알빠노고ㅋ 느그",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776464&page=1",
+      "postedLabel": "20:09",
+      "postedAt": "2026-12-15T20:09:17+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-15T11:10:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224469,
+      "source": "dc",
+      "externalId": "6776465",
+      "title": "몇년전 코로나때쯤 길걷는데 이유없이 내앞에서 존나크게 빵 거린차들",
+      "excerpt": "",
+      "author": "시청자",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776465&page=1",
+      "postedLabel": "20:09",
+      "postedAt": "2026-12-15T20:09:37+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T11:10:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224470,
+      "source": "dc",
+      "externalId": "cmt-11116114",
+      "title": "그지가 변호사 걱정하네 ㅋㅋ",
+      "excerpt": "리섭 좆되든 말든 알빠노고ㅋ 느그",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776464&page=1#cmt_11116114",
+      "postedLabel": "12.15 20:10:20",
+      "postedAt": "2026-12-15T20:10:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T11:10:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2507958,7 +2508036,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T20:07:35+09:00"
+      "slowAt": "2026-12-15T20:10:40+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2544929,7 +2545007,8 @@
         "6776450",
         "6776453",
         "6776457",
-        "6776458"
+        "6776458",
+        "6776464"
       ]
     },
     "blind": {
