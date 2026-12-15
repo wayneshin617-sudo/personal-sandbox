@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T15:48:34+00:00",
+  "updatedAt": "2026-12-15T15:50:09+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2519377,6 +2519377,65 @@
       "firstSeenAt": "2026-12-15T15:48:34+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 225062,
+      "source": "qoo",
+      "externalId": "cmt-4437201016",
+      "title": "@2 방금 다른 덬이 사진 올려준거 봤는데 저런 말 할만하네..",
+      "excerpt": "밑에 글보고 스트레인저 미스황 인스타갔다가 왕놀램",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4437165137#4437201016",
+      "postedLabel": "",
+      "postedAt": "2026-12-15T23:50:02+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T15:50:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225063,
+      "source": "dc",
+      "externalId": "6776822",
+      "title": "회생방안머라써있음?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776822&page=1",
+      "postedLabel": "00:49",
+      "postedAt": "2026-12-16T00:49:14+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-15T15:50:09+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225064,
+      "source": "dc",
+      "externalId": "cmt-11116717",
+      "title": "치와와 왈왈댐",
+      "excerpt": "회생방안머라써있음?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776822&page=1#cmt_11116717",
+      "postedLabel": "12.16 00:49:33",
+      "postedAt": "2026-12-16T00:49:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T15:50:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2519489,7 +2519548,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-16T00:46:42+09:00"
+      "slowAt": "2026-12-16T00:49:50+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2556654,7 +2556713,8 @@
         "6776810",
         "6776816",
         "6776817",
-        "6776820"
+        "6776820",
+        "6776822"
       ]
     },
     "blind": {
