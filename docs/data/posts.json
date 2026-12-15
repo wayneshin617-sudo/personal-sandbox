@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T00:00:24+00:00",
+  "updatedAt": "2026-12-15T00:02:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2480242,6 +2480242,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T00:00:24+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223053,
+      "source": "dc",
+      "externalId": "cmt-11114723",
+      "title": "못생겼노 - dc App",
+      "excerpt": "고년 참 영포티 찰지게 패노 ㅋㅋㅋㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "203.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775450&page=1#cmt_11114723",
+      "postedLabel": "12.15 09:00:33",
+      "postedAt": "2026-12-15T09:00:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T00:02:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223054,
+      "source": "dc",
+      "externalId": "6775452",
+      "title": "계결 미혼이 훨씬 낫네 한층 젊어진느낌",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775452&page=1",
+      "postedLabel": "09:01",
+      "postedAt": "2026-12-15T09:01:45+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T00:02:23+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2480354,7 +2480393,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-15T08:58:06+09:00"
+      "slowAt": "2026-12-15T09:02:04+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2517042,7 +2517081,8 @@
         "6775417",
         "6775430",
         "6775433",
-        "6775441"
+        "6775441",
+        "6775450"
       ]
     },
     "blind": {
