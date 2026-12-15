@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T12:41:34+00:00",
+  "updatedAt": "2026-12-15T12:43:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2511619,6 +2511619,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T12:41:34+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224664,
+      "source": "dc",
+      "externalId": "cmt-11116273",
+      "title": "후회해도 이미 돌이킬수 없어. 경수는 순저리랑 결혼해야지",
+      "excerpt": "경수가 34기 보면서 가장 감정이입한 장면",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776579&page=1#cmt_11116273",
+      "postedLabel": "12.15 21:41:43",
+      "postedAt": "2026-12-15T21:41:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T12:43:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224665,
+      "source": "dc",
+      "externalId": "6776580",
+      "title": "점점이뻐지네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776580&page=1",
+      "postedLabel": "21:42",
+      "postedAt": "2026-12-15T21:42:00+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T12:43:05+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2511804,7 +2511843,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T21:39:45+09:00"
+      "slowAt": "2026-12-15T21:42:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2548816,7 +2548855,8 @@
         "6776552",
         "6776559",
         "6776565",
-        "6776567"
+        "6776567",
+        "6776579"
       ]
     },
     "blind": {
