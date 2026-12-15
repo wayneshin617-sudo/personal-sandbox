@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T22:02:23+00:00",
+  "updatedAt": "2026-12-15T22:03:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2523825,6 +2523825,64 @@
       "firstSeenAt": "2026-12-15T22:02:23+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 225290,
+      "source": "dc",
+      "externalId": "6776973",
+      "title": "장청소가 안된 사람 몸속 대장 상태",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776973&page=1",
+      "postedLabel": "07:02",
+      "postedAt": "2026-12-16T07:02:06+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-15T22:03:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225291,
+      "source": "dc",
+      "externalId": "cmt-11116936",
+      "title": "에이씨발 징그러",
+      "excerpt": "장청소가 안된 사람 몸속 대장 상태",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776973&page=1#cmt_11116936",
+      "postedLabel": "12.16 07:03:12",
+      "postedAt": "2026-12-16T07:03:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T22:03:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225292,
+      "source": "dc",
+      "externalId": "6776974",
+      "title": "스튜어디스 = 의사 정액 범벅 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776974&page=1",
+      "postedLabel": "07:03",
+      "postedAt": "2026-12-16T07:03:19+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T22:03:44+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2524010,7 +2524068,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T07:00:47+09:00"
+      "slowAt": "2026-12-16T07:03:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2561157,7 +2561215,8 @@
         "6776961",
         "6776962",
         "6776965",
-        "6776972"
+        "6776972",
+        "6776973"
       ]
     },
     "blind": {
