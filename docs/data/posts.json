@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T16:28:58+00:00",
+  "updatedAt": "2026-12-15T16:31:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2521090,6 +2521090,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T16:28:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225150,
+      "source": "qoo",
+      "externalId": "cmt-4437225528",
+      "title": "그냥 공구하는 인플이 아닌데? 새로운 유형이다 ㄷㄷㄷ",
+      "excerpt": "밑에 글보고 스트레인저 미스황 인스타갔다가 왕놀램",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4437165137#4437225528",
+      "postedLabel": "",
+      "postedAt": "2026-12-16T00:29:21+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T16:31:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225151,
+      "source": "dc",
+      "externalId": "cmt-11116667",
+      "title": "지랑 데이트 안하는 것도 아니고 ㅋㅋㅋ 다른여자랑 데이트 한번 하는거 가지고 저지랄 떠는게 정상이 아니야 ㅠ",
+      "excerpt": "서른중반에 위경련 꾀병까지 한다는게 정상이 아님 ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776799&page=2#cmt_11116667",
+      "postedLabel": "12.16 00:32:52",
+      "postedAt": "2026-12-16T00:32:52+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T16:31:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225152,
+      "source": "dc",
+      "externalId": "cmt-11116809",
+      "title": "왕따시킨애들은 계속벌받고",
+      "excerpt": "이 말이 정답이네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776890&page=1#cmt_11116809",
+      "postedLabel": "12.16 01:29:03",
+      "postedAt": "2026-12-16T01:29:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T16:31:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225153,
+      "source": "dc",
+      "externalId": "6776891",
+      "title": "옥천지 퍼온다는게 양비론이 최선",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776891&page=1",
+      "postedLabel": "01:29",
+      "postedAt": "2026-12-16T01:29:46+09:00",
+      "views": 11,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T16:31:06+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2521275,7 +2521354,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T01:26:36+09:00"
+      "slowAt": "2026-12-16T01:30:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2558389,7 +2558468,8 @@
         "6776872",
         "6776874",
         "6776878",
-        "6776884"
+        "6776884",
+        "6776890"
       ]
     },
     "blind": {
