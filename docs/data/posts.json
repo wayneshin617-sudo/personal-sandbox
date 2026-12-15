@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T02:42:57+00:00",
+  "updatedAt": "2026-12-15T02:44:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2485345,6 +2485345,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T02:42:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223315,
+      "source": "dc",
+      "externalId": "6775655",
+      "title": "아니 진심으로 리섭에 비해선 탁형이 존잘 아닌가요!!??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775655&page=1",
+      "postedLabel": "11:43",
+      "postedAt": "2026-12-15T11:43:05+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T02:44:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223316,
+      "source": "dc",
+      "externalId": "cmt-11115058",
+      "title": "리섭이 순자가 말 더 잘한다고해서 고소하는앤데 너 말조심해라 고소당한다",
+      "excerpt": "리섭 첫영상만보고 어제 영상 지금보는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775652&page=1#cmt_11115058",
+      "postedLabel": "12.15 11:43:33",
+      "postedAt": "2026-12-15T11:43:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T02:44:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2485530,7 +2485569,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T11:41:21+09:00"
+      "slowAt": "2026-12-15T11:43:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2522211,7 +2522250,8 @@
         "6775644",
         "6775647",
         "6775649",
-        "6775651"
+        "6775651",
+        "6775652"
       ]
     },
     "blind": {
