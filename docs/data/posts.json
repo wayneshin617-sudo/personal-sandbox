@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T21:59:46+00:00",
+  "updatedAt": "2026-12-15T22:01:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2523785,6 +2523785,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T21:59:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225288,
+      "source": "dc",
+      "externalId": "cmt-11116935",
+      "title": "폼이랄게 있기나했냐",
+      "excerpt": "슴자 옥슴 방송끝나니까 폼 죽은 이유 뭐임???",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "14.52",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776972&page=1#cmt_11116935",
+      "postedLabel": "12.16 06:59:40",
+      "postedAt": "2026-12-16T06:59:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T22:01:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2523970,7 +2523990,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T06:58:10+09:00"
+      "slowAt": "2026-12-16T07:00:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2561115,7 +2561135,8 @@
         "6776958",
         "6776961",
         "6776962",
-        "6776965"
+        "6776965",
+        "6776972"
       ]
     },
     "blind": {
