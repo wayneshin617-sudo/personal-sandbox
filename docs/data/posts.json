@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T02:28:51+00:00",
+  "updatedAt": "2026-12-15T02:30:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2484701,6 +2484701,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T02:28:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223282,
+      "source": "dc",
+      "externalId": "cmt-11114867",
+      "title": "5분 영상인게 재미도 없고 답답해서 짧게한듯 5분인데 조회수 안나온건 처참하네ㅋ",
+      "excerpt": "영호도 눈치 없네 제작진을 너무 믿은듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775536&page=2#cmt_11114867",
+      "postedLabel": "12.15 10:30:45",
+      "postedAt": "2026-12-15T10:30:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T02:30:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223283,
+      "source": "dc",
+      "externalId": "6775634",
+      "title": "진짜 글로리단 어디감?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775634&page=1",
+      "postedLabel": "11:29",
+      "postedAt": "2026-12-15T11:29:04+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T02:30:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223284,
+      "source": "dc",
+      "externalId": "6775635",
+      "title": "리섭 90만 영상 ㄷㄷㄷㄷ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "221.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775635&page=1",
+      "postedLabel": "11:29",
+      "postedAt": "2026-12-15T11:29:09+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T02:30:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223285,
+      "source": "dc",
+      "externalId": "cmt-11115008",
+      "title": "순천지들한텐 너도 더글로리야",
+      "excerpt": "나도 방관자야?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775631&page=1#cmt_11115008",
+      "postedLabel": "12.15 11:29:19",
+      "postedAt": "2026-12-15T11:29:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T02:30:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223286,
+      "source": "dc",
+      "externalId": "6775636",
+      "title": "예고에선 안 보여준 존잘 존예가 있나 봐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775636&page=1",
+      "postedLabel": "11:29",
+      "postedAt": "2026-12-15T11:29:49+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T02:30:07+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2484886,7 +2484983,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T11:27:21+09:00"
+      "slowAt": "2026-12-15T11:29:52+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2521537,6 +2521634,7 @@
         "6775528",
         "6775532",
         "6775535",
+        "6775536",
         "6775539",
         "6775544",
         "6775555",
@@ -2521553,7 +2521651,8 @@
         "6775617",
         "6775620",
         "6775622",
-        "6775625"
+        "6775625",
+        "6775631"
       ]
     },
     "blind": {
