@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T09:38:35+00:00",
+  "updatedAt": "2026-12-15T09:39:35+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2502889,6 +2502889,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T09:38:35+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224216,
+      "source": "dc",
+      "externalId": "6776298",
+      "title": "경수가 처음부터 직진이었다고 구라치는 순자",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776298&page=1",
+      "postedLabel": "18:38",
+      "postedAt": "2026-12-15T18:38:41+09:00",
+      "views": 12,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T09:39:35+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224217,
+      "source": "dc",
+      "externalId": "cmt-11115941",
+      "title": "방송보고 쪽팔려서 잠적",
+      "excerpt": "고인물들만 눌러봐 이분 근황 아는 갤러있나",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776296&page=1#cmt_11115941",
+      "postedLabel": "12.15 18:38:42",
+      "postedAt": "2026-12-15T18:38:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T09:39:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224218,
+      "source": "dc",
+      "externalId": "6776299",
+      "title": "근데 이런 사실 적시도 있나요? ㅋㅋ 88.166님 ㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776299&page=1",
+      "postedLabel": "18:38",
+      "postedAt": "2026-12-15T18:38:53+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T09:39:35+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2503074,7 +2503132,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T18:36:00+09:00"
+      "slowAt": "2026-12-15T18:39:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2539987,7 +2540045,8 @@
         "6776271",
         "6776279",
         "6776281",
-        "6776282"
+        "6776282",
+        "6776296"
       ]
     },
     "blind": {
