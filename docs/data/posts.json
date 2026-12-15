@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T07:34:26+00:00",
+  "updatedAt": "2026-12-15T07:36:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2498144,6 +2498144,83 @@
       "firstSeenAt": "2026-12-15T07:34:26+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 223972,
+      "source": "dc",
+      "externalId": "cmt-11115646",
+      "title": "누구",
+      "excerpt": "아까 점심 먹으면서 갤질하던 출연자 긁혔다 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776029&page=2#cmt_11115646",
+      "postedLabel": "12.15 15:38:17",
+      "postedAt": "2026-12-15T15:38:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T07:36:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223973,
+      "source": "dc",
+      "externalId": "6776124",
+      "title": "경수가 결단해라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776124&page=1",
+      "postedLabel": "16:34",
+      "postedAt": "2026-12-15T16:34:26+09:00",
+      "views": 19,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T07:36:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223974,
+      "source": "dc",
+      "externalId": "6776125",
+      "title": "사람은 밝아야한다.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776125&page=1",
+      "postedLabel": "16:35",
+      "postedAt": "2026-12-15T16:35:01+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T07:36:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223975,
+      "source": "dc",
+      "externalId": "6776127",
+      "title": "이얼굴에 40이 말이되냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776127&page=1",
+      "postedLabel": "16:35",
+      "postedAt": "2026-12-15T16:35:07+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T07:36:06+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2498256,7 +2498333,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-15T16:32:31+09:00"
+      "slowAt": "2026-12-15T16:35:50+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2535161,6 +2535238,7 @@
         "6776018",
         "6776026",
         "6776028",
+        "6776029",
         "6776030",
         "6776040",
         "6776041",
@@ -2535180,7 +2535258,8 @@
         "6776106",
         "6776109",
         "6776115",
-        "6776118"
+        "6776118",
+        "6776120"
       ]
     },
     "blind": {
