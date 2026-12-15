@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T15:05:24+00:00",
+  "updatedAt": "2026-12-15T15:07:27+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2517364,6 +2517364,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T15:05:24+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224959,
+      "source": "dc",
+      "externalId": "cmt-11116507",
+      "title": "추가만 ㅋ",
+      "excerpt": "리섭 상철은 지금부터 본격 매치인데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.201",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776701&page=2#cmt_11116507",
+      "postedLabel": "12.15 23:19:12",
+      "postedAt": "2026-12-15T23:19:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T15:07:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224960,
+      "source": "dc",
+      "externalId": "6776766",
+      "title": "간단한 게임으로 한달에 몇만원 버는 팁",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "137.184",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776766&page=1",
+      "postedLabel": "00:05",
+      "postedAt": "2026-12-16T00:05:49+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-15T15:07:27+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224961,
+      "source": "dc",
+      "externalId": "cmt-11116607",
+      "title": "캐시플랜 추천코드 : 강인한코뿔소80 추천코드 입력시 2000원 주니까 이걸로 하셈",
+      "excerpt": "간단한 게임으로 한달에 몇만원 버는 팁",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "137.184",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776766&page=1#cmt_11116607",
+      "postedLabel": "12.16 00:06:26",
+      "postedAt": "2026-12-16T00:06:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T15:07:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224962,
+      "source": "blind",
+      "externalId": "cmt-465561362",
+      "title": "취해써??",
+      "excerpt": "존잘남의 최후",
+      "author": "******",
+      "company": "경희대학교교직원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%A1%B4%EC%9E%98%EB%82%A8%EC%9D%98-%EC%B5%9C%ED%9B%84-duftpzpi#465561362",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-16T00:07:09+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T15:07:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2517549,7 +2517628,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T00:03:02+09:00"
+      "slowAt": "2026-12-16T00:07:09+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2554605,6 +2554684,7 @@
         "6776692",
         "6776695",
         "6776698",
+        "6776701",
         "6776702",
         "6776705",
         "6776708",
@@ -2554622,7 +2554702,8 @@
         "6776749",
         "6776755",
         "6776756",
-        "6776761"
+        "6776761",
+        "6776766"
       ]
     },
     "blind": {
