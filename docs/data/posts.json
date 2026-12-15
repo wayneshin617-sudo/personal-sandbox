@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T13:59:58+00:00",
+  "updatedAt": "2026-12-15T14:01:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2514372,6 +2514372,105 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T13:59:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 224806,
+      "source": "dc",
+      "externalId": "cmt-11116217",
+      "title": "오크덕이지 뭐 오크가 나댄덕임 ㅋㅋ",
+      "excerpt": "그 순자 인플 행세 이쁜척 북토크 하는게 어떤 느낌이냐면",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776521&page=4#cmt_11116217",
+      "postedLabel": "12.15 21:09:55",
+      "postedAt": "2026-12-15T21:09:55+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T14:01:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224807,
+      "source": "dc",
+      "externalId": "cmt-11116233",
+      "title": "그럼 오크덕에 인플하는건데 지 북토크 광고도배 때문에 욕먹는것도 오크 때문이라고 남탓하잖어 ㅋㅋㅋ",
+      "excerpt": "그 순자 인플 행세 이쁜척 북토크 하는게 어떤 느낌이냐면",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776521&page=4#cmt_11116233",
+      "postedLabel": "12.15 21:16:14",
+      "postedAt": "2026-12-15T21:16:14+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T14:01:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224808,
+      "source": "dc",
+      "externalId": "cmt-11116340",
+      "title": "중앙대넘들 아닐까ㅡㅡ",
+      "excerpt": "9영숙도 처신잘해야겠다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776608&page=2#cmt_11116340",
+      "postedLabel": "12.15 22:09:36",
+      "postedAt": "2026-12-15T22:09:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T14:01:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 224809,
+      "source": "dc",
+      "externalId": "6776693",
+      "title": "이정도만 이뻐도 만족할 남자들 많음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.106",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776693&page=1",
+      "postedLabel": "23:00",
+      "postedAt": "2026-12-15T23:00:25+09:00",
+      "views": 25,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T14:01:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224810,
+      "source": "dc",
+      "externalId": "cmt-11116471",
+      "title": "그래서 시작언제하는데ㅋ 상상임?? ㅋㅋ",
+      "excerpt": "이번에 불송치난건 비주류,판단력없음 이건이고",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776692&page=1#cmt_11116471",
+      "postedLabel": "12.15 23:01:19",
+      "postedAt": "2026-12-15T23:01:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T14:01:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2514557,7 +2514656,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T22:58:03+09:00"
+      "slowAt": "2026-12-15T23:01:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2551561,6 +2551660,7 @@
         "6776510",
         "6776516",
         "6776519",
+        "6776521",
         "6776522",
         "6776523",
         "6776525",
@@ -2551597,7 +2551697,8 @@
         "6776664",
         "6776674",
         "6776685",
-        "6776689"
+        "6776689",
+        "6776692"
       ]
     },
     "blind": {
