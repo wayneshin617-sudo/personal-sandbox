@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T03:28:18+00:00",
+  "updatedAt": "2026-12-15T03:29:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2487051,6 +2487051,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T03:28:18+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223403,
+      "source": "dc",
+      "externalId": "cmt-11115057",
+      "title": "바퀴인간인가?",
+      "excerpt": "진짜 글로리단 어디감?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775634&page=2#cmt_11115057",
+      "postedLabel": "12.15 11:43:33",
+      "postedAt": "2026-12-15T11:43:33+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T03:29:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223404,
+      "source": "dc",
+      "externalId": "6775734",
+      "title": "도태녀 기준 세워준다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775734&page=1",
+      "postedLabel": "12:28",
+      "postedAt": "2026-12-15T12:28:15+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T03:29:18+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223405,
+      "source": "dc",
+      "externalId": "cmt-11115171",
+      "title": "ㅋㅋㅋㅋㅋ",
+      "excerpt": "리섭 이번영상으로 옥팔계 나락행 확정인 이유",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775731&page=1#cmt_11115171",
+      "postedLabel": "12.15 12:28:56",
+      "postedAt": "2026-12-15T12:28:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T03:29:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2487236,7 +2487295,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T12:25:32+09:00"
+      "slowAt": "2026-12-15T12:29:01+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2523938,7 +2523997,8 @@
         "6775710",
         "6775714",
         "6775720",
-        "6775721"
+        "6775721",
+        "6775731"
       ]
     },
     "blind": {
