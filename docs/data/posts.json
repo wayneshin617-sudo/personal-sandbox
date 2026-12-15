@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T00:28:33+00:00",
+  "updatedAt": "2026-12-15T00:30:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2480824,6 +2480824,45 @@
       "firstSeenAt": "2026-12-15T00:28:33+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 223083,
+      "source": "dc",
+      "externalId": "6775475",
+      "title": "나르가 잴 괴로운게 잊혀지는거래ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775475&page=1",
+      "postedLabel": "09:28",
+      "postedAt": "2026-12-15T09:28:30+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T00:30:05+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 223084,
+      "source": "dc",
+      "externalId": "cmt-11114763",
+      "title": "여기서도 엄청 광고함 꼴보기 싫어 - dc App",
+      "excerpt": "리섭은 발악할수밖에 없지",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775474&page=1#cmt_11114763",
+      "postedLabel": "12.15 09:29:16",
+      "postedAt": "2026-12-15T09:29:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T00:30:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2481009,7 +2481048,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T09:26:42+09:00"
+      "slowAt": "2026-12-15T09:29:46+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2517630,7 +2517669,8 @@
         "6775450",
         "6775458",
         "6775464",
-        "6775472"
+        "6775472",
+        "6775474"
       ]
     },
     "blind": {
