@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T13:56:49+00:00",
+  "updatedAt": "2026-12-15T13:58:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2514218,6 +2514218,83 @@
       "firstSeenAt": "2026-12-15T13:56:49+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 224798,
+      "source": "dc",
+      "externalId": "6776687",
+      "title": "리섭이가 그냥 일반인이 아니잔아",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776687&page=1",
+      "postedLabel": "22:56",
+      "postedAt": "2026-12-15T22:56:36+09:00",
+      "views": 6,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T13:58:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224799,
+      "source": "dc",
+      "externalId": "6776688",
+      "title": "정숙이 고소하기좋은날?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "23.95",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776688&page=1",
+      "postedLabel": "22:56",
+      "postedAt": "2026-12-15T22:56:49+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T13:58:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224800,
+      "source": "dc",
+      "externalId": "6776689",
+      "title": "무혐의나왔어도 인정을 안하네ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776689&page=1",
+      "postedLabel": "22:56",
+      "postedAt": "2026-12-15T22:56:54+09:00",
+      "views": 14,
+      "recommends": 3,
+      "comments": 1,
+      "firstSeenAt": "2026-12-15T13:58:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 224801,
+      "source": "dc",
+      "externalId": "cmt-11116463",
+      "title": "념글이나 읽고와 ㅋㅋ",
+      "excerpt": "무혐의나왔어도 인정을 안하네ㅋㅋㅋㅋ",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6776689&page=1#cmt_11116463",
+      "postedLabel": "12.15 22:57:53",
+      "postedAt": "2026-12-15T22:57:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T13:58:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2514403,7 +2514480,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-15T22:54:56+09:00"
+      "slowAt": "2026-12-15T22:58:03+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2551442,7 +2551519,8 @@
         "6776656",
         "6776664",
         "6776674",
-        "6776685"
+        "6776685",
+        "6776689"
       ]
     },
     "blind": {
