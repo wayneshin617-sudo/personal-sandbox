@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-15T05:38:12+00:00",
+  "updatedAt": "2026-12-15T05:39:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2493164,6 +2493164,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-15T05:38:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 223717,
+      "source": "dc",
+      "externalId": "cmt-11115366",
+      "title": "도대체 짭새들은 예능에 왜케 쳐나오는거냐",
+      "excerpt": "돌싱앤모솔에서 포졸 영수 놓친거 아깝네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775840&page=2#cmt_11115366",
+      "postedLabel": "12.15 13:41:48",
+      "postedAt": "2026-12-15T13:41:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T05:39:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 223718,
+      "source": "dc",
+      "externalId": "6775954",
+      "title": "1호 리즈때 쩔긴 했음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "59.14",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6775954&page=1",
+      "postedLabel": "14:38",
+      "postedAt": "2026-12-15T14:38:48+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-15T05:39:40+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2493276,7 +2493315,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-15T14:36:25+09:00"
+      "slowAt": "2026-12-15T14:39:22+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2530103,6 +2530142,7 @@
         "6775824",
         "6775832",
         "6775837",
+        "6775840",
         "6775842",
         "6775846",
         "6775851",
