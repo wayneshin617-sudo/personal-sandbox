@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T04:02:59+00:00",
+  "updatedAt": "2026-12-16T04:05:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2531249,6 +2531249,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T04:02:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225671,
+      "source": "dc",
+      "externalId": "6777224",
+      "title": "못생긴 여자가 착할거란건 착각임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777224&page=1",
+      "postedLabel": "13:03",
+      "postedAt": "2026-12-16T13:03:52+09:00",
+      "views": 7,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-16T04:05:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225672,
+      "source": "dc",
+      "externalId": "cmt-11117424",
+      "title": "맞음 헬창이 정력셀거란 착각이랑 같음 현실은 헬창일수록 소추조루",
+      "excerpt": "못생긴 여자가 착할거란건 착각임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777224&page=1#cmt_11117424",
+      "postedLabel": "12.16 13:04:45",
+      "postedAt": "2026-12-16T13:04:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T04:05:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2531434,7 +2531473,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T13:01:28+09:00"
+      "slowAt": "2026-12-16T13:04:52+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2568684,7 +2568723,8 @@
         "6777211",
         "6777212",
         "6777219",
-        "6777220"
+        "6777220",
+        "6777224"
       ]
     },
     "blind": {
