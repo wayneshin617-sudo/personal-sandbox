@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T20:52:56+00:00",
+  "updatedAt": "2026-12-16T20:54:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2722973,6 +2722973,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T20:52:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 235686,
+      "source": "dc",
+      "externalId": "6785419",
+      "title": "50이면 약처먹고해야하는데 약까지 처먹으면서 하겠냐?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785419&page=1",
+      "postedLabel": "05:53",
+      "postedAt": "2026-12-17T05:53:48+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T20:54:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235687,
+      "source": "dc",
+      "externalId": "6785420",
+      "title": "출연자들이 다들 말끔하고 날것이 아닌 차려진듯한 메뉴같은데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.236",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785420&page=1",
+      "postedLabel": "05:53",
+      "postedAt": "2026-12-17T05:53:54+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T20:54:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235688,
+      "source": "dc",
+      "externalId": "cmt-11120270",
+      "title": "ㅎㅌㅊ",
+      "excerpt": "닭강정 12000원이면 ㄱㅊ음?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.241",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785417&page=1#cmt_11120270",
+      "postedLabel": "12.17 05:54:15",
+      "postedAt": "2026-12-17T05:54:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T20:54:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2723158,7 +2723216,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T05:50:52+09:00"
+      "slowAt": "2026-12-17T05:54:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2761238,7 +2761296,8 @@
         "6785395",
         "6785400",
         "6785403",
-        "6785411"
+        "6785411",
+        "6785417"
       ]
     },
     "blind": {
