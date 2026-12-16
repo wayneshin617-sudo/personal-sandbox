@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T02:24:09+00:00",
+  "updatedAt": "2026-12-16T02:25:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2528227,6 +2528227,45 @@
       "firstSeenAt": "2026-12-16T02:24:09+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 225516,
+      "source": "dc",
+      "externalId": "cmt-11117281",
+      "title": "김기훈임",
+      "excerpt": "34영호 본명이 하연수",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777129&page=1#cmt_11117281",
+      "postedLabel": "12.16 11:24:46",
+      "postedAt": "2026-12-16T11:24:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T02:25:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225517,
+      "source": "dc",
+      "externalId": "6777130",
+      "title": "기집년들 남자보고 더럽다 어쩐다 하는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777130&page=1",
+      "postedLabel": "11:24",
+      "postedAt": "2026-12-16T11:24:49+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T02:25:16+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2565616,7 +2565655,8 @@
         "6777115",
         "6777116",
         "6777119",
-        "6777125"
+        "6777125",
+        "6777129"
       ]
     },
     "blind": {
