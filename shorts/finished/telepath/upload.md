@@ -1,6 +1,6 @@
-# 업로드 메모 — telepath (업로드는 사용자가 직접) · 자동 초안
+# 업로드 메모 — telepath (업로드는 사용자가 직접) · 비광고
 
-> 렌더가 만든 초안입니다. 설명란은 비어 있으니 손으로 다시 씁니다 (인수인계서 12장 형식).
+파일: `shorts/finished/telepath/final.mp4` (아티팩트: `/opt/cursor/artifacts/telepath-review.mp4`)
 
 ## 제목 후보
 1. 입만 움직이면 글자가 입력된다 #shorts
@@ -9,8 +9,10 @@
 
 ## 설명란 (복붙용)
 ```
-입을 움직이면 글자가 입력되는 Telepath.
-출처: Telepath 론치 영상 (창업자 X 게시)
+입을 움직이면 글자가 입력되는 기기 Telepath입니다. 쓰던 안경에 붙이고, 노트북과 폰을 오가며 씁니다. 가격은 공개된 확정가가 없어 넣지 않았습니다.
+(출처: Telepath 론치 영상)
+
+광고·협찬 아님.
 
 📌 출처
 - Telepath launch film, posted by founder Ayush Kumar on X — https://x.com/Ayush__kmr/status/2131071944472608815
@@ -25,6 +27,6 @@
 
 ## 메모
 - 나레이션 없음(화면 자막만), BGM 없음 — 업로드 때 유튜브 편집기에서 음악 추가.
-- 저작권:
-- Telepath launch film, posted by founder Ayush Kumar on X: 창업자 공개 론치 영상 (재사용 허락 표기 없음) / 위험도 중간 — 허락 표기 없음. 영어 화면 자막은 cut_bottom으로 잘랐음
-- 길이 24.8초 · -14.0 LUFS · 원본 사용 x_telepath_voice.mp4 24.8초/57.96초 (43%)
+- 원본 배경음악은 빼고 말소리만 남김. 노트북 장면에 영어 제품 UI가 조금 남아 있음.
+- 저작권: 창업자 공개 론치 영상, 재사용 허락 표기 없음. 위험도 중간.
+- 길이 24.8초 · -14.0 LUFS · 원본 사용 24.8초/58초 (43%)
