@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T01:18:38+00:00",
+  "updatedAt": "2026-12-16T01:20:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2526749,6 +2526749,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T01:18:38+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225440,
+      "source": "dc",
+      "externalId": "6777077",
+      "title": "연예인 잘맞히는 곳에 이상민 올라옴 ㄷㄷ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777077&page=1",
+      "postedLabel": "10:19",
+      "postedAt": "2026-12-16T10:19:37+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T01:20:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2526934,7 +2526953,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T10:16:57+09:00"
+      "slowAt": "2026-12-16T10:19:42+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2564118,7 +2564137,8 @@
         "6777054",
         "6777058",
         "6777060",
-        "6777066"
+        "6777066",
+        "6777071"
       ]
     },
     "blind": {
