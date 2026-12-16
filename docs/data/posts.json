@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T06:37:33+00:00",
+  "updatedAt": "2026-12-16T06:38:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2537130,6 +2537130,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T06:37:33+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225975,
+      "source": "dc",
+      "externalId": "cmt-11117680",
+      "title": "난 영철 옥순 영자가 주인공이라고 본다. - dc App",
+      "excerpt": "34기는 영철이 주인공이였어야 하는건데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777492&page=1#cmt_11117680",
+      "postedLabel": "12.16 15:37:23",
+      "postedAt": "2026-12-16T15:37:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T06:38:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225976,
+      "source": "dc",
+      "externalId": "6777496",
+      "title": "34기는 그래도 영철이가 살린거 맞지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777496&page=1",
+      "postedLabel": "15:38",
+      "postedAt": "2026-12-16T15:38:28+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T06:38:48+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2537315,7 +2537354,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T15:36:00+09:00"
+      "slowAt": "2026-12-16T15:38:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2574584,6 +2574623,7 @@
         "6777266",
         "6777268",
         "6777272",
+        "6777292",
         "6777299",
         "6777306",
         "6777308",
@@ -2574625,7 +2574665,8 @@
         "6777475",
         "6777477",
         "6777490",
-        "6777491"
+        "6777491",
+        "6777492"
       ]
     },
     "blind": {
