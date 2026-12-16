@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T17:51:33+00:00",
+  "updatedAt": "2026-12-16T17:52:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2714356,6 +2714356,64 @@
       "firstSeenAt": "2026-12-16T17:51:33+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 235244,
+      "source": "dc",
+      "externalId": "6785157",
+      "title": "영식이는 너무 밉상인데ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "61.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785157&page=1",
+      "postedLabel": "02:51",
+      "postedAt": "2026-12-17T02:51:46+09:00",
+      "views": 11,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T17:52:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235245,
+      "source": "dc",
+      "externalId": "cmt-11119917",
+      "title": "지리네 - dc App",
+      "excerpt": "남자들 연봉 합쳐서 20억이네 ㅋㅋㅋㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "116.41",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785156&page=1#cmt_11119917",
+      "postedLabel": "12.17 02:51:47",
+      "postedAt": "2026-12-17T02:51:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T17:52:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 235246,
+      "source": "dc",
+      "externalId": "6785158",
+      "title": "흙철이 와꾸가 진짜 일반인 깡패는 맞구나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785158&page=1",
+      "postedLabel": "02:52",
+      "postedAt": "2026-12-17T02:52:27+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T17:52:42+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2714541,7 +2714599,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T02:49:11+09:00"
+      "slowAt": "2026-12-17T02:52:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2752505,7 +2752563,8 @@
         "6785140",
         "6785141",
         "6785144",
-        "6785154"
+        "6785154",
+        "6785156"
       ]
     },
     "blind": {
