@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T04:06:25+00:00",
+  "updatedAt": "2026-12-16T04:07:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2531326,6 +2531326,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T04:06:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225675,
+      "source": "blind",
+      "externalId": "cmt-465616170",
+      "title": "핵관종",
+      "excerpt": "옥순 타이틀 못 버리겠나보다",
+      "author": "1*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%A5%EC%88%9C-%ED%83%80%EC%9D%B4%ED%8B%80-%EB%AA%BB-%EB%B2%84%EB%A6%AC%EA%B2%A0%EB%82%98%EB%B3%B4%EB%8B%A4-4shn5q54#465616170",
+      "postedLabel": "40분",
+      "postedAt": "2026-12-16T12:27:22+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T04:07:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225676,
+      "source": "dc",
+      "externalId": "cmt-11117427",
+      "title": "이짓거리를 8년동안하네 내가본것만 ㅋㅋㅋ 진짜 대단하다",
+      "excerpt": "..400원만 도와주실분ㅠㅠ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "222.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777226&page=1#cmt_11117427",
+      "postedLabel": "12.16 13:07:12",
+      "postedAt": "2026-12-16T13:07:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T04:07:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2531511,7 +2531551,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T13:04:52+09:00"
+      "slowAt": "2026-12-16T13:07:22+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2568762,7 +2568802,8 @@
         "6777212",
         "6777219",
         "6777220",
-        "6777224"
+        "6777224",
+        "6777226"
       ]
     },
     "blind": {
