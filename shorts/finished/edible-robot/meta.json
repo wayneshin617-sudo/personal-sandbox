@@ -1,0 +1,118 @@
+{
+ "slug": "edible-robot",
+ "duration": 28.2,
+ "lufs": -14.1,
+ "true_peak": -1.9,
+ "avg_cut": 3.13,
+ "lines": 9,
+ "sfx": [
+  {
+   "name": "pop",
+   "t": 0.0
+  },
+  {
+   "name": "whoosh",
+   "t": 9.4
+  },
+  {
+   "name": "ding",
+   "t": 24.8
+  }
+ ],
+ "shots": [
+  {
+   "src": "work/src/nat_edible_S1.mp4",
+   "start": 47.0,
+   "dur": 3.4,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "src": "work/src/nat_edible_S4.mp4",
+   "start": 14.6,
+   "dur": 2.4,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "src": "work/src/nat_edible_S4.mp4",
+   "start": 3.0,
+   "dur": 3.6,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "src": "work/src/nat_edible_S4.mp4",
+   "start": 17.0,
+   "dur": 4.0,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "src": "work/src/nat_edible_S2.mp4",
+   "start": 3.7,
+   "dur": 2.4,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "src": "work/src/nat_edible_S2.mp4",
+   "start": 11.2,
+   "dur": 2.4,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "src": "work/src/nat_edible_S3.mp4",
+   "start": 5.0,
+   "dur": 3.0,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "src": "work/src/nat_edible_S3.mp4",
+   "start": 43.0,
+   "dur": 3.6,
+   "speed": 1.0,
+   "zoom": "none"
+  },
+  {
+   "src": "work/src/nat_edible_S1.mp4",
+   "start": 84.0,
+   "dur": 3.4,
+   "speed": 1.0,
+   "zoom": "none"
+  }
+ ],
+ "usage": [
+  {
+   "src": "work/src/nat_edible_S1.mp4",
+   "used_s": 6.8,
+   "src_dur": 90.88,
+   "ratio": 0.075,
+   "cuts": 2
+  },
+  {
+   "src": "work/src/nat_edible_S4.mp4",
+   "used_s": 10.0,
+   "src_dur": 31.05,
+   "ratio": 0.322,
+   "cuts": 3
+  },
+  {
+   "src": "work/src/nat_edible_S2.mp4",
+   "used_s": 4.8,
+   "src_dur": 14.19,
+   "ratio": 0.338,
+   "cuts": 2
+  },
+  {
+   "src": "work/src/nat_edible_S3.mp4",
+   "used_s": 6.6,
+   "src_dur": 50.71,
+   "ratio": 0.13,
+   "cuts": 2
+  }
+ ],
+ "warnings": []
+}

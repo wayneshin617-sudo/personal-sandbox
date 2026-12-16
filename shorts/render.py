@@ -498,8 +498,9 @@ def render(config_path):
             warnings.append(f"원본 사용률 50% 이상: {u['src']} {round(u['ratio'] * 100)}%")
     if not math.isinf(lufs) and abs(lufs - TARGET_LUFS) > 0.3:
         warnings.append(f"LUFS {lufs:.1f} (목표 -14.0 ±0.3)")
-    if not 21 <= total <= 24:
-        warnings.append(f"길이 {total:.1f}초 (권장 21~24초)")
+    # 길이는 이야기에 맞춘다(22초 고정 아님). 쇼츠 상한만 확인한다.
+    if total > 60:
+        warnings.append(f"길이 {total:.1f}초 (쇼츠 상한 60초 초과)")
 
     meta = {
         "slug": cfg["slug"],
