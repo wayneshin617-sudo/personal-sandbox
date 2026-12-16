@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T08:26:29+00:00",
+  "updatedAt": "2026-12-16T08:28:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2540199,6 +2540199,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T08:26:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 226133,
+      "source": "dc",
+      "externalId": "cmt-11117767",
+      "title": "첫 눈에 반했다 ㅋㅋㅋ",
+      "excerpt": "여자의 뒤태는 이래야만 한다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777539&page=2#cmt_11117767",
+      "postedLabel": "12.16 16:32:36",
+      "postedAt": "2026-12-16T16:32:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T08:28:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 226134,
+      "source": "dc",
+      "externalId": "cmt-11117828",
+      "title": "ㅋㅋ - dc App",
+      "excerpt": "순자글은 티가나 쓸데없이 길어",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777619&page=1#cmt_11117828",
+      "postedLabel": "12.16 17:26:45",
+      "postedAt": "2026-12-16T17:26:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T08:28:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 226135,
+      "source": "dc",
+      "externalId": "6777622",
+      "title": "음..",
+      "excerpt": "",
+      "author": "예쁘고1이쁘고2귀엽고3사랑스러워",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777622&page=1",
+      "postedLabel": "17:27",
+      "postedAt": "2026-12-16T17:27:39+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T08:28:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2540384,7 +2540443,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T17:24:41+09:00"
+      "slowAt": "2026-12-16T17:27:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2577736,6 +2577795,7 @@
         "6777530",
         "6777533",
         "6777537",
+        "6777539",
         "6777541",
         "6777544",
         "6777551",
@@ -2577746,7 +2577806,8 @@
         "6777574",
         "6777596",
         "6777610",
-        "6777611"
+        "6777611",
+        "6777619"
       ]
     },
     "blind": {
