@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T05:41:15+00:00",
+  "updatedAt": "2026-12-16T05:42:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2535363,6 +2535363,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T05:41:15+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225884,
+      "source": "dc",
+      "externalId": "6777435",
+      "title": "이분 몇기 출연자임???",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "115.22",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777435&page=1",
+      "postedLabel": "14:41",
+      "postedAt": "2026-12-16T14:41:17+09:00",
+      "views": 26,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-16T05:42:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225885,
+      "source": "dc",
+      "externalId": "cmt-11117603",
+      "title": "천국 가신분 ^^",
+      "excerpt": "이분 몇기 출연자임???",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "222.112",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777435&page=1#cmt_11117603",
+      "postedLabel": "12.16 14:41:58",
+      "postedAt": "2026-12-16T14:41:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:42:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225886,
+      "source": "dc",
+      "externalId": "6777437",
+      "title": "순천지 연령대가 높은거 같던데",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777437&page=1",
+      "postedLabel": "14:42",
+      "postedAt": "2026-12-16T14:42:25+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:42:50+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2535548,7 +2535606,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T14:39:29+09:00"
+      "slowAt": "2026-12-16T14:42:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2572836,7 +2572894,8 @@
         "6777417",
         "6777421",
         "6777424",
-        "6777428"
+        "6777428",
+        "6777435"
       ]
     },
     "blind": {
