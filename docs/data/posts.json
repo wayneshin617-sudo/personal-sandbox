@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T18:38:56+00:00",
+  "updatedAt": "2026-12-16T18:42:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2719194,6 +2719194,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T18:38:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 235492,
+      "source": "dc",
+      "externalId": "cmt-11119949",
+      "title": "외모만 보면 정숙이지 얼굴, 몸매, 패션, 나이어려보임, 김사랑 닮음",
+      "excerpt": "정숙 vs 영자",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785116&page=4#cmt_11119949",
+      "postedLabel": "12.17 02:58:08",
+      "postedAt": "2026-12-17T02:58:08+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T18:42:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 235493,
+      "source": "dc",
+      "externalId": "6785295",
+      "title": "34영호가 35기 나갔으면",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785295&page=1",
+      "postedLabel": "03:40",
+      "postedAt": "2026-12-17T03:40:55+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-16T18:42:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235494,
+      "source": "dc",
+      "externalId": "6785297",
+      "title": "영자 닮은꼴",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785297&page=1",
+      "postedLabel": "03:41",
+      "postedAt": "2026-12-17T03:41:24+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T18:42:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235495,
+      "source": "dc",
+      "externalId": "6785298",
+      "title": "영자 근데 외모 그정도 아닌거같은데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.238",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785298&page=1",
+      "postedLabel": "03:41",
+      "postedAt": "2026-12-17T03:41:42+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T18:42:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235496,
+      "source": "dc",
+      "externalId": "cmt-11120108",
+      "title": "조선족이 일본으로 가겠지 - dc App",
+      "excerpt": "34영호가 35기 나갔으면",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785295&page=1#cmt_11120108",
+      "postedLabel": "12.17 03:41:58",
+      "postedAt": "2026-12-17T03:41:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T18:42:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2719379,7 +2719476,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T03:38:40+09:00"
+      "slowAt": "2026-12-17T03:42:00+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2757348,6 +2757445,7 @@
         "6785111",
         "6785112",
         "6785114",
+        "6785116",
         "6785117",
         "6785124",
         "6785130",
@@ -2757402,7 +2757500,9 @@
         "6785284",
         "6785287",
         "6785290",
-        "6785294"
+        "6785294",
+        "6785295",
+        "6785296"
       ]
     },
     "blind": {
