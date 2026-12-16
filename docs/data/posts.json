@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T01:52:07+00:00",
+  "updatedAt": "2026-12-16T01:54:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2527585,6 +2527585,44 @@
       "firstSeenAt": "2026-12-16T01:52:07+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 225483,
+      "source": "dc",
+      "externalId": "6777106",
+      "title": "리섭 조회수 올려준 비주류변호사OUT & 옥천지 X신들",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777106&page=1",
+      "postedLabel": "10:53",
+      "postedAt": "2026-12-16T10:53:08+09:00",
+      "views": 5,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T01:54:08+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225484,
+      "source": "dc",
+      "externalId": "6777107",
+      "title": "나솔 요새 보르노화 심해진듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "119.192",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777107&page=1",
+      "postedLabel": "10:53",
+      "postedAt": "2026-12-16T10:53:26+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T01:54:08+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2527770,7 +2527808,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T10:49:58+09:00"
+      "slowAt": "2026-12-16T10:53:50+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2564956,6 +2564994,7 @@
         "6777052",
         "6777053",
         "6777054",
+        "6777055",
         "6777058",
         "6777060",
         "6777066",
