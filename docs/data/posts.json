@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T07:18:26+00:00",
+  "updatedAt": "2026-12-16T07:21:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2538504,6 +2538504,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T07:18:26+00:00",
       "isSeed": false
+    },
+    {
+      "id": 226045,
+      "source": "dc",
+      "externalId": "cmt-11117721",
+      "title": "죽었을지도",
+      "excerpt": "34옥순이 31순자 만났으면 진짜 쌍욕 먹었지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777258&page=5#cmt_11117721",
+      "postedLabel": "12.16 16:01:19",
+      "postedAt": "2026-12-16T16:01:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T07:21:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 226046,
+      "source": "dc",
+      "externalId": "6777531",
+      "title": "어차피 둘다 풀보정 가상인물이라 치면 옥팔계가 더 이쁨",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "203.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777531&page=1",
+      "postedLabel": "16:20",
+      "postedAt": "2026-12-16T16:20:30+09:00",
+      "views": 1,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T07:21:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2538616,7 +2538655,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-16T16:18:10+09:00"
+      "slowAt": "2026-12-16T16:20:45+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2576026,7 +2576065,8 @@
         "6777515",
         "6777517",
         "6777521",
-        "6777525"
+        "6777525",
+        "6777527"
       ]
     },
     "blind": {
