@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T12:28:10+00:00",
+  "updatedAt": "2026-12-16T12:30:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2546359,6 +2546359,25 @@
       "firstSeenAt": "2026-12-16T12:28:10+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 226449,
+      "source": "dc",
+      "externalId": "6777840",
+      "title": "거듭나자노 가 1도 의미없는 이유",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777840&page=1",
+      "postedLabel": "21:29",
+      "postedAt": "2026-12-16T21:29:25+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T12:30:05+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2546544,7 +2546563,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T21:26:01+09:00"
+      "slowAt": "2026-12-16T21:29:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2583992,7 +2584011,8 @@
         "6777822",
         "6777824",
         "6777828",
-        "6777831"
+        "6777831",
+        "6777835"
       ]
     },
     "blind": {
