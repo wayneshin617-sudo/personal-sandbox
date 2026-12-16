@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T13:12:56+00:00",
+  "updatedAt": "2026-12-16T13:14:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2547493,6 +2547493,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T13:12:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 226508,
+      "source": "dc",
+      "externalId": "6777893",
+      "title": "누가 더 집착 심할꺼 같음?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777893&page=1",
+      "postedLabel": "22:13",
+      "postedAt": "2026-12-16T22:13:22+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T13:14:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226509,
+      "source": "dc",
+      "externalId": "cmt-11118261",
+      "title": "돌빡이가? 논산시청에 발렁받앗다가 인사낫겟지 공무원 해당 관서 오래잇는줄아나 돌아다니는거지",
+      "excerpt": "34영철은 논산시공무원이라고 구라친거 해명해라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "121.176",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777892&page=1#cmt_11118261",
+      "postedLabel": "12.16 22:13:29",
+      "postedAt": "2026-12-16T22:13:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T13:14:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2547678,7 +2547717,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T22:11:13+09:00"
+      "slowAt": "2026-12-16T22:14:13+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2585143,7 +2585182,8 @@
         "6777883",
         "6777886",
         "6777888",
-        "6777890"
+        "6777890",
+        "6777892"
       ]
     },
     "blind": {
