@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T18:14:30+00:00",
+  "updatedAt": "2026-12-16T18:15:30+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2717475,6 +2717475,104 @@
       "firstSeenAt": "2026-12-16T18:14:30+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 235404,
+      "source": "dc",
+      "externalId": "cmt-11120026",
+      "title": "노 땡스",
+      "excerpt": "세금으로 미국가서 벙어리였던",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.106",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785243&page=1#cmt_11120026",
+      "postedLabel": "12.17 03:14:30",
+      "postedAt": "2026-12-17T03:14:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T18:15:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 235405,
+      "source": "dc",
+      "externalId": "6785247",
+      "title": "40년 인생 볼수록 순자가 이쁘긴함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.175",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785247&page=1",
+      "postedLabel": "03:14",
+      "postedAt": "2026-12-17T03:14:34+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T18:15:30+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235406,
+      "source": "dc",
+      "externalId": "cmt-11120027",
+      "title": "무명백수가 소속사에서 알바풀었냐 - dc App",
+      "excerpt": "걍 영자 원탑임 정숙은 상대가 안됨",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785241&page=1#cmt_11120027",
+      "postedLabel": "12.17 03:14:44",
+      "postedAt": "2026-12-17T03:14:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T18:15:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 235407,
+      "source": "dc",
+      "externalId": "6785248",
+      "title": "남출은 얘가 젤 괜찮아보임",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785248&page=1",
+      "postedLabel": "03:14",
+      "postedAt": "2026-12-17T03:14:57+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-16T18:15:30+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235408,
+      "source": "dc",
+      "externalId": "cmt-11120029",
+      "title": "근육맨 ㅋㅋ",
+      "excerpt": "남출은 얘가 젤 괜찮아보임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785248&page=1#cmt_11120029",
+      "postedLabel": "12.17 03:15:12",
+      "postedAt": "2026-12-17T03:15:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T18:15:30+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2717660,7 +2717758,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T03:12:00+09:00"
+      "slowAt": "2026-12-17T03:15:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2755661,7 +2755759,10 @@
         "6785235",
         "6785236",
         "6785238",
-        "6785240"
+        "6785240",
+        "6785241",
+        "6785243",
+        "6785248"
       ]
     },
     "blind": {
