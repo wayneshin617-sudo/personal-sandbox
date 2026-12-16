@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T13:26:30+00:00",
+  "updatedAt": "2026-12-16T13:27:56+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2547839,6 +2547839,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T13:26:30+00:00",
       "isSeed": false
+    },
+    {
+      "id": 226526,
+      "source": "dc",
+      "externalId": "6777911",
+      "title": "영자 최대치 꾸며도 못인데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "222.237",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777911&page=1",
+      "postedLabel": "22:26",
+      "postedAt": "2026-12-16T22:26:51+09:00",
+      "views": 32,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-16T13:27:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226527,
+      "source": "qoo",
+      "externalId": "4437882927",
+      "title": "나솔 온라인, pc로 생방송 보는 법 있어?",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4437882927",
+      "postedLabel": "22:27",
+      "postedAt": "2026-12-16T22:27:00+09:00",
+      "views": 4,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T13:27:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226528,
+      "source": "dc",
+      "externalId": "cmt-11118307",
+      "title": "ㅈㄻ 니보다 이쁨",
+      "excerpt": "영자 최대치 꾸며도 못인데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.133",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777911&page=1#cmt_11118307",
+      "postedLabel": "12.16 22:27:15",
+      "postedAt": "2026-12-16T22:27:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T13:27:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2547951,7 +2548009,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-16T22:24:48+09:00"
+      "slowAt": "2026-12-16T22:27:46+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2585495,7 +2585553,8 @@
         "6777895",
         "6777900",
         "6777902",
-        "6777909"
+        "6777909",
+        "6777911"
       ]
     },
     "blind": {
@@ -2608248,7 +2608307,8 @@
         "4437310141",
         "4437329377",
         "4437331032",
-        "4437842611"
+        "4437842611",
+        "4437882927"
       ]
     },
     "keep": "v2",
