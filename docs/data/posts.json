@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T21:05:52+00:00",
+  "updatedAt": "2026-12-16T21:07:27+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2723319,6 +2723319,45 @@
       "firstSeenAt": "2026-12-16T21:05:52+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 235704,
+      "source": "dc",
+      "externalId": "cmt-11120235",
+      "title": "짱개 왔네",
+      "excerpt": "이번 기수 노괴들 억까 장난 아닐듯",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785383&page=1#cmt_11120235",
+      "postedLabel": "12.17 05:08:02",
+      "postedAt": "2026-12-17T05:08:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T21:07:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 235705,
+      "source": "dc",
+      "externalId": "6785433",
+      "title": "닥터둠 기대했는데 노잼인가보네 ㅠㅠ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785433&page=1",
+      "postedLabel": "06:05",
+      "postedAt": "2026-12-17T06:05:40+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T21:07:27+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2723504,7 +2723543,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T06:03:58+09:00"
+      "slowAt": "2026-12-17T06:07:13+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2761579,6 +2761618,7 @@
         "6785374",
         "6785379",
         "6785382",
+        "6785383",
         "6785384",
         "6785385",
         "6785391",
