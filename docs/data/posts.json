@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T03:04:59+00:00",
+  "updatedAt": "2026-12-16T03:06:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2529921,6 +2529921,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T03:04:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225603,
+      "source": "dc",
+      "externalId": "6777186",
+      "title": "얘 누군지알면 개추",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "45.14",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777186&page=1",
+      "postedLabel": "12:04",
+      "postedAt": "2026-12-16T12:04:50+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-16T03:06:05+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225604,
+      "source": "dc",
+      "externalId": "cmt-11117363",
+      "title": "ㅅㅅ를 너무 못하던데;",
+      "excerpt": "얘 누군지알면 개추",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777186&page=1#cmt_11117363",
+      "postedLabel": "12.16 12:05:46",
+      "postedAt": "2026-12-16T12:05:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T03:06:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2530106,7 +2530145,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T12:02:37+09:00"
+      "slowAt": "2026-12-16T12:05:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2567333,7 +2567372,8 @@
         "6777165",
         "6777168",
         "6777179",
-        "6777183"
+        "6777183",
+        "6777186"
       ]
     },
     "blind": {
