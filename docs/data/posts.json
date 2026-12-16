@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T22:42:01+00:00",
+  "updatedAt": "2026-12-16T22:43:29+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2724639,6 +2724639,64 @@
       "firstSeenAt": "2026-12-16T22:42:01+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 235772,
+      "source": "dc",
+      "externalId": "cmt-11120326",
+      "title": "20대 관종 무시함??? - dc App",
+      "excerpt": "끝날때 20대 출연자 모집하던데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "27.255",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785453&page=1#cmt_11120326",
+      "postedLabel": "12.17 07:08:56",
+      "postedAt": "2026-12-17T07:08:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T22:43:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 235773,
+      "source": "dc",
+      "externalId": "6785483",
+      "title": "영자 배우지망생 하다가 포기하고 직장 들어간듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785483&page=1",
+      "postedLabel": "07:42",
+      "postedAt": "2026-12-17T07:42:30+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T22:43:29+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235774,
+      "source": "dc",
+      "externalId": "6785484",
+      "title": "뭐야 영자 일반인 아니잖아 ㅡㅡ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785484&page=1",
+      "postedLabel": "07:43",
+      "postedAt": "2026-12-17T07:43:02+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T22:43:29+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2724824,7 +2724882,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T07:40:18+09:00"
+      "slowAt": "2026-12-17T07:43:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2762925,6 +2762983,7 @@
         "6785440",
         "6785444",
         "6785451",
+        "6785453",
         "6785455",
         "6785456",
         "6785466",
