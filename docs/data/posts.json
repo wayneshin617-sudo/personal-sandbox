@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T09:24:36+00:00",
+  "updatedAt": "2026-12-16T09:26:29+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2541495,6 +2541495,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T09:24:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 226200,
+      "source": "dc",
+      "externalId": "cmt-11117830",
+      "title": "단단단단단단",
+      "excerpt": "순자글은 티가나 쓸데없이 길어",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777619&page=2#cmt_11117830",
+      "postedLabel": "12.16 17:30:12",
+      "postedAt": "2026-12-16T17:30:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T09:26:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 226201,
+      "source": "dc",
+      "externalId": "6777685",
+      "title": "34순자 아산병원 13년차 간호사 월급 높겠지?",
+      "excerpt": "",
+      "author": "주갤러",
+      "company": "",
+      "ip": "218.49",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777685&page=1",
+      "postedLabel": "18:24",
+      "postedAt": "2026-12-16T18:24:28+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T09:26:29+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226202,
+      "source": "dc",
+      "externalId": "6777686",
+      "title": "[Factos] 은행나무 유투브 계정 있음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777686&page=1",
+      "postedLabel": "18:24",
+      "postedAt": "2026-12-16T18:24:40+09:00",
+      "views": 27,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T09:26:29+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226203,
+      "source": "dc",
+      "externalId": "cmt-11117904",
+      "title": "나 사주 작년에 4곳에서 봤는데 저기서 말한것만 다 맞혔어",
+      "excerpt": "2021년에 김선호 사주 맞힌곳에서 또 예언나옴",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "187.40",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777683&page=1#cmt_11117904",
+      "postedLabel": "12.16 18:24:45",
+      "postedAt": "2026-12-16T18:24:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T09:26:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2541680,7 +2541758,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T18:22:29+09:00"
+      "slowAt": "2026-12-16T18:26:17+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2579063,7 +2579141,8 @@
         "6777673",
         "6777674",
         "6777676",
-        "6777681"
+        "6777681",
+        "6777683"
       ]
     },
     "blind": {
