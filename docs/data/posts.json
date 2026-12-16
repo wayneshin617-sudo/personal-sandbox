@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T12:43:06+00:00",
+  "updatedAt": "2026-12-16T12:44:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2546724,6 +2546724,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T12:43:06+00:00",
       "isSeed": false
+    },
+    {
+      "id": 226468,
+      "source": "dc",
+      "externalId": "6777858",
+      "title": "순자 스스로 공주 못된다하면서 정숙이 자기가",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777858&page=1",
+      "postedLabel": "21:43",
+      "postedAt": "2026-12-16T21:43:04+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T12:44:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226469,
+      "source": "dc",
+      "externalId": "6777859",
+      "title": "할 거 없는 애들 이거 봐라",
+      "excerpt": "",
+      "author": "wyokvdt",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777859&page=1",
+      "postedLabel": "21:43",
+      "postedAt": "2026-12-16T21:43:48+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T12:44:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226470,
+      "source": "dc",
+      "externalId": "6777860",
+      "title": "아니 시발 근데 한의사눈나",
+      "excerpt": "",
+      "author": "dd",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777860&page=1",
+      "postedLabel": "21:43",
+      "postedAt": "2026-12-16T21:43:51+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-16T12:44:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226471,
+      "source": "dc",
+      "externalId": "cmt-11118188",
+      "title": "그정도로 하지않았냐",
+      "excerpt": "아니 시발 근데 한의사눈나",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777860&page=1#cmt_11118188",
+      "postedLabel": "12.16 21:44:28",
+      "postedAt": "2026-12-16T21:44:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T12:44:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2546909,7 +2546986,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T21:41:25+09:00"
+      "slowAt": "2026-12-16T21:44:21+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2584360,7 +2584437,8 @@
         "6777831",
         "6777835",
         "6777841",
-        "6777852"
+        "6777852",
+        "6777860"
       ]
     },
     "blind": {
