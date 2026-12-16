@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T10:11:13+00:00",
+  "updatedAt": "2026-12-16T10:12:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2542862,6 +2542862,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T10:11:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 226270,
+      "source": "dc",
+      "externalId": "cmt-11117978",
+      "title": "집안이 2네 학력은 왜 4지?",
+      "excerpt": "1호 프로필",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777727&page=1#cmt_11117978",
+      "postedLabel": "12.16 19:11:55",
+      "postedAt": "2026-12-16T19:11:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T10:12:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2543047,7 +2543067,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T19:08:49+09:00"
+      "slowAt": "2026-12-16T19:11:59+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2580412,6 +2580432,7 @@
         "6777565",
         "6777574",
         "6777591",
+        "6777594",
         "6777596",
         "6777610",
         "6777611",
@@ -2580446,7 +2580467,8 @@
         "6777705",
         "6777706",
         "6777707",
-        "6777718"
+        "6777718",
+        "6777727"
       ]
     },
     "blind": {
