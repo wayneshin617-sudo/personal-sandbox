@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T05:44:24+00:00",
+  "updatedAt": "2026-12-16T05:46:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2535480,6 +2535480,65 @@
       "firstSeenAt": "2026-12-16T05:44:24+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 225890,
+      "source": "dc",
+      "externalId": "cmt-11117579",
+      "title": "자택인가요? 기뇸뇸",
+      "excerpt": "북스토크가 똥볼이었음",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "180.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777308&page=3#cmt_11117579",
+      "postedLabel": "12.16 14:30:22",
+      "postedAt": "2026-12-16T14:30:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:46:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225891,
+      "source": "dc",
+      "externalId": "6777439",
+      "title": "디시만 가성비 주작하는 흙내 옥천지 ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777439&page=1",
+      "postedLabel": "14:44",
+      "postedAt": "2026-12-16T14:44:13+09:00",
+      "views": 7,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:46:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225892,
+      "source": "dc",
+      "externalId": "cmt-11117608",
+      "title": "소속사에서 광고 물어온건데 떼야지",
+      "excerpt": "소속사에서 돈 떼가면 몇십정도?라는 얘기네",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777438&page=1#cmt_11117608",
+      "postedLabel": "12.16 14:44:58",
+      "postedAt": "2026-12-16T14:44:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:46:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2535665,7 +2535724,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T14:42:32+09:00"
+      "slowAt": "2026-12-16T14:45:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2572935,6 +2572994,7 @@
         "6777272",
         "6777299",
         "6777306",
+        "6777308",
         "6777313",
         "6777332",
         "6777342",
@@ -2572955,7 +2573015,8 @@
         "6777424",
         "6777428",
         "6777435",
-        "6777437"
+        "6777437",
+        "6777438"
       ]
     },
     "blind": {
