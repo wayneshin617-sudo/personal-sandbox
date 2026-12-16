@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T09:50:33+00:00",
+  "updatedAt": "2026-12-16T09:51:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2542224,6 +2542224,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T09:50:33+00:00",
       "isSeed": false
+    },
+    {
+      "id": 226237,
+      "source": "dc",
+      "externalId": "6777700",
+      "title": "김선호 맞혀서 기사난데서 여자운 올라옴 ㄷㄷ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777700&page=1",
+      "postedLabel": "18:50",
+      "postedAt": "2026-12-16T18:50:28+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T09:51:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226238,
+      "source": "dc",
+      "externalId": "cmt-11117942",
+      "title": "강의가 아니자나",
+      "excerpt": "난 순자 북토크 일주일전 안경수에 매달린게",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777699&page=1#cmt_11117942",
+      "postedLabel": "12.16 18:50:38",
+      "postedAt": "2026-12-16T18:50:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T09:51:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 226239,
+      "source": "dc",
+      "externalId": "6777702",
+      "title": "난 술담배 아예 안한다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777702&page=1",
+      "postedLabel": "18:51",
+      "postedAt": "2026-12-16T18:51:05+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T09:51:34+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2542336,7 +2542394,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-16T18:48:15+09:00"
+      "slowAt": "2026-12-16T18:51:22+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2579797,7 +2579855,8 @@
         "6777683",
         "6777685",
         "6777695",
-        "6777697"
+        "6777697",
+        "6777699"
       ]
     },
     "blind": {
