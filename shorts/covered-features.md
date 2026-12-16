@@ -114,3 +114,8 @@
 | 35 | 가정집 빨래 개기 | Sunday Memo | 폐기 |
 | 36 | 관악기(플루트) 연주 휴머노이드 | Sota Robotics | 승인 → 대본 |
 | 37 | 컬러 야간 촬영 카메라 | OmniNight | 승인 → 대본 |
+| 38 | 야외 잔디 단체 달리기 / 공간 디지털 트윈 | Generative Bionics GENE.01 | 후보 |
+| 39 | 장시간 상자 운반(내구 시험) | Wandercraft Calvin | 후보 |
+| 40 | 공장 기계에 부품 넣고 꺼내기 | 빅웨이브 Walker S2 캠축 | 후보 |
+| 41 | 키보드 일체형 가로 터치스크린 | GlowHint III | 후보 |
+| 42 | 허공 터치 홀로그램 디스플레이 | 마켓온 Hi-Holo | 후보 |
