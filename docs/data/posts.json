@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T20:44:36+00:00",
+  "updatedAt": "2026-12-16T20:47:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2722799,6 +2722799,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T20:44:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 235677,
+      "source": "dc",
+      "externalId": "6785411",
+      "title": "여출 나이가 나솔초기 느낌인데?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785411&page=1",
+      "postedLabel": "05:46",
+      "postedAt": "2026-12-17T05:46:16+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-16T20:47:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235678,
+      "source": "dc",
+      "externalId": "6785412",
+      "title": "인물은 옥순 영자가 제일 낫네 ㅎㅎㅎㅎ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.195",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785412&page=1",
+      "postedLabel": "05:46",
+      "postedAt": "2026-12-17T05:46:31+09:00",
+      "views": 2,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T20:47:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235679,
+      "source": "dc",
+      "externalId": "cmt-11120266",
+      "title": "그냥 나이 많은데 동안 아님?",
+      "excerpt": "여출 나이가 나솔초기 느낌인데?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785411&page=1#cmt_11120266",
+      "postedLabel": "12.17 05:46:51",
+      "postedAt": "2026-12-17T05:46:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T20:47:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2722984,7 +2723042,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T05:44:20+09:00"
+      "slowAt": "2026-12-17T05:47:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2761063,7 +2761121,8 @@
         "6785391",
         "6785395",
         "6785400",
-        "6785403"
+        "6785403",
+        "6785411"
       ]
     },
     "blind": {
