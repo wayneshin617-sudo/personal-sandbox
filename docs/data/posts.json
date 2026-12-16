@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T10:44:03+00:00",
+  "updatedAt": "2026-12-16T10:45:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2543822,6 +2543822,64 @@
       "firstSeenAt": "2026-12-16T10:44:03+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 226319,
+      "source": "blind",
+      "externalId": "cmt-465668744",
+      "title": "이 좁은 땅덩어리에 항공사가 얼마나 많음 ㅋㅋ 별별 사람 많겠지",
+      "excerpt": "참 승무원도 수준 떨어지는 날아댕기는",
+      "author": "i****",
+      "company": "대한항공",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%B0%B8-%EC%8A%B9%EB%AC%B4%EC%9B%90%EB%8F%84-%EC%88%98%EC%A4%80-%EB%96%A8%EC%96%B4%EC%A7%80%EB%8A%94-%EB%82%A0%EC%95%84%EB%8C%95%EA%B8%B0%EB%8A%94-my4gqjxp#465668744",
+      "postedLabel": "7분",
+      "postedAt": "2026-12-16T19:38:21+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T10:45:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 226320,
+      "source": "dc",
+      "externalId": "6777755",
+      "title": "순자가 간과한 점",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777755&page=1",
+      "postedLabel": "19:44",
+      "postedAt": "2026-12-16T19:44:02+09:00",
+      "views": 18,
+      "recommends": 4,
+      "comments": 1,
+      "firstSeenAt": "2026-12-16T10:45:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226321,
+      "source": "dc",
+      "externalId": "6777757",
+      "title": "나갤러1(39.7) 나와.",
+      "excerpt": "",
+      "author": "예쁘고1이쁘고2귀엽고3사랑스러워",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777757&page=1",
+      "postedLabel": "19:45",
+      "postedAt": "2026-12-16T19:45:17+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T10:45:36+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2544007,7 +2544065,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T19:42:20+09:00"
+      "slowAt": "2026-12-16T19:45:21+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2581418,7 +2581476,8 @@
         "6777732",
         "6777741",
         "6777748",
-        "6777753"
+        "6777753",
+        "6777755"
       ]
     },
     "blind": {
@@ -2581967,6 +2582026,7 @@
         "/kr/post/%EA%B3%84%EC%97%AD%EA%B2%B0%ED%98%BC-%EC%83%81%EC%B2%A0-%EC%A7%84%EC%A7%9C-%EA%B0%9C%EB%98%A5%EA%B3%A0%EC%A0%AD-%E3%85%85%E3%85%82-jefn0gw0",
         "/kr/post/%EA%B3%A0%EA%B5%AC%EB%A7%88%ED%98%84%EC%88%99%EC%9D%B4-%EC%98%81%EC%9E%90%EB%B3%B4%EB%8B%A4-%EB%8D%94-%EC%9D%B4%EC%81%9C%EB%93%AF-ze8j5yhk",
         "/kr/post/%EA%B3%A0%EA%B8%B0%EB%A8%B9%EC%9D%84%EB%95%8C-%EB%B0%A5%EB%A8%B9%EB%8A%94%EB%8B%A4-1mzaqqem",
+        "/kr/post/%EA%B3%A0%EB%8C%80-%EC%98%81%EB%AC%B8%EC%9D%B8%EB%8D%B0-e5mfmxrk",
         "/kr/post/%EA%B3%A0%EB%8F%85%EC%9D%B4%EB%93%A4-%EB%B6%88%EC%8C%8D%ED%95%98%EB%8B%A4%EA%B3%A0-fd7weztg",
         "/kr/post/%EA%B3%A0%EB%8F%85%EC%A0%95%EC%8B%9D-%EB%82%A8%EC%9E%903%EB%AA%85%EC%9D%80-%EC%A2%80-%EC%95%88%ED%83%80%EA%B9%9D%EA%B8%B4-%ED%95%A8-0d282xgl",
         "/kr/post/%EA%B3%A0%EB%8F%85%EC%A0%95%EC%8B%9D-%EC%A7%9C%EC%9E%A5%EB%A9%B4-%EC%99%9C%EC%BC%80-%EB%A7%9B%EC%9E%88%EC%96%B4%EB%B3%B4%EC%9E%84-6aqppn3s",
@@ -2591923,6 +2591983,7 @@
         "/kr/post/%EC%9D%B4%EB%B2%88%EA%B8%B0%EC%88%98-%EB%B3%B4%EB%8B%88%EA%B9%8C-%EB%82%A8%EC%9E%90%EB%8A%94-05v24jdc",
         "/kr/post/%EC%9D%B4%EB%B2%88%EA%B8%B0%EC%88%98-%EB%B3%B4%EB%A9%B4%EC%84%9C-%EB%8A%90%EB%82%80%EA%B2%8C-5yrhanak",
         "/kr/post/%EC%9D%B4%EB%B2%88%EA%B8%B0%EC%88%98-%EB%B9%8C%EB%9F%B0%EC%9D%80-i06y7l82",
+        "/kr/post/%EC%9D%B4%EB%B2%88%EA%B8%B0%EC%88%98-%EC%83%81%EC%B2%A0-%EC%A7%84%EA%B8%B0%EC%A3%BC-%EB%8B%AE%EC%A7%80-%EC%95%8A%EC%9D%8C-efzqa8x4",
         "/kr/post/%EC%9D%B4%EB%B2%88%EA%B8%B0%EC%88%98-%EC%8A%B9%EB%A6%AC%EC%9E%90%EB%8A%94-%EC%98%81%EC%9E%90%EB%8B%A4-zjrl5xd4",
         "/kr/post/%EC%9D%B4%EB%B2%88%EA%B8%B0%EC%88%98-%EC%95%9E%EC%9C%BC%EB%A1%9C-%EB%84%88%EB%AC%B4-%EA%B8%B0%EB%8C%80%EB%90%A8-8qk66kou",
         "/kr/post/%EC%9D%B4%EB%B2%88%EA%B8%B0%EC%88%98-%EC%97%90%EC%9D%B4%EC%8A%A4-ezyhihnm",
@@ -2593515,6 +2593576,7 @@
         "/kr/post/%ED%8D%BC%EC%8A%A4%EB%84%90-%EC%BB%AC%EB%9F%AC%EA%B0%80-%ED%9D%B0%EC%83%89%EC%9D%B8%EA%B0%80-%EC%99%A4%EC%BC%80-%EC%9D%B4%EB%BB%90%EB%B3%B4%EC%9D%B4%EB%8A%94%EA%B1%B0%EC%A7%80-%EC%97%AD%EB%8C%80-%EB%82%98%EC%86%94-%EB%AF%B8%EB%85%80-TOP-12%EC%95%88%EC%97%90%EB%93%A4%EB%93%AF-5t2fkxux",
         "/kr/post/%ED%8E%8C-%EB%82%98%EC%86%94-%EC%9D%B8%EC%83%9D%EC%97%AD%EC%A0%84-%EB%AA%A8%EC%9D%8C-syf15s5d",
         "/kr/post/%ED%8E%8C-%EC%82%AC%EA%B3%84-1%EA%B8%B0-%EC%98%81%ED%98%B8-%EC%9E%A5%EB%AF%B8-%ED%86%B5%ED%8E%B8%EC%A7%91-%EC%9D%B4%EC%9C%A0-stykmaax",
+        "/kr/post/%ED%8E%91-%EB%82%B4%EC%9A%A9-83qj4wvr",
         "/kr/post/%ED%8E%98%EB%AF%B8%EB%8B%88%EC%8A%A4%ED%8A%B8%EA%B0%80-%EB%82%A8%EC%9E%90-%ED%8F%AC%EA%B8%B0%ED%95%98%EB%A9%B4-%EC%A0%95%EC%88%99-a725cc1c",
         "/kr/post/%ED%8E%98%EC%96%B4%ED%97%A4%EC%9D%B4%EB%B8%90%EC%9D%84-%EB%91%90%EA%B3%A0-1r2vgdjx",
         "/kr/post/%ED%8E%B8%EC%9D%98%EC%A0%90%EC%97%90-%EB%A9%80%EB%AF%B8%EC%95%BD-%EC%95%88%ED%8C%8C%EB%8A%94%EB%8D%B0-%EC%98%81%EC%B2%A0%EC%9D%80-%EB%AD%98%EC%82%AC%EC%98%A8%EA%B1%B0%EB%83%90-n7qrb2c3",
@@ -2594995,6 +2595057,7 @@
         "/kr/post/34%EA%B8%B0-%EB%82%98%EC%86%94%EB%B3%B4%EB%A9%B4%EC%84%9C-%EB%8A%90%EB%81%BC%EB%8A%94%EA%B1%B4%EB%8D%B0-8owhdbow",
         "/kr/post/34%EA%B8%B0-%EB%82%98%EC%86%94-%EB%82%A8%EC%9E%90%EB%93%A4-%ED%82%A4-71o2vxb2",
         "/kr/post/34%EA%B8%B0-%EB%82%98%EC%86%94-%EB%9D%BC%EB%B0%A9-%EC%99%B8%EB%AA%A8%EB%B3%80%ED%99%94-2r5e8egz",
+        "/kr/post/34%EA%B8%B0-%EB%82%98%EC%86%94-%EC%98%81%ED%98%B8%EC%9D%98-%EC%86%8D%EB%A7%88%EC%9D%8C-%EB%B6%84%EC%84%9D-mwlj3kj6",
         "/kr/post/34%EA%B8%B0-%EB%82%A8%EC%9E%90%EB%93%A4-%EC%98%81%EC%B2%A0-%EB%B9%BC%EA%B3%A0-2p3bhqj5",
         "/kr/post/34%EA%B8%B0-%EB%82%A8%EC%9E%90%EC%A3%BC%EC%9D%B8%EA%B3%B5-%EC%98%81%ED%98%B8-%EC%98%81%EC%B2%A0-%EB%B0%A9%EC%A2%85%ED%9B%84-6b1l4xs4",
         "/kr/post/34%EA%B8%B0-%EB%82%A8%EC%9E%90%EC%B6%9C%EC%97%B0%EC%9E%90-afcbkb6i",
@@ -2595179,6 +2595242,7 @@
         "/kr/post/34%EA%B8%B0-%EC%98%81%EC%B2%A0%EB%8B%98-%EB%88%84%EA%B5%AC%EB%8B%AE%EC%95%98%EB%8A%94%EC%A7%80-%EC%83%9D%EA%B0%81%EB%82%AC%EC%96%B4-0mfwekk6",
         "/kr/post/34%EA%B8%B0-%EC%98%81%EC%B2%A0%EB%8B%98-%EC%97%AC%EC%82%AC%EC%B9%9C-%EB%93%B1%ED%8C%90-eqyapz3c",
         "/kr/post/34%EA%B8%B0-%EC%98%81%EC%B2%A0%EC%9D%80-%EA%B3%B5%EB%AC%B4%EC%9B%90-%EC%9D%98%EC%9B%90%EB%A9%B4%EC%A7%81-%ED%95%9C%EA%B2%8C-%EC%98%A4%ED%9E%88%EB%A0%A4-%EC%9E%98%ED%95%9C%EA%B2%83-%EA%B0%99%EC%9D%8C-dc3x6ksq",
+        "/kr/post/34%EA%B8%B0-%EC%98%81%EC%B2%A0%EC%9D%80-%EA%B7%B8-%EC%99%B8%EB%AA%A8%EB%A1%9C-%EB%AD%90%EC%9D%B4%EB%A6%AC-%EC%97%AC%EC%9E%90%EB%A5%BC-%EB%AA%BB-%EA%BC%AC%EC%8B%AC-x1rsdr6a",
         "/kr/post/34%EA%B8%B0-%EC%98%81%EC%B2%A0%EC%9D%80-%EA%BA%BC%EB%93%9C%EB%9F%AD-%EB%8C%80%EC%A7%80%EB%A7%8C-%EC%95%8A%EC%95%84%EB%8F%84-%EA%B4%9C%EC%B0%AE%EC%9D%80%EB%8D%B0-j5o24d3i",
         "/kr/post/34%EA%B8%B0-%EC%98%81%EC%B2%A0%EC%9D%80-%EB%8C%80%EA%B0%80%EB%A6%AC%EA%B0%80-%EB%82%98%EC%81%A8-urtxzo3k",
         "/kr/post/34%EA%B8%B0-%EC%98%81%EC%B2%A0%EC%9D%80-%EB%AA%A8%EC%86%94%ED%8A%B9%EC%A7%91-%EB%82%98%EC%99%94%EC%9C%BC%EB%A9%B4-%EB%AA%B0%ED%91%9C-%EB%B0%9B%EC%95%98%EC%9D%84%EB%93%AF-a2uqqt0h",
@@ -2595664,6 +2595728,7 @@
         "/kr/post/34-%EC%98%81%EC%88%99%EC%9D%80-2omt2jpm",
         "/kr/post/34-%EC%98%81%EC%88%99%EC%9D%84-%EC%9F%81%EC%B7%A8%ED%95%98%EA%B3%A0-%EC%8B%B6%EB%82%98%EC%9A%94-t4bkbge8",
         "/kr/post/34-%EC%98%81%EC%88%99%EC%9D%B4-%EC%86%8C%EC%8B%9C%EC%98%A4%ED%8C%A8%EC%8A%A4%EA%B0%99%EC%9D%8C-yegr7581",
+        "/kr/post/34-%EC%98%81%EC%88%99-%EB%82%98%EC%9D%B4%EA%B0%80-%EB%A7%88%ED%9D%94%EC%9D%B8%EB%8D%B0-%EB%AA%A8%EC%9D%80%EB%8F%88-%EC%96%BC%EB%A7%88-%EC%9E%88%EC%9D%84%EA%B9%8C-io8kizj8",
         "/kr/post/34-%EC%98%81%EC%88%99-%EB%84%88%EB%AC%B4-%EB%AC%B4%EB%A1%80%ED%95%B4-zqzdtiat",
         "/kr/post/34-%EC%98%81%EC%88%99-%EB%8A%90%EB%82%8C%EC%9D%80-27%EC%98%81%EC%88%99%EC%9D%B4%EB%9E%91-%EB%B9%84%EC%8A%B7%ED%95%A8-ysd81wau",
         "/kr/post/34-%EC%98%81%EC%88%99-%EB%8B%AE%EC%9D%80-%EA%B2%83-%EA%B0%99%EC%9D%8C-4z567kdf",
