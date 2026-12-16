@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T22:02:22+00:00",
+  "updatedAt": "2026-12-16T22:05:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2724190,6 +2724190,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T22:02:22+00:00",
       "isSeed": false
+    },
+    {
+      "id": 235749,
+      "source": "dc",
+      "externalId": "cmt-11120323",
+      "title": "20대 모집한다는거보니깐 이젠 찌질한감성 빼고 타연프처럼 하고싶은듯",
+      "excerpt": "적당히 도태된 40다된남녀들 찌질거리는게재밌는건데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.238",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785466&page=1#cmt_11120323",
+      "postedLabel": "12.17 07:04:27",
+      "postedAt": "2026-12-17T07:04:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T22:05:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 235750,
+      "source": "dc",
+      "externalId": "6785468",
+      "title": "모델사진 최초 유포도 본인이 한거 같은데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785468&page=1",
+      "postedLabel": "07:04",
+      "postedAt": "2026-12-17T07:04:28+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T22:05:21+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2724302,7 +2724341,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-17T07:02:07+09:00"
+      "slowAt": "2026-12-17T07:05:08+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2762473,7 +2762512,8 @@
         "6785440",
         "6785444",
         "6785455",
-        "6785456"
+        "6785456",
+        "6785466"
       ]
     },
     "blind": {
