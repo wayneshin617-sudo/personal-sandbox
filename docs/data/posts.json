@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T08:29:41+00:00",
+  "updatedAt": "2026-12-16T08:31:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2540277,6 +2540277,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T08:29:41+00:00",
       "isSeed": false
+    },
+    {
+      "id": 226137,
+      "source": "dc",
+      "externalId": "6777624",
+      "title": "옥순 순자 공통점이 뭔줄 알아?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777624&page=1",
+      "postedLabel": "17:29",
+      "postedAt": "2026-12-16T17:29:28+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T08:31:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226138,
+      "source": "dc",
+      "externalId": "6777625",
+      "title": "작은 서점이나 도서관 이런곳에서 하던데ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777625&page=1",
+      "postedLabel": "17:29",
+      "postedAt": "2026-12-16T17:29:35+09:00",
+      "views": 11,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T08:31:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226139,
+      "source": "dc",
+      "externalId": "cmt-11117829",
+      "title": "신청자 미달이라 폐강된거임",
+      "excerpt": "자기가 일정 짜서 현대에 제시 해놓고 시간이 안된다는 뭐야",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777623&page=1#cmt_11117829",
+      "postedLabel": "12.16 17:30:04",
+      "postedAt": "2026-12-16T17:30:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T08:31:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2540462,7 +2540520,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T17:27:43+09:00"
+      "slowAt": "2026-12-16T17:30:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2577766,6 +2577824,7 @@
         "6777414",
         "6777416",
         "6777417",
+        "6777418",
         "6777421",
         "6777424",
         "6777428",
@@ -2577826,7 +2577885,8 @@
         "6777596",
         "6777610",
         "6777611",
-        "6777619"
+        "6777619",
+        "6777623"
       ]
     },
     "blind": {
