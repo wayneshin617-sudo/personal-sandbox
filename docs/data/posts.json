@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T00:50:54+00:00",
+  "updatedAt": "2026-12-16T00:52:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2526224,6 +2526224,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T00:50:54+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225413,
+      "source": "dc",
+      "externalId": "cmt-11117136",
+      "title": "영숙은 눈깔이 뭔가 존나 싸함.",
+      "excerpt": "영숙이 순자 멕이네 ㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777052&page=1#cmt_11117136",
+      "postedLabel": "12.16 09:50:49",
+      "postedAt": "2026-12-16T09:50:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T00:52:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2526409,7 +2526429,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T09:49:14+09:00"
+      "slowAt": "2026-12-16T09:51:59+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2563583,7 +2563603,8 @@
         "6777041",
         "6777044",
         "6777047",
-        "6777051"
+        "6777051",
+        "6777052"
       ]
     },
     "blind": {
