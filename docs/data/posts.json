@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T05:03:19+00:00",
+  "updatedAt": "2026-12-16T05:05:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2533944,6 +2533944,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T05:03:19+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225811,
+      "source": "dc",
+      "externalId": "cmt-11117462",
+      "title": "힘내",
+      "excerpt": "못생긴 여자가 착할거란건 착각임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "135.136",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777224&page=3#cmt_11117462",
+      "postedLabel": "12.16 13:29:06",
+      "postedAt": "2026-12-16T13:29:06+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:05:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225812,
+      "source": "dc",
+      "externalId": "6777380",
+      "title": "여자들 생리전에 커피 많이 쳐마시지마라. 존나 더 예민해짐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.246",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777380&page=1",
+      "postedLabel": "14:03",
+      "postedAt": "2026-12-16T14:03:20+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:05:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225813,
+      "source": "dc",
+      "externalId": "6777381",
+      "title": "광고주는곳도 리뷰수 이렇게 처참할줄은 몰랐겠지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777381&page=1",
+      "postedLabel": "14:03",
+      "postedAt": "2026-12-16T14:03:23+09:00",
+      "views": 23,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:05:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225814,
+      "source": "dc",
+      "externalId": "cmt-11117533",
+      "title": "살살 패 ㅜㅜ",
+      "excerpt": "순자가 착각이 심해서 회사 나몰라라한거",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777374&page=1#cmt_11117533",
+      "postedLabel": "12.16 14:04:06",
+      "postedAt": "2026-12-16T14:04:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:05:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225815,
+      "source": "dc",
+      "externalId": "6777382",
+      "title": "나솔빨 떨어질까 추억팔이 중인데 회사에 붙어있어야지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777382&page=1",
+      "postedLabel": "14:04",
+      "postedAt": "2026-12-16T14:04:37+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:05:17+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2534129,7 +2534226,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T14:01:19+09:00"
+      "slowAt": "2026-12-16T14:04:59+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2571400,7 +2571497,8 @@
         "6777342",
         "6777351",
         "6777364",
-        "6777369"
+        "6777369",
+        "6777374"
       ]
     },
     "blind": {
