@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T11:46:39+00:00",
+  "updatedAt": "2026-12-16T11:49:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2545517,6 +2545517,44 @@
       "comments": 1,
       "firstSeenAt": "2026-12-16T11:46:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 226406,
+      "source": "dc",
+      "externalId": "6777811",
+      "title": "고구마도 잘나가다 사정수 엮이고 침체기 옴",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777811&page=1",
+      "postedLabel": "20:48",
+      "postedAt": "2026-12-16T20:48:37+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T11:49:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226407,
+      "source": "dc",
+      "externalId": "6777812",
+      "title": "순자 실망했겠다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777812&page=1",
+      "postedLabel": "20:49",
+      "postedAt": "2026-12-16T20:49:10+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T11:49:36+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2545702,7 +2545740,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T20:46:25+09:00"
+      "slowAt": "2026-12-16T20:49:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2583124,6 +2583162,7 @@
         "6777752",
         "6777753",
         "6777755",
+        "6777756",
         "6777760",
         "6777762",
         "6777765",
@@ -2583136,7 +2583175,8 @@
         "6777798",
         "6777799",
         "6777800",
-        "6777805"
+        "6777805",
+        "6777810"
       ]
     },
     "blind": {
