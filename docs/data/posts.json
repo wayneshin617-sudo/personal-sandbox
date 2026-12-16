@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T18:53:50+00:00",
+  "updatedAt": "2026-12-16T18:55:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2719682,6 +2719682,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T18:53:50+00:00",
       "isSeed": false
+    },
+    {
+      "id": 235517,
+      "source": "dc",
+      "externalId": "cmt-11120127",
+      "title": "인정합니다",
+      "excerpt": "나솔 와꾸원탑 여출",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "27.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785309&page=1#cmt_11120127",
+      "postedLabel": "12.17 03:54:27",
+      "postedAt": "2026-12-17T03:54:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T18:55:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 235518,
+      "source": "dc",
+      "externalId": "6785311",
+      "title": "영자 긴치마 입고 나오지 않았냐?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785311&page=1",
+      "postedLabel": "03:54",
+      "postedAt": "2026-12-17T03:54:58+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T18:55:12+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2719794,7 +2719833,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-17T03:52:17+09:00"
+      "slowAt": "2026-12-17T03:54:58+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2757901,7 +2757940,8 @@
         "6785298",
         "6785305",
         "6785306",
-        "6785307"
+        "6785307",
+        "6785309"
       ]
     },
     "blind": {
