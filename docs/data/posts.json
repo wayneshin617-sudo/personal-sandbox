@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T04:44:41+00:00",
+  "updatedAt": "2026-12-16T04:46:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2532754,6 +2532754,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T04:44:41+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225749,
+      "source": "dc",
+      "externalId": "6777308",
+      "title": "북스토크가 똥볼이었음",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777308&page=1",
+      "postedLabel": "13:44",
+      "postedAt": "2026-12-16T13:44:24+09:00",
+      "views": 15,
+      "recommends": 4,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T04:46:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225750,
+      "source": "dc",
+      "externalId": "cmt-11117473",
+      "title": "봤는데 눈 사이가 점점 벌어지는 느낌이 들어 이젠 안 봄ㅜ",
+      "excerpt": "리섭 영상 1개만이라도 정주행해봐라. 너도 팬된다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777306&page=1#cmt_11117473",
+      "postedLabel": "12.16 13:44:48",
+      "postedAt": "2026-12-16T13:44:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T04:46:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225751,
+      "source": "dc",
+      "externalId": "6777310",
+      "title": "누가 그러던데 나르는 잊혀지는거 잴 못견딘다고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777310&page=1",
+      "postedLabel": "13:45",
+      "postedAt": "2026-12-16T13:45:22+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T04:46:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225752,
+      "source": "dc",
+      "externalId": "cmt-11117475",
+      "title": "썸네일만 봐도 토나와서 불가능",
+      "excerpt": "리섭 영상 1개만이라도 정주행해봐라. 너도 팬된다",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "182.226",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777306&page=1#cmt_11117475",
+      "postedLabel": "12.16 13:45:58",
+      "postedAt": "2026-12-16T13:45:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T04:46:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2532866,7 +2532944,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-16T13:42:41+09:00"
+      "slowAt": "2026-12-16T13:46:04+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2570203,7 +2570281,8 @@
         "6777264",
         "6777266",
         "6777272",
-        "6777299"
+        "6777299",
+        "6777306"
       ]
     },
     "blind": {
