@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T03:20:13+00:00",
+  "updatedAt": "2026-12-16T03:21:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2530153,6 +2530153,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T03:20:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225615,
+      "source": "qoo",
+      "externalId": "cmt-4437389363",
+      "title": "BMW 인플루언서 맞을껄? 활동한다 들었는데",
+      "excerpt": "밑에 글보고 스트레인저 미스황 인스타갔다가 왕놀램",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4437165137#4437389363",
+      "postedLabel": "",
+      "postedAt": "2026-12-16T11:20:17+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T03:21:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225616,
+      "source": "qoo",
+      "externalId": "cmt-4437390087",
+      "title": "@6 ㄴㄴ다른덬이 올린 사진은 그런거 아니었음 우리가 흔히 생각하는 상업광고 인플루언서가 아니라 구독료내고 좀 그런..사진보여주는 계정이었음",
+      "excerpt": "밑에 글보고 스트레인저 미스황 인스타갔다가 왕놀램",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4437165137#4437390087",
+      "postedLabel": "",
+      "postedAt": "2026-12-16T11:21:25+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T03:21:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225617,
+      "source": "dc",
+      "externalId": "cmt-11117382",
+      "title": "ㅋㅋ 이래도 걔들은 순천지어쩌고 댓글단다 뇌가없어서",
+      "excerpt": "그 기수 옥순은 정말 정떨어지네 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777197&page=1#cmt_11117382",
+      "postedLabel": "12.16 12:20:27",
+      "postedAt": "2026-12-16T12:20:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T03:21:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225618,
+      "source": "dc",
+      "externalId": "6777198",
+      "title": "나솔갤 고소ㄷㄷ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777198&page=1",
+      "postedLabel": "12:21",
+      "postedAt": "2026-12-16T12:21:20+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T03:21:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2530338,7 +2530417,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T12:18:22+09:00"
+      "slowAt": "2026-12-16T12:21:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2567571,7 +2567650,8 @@
         "6777186",
         "6777189",
         "6777192",
-        "6777196"
+        "6777196",
+        "6777197"
       ]
     },
     "blind": {
