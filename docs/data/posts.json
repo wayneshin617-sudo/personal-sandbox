@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T04:14:54+00:00",
+  "updatedAt": "2026-12-16T04:15:54+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2531596,6 +2531596,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T04:14:54+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225689,
+      "source": "dc",
+      "externalId": "6777242",
+      "title": "미친년이 갤에 쳐박혀서 지사진 올리고 있네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777242&page=1",
+      "postedLabel": "13:14",
+      "postedAt": "2026-12-16T13:14:51+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T04:15:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225690,
+      "source": "dc",
+      "externalId": "cmt-11117438",
+      "title": "나 ㅠ저거보고 너무 열받음 반응안한 경수 칭찬해",
+      "excerpt": "리섭님께 제보합니다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777233&page=1#cmt_11117438",
+      "postedLabel": "12.16 13:15:24",
+      "postedAt": "2026-12-16T13:15:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T04:15:54+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225691,
+      "source": "blind",
+      "externalId": "cmt-465621944",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "히피펌 정숙이 살 3-4키로밖에 안 뺐대",
+      "author": "l******",
+      "company": "시공테크",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%ED%9E%88%ED%94%BC%ED%8E%8C-%EC%A0%95%EC%88%99%EC%9D%B4-%EC%82%B4-3-4%ED%82%A4%EB%A1%9C%EB%B0%96%EC%97%90-%EC%95%88-%EB%BA%90%EB%8C%80-vhhfui1t#465621944",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-16T13:15:36+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T04:15:54+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2531708,7 +2531767,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-16T13:12:07+09:00"
+      "slowAt": "2026-12-16T13:15:36+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2569035,7 +2569094,8 @@
         "6777220",
         "6777224",
         "6777226",
-        "6777229"
+        "6777229",
+        "6777233"
       ]
     },
     "blind": {
