@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T17:17:51+00:00",
+  "updatedAt": "2026-12-16T17:18:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2710569,6 +2710569,102 @@
       "firstSeenAt": "2026-12-16T17:17:51+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 235049,
+      "source": "dc",
+      "externalId": "cmt-11119440",
+      "title": "재수포함 20몇명쯤?",
+      "excerpt": "고3때 전교에서 서울대 몇명 감?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.33",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6784761&page=5#cmt_11119440",
+      "postedLabel": "12.17 01:20:46",
+      "postedAt": "2026-12-17T01:20:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T17:18:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 235050,
+      "source": "dc",
+      "externalId": "6785029",
+      "title": "영자가 진짜 남자 홀리는 얼굴임",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.88",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785029&page=1",
+      "postedLabel": "02:18",
+      "postedAt": "2026-12-17T02:18:09+09:00",
+      "views": 11,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T17:18:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235051,
+      "source": "dc",
+      "externalId": "6785030",
+      "title": "영숙이 역대 여출중에서는 최상위 직업이긴 하네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785030&page=1",
+      "postedLabel": "02:18",
+      "postedAt": "2026-12-17T02:18:10+09:00",
+      "views": 18,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T17:18:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235052,
+      "source": "dc",
+      "externalId": "6785031",
+      "title": "흙철이 보고싶네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785031&page=1",
+      "postedLabel": "02:18",
+      "postedAt": "2026-12-17T02:18:34+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T17:18:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235053,
+      "source": "dc",
+      "externalId": "6785032",
+      "title": "영숙=역대 여출 연봉 1위임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785032&page=1",
+      "postedLabel": "02:18",
+      "postedAt": "2026-12-17T02:18:44+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T17:18:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2710754,7 +2710850,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T02:15:29+09:00"
+      "slowAt": "2026-12-17T02:18:46+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2748596,6 +2748692,7 @@
         "6784757",
         "6784758",
         "6784759",
+        "6784761",
         "6784764",
         "6784766",
         "6784767",
@@ -2748670,7 +2748767,8 @@
         "6785005",
         "6785010",
         "6785015",
-        "6785024"
+        "6785024",
+        "6785028"
       ]
     },
     "blind": {
