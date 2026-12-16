@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T07:26:13+00:00",
+  "updatedAt": "2026-12-16T07:27:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2538621,6 +2538621,63 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T07:26:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 226051,
+      "source": "dc",
+      "externalId": "6777538",
+      "title": "내면도예뻐졌대?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777538&page=1",
+      "postedLabel": "16:26",
+      "postedAt": "2026-12-16T16:26:17+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T07:27:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226052,
+      "source": "dc",
+      "externalId": "6777539",
+      "title": "여자의 뒤태는 이래야만 한다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777539&page=1",
+      "postedLabel": "16:26",
+      "postedAt": "2026-12-16T16:26:41+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T07:27:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226053,
+      "source": "dc",
+      "externalId": "6777540",
+      "title": "왜케 옥팔계만 본인 인스타캡쳐 맹신하는거야???",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777540&page=1",
+      "postedLabel": "16:26",
+      "postedAt": "2026-12-16T16:26:53+09:00",
+      "views": 2,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T07:27:31+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2538806,7 +2538863,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T16:24:38+09:00"
+      "slowAt": "2026-12-16T16:27:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2576148,7 +2576205,8 @@
         "6777525",
         "6777527",
         "6777528",
-        "6777530"
+        "6777530",
+        "6777533"
       ]
     },
     "blind": {
