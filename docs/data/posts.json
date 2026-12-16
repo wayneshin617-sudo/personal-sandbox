@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T10:42:33+00:00",
+  "updatedAt": "2026-12-16T10:44:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2543783,6 +2543783,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T10:42:33+00:00",
       "isSeed": false
+    },
+    {
+      "id": 226317,
+      "source": "dc",
+      "externalId": "6777754",
+      "title": "1호는 짝 때 어깨뽕이 너무 올라간 거 아닐까",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777754&page=1",
+      "postedLabel": "19:43",
+      "postedAt": "2026-12-16T19:43:03+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T10:44:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226318,
+      "source": "dc",
+      "externalId": "cmt-11118015",
+      "title": "여기저기 안보이는데가 없네",
+      "excerpt": "제발ㅠ..400원만 도와주실분ㅠㅠ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777753&page=1#cmt_11118015",
+      "postedLabel": "12.16 19:43:17",
+      "postedAt": "2026-12-16T19:43:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T10:44:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2543895,7 +2543934,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-16T19:40:49+09:00"
+      "slowAt": "2026-12-16T19:43:50+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2581378,7 +2581417,8 @@
         "6777729",
         "6777732",
         "6777741",
-        "6777748"
+        "6777748",
+        "6777753"
       ]
     },
     "blind": {
