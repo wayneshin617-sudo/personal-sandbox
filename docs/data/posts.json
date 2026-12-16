@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T12:12:41+00:00",
+  "updatedAt": "2026-12-16T12:14:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2545866,6 +2545866,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T12:12:41+00:00",
       "isSeed": false
+    },
+    {
+      "id": 226424,
+      "source": "dc",
+      "externalId": "cmt-11118153",
+      "title": "남까는 재미로 사니",
+      "excerpt": "오늘부터 담주까지는 좀 힘들겠구만..",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777824&page=1#cmt_11118153",
+      "postedLabel": "12.16 21:13:21",
+      "postedAt": "2026-12-16T21:13:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T12:14:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2546051,7 +2546071,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T21:10:29+09:00"
+      "slowAt": "2026-12-16T21:14:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2583493,7 +2583513,8 @@
         "6777810",
         "6777819",
         "6777821",
-        "6777822"
+        "6777822",
+        "6777824"
       ]
     },
     "blind": {
