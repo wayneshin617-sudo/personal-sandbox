@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T16:10:12+00:00",
+  "updatedAt": "2026-12-16T16:11:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2700024,6 +2700024,82 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T16:10:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 234509,
+      "source": "dc",
+      "externalId": "6784713",
+      "title": "탑3",
+      "excerpt": "",
+      "author": "김광현29",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6784713&page=1",
+      "postedLabel": "01:10",
+      "postedAt": "2026-12-17T01:10:49+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T16:11:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 234510,
+      "source": "dc",
+      "externalId": "6784714",
+      "title": "최단기 퇴물",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6784714&page=1",
+      "postedLabel": "01:10",
+      "postedAt": "2026-12-17T01:10:55+09:00",
+      "views": 11,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T16:11:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 234511,
+      "source": "dc",
+      "externalId": "6784715",
+      "title": "상철 변백현느낌남",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6784715&page=1",
+      "postedLabel": "01:11",
+      "postedAt": "2026-12-17T01:11:01+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T16:11:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 234512,
+      "source": "dc",
+      "externalId": "6784717",
+      "title": "나솔 특징이 외모가 괜찮으면 학벌 직업이 별로고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "116.46",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6784717&page=1",
+      "postedLabel": "01:11",
+      "postedAt": "2026-12-17T01:11:05+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T16:11:21+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2738021,7 +2738097,8 @@
         "6784684",
         "6784685",
         "6784693",
-        "6784701"
+        "6784701",
+        "6784709"
       ]
     },
     "blind": {
