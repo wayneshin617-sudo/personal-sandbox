@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T17:40:21+00:00",
+  "updatedAt": "2026-12-16T17:41:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2713215,6 +2713215,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T17:40:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 235185,
+      "source": "qoo",
+      "externalId": "cmt-4437993024",
+      "title": "삼전 다닌다는데??",
+      "excerpt": "영자 직업 ㅅㅍ",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4437974500#4437993024",
+      "postedLabel": "",
+      "postedAt": "2026-12-17T01:41:01+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T17:41:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 235186,
+      "source": "dc",
+      "externalId": "6785113",
+      "title": "영철이 등장할때 와",
+      "excerpt": "",
+      "author": "웁스242",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785113&page=1",
+      "postedLabel": "02:40",
+      "postedAt": "2026-12-17T02:40:29+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T17:41:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235187,
+      "source": "dc",
+      "externalId": "cmt-11119870",
+      "title": "40줄 애들 한트럭이네",
+      "excerpt": "한효주 천우희 오연서 애프터스쿨 나인뮤지스도 결혼못하는데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785111&page=1#cmt_11119870",
+      "postedLabel": "12.17 02:40:34",
+      "postedAt": "2026-12-17T02:40:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T17:41:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 235188,
+      "source": "dc",
+      "externalId": "6785114",
+      "title": "남자들도 여자 키보나 왜 정숙이지?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785114&page=1",
+      "postedLabel": "02:41",
+      "postedAt": "2026-12-17T02:41:00+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T17:41:20+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2713327,7 +2713405,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-17T02:37:48+09:00"
+      "slowAt": "2026-12-17T02:41:07+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2751349,7 +2751427,8 @@
         "6785105",
         "6785107",
         "6785108",
-        "6785109"
+        "6785109",
+        "6785111"
       ]
     },
     "blind": {
