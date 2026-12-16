@@ -1,0 +1,86 @@
+{
+ "whoosh": {
+  "file": "sfx/whoosh.wav",
+  "gain_db": 0,
+  "lead_silence": 0.0,
+  "license": "자체 합성 (ffmpeg)",
+  "source": "shorts/assets/make_sfx.py"
+ },
+ "whoosh2": {
+  "file": "sfx/whoosh2.wav",
+  "gain_db": -2,
+  "lead_silence": 0.0,
+  "license": "자체 합성 (ffmpeg)",
+  "source": "shorts/assets/make_sfx.py"
+ },
+ "pop": {
+  "file": "sfx/pop.wav",
+  "gain_db": 0,
+  "lead_silence": 0.0,
+  "license": "자체 합성 (ffmpeg)",
+  "source": "shorts/assets/make_sfx.py"
+ },
+ "pop2": {
+  "file": "sfx/pop2.wav",
+  "gain_db": 0,
+  "lead_silence": 0.0,
+  "license": "자체 합성 (ffmpeg)",
+  "source": "shorts/assets/make_sfx.py"
+ },
+ "ding": {
+  "file": "sfx/ding.wav",
+  "gain_db": -3,
+  "lead_silence": 0.0,
+  "license": "자체 합성 (ffmpeg)",
+  "source": "shorts/assets/make_sfx.py"
+ },
+ "ding_correct": {
+  "file": "sfx/ding_correct.wav",
+  "gain_db": -3,
+  "lead_silence": 0.0,
+  "license": "자체 합성 (ffmpeg)",
+  "source": "shorts/assets/make_sfx.py"
+ },
+ "notification": {
+  "file": "sfx/notification.wav",
+  "gain_db": -3,
+  "lead_silence": 0.0,
+  "license": "자체 합성 (ffmpeg)",
+  "source": "shorts/assets/make_sfx.py"
+ },
+ "boing": {
+  "file": "sfx/boing.wav",
+  "gain_db": -2,
+  "lead_silence": 0.0,
+  "license": "자체 합성 (ffmpeg)",
+  "source": "shorts/assets/make_sfx.py"
+ },
+ "boom": {
+  "file": "sfx/boom.wav",
+  "gain_db": 2,
+  "lead_silence": 0.0,
+  "license": "자체 합성 (ffmpeg)",
+  "source": "shorts/assets/make_sfx.py"
+ },
+ "glitch": {
+  "file": "sfx/glitch.wav",
+  "gain_db": -6,
+  "lead_silence": 0.0,
+  "license": "자체 합성 (ffmpeg)",
+  "source": "shorts/assets/make_sfx.py"
+ },
+ "click": {
+  "file": "sfx/click.wav",
+  "gain_db": -4,
+  "lead_silence": 0.0,
+  "license": "자체 합성 (ffmpeg)",
+  "source": "shorts/assets/make_sfx.py"
+ },
+ "tada": {
+  "file": "sfx/tada.wav",
+  "gain_db": -4,
+  "lead_silence": 0.0,
+  "license": "자체 합성 (ffmpeg)",
+  "source": "shorts/assets/make_sfx.py"
+ }
+}
