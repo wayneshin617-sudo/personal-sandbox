@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T05:47:41+00:00",
+  "updatedAt": "2026-12-16T05:49:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2535558,6 +2535558,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T05:47:41+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225894,
+      "source": "dc",
+      "externalId": "cmt-11117613",
+      "title": "전업 팔이 피플이라 진정성 없어 - dc App",
+      "excerpt": "뽀뽀정숙 방송나가고싶다하던데 맹기상을 부른이유가 뭐냐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777440&page=1#cmt_11117613",
+      "postedLabel": "12.16 14:47:38",
+      "postedAt": "2026-12-16T14:47:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:49:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225895,
+      "source": "dc",
+      "externalId": "6777441",
+      "title": "많이 벌지 못하니까 회사 못그만 두는거지ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777441&page=1",
+      "postedLabel": "14:48",
+      "postedAt": "2026-12-16T14:48:29+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:49:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225896,
+      "source": "dc",
+      "externalId": "6777442",
+      "title": "나솔 리뷰어는 리섭 탁형 투탑체제네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777442&page=1",
+      "postedLabel": "14:48",
+      "postedAt": "2026-12-16T14:48:35+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:49:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225897,
+      "source": "dc",
+      "externalId": "cmt-11117616",
+      "title": "뽀뽀정숙이 인스타로 제작진하고 기싸움해서 찍혔던거 같은데 아닌가?",
+      "excerpt": "뽀뽀정숙 방송나가고싶다하던데 맹기상을 부른이유가 뭐냐",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777440&page=1#cmt_11117616",
+      "postedLabel": "12.16 14:48:36",
+      "postedAt": "2026-12-16T14:48:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:49:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225898,
+      "source": "dc",
+      "externalId": "6777443",
+      "title": "진짜 결혼하고 싶냐?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777443&page=1",
+      "postedLabel": "14:48",
+      "postedAt": "2026-12-16T14:48:38+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:49:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2535743,7 +2535840,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T14:45:48+09:00"
+      "slowAt": "2026-12-16T14:48:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2573015,6 +2573112,7 @@
         "6777306",
         "6777308",
         "6777313",
+        "6777321",
         "6777332",
         "6777342",
         "6777351",
@@ -2573035,7 +2573133,8 @@
         "6777428",
         "6777435",
         "6777437",
-        "6777438"
+        "6777438",
+        "6777440"
       ]
     },
     "blind": {
