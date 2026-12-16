@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T00:44:07+00:00",
+  "updatedAt": "2026-12-16T00:45:27+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2526011,6 +2526011,44 @@
       "firstSeenAt": "2026-12-16T00:44:07+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 225402,
+      "source": "dc",
+      "externalId": "6777046",
+      "title": "콜라겐부스터 같음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777046&page=1",
+      "postedLabel": "09:44",
+      "postedAt": "2026-12-16T09:44:14+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T00:45:27+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225403,
+      "source": "dc",
+      "externalId": "6777048",
+      "title": "언니 언니가 냉장고에 남은치킨 다 먹었어?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777048&page=1",
+      "postedLabel": "09:44",
+      "postedAt": "2026-12-16T09:44:56+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T00:45:27+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2526123,7 +2526161,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-16T09:42:31+09:00"
+      "slowAt": "2026-12-16T09:45:12+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2585813,7 +2585851,8 @@
         "4437196507",
         "4437199477",
         "4437310141",
-        "4437329377"
+        "4437329377",
+        "4437331032"
       ]
     },
     "keep": "v2",
