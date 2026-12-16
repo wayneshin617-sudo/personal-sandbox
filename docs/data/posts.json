@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T00:34:36+00:00",
+  "updatedAt": "2026-12-16T00:38:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2525854,6 +2525854,65 @@
       "firstSeenAt": "2026-12-16T00:34:36+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 225394,
+      "source": "dc",
+      "externalId": "cmt-11117118",
+      "title": "극동대 보낸 집안이 돈이 많을리가 없는데 명품 어케산건지",
+      "excerpt": "34옥순 순자랑 영숙이랑 어울리는거보니 수준이 맞나보네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "14.53",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777041&page=1#cmt_11117118",
+      "postedLabel": "12.16 09:37:14",
+      "postedAt": "2026-12-16T09:37:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T00:38:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225395,
+      "source": "blind",
+      "externalId": "cmt-465596818",
+      "title": "ㅇㅇ나도 인상 쎄하다 비열하게 생겼다고 생각했는데 보다보니 무해하고 귀여움 근데 저런 관상에 멀쩡한 애를 본적이 없어서 나중에라도 빌런짓 튀어나오지 않을까 하면서 보고있음",
+      "excerpt": "돌싱앤모솔 존재이네ㅋㅋ",
+      "author": "v***",
+      "company": "공무원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%8F%8C%EC%8B%B1%EC%95%A4%EB%AA%A8%EC%86%94-%EC%A1%B4%EC%9E%AC%EC%9D%B4%EB%84%A4%E3%85%8B%E3%85%8B-72kf34sr#465596818",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-16T09:38:26+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T00:38:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225396,
+      "source": "dc",
+      "externalId": "6777042",
+      "title": "효정이 풀페이스 필러 빵빵하게 맞았잖아",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777042&page=1",
+      "postedLabel": "09:38",
+      "postedAt": "2026-12-16T09:38:27+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T00:38:45+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2526039,7 +2526098,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T09:35:40+09:00"
+      "slowAt": "2026-12-16T09:38:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2563209,7 +2563268,8 @@
         "6777015",
         "6777029",
         "6777030",
-        "6777031"
+        "6777031",
+        "6777041"
       ]
     },
     "blind": {
