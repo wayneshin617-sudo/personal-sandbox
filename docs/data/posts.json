@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T09:20:48+00:00",
+  "updatedAt": "2026-12-16T09:22:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2541398,6 +2541398,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T09:20:48+00:00",
       "isSeed": false
+    },
+    {
+      "id": 226195,
+      "source": "dc",
+      "externalId": "6777682",
+      "title": "불쌍한 전북대 ㅠ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777682&page=1",
+      "postedLabel": "18:21",
+      "postedAt": "2026-12-16T18:21:38+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T09:22:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 226196,
+      "source": "dc",
+      "externalId": "cmt-11117898",
+      "title": "지난주에 오셨었음 약간 늦게",
+      "excerpt": "오늘 링크좌 오시면 좋겠다...",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.204",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777681&page=1#cmt_11117898",
+      "postedLabel": "12.16 18:22:03",
+      "postedAt": "2026-12-16T18:22:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T09:22:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2541583,7 +2541622,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T18:18:44+09:00"
+      "slowAt": "2026-12-16T18:22:29+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2578965,7 +2579004,8 @@
         "6777671",
         "6777673",
         "6777674",
-        "6777676"
+        "6777676",
+        "6777681"
       ]
     },
     "blind": {
@@ -2579568,6 +2579608,7 @@
         "/kr/post/%EA%B4%80%EC%83%81%EA%B3%BC-%EB%B0%94%EC%9D%B4%EB%B8%8C%EB%A1%9C-%EB%B4%A4%EC%9D%84%EB%95%90-%EC%BB%A4%ED%94%8C%EC%9D%80-%EC%A0%95%ED%95%B4%EC%A0%B8%EC%9E%88%EC%9D%8C-5gskbrdz",
         "/kr/post/%EA%B4%80%EC%83%81%EC%9C%BC%EB%A1%9C-%EB%B3%B8-%EC%B6%9C%EC%97%B0%EC%9E%90%EB%93%A4-%EB%A6%AC%EB%B7%B0-0zotsrfl",
         "/kr/post/%EA%B4%80%EC%83%81%EC%9D%80-%EA%B3%BC%ED%95%99-6judb4yr",
+        "/kr/post/%EA%B4%80%EC%83%81%EC%9D%80-%EA%B3%BC%ED%95%99-vtn2ghl2",
         "/kr/post/%EA%B4%80%EC%83%81-%EC%9E%90%EC%8B%A0%EC%9E%88%EB%8A%94%EB%8D%B0-%EC%98%81%EC%B2%A0-%EC%A4%AB%EB%82%98%EC%8B%B8%ED%95%98%EB%8B%A4-4xms8obv",
         "/kr/post/%EA%B4%80%EC%83%81-%EC%9E%98-%EB%B3%B4%EB%8A%94-%EC%82%AC%EB%9E%8C-%EC%9E%88%EC%96%B4-2dk2orbp",
         "/kr/post/%EA%B4%80%EC%83%81-%EC%A2%80-%EB%B3%BC%EC%A4%84-%EC%95%84%EB%8A%94%EB%8D%B0-lk7f156i",
@@ -2581930,6 +2581971,7 @@
         "/kr/post/%EB%8F%8C%EB%8F%8C%EC%8B%B1-%EC%98%81%EC%88%98%EB%8A%94-%EC%99%9C%EC%BC%80-%EC%9A%B8%EC%96%B4-l4rqdsq3",
         "/kr/post/%EB%8F%8C%EB%8F%8C-%EC%98%81%EC%B2%A0%EC%9D%B4%EB%8B%A4-l6ng772j",
         "/kr/post/%EB%8F%8C%EC%83%9D%EC%95%A4%EB%AA%A8%EC%86%94-%EC%9E%AC%EB%B0%8C%EB%8B%A4%EA%B8%B8%EB%9E%98-bfh7poqz",
+        "/kr/post/%EB%8F%8C%EC%83%9D%EC%95%A4%EB%AA%A8%EC%86%94-%ED%88%AC%ED%94%8C%EC%95%84%EB%8B%88%EA%B3%A0-%ED%88%AC%EB%A7%88%EC%9D%B4%EB%82%98-bdfrya6f",
         "/kr/post/%EB%8F%8C%EC%87%A0-%EC%A2%8B%EC%95%84%ED%95%98%EB%8A%94-%EC%82%AC%EB%9E%8C%EB%93%A4-%EC%9E%88%EC%9D%8C-2oh4n37a",
         "/kr/post/%EB%8F%8C%EC%8B%B1%EB%82%A8-%EC%85%80%EC%86%8C%ED%95%B4%EB%B4%90%EC%9A%94-pih7lhxl",
         "/kr/post/%EB%8F%8C%EC%8B%B1%EB%82%A8-%EC%85%80%EC%86%8C-m0xw70dv",
@@ -2586229,6 +2586271,7 @@
         "/kr/post/%EC%98%81%EC%9E%90-%EB%82%A8%EB%8F%99%EC%83%9D-jtvttcm7",
         "/kr/post/%EC%98%81%EC%9E%90-%EB%82%A8%EC%9E%90-%EB%A7%8E%EC%9D%B4-%EA%BC%AC%EC%85%A8%EB%8B%A4%EB%A9%B0-glanb17p",
         "/kr/post/%EC%98%81%EC%9E%90-%EB%82%A8%EC%9E%90-%EC%9E%98-%EB%A7%8C%EB%82%98%EC%95%BC-%ED%95%A0%EA%B2%83-0kjiswbw",
+        "/kr/post/%EC%98%81%EC%9E%90-%EB%84%88%EB%AC%B4%ED%95%98%EB%84%A4-j1evyc3y",
         "/kr/post/%EC%98%81%EC%9E%90-%EB%84%88%EB%AC%B4-%EB%AC%B4%EC%84%AD%EB%8B%A4-mej52qml",
         "/kr/post/%EC%98%81%EC%9E%90-%EB%84%88%EB%AC%B4-%EB%AC%B4%EC%84%AD%EB%8B%A4-sgrqae1w",
         "/kr/post/%EC%98%81%EC%9E%90-%EB%84%88%EB%AC%B4-%EC%8B%A0%EA%B8%B0%ED%95%A8-ndsgawwg",
@@ -2590900,6 +2590943,7 @@
         "/kr/post/%ED%82%A4165%EB%82%A8%EC%9E%90%EB%A5%BC-%EC%97%AC%EC%9E%90%EB%A1%9C-%EC%B9%98%ED%99%98%ED%95%98%EB%A9%B4-sb6dkp0w",
         "/kr/post/%ED%82%A4171%EC%9D%B8%EB%8D%B0-%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8-%EB%B9%A1%EC%84%B8%EA%B2%8C-%ED%95%B4%EC%84%9C-jjwwgzzs",
         "/kr/post/%ED%82%B9%EC%98%81%ED%98%B8-8yat3xoz",
+        "/kr/post/%ED%82%B9%EC%A1%B0%EC%A7%80-%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B-o17x64w1",
         "/kr/post/%ED%82%B9-%EC%98%81%ED%98%B8-%ED%92%80%EC%97%85%ED%95%98%EB%8A%94%EA%B1%B0-%EC%A7%80%EB%A6%AC%EB%84%A4-3328tt6f",
         "/kr/post/%ED%83%80%EB%A1%9C%EB%B4%90%EC%A3%BC%EA%B9%8C-803tbnkk",
         "/kr/post/%ED%83%80%ED%88%AC%EA%B4%80%EB%A0%A8-%EC%9D%B4%ED%95%B4%EA%B0%80-%EC%95%88%EA%B0%80%EB%8A%94%EA%B2%8C-6ix47luf",
@@ -2592114,6 +2592158,7 @@
         "/kr/post/27%EA%B8%B0-%ED%98%84%EC%88%99-%EA%B2%81%EB%82%98-%EC%9D%B4%EB%BB%90%EC%A1%8C%EB%84%A4-v5skcacy",
         "/kr/post/27%EC%83%81%EC%B2%A0-23%EC%98%81%EC%88%99-%EB%88%84%EA%B0%80-%EB%82%AB%EB%85%9C-%EC%95%88%EC%9D%B4%EC%81%98%EB%85%9C-%EC%95%88%EC%9E%98%EC%83%9D%EA%B2%BC%EB%85%9C-evm7ipzo",
         "/kr/post/27%EC%83%81%EC%B2%A0-29-%EC%98%81%EC%88%98-=-34-%EC%88%9C%EC%9E%90-4cf1pgd1",
+        "/kr/post/27%EC%98%81%EC%88%98-%EC%84%B1%EA%B2%A9-vs-34-%EC%98%81%ED%98%B8-%EC%84%B1%EA%B2%A9-zryzo6wn",
         "/kr/post/27%EC%A0%95%EC%88%99%EC%9D%B4%EB%9E%91-34%ED%98%84%EC%88%99%EC%9D%B4%EB%9E%91-%EB%88%84%EA%B0%80-%EB%8D%94-%EC%98%88%EB%BB%90-8ij4rnz8",
         "/kr/post/27%EC%A0%95%EC%88%99-%EA%B2%B0%ED%98%BC%ED%95%98%EB%8A%94%EB%93%AF-agdjiaym",
         "/kr/post/27%ED%95%9C%EC%A0%84%EC%83%81%EC%B2%A0-vs-23%EB%B3%80%ED%98%B8%EC%82%AC%EC%98%81%EC%88%99-l8c5vjqw",
@@ -2592832,6 +2592877,7 @@
         "/kr/post/34%EA%B8%B0-%ED%98%84%EC%88%99%EC%A0%95%EB%8F%84%EB%A9%B4-%EB%82%98%EC%9D%B4-%EB%A7%8E%EC%95%84%EB%8F%84-zznauyxr",
         "/kr/post/34%EA%B8%B0-%ED%98%84%EC%88%99%ED%95%9C%ED%85%8C-%EB%B0%80%EB%A6%B4-%EC%8A%A4%ED%8E%99%EC%9D%B8%EC%A7%80%EC%B9%9C%EA%B5%AC-%EC%8A%A4%ED%8E%99-4x2dmbt3",
         "/kr/post/34%EA%B8%B0-%ED%98%84%EC%88%99-%EA%B8%B0%EA%B0%95-%EC%9E%A1%EC%9D%84-5%EB%8C%80-%EB%82%A8%EC%B6%9C-dcq7qnaz",
+        "/kr/post/34%EA%B8%B0-%ED%98%84%EC%88%99-%EB%AA%A9%EC%86%8C%EB%A6%AC-%EB%94%B1-%EC%9D%B4%EC%82%AC%EB%9E%8C%EC%9D%B4%EC%95%BC-sqeyqzji",
         "/kr/post/34%EA%B8%B0-%ED%98%84%EC%88%99-%EC%88%9C%EC%9E%90-%EA%BE%B8%EC%A4%80%EA%B8%80-%EB%B3%B4%EB%A9%B0-%EB%82%B4%EB%A6%B0-%EA%B2%B0%EB%A1%A0-zhyca5yd",
         "/kr/post/34%EA%B8%B0-%ED%98%84%EC%88%99-%EC%95%A0%EA%B8%B0-%EA%B0%99%EC%9D%80-%EB%A7%90%ED%88%AC%EA%B0%80-%EA%B1%B0%EC%8A%AC%EB%A6%BC-4hfmzmsp",
         "/kr/post/34%EA%B8%B0-%ED%98%84%EC%88%99-%EC%97%AC%EC%9E%90%EB%93%A4-%EC%9E%85%EC%9E%A5%EC%97%90%EC%84%9C-80a8oype",
