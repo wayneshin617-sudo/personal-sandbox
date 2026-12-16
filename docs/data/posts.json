@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T01:08:48+00:00",
+  "updatedAt": "2026-12-16T01:11:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2526633,6 +2526633,25 @@
       "firstSeenAt": "2026-12-16T01:08:48+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 225434,
+      "source": "dc",
+      "externalId": "6777070",
+      "title": "좀글터라 황소",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777070&page=1",
+      "postedLabel": "10:11",
+      "postedAt": "2026-12-16T10:11:14+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T01:11:45+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2526818,7 +2526837,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T10:08:30+09:00"
+      "slowAt": "2026-12-16T10:11:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2563988,6 +2564007,7 @@
         "6777008",
         "6777013",
         "6777015",
+        "6777021",
         "6777029",
         "6777030",
         "6777031",
