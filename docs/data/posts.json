@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T20:05:31+00:00",
+  "updatedAt": "2026-12-16T20:07:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2721918,6 +2721918,45 @@
       "firstSeenAt": "2026-12-16T20:05:31+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 235632,
+      "source": "dc",
+      "externalId": "cmt-11120171",
+      "title": "이번기수 남출들이 스펙이 좋아 ㅎㄷㄷ",
+      "excerpt": "남출들 외모도 괜찮고 학벌 직장 다좋네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785324&page=2#cmt_11120171",
+      "postedLabel": "12.17 04:29:07",
+      "postedAt": "2026-12-17T04:29:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T20:07:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 235633,
+      "source": "dc",
+      "externalId": "6785383",
+      "title": "이번 기수 노괴들 억까 장난 아닐듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785383&page=1",
+      "postedLabel": "05:06",
+      "postedAt": "2026-12-17T05:06:45+09:00",
+      "views": 2,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T20:07:19+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2722103,7 +2722142,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T05:03:27+09:00"
+      "slowAt": "2026-12-17T05:07:06+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2760154,6 +2760193,7 @@
         "6785319",
         "6785320",
         "6785321",
+        "6785324",
         "6785327",
         "6785338",
         "6785339",
