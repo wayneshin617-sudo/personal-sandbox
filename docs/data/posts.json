@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T05:06:51+00:00",
+  "updatedAt": "2026-12-16T05:08:24+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2534117,6 +2534117,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T05:06:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225820,
+      "source": "dc",
+      "externalId": "cmt-11117378",
+      "title": "본인 추구미겠지",
+      "excerpt": "남자1호는 다이어트하고 시술좀 받지 안타깝다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777188&page=4#cmt_11117378",
+      "postedLabel": "12.16 12:18:26",
+      "postedAt": "2026-12-16T12:18:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:08:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225821,
+      "source": "dc",
+      "externalId": "6777390",
+      "title": "회사에 0.5연차만 아니였어도 벌써 일본여행 갔다왔을텐데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777390&page=1",
+      "postedLabel": "14:07",
+      "postedAt": "2026-12-16T14:07:14+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T05:08:24+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2534302,7 +2534341,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T14:04:59+09:00"
+      "slowAt": "2026-12-16T14:08:06+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2571542,6 +2571581,7 @@
         "6777179",
         "6777183",
         "6777186",
+        "6777188",
         "6777189",
         "6777190",
         "6777192",
