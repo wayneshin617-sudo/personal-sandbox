@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T23:03:05+00:00",
+  "updatedAt": "2026-12-16T23:05:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2725278,6 +2725278,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T23:03:05+00:00",
       "isSeed": false
+    },
+    {
+      "id": 235805,
+      "source": "dc",
+      "externalId": "cmt-11120336",
+      "title": "소속사에서 뿌렸겠지",
+      "excerpt": "모델사진 최초 유포도 본인이 한거 같은데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.245",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785468&page=1#cmt_11120336",
+      "postedLabel": "12.17 07:28:16",
+      "postedAt": "2026-12-17T07:28:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T23:05:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 235806,
+      "source": "dc",
+      "externalId": "6785504",
+      "title": "역대 여출 일티어 얘보고나서 다른여출 다별로",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785504&page=1",
+      "postedLabel": "08:04",
+      "postedAt": "2026-12-17T08:04:17+09:00",
+      "views": 10,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-16T23:05:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235807,
+      "source": "dc",
+      "externalId": "cmt-11120376",
+      "title": "턱살이 왜 저러노??",
+      "excerpt": "역대 여출 일티어 얘보고나서 다른여출 다별로",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785504&page=1#cmt_11120376",
+      "postedLabel": "12.17 08:04:48",
+      "postedAt": "2026-12-17T08:04:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T23:05:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2725463,7 +2725522,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T08:00:53+09:00"
+      "slowAt": "2026-12-17T08:04:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2763569,12 +2763628,14 @@
         "6785456",
         "6785458",
         "6785466",
+        "6785468",
         "6785474",
         "6785477",
         "6785481",
         "6785484",
         "6785492",
-        "6785500"
+        "6785500",
+        "6785504"
       ]
     },
     "blind": {
