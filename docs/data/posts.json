@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T01:21:35+00:00",
+  "updatedAt": "2026-12-16T01:24:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2526806,6 +2526806,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T01:21:35+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225443,
+      "source": "dc",
+      "externalId": "6777080",
+      "title": "지금 난리난 이상민 ㄷㄷㄷ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777080&page=1",
+      "postedLabel": "10:23",
+      "postedAt": "2026-12-16T10:23:10+09:00",
+      "views": 16,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T01:24:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225444,
+      "source": "dc",
+      "externalId": "6777081",
+      "title": "중소기업으로만 구성하면 커플가능성 없냐?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777081&page=1",
+      "postedLabel": "10:23",
+      "postedAt": "2026-12-16T10:23:36+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T01:24:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225445,
+      "source": "dc",
+      "externalId": "cmt-11117175",
+      "title": "순자에게 '제대로' 사과 하고 변호사 홍보까지 덩달아 잘되게 하는 방안을 제시함 사실상 사과못하게 쐐기를 박아버린거 ㅋㅋ 사과하면 고졸따리 말듣고 기죽어서 한꼴이 되어버리거든 끝까지 가서 더 털려서 변호사 사회에서 매장시켜버리는게 주 목적임",
+      "excerpt": "리섭이 제안한게 뭐냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777078&page=1#cmt_11117175",
+      "postedLabel": "12.16 10:23:41",
+      "postedAt": "2026-12-16T10:23:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T01:24:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225446,
+      "source": "blind",
+      "externalId": "cmt-465601956",
+      "title": "와 벌써 가물가물해짐..",
+      "excerpt": "방금 서울역에서 34 상철 봤다",
+      "author": "a********",
+      "company": "가톨릭중앙의료원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%B0%A9%EA%B8%88-%EC%84%9C%EC%9A%B8%EC%97%AD%EC%97%90%EC%84%9C-34-%EC%83%81%EC%B2%A0-%EB%B4%A4%EB%8B%A4-xy8m6taj#465601956",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-16T10:24:01+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T01:24:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2526918,7 +2526996,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-16T10:21:17+09:00"
+      "slowAt": "2026-12-16T10:24:01+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2564176,7 +2564254,8 @@
         "6777058",
         "6777060",
         "6777066",
-        "6777071"
+        "6777071",
+        "6777078"
       ]
     },
     "blind": {
