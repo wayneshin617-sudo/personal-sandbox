@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T18:33:52+00:00",
+  "updatedAt": "2026-12-16T18:35:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2718843,6 +2718843,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T18:33:52+00:00",
       "isSeed": false
+    },
+    {
+      "id": 235474,
+      "source": "dc",
+      "externalId": "cmt-11120089",
+      "title": "이름도 조선족삘 - dc App",
+      "excerpt": "영자야 넌 뭘해도 안된다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785284&page=1#cmt_11120089",
+      "postedLabel": "12.17 03:34:15",
+      "postedAt": "2026-12-17T03:34:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T18:35:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 235475,
+      "source": "dc",
+      "externalId": "cmt-11120091",
+      "title": "노괴들 이번기수 질투 했노 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "영자야 넌 뭘해도 안된다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785284&page=1#cmt_11120091",
+      "postedLabel": "12.17 03:34:35",
+      "postedAt": "2026-12-17T03:34:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T18:35:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 235476,
+      "source": "dc",
+      "externalId": "6785285",
+      "title": "영식이 첫인상 두표받는거 보고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785285&page=1",
+      "postedLabel": "03:34",
+      "postedAt": "2026-12-17T03:34:56+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T18:35:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2719028,7 +2719087,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T03:31:59+09:00"
+      "slowAt": "2026-12-17T03:35:18+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2757045,7 +2757104,8 @@
         "6785270",
         "6785271",
         "6785275",
-        "6785279"
+        "6785279",
+        "6785284"
       ]
     },
     "blind": {
