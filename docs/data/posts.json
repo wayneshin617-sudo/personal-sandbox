@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T06:13:50+00:00",
+  "updatedAt": "2026-12-16T06:15:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2536332,6 +2536332,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T06:13:50+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225934,
+      "source": "dc",
+      "externalId": "cmt-11117439",
+      "title": "쒸익대지 말고 너도 니 사진 올려",
+      "excerpt": "미친년이 갤에 쳐박혀서 지사진 올리고 있네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777242&page=4#cmt_11117439",
+      "postedLabel": "12.16 13:16:58",
+      "postedAt": "2026-12-16T13:16:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T06:15:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225935,
+      "source": "dc",
+      "externalId": "cmt-11117649",
+      "title": "교통비 주고 모셔가야지",
+      "excerpt": "다음에 북토크한다면 적정가격 얼마?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777468&page=1#cmt_11117649",
+      "postedLabel": "12.16 15:13:50",
+      "postedAt": "2026-12-16T15:13:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T06:15:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 225936,
+      "source": "dc",
+      "externalId": "6777469",
+      "title": "패배한 망령들 했던말 또하고 또하고..",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777469&page=1",
+      "postedLabel": "15:13",
+      "postedAt": "2026-12-16T15:13:59+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T06:15:50+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225937,
+      "source": "dc",
+      "externalId": "6777470",
+      "title": "공짜 북토크 누가 찍어서 올리면 블로그 찾아내서 내려버리나?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777470&page=1",
+      "postedLabel": "15:15",
+      "postedAt": "2026-12-16T15:15:21+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T06:15:50+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2536517,7 +2536595,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T15:11:30+09:00"
+      "slowAt": "2026-12-16T15:15:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2573778,6 +2573856,7 @@
         "6777229",
         "6777233",
         "6777239",
+        "6777242",
         "6777245",
         "6777258",
         "6777260",
@@ -2573819,7 +2573898,8 @@
         "6777451",
         "6777452",
         "6777453",
-        "6777466"
+        "6777466",
+        "6777468"
       ]
     },
     "blind": {
