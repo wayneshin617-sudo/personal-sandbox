@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-16T02:41:23+00:00",
+  "updatedAt": "2026-12-16T02:43:35+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2528810,6 +2528810,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-16T02:41:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 225546,
+      "source": "dc",
+      "externalId": "6777149",
+      "title": "순천지들 리섭으로 설레발치는거보면",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777149&page=1",
+      "postedLabel": "11:43",
+      "postedAt": "2026-12-16T11:43:00+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T02:43:35+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 225547,
+      "source": "dc",
+      "externalId": "6777150",
+      "title": "무혐의 나올거 알면서 고소한거면 더 문제가 되는게",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6777150&page=1",
+      "postedLabel": "11:43",
+      "postedAt": "2026-12-16T11:43:03+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-16T02:43:35+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2528995,7 +2529033,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-16T11:39:52+09:00"
+      "slowAt": "2026-12-16T11:43:17+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2566208,7 +2566246,8 @@
         "6777132",
         "6777137",
         "6777140",
-        "6777144"
+        "6777144",
+        "6777148"
       ]
     },
     "blind": {
