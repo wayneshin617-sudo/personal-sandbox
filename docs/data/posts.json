@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T05:33:52+00:00",
+  "updatedAt": "2026-12-17T05:35:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2751430,6 +2751430,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T05:33:52+00:00",
       "isSeed": false
+    },
+    {
+      "id": 237152,
+      "source": "dc",
+      "externalId": "6786529",
+      "title": "모델,배우,유튜버 다 애매한게 끼가 전혀없음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.130",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786529&page=1",
+      "postedLabel": "14:33",
+      "postedAt": "2026-12-17T14:33:49+09:00",
+      "views": 14,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T05:35:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 237153,
+      "source": "qoo",
+      "externalId": "4438253841",
+      "title": "배우경력있는거 규홍이가 몰랐으까??",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4438253841",
+      "postedLabel": "14:34",
+      "postedAt": "2026-12-17T14:34:00+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T05:35:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 237154,
+      "source": "dc",
+      "externalId": "cmt-11121581",
+      "title": "? 당장 34기보다 평균은 더 나은데",
+      "excerpt": "남출들 외모 역대급으로 떨어졌네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.140",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786528&page=1#cmt_11121581",
+      "postedLabel": "12.17 14:34:05",
+      "postedAt": "2026-12-17T14:34:05+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T05:35:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 237155,
+      "source": "dc",
+      "externalId": "cmt-11121583",
+      "title": "영철 영호빼도 다 개성은있었음",
+      "excerpt": "남출들 외모 역대급으로 떨어졌네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.246",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786528&page=1#cmt_11121583",
+      "postedLabel": "12.17 14:34:54",
+      "postedAt": "2026-12-17T14:34:54+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T05:35:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2751542,7 +2751620,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-17T14:32:25+09:00"
+      "slowAt": "2026-12-17T14:34:55+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2790056,7 +2790134,8 @@
         "6786518",
         "6786519",
         "6786521",
-        "6786524"
+        "6786524",
+        "6786528"
       ]
     },
     "blind": {
@@ -2814510,7 +2814589,8 @@
         "4438206209",
         "4438227891",
         "4438234245",
-        "4438241191"
+        "4438241191",
+        "4438253841"
       ]
     },
     "keep": "v2",
