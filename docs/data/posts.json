@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T00:38:20+00:00",
+  "updatedAt": "2026-12-17T00:40:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2728775,6 +2728775,63 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T00:38:20+00:00",
       "isSeed": false
+    },
+    {
+      "id": 235986,
+      "source": "qoo",
+      "externalId": "4438074128",
+      "title": "영자 삼전 맞다는데??본명 따로있고",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4438074128",
+      "postedLabel": "09:39",
+      "postedAt": "2026-12-17T09:39:00+09:00",
+      "views": 6,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T00:40:18+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235987,
+      "source": "dc",
+      "externalId": "6785692",
+      "title": "박천비가 우습냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.217",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785692&page=1",
+      "postedLabel": "09:39",
+      "postedAt": "2026-12-17T09:39:25+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T00:40:18+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235988,
+      "source": "dc",
+      "externalId": "6785693",
+      "title": "현숙은 말대가리한테 주는 이름임???",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "203.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785693&page=1",
+      "postedLabel": "09:39",
+      "postedAt": "2026-12-17T09:39:33+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T00:40:18+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2728960,7 +2729017,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T09:36:05+09:00"
+      "slowAt": "2026-12-17T09:40:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2791481,7 +2791538,8 @@
         "4438038864",
         "4438054240",
         "4438055405",
-        "4438070559"
+        "4438070559",
+        "4438074128"
       ]
     },
     "keep": "v2",
