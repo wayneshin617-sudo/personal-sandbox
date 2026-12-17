@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T11:07:13+00:00",
+  "updatedAt": "2026-12-17T11:09:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2774593,6 +2774593,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T11:07:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 238345,
+      "source": "qoo",
+      "externalId": "cmt-4438427837",
+      "title": "나도 전체적으론 35기가 훨씬낫던데..",
+      "excerpt": "나 이번기수 지금 보는데 34기 얼굴이 괜찮은편......인거야?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4438421870#4438427837",
+      "postedLabel": "",
+      "postedAt": "2026-12-17T19:06:30+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T11:09:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 238346,
+      "source": "dc",
+      "externalId": "cmt-11122605",
+      "title": "저거 너무 우껴 ㅋㅋㅋ",
+      "excerpt": "광고가 끊긴이유",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "125.249",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787141&page=6#cmt_11122605",
+      "postedLabel": "12.17 19:11:50",
+      "postedAt": "2026-12-17T19:11:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T11:09:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 238347,
+      "source": "dc",
+      "externalId": "cmt-11122800",
+      "title": "싼데 순천지는 왜 안감?ㅂㅅ아",
+      "excerpt": "순자 북클럽 1회도 아니고 4회 20이면 싼거임 거지들아",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787450&page=1#cmt_11122800",
+      "postedLabel": "12.17 20:07:25",
+      "postedAt": "2026-12-17T20:07:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T11:09:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 238348,
+      "source": "dc",
+      "externalId": "6787457",
+      "title": "알뜰폰 그거 마냥 좋기만 한거 아님",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787457&page=1",
+      "postedLabel": "20:08",
+      "postedAt": "2026-12-17T20:08:28+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T11:09:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 238349,
+      "source": "dc",
+      "externalId": "6787458",
+      "title": "아니 ㅇㅅ 백퍼게인데 진심",
+      "excerpt": "",
+      "author": "포갤러",
+      "company": "",
+      "ip": "59.6",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787458&page=1",
+      "postedLabel": "20:08",
+      "postedAt": "2026-12-17T20:08:34+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T11:09:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2774778,7 +2774876,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T20:05:10+09:00"
+      "slowAt": "2026-12-17T20:08:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2813448,6 +2813546,7 @@
         "6787129",
         "6787133",
         "6787136",
+        "6787141",
         "6787144",
         "6787145",
         "6787147",
@@ -2813545,7 +2813644,9 @@
         "6787435",
         "6787437",
         "6787442",
-        "6787444"
+        "6787444",
+        "6787446",
+        "6787450"
       ]
     },
     "blind": {
