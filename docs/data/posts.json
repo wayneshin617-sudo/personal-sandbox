@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T02:39:37+00:00",
+  "updatedAt": "2026-12-17T02:41:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2736264,6 +2736264,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T02:39:37+00:00",
       "isSeed": false
+    },
+    {
+      "id": 236373,
+      "source": "dc",
+      "externalId": "cmt-11120793",
+      "title": "배우라는데? - dc App",
+      "excerpt": "야 씨발 영자 어떻게 된거야 삼전이라메 왜 모델임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "112.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785844&page=3#cmt_11120793",
+      "postedLabel": "12.17 10:44:12",
+      "postedAt": "2026-12-17T10:44:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T02:41:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 236374,
+      "source": "dc",
+      "externalId": "cmt-11120853",
+      "title": "본업은 공대녀&삼전, 모델은 취미 활동일듯 여행도 많이 다니는걸 보면 항상 뭔가 하는 스타일일듯",
+      "excerpt": "야 씨발 영자 어떻게 된거야 삼전이라메 왜 모델임",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "169.211",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785844&page=3#cmt_11120853",
+      "postedLabel": "12.17 10:58:51",
+      "postedAt": "2026-12-17T10:58:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T02:41:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 236375,
+      "source": "dc",
+      "externalId": "cmt-11120968",
+      "title": "삼전dx",
+      "excerpt": "영자 배우겸 모델 민솜씨래",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785993&page=1#cmt_11120968",
+      "postedLabel": "12.17 11:39:47",
+      "postedAt": "2026-12-17T11:39:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T02:41:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 236376,
+      "source": "dc",
+      "externalId": "6785996",
+      "title": "여출들 2일차에 다른사람 되는거 한두번이노???",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "203.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785996&page=1",
+      "postedLabel": "11:40",
+      "postedAt": "2026-12-17T11:40:09+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T02:41:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 236377,
+      "source": "dc",
+      "externalId": "6785997",
+      "title": "몸 좋은 애들은 ㄹㅇ 리스펙해줘야지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785997&page=1",
+      "postedLabel": "11:40",
+      "postedAt": "2026-12-17T11:40:40+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T02:41:07+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2736449,7 +2736547,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T11:37:57+09:00"
+      "slowAt": "2026-12-17T11:40:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2774661,6 +2774759,7 @@
         "6785833",
         "6785840",
         "6785843",
+        "6785844",
         "6785854",
         "6785858",
         "6785867",
@@ -2774689,7 +2774788,8 @@
         "6785980",
         "6785983",
         "6785984",
-        "6785991"
+        "6785991",
+        "6785993"
       ]
     },
     "blind": {
