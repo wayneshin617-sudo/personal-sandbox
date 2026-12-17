@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T10:05:43+00:00",
+  "updatedAt": "2026-12-17T10:07:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2770999,6 +2770999,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T10:05:43+00:00",
       "isSeed": false
+    },
+    {
+      "id": 238160,
+      "source": "dc",
+      "externalId": "cmt-11122404",
+      "title": "헐",
+      "excerpt": "옥순잇몸 촌장라이브 36:20초쯤에 잇몸드러남",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "59.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787136&page=4#cmt_11122404",
+      "postedLabel": "12.17 18:08:23",
+      "postedAt": "2026-12-17T18:08:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T10:07:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 238161,
+      "source": "dc",
+      "externalId": "6787306",
+      "title": "영식이 이새끼 한번 싸우긴할듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787306&page=1",
+      "postedLabel": "19:05",
+      "postedAt": "2026-12-17T19:05:49+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T10:07:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2771184,7 +2771223,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T19:04:13+09:00"
+      "slowAt": "2026-12-17T19:06:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2809883,7 +2809922,8 @@
         "6787290",
         "6787291",
         "6787297",
-        "6787302"
+        "6787302",
+        "6787307"
       ]
     },
     "blind": {
