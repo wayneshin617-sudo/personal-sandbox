@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T01:43:52+00:00",
+  "updatedAt": "2026-12-17T01:45:24+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2732499,6 +2732499,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T01:43:52+00:00",
       "isSeed": false
+    },
+    {
+      "id": 236179,
+      "source": "dc",
+      "externalId": "cmt-11120606",
+      "title": "저런말 웃길꺼라 생각했나",
+      "excerpt": "나 끼 부리러갈꺼야ㅅㅂ",
+      "author": "ㅇㅇㅇㅇ",
+      "company": "",
+      "ip": "211.107",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785703&page=3#cmt_11120606",
+      "postedLabel": "12.17 09:48:37",
+      "postedAt": "2026-12-17T09:48:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T01:45:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 236180,
+      "source": "dc",
+      "externalId": "6785860",
+      "title": "148 키작녀랑 결혼 할수 있냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785860&page=1",
+      "postedLabel": "10:44",
+      "postedAt": "2026-12-17T10:44:10+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T01:45:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 236181,
+      "source": "dc",
+      "externalId": "6785861",
+      "title": "32-34기 역대 갤주",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785861&page=1",
+      "postedLabel": "10:44",
+      "postedAt": "2026-12-17T10:44:23+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T01:45:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 236182,
+      "source": "dc",
+      "externalId": "6785863",
+      "title": "근데 나솔 왜 나오냐는데 꽤 괜찮지 않냐?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785863&page=1",
+      "postedLabel": "10:45",
+      "postedAt": "2026-12-17T10:45:08+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T01:45:24+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2732684,7 +2732761,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T10:42:05+09:00"
+      "slowAt": "2026-12-17T10:45:11+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2770852,6 +2770929,7 @@
         "6785694",
         "6785699",
         "6785701",
+        "6785703",
         "6785706",
         "6785713",
         "6785721",
@@ -2770872,7 +2770950,8 @@
         "6785825",
         "6785840",
         "6785843",
-        "6785854"
+        "6785854",
+        "6785858"
       ]
     },
     "blind": {
