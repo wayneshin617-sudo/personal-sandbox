@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T17:37:44+00:00",
+  "updatedAt": "2026-12-17T17:41:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2835151,6 +2835151,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T17:37:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241505,
+      "source": "dc",
+      "externalId": "cmt-11123950",
+      "title": "맹해보이고 푼수떼기같아서..애같은 느낌",
+      "excerpt": "장미는 행동이 좀 성인여성 같지가 않네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790463&page=5#cmt_11123950",
+      "postedLabel": "12.18 01:49:23",
+      "postedAt": "2026-12-18T01:49:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T17:41:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 241506,
+      "source": "dc",
+      "externalId": "cmt-11124027",
+      "title": "너보단 나을듯",
+      "excerpt": "5정수 앞머리 에러네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.167",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790718&page=1#cmt_11124027",
+      "postedLabel": "12.18 02:39:16",
+      "postedAt": "2026-12-18T02:39:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T17:41:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 241507,
+      "source": "dc",
+      "externalId": "6790721",
+      "title": "이야기영수는 사업하던거 다 정리한거임?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790721&page=1",
+      "postedLabel": "02:40",
+      "postedAt": "2026-12-18T02:40:01+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T17:41:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 241508,
+      "source": "dc",
+      "externalId": "6790722",
+      "title": "장미는 돈주고 섭외한거네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "182.161",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790722&page=1",
+      "postedLabel": "02:40",
+      "postedAt": "2026-12-18T02:40:09+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T17:41:06+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2835336,7 +2835414,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T02:37:25+09:00"
+      "slowAt": "2026-12-18T02:40:52+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2874451,6 +2874529,7 @@
         "6790454",
         "6790456",
         "6790461",
+        "6790463",
         "6790464",
         "6790468",
         "6790475",
@@ -2874500,7 +2874579,9 @@
         "6790642",
         "6790644",
         "6790650",
+        "6790651",
         "6790653",
+        "6790654",
         "6790656",
         "6790659",
         "6790660",
@@ -2874522,6 +2874603,7 @@
         "6790705",
         "6790711",
         "6790715",
+        "6790718",
         "6790719"
       ]
     },
