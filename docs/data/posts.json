@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T15:24:57+00:00",
+  "updatedAt": "2026-12-17T15:26:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2829440,6 +2829440,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T15:24:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241211,
+      "source": "dc",
+      "externalId": "cmt-11123748",
+      "title": "노잼에 쫌생이라",
+      "excerpt": "세무사상철은 인기많을거같은데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790411&page=1#cmt_11123748",
+      "postedLabel": "12.18 00:24:56",
+      "postedAt": "2026-12-18T00:24:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T15:26:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 241212,
+      "source": "dc",
+      "externalId": "cmt-11123749",
+      "title": "짤 ㅁㅊ ㅋㅋ",
+      "excerpt": "이럴거면 맹기상이는",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790412&page=1#cmt_11123749",
+      "postedLabel": "12.18 00:25:04",
+      "postedAt": "2026-12-18T00:25:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T15:26:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 241213,
+      "source": "dc",
+      "externalId": "6790418",
+      "title": "노괴들한테 나이 노산 공격은 진짜 엄청난 타격인가보네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790418&page=1",
+      "postedLabel": "00:25",
+      "postedAt": "2026-12-18T00:25:56+09:00",
+      "views": 2,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T15:26:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2829625,7 +2829684,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T00:23:25+09:00"
+      "slowAt": "2026-12-18T00:26:03+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2868707,7 +2868766,9 @@
         "6790394",
         "6790396",
         "6790400",
-        "6790407"
+        "6790407",
+        "6790411",
+        "6790412"
       ]
     },
     "blind": {
