@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T22:38:10+00:00",
+  "updatedAt": "2026-12-17T22:39:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2839539,6 +2839539,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T22:38:10+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241729,
+      "source": "dc",
+      "externalId": "6790871",
+      "title": "34현숙이 퀸이긴 해",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790871&page=1",
+      "postedLabel": "07:38",
+      "postedAt": "2026-12-18T07:38:36+09:00",
+      "views": 2,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T22:39:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 241730,
+      "source": "dc",
+      "externalId": "6790872",
+      "title": "어제 명장면은 이거지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.162",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790872&page=1",
+      "postedLabel": "07:38",
+      "postedAt": "2026-12-18T07:38:47+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T22:39:22+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2878983,7 +2879021,8 @@
         "6790857",
         "6790859",
         "6790860",
-        "6790861"
+        "6790861",
+        "6790870"
       ]
     },
     "blind": {
