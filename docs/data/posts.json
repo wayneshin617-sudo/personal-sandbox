@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T11:44:46+00:00",
+  "updatedAt": "2026-12-17T11:46:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2777180,6 +2777180,63 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T11:44:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 238478,
+      "source": "dc",
+      "externalId": "6787556",
+      "title": "영식 말 너무 많은데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "101.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787556&page=1",
+      "postedLabel": "20:45",
+      "postedAt": "2026-12-17T20:45:02+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T11:46:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 238479,
+      "source": "dc",
+      "externalId": "6787557",
+      "title": "기하학으로 완성된 옥팔계 미모",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "37.19",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787557&page=1",
+      "postedLabel": "20:45",
+      "postedAt": "2026-12-17T20:45:09+09:00",
+      "views": 14,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T11:46:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 238480,
+      "source": "dc",
+      "externalId": "6787558",
+      "title": "나는 저번달에 차 팔아버렸다 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787558&page=1",
+      "postedLabel": "20:45",
+      "postedAt": "2026-12-17T20:45:35+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T11:46:12+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2777292,7 +2777349,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-17T20:43:16+09:00"
+      "slowAt": "2026-12-17T20:45:59+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2816162,7 +2816219,8 @@
         "6787521",
         "6787527",
         "6787529",
-        "6787546"
+        "6787546",
+        "6787554"
       ]
     },
     "blind": {
