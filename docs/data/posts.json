@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T16:37:59+00:00",
+  "updatedAt": "2026-12-17T16:39:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2833479,6 +2833479,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T16:37:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241419,
+      "source": "dc",
+      "externalId": "6790645",
+      "title": "동남아 닮은 애들만 빠는 노괴 응우옌임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790645&page=1",
+      "postedLabel": "01:37",
+      "postedAt": "2026-12-18T01:37:53+09:00",
+      "views": 10,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T16:39:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 241420,
+      "source": "dc",
+      "externalId": "cmt-11123921",
+      "title": "네가 불지르고 다녔어?",
+      "excerpt": "나 클럽 한참 다닐때",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "115.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790644&page=1#cmt_11123921",
+      "postedLabel": "12.18 01:37:53",
+      "postedAt": "2026-12-18T01:37:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T16:39:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 241421,
+      "source": "dc",
+      "externalId": "6790646",
+      "title": "솔까 뽀뽀녀 색기 있긴 함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790646&page=1",
+      "postedLabel": "01:39",
+      "postedAt": "2026-12-18T01:39:10+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T16:39:40+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2833591,7 +2833649,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-18T01:35:51+09:00"
+      "slowAt": "2026-12-18T01:39:26+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2872816,7 +2872874,8 @@
         "6790615",
         "6790630",
         "6790632",
-        "6790633"
+        "6790633",
+        "6790644"
       ]
     },
     "blind": {
