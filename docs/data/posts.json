@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T00:32:20+00:00",
+  "updatedAt": "2026-12-17T00:34:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2728623,6 +2728623,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T00:32:20+00:00",
       "isSeed": false
+    },
+    {
+      "id": 235978,
+      "source": "qoo",
+      "externalId": "4438070559",
+      "title": "34기 영호 그리워....",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4438070559",
+      "postedLabel": "09:32",
+      "postedAt": "2026-12-17T09:32:00+09:00",
+      "views": 9,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T00:34:18+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235979,
+      "source": "dc",
+      "externalId": "6785682",
+      "title": "엔비디아 마곡R&D가 입주하면 마곡엠밸리 부동산이 오를까?",
+      "excerpt": "",
+      "author": "mart",
+      "company": "",
+      "ip": "39.125",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785682&page=1",
+      "postedLabel": "09:33",
+      "postedAt": "2026-12-17T09:33:58+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T00:34:18+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2728735,7 +2728773,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-17T09:30:00+09:00"
+      "slowAt": "2026-12-17T09:34:07+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2766955,7 +2766993,8 @@
         "6785650",
         "6785662",
         "6785665",
-        "6785676"
+        "6785676",
+        "6785681"
       ]
     },
     "blind": {
@@ -2791323,7 +2791362,8 @@
         "4438032938",
         "4438038864",
         "4438054240",
-        "4438055405"
+        "4438055405",
+        "4438070559"
       ]
     },
     "keep": "v2",
