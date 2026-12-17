@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T23:07:07+00:00",
+  "updatedAt": "2026-12-17T23:08:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2840028,6 +2840028,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T23:07:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241754,
+      "source": "dc",
+      "externalId": "cmt-11124313",
+      "title": "남자 저거 뭐하는거냐?",
+      "excerpt": "아무리봐도 정상은 아니야",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.244",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790854&page=1#cmt_11124313",
+      "postedLabel": "12.18 07:19:34",
+      "postedAt": "2026-12-18T07:19:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T23:08:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 241755,
+      "source": "dc",
+      "externalId": "6790887",
+      "title": "연애 경험 있던 여자랑 결혼 하는 남자들은 비위가 좋네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790887&page=1",
+      "postedLabel": "08:07",
+      "postedAt": "2026-12-18T08:07:01+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T23:08:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2879475,6 +2879514,7 @@
         "6790848",
         "6790849",
         "6790853",
+        "6790854",
         "6790857",
         "6790859",
         "6790860",
