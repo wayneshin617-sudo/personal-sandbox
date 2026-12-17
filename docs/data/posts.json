@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T07:17:07+00:00",
+  "updatedAt": "2026-12-17T07:18:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2760018,6 +2760018,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T07:17:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 237593,
+      "source": "dc",
+      "externalId": "cmt-11121801",
+      "title": "ㅋㅋㅋㅋ 걍그렇다고 사람이 장단점 뭐다있는거지 - dc App",
+      "excerpt": "초난강 광수가 제일 보기좋네",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786667&page=3#cmt_11121801",
+      "postedLabel": "12.17 15:22:02",
+      "postedAt": "2026-12-17T15:22:02+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T07:18:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 237594,
+      "source": "dc",
+      "externalId": "6786827",
+      "title": "맹기상 얘랑 나오면",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786827&page=1",
+      "postedLabel": "16:17",
+      "postedAt": "2026-12-17T16:17:29+09:00",
+      "views": 20,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T07:18:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 237595,
+      "source": "dc",
+      "externalId": "cmt-11122043",
+      "title": "그런 사람 인스타까지 찾아다니며 스트레스 받노ㅋㅋ",
+      "excerpt": "니들 톡파원 지 혼자 신행 다니던 미친년 기억나냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786824&page=1#cmt_11122043",
+      "postedLabel": "12.17 16:18:16",
+      "postedAt": "2026-12-17T16:18:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T07:18:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2760203,7 +2760262,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T16:15:14+09:00"
+      "slowAt": "2026-12-17T16:18:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2798755,7 +2798814,8 @@
         "6786809",
         "6786812",
         "6786815",
-        "6786818"
+        "6786818",
+        "6786824"
       ]
     },
     "blind": {
