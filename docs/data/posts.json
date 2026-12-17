@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T12:36:35+00:00",
+  "updatedAt": "2026-12-17T12:38:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2780492,6 +2780492,83 @@
       "firstSeenAt": "2026-12-17T12:36:35+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 238649,
+      "source": "dc",
+      "externalId": "6787697",
+      "title": "솔직히 34영철 이거 욕먹은거 억울하지 않음?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.52",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787697&page=1",
+      "postedLabel": "21:36",
+      "postedAt": "2026-12-17T21:36:54+09:00",
+      "views": 36,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T12:38:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 238650,
+      "source": "dc",
+      "externalId": "6787699",
+      "title": "광수 예전에 여캠이랑 술데 서래마을에서 했는데 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.254",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787699&page=1",
+      "postedLabel": "21:37",
+      "postedAt": "2026-12-17T21:37:49+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T12:38:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 238651,
+      "source": "dc",
+      "externalId": "6787700",
+      "title": "영철아 잘안풀리면 영자에게 가자",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787700&page=1",
+      "postedLabel": "21:38",
+      "postedAt": "2026-12-17T21:38:03+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T12:38:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 238652,
+      "source": "dc",
+      "externalId": "cmt-11123061",
+      "title": "ㅋㅋㅋㅋ",
+      "excerpt": "34영철이 면직한 부여군 9급 공무원은 65점이면 합격임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787693&page=1#cmt_11123061",
+      "postedLabel": "12.17 21:38:06",
+      "postedAt": "2026-12-17T21:38:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T12:38:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2780677,7 +2780754,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T21:34:34+09:00"
+      "slowAt": "2026-12-17T21:38:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2819518,6 +2819595,7 @@
         "6787678",
         "6787685",
         "6787686",
+        "6787693",
         "6787695"
       ]
     },
