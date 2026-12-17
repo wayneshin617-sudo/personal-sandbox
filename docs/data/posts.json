@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T19:45:12+00:00",
+  "updatedAt": "2026-12-17T19:46:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2837289,6 +2837289,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T19:45:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241614,
+      "source": "dc",
+      "externalId": "6790797",
+      "title": "이번 정숙보니깐 ㄹㅇ나이가 깡패다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.238",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790797&page=1",
+      "postedLabel": "04:45",
+      "postedAt": "2026-12-18T04:45:14+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T19:46:49+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 241615,
+      "source": "dc",
+      "externalId": "cmt-11124127",
+      "title": "6, 27은 난쟁이자나",
+      "excerpt": "역대 나는솔로 여출 중 핱시이상급 목록",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790796&page=1#cmt_11124127",
+      "postedLabel": "12.18 04:45:54",
+      "postedAt": "2026-12-18T04:45:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T19:46:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2837401,7 +2837440,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-18T04:43:24+09:00"
+      "slowAt": "2026-12-18T04:46:35+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2876698,7 +2876737,8 @@
         "6790773",
         "6790776",
         "6790778",
-        "6790786"
+        "6790786",
+        "6790796"
       ]
     },
     "blind": {
