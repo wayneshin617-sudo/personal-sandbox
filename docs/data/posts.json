@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T05:42:42+00:00",
+  "updatedAt": "2026-12-17T05:43:57+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2752048,6 +2752048,105 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T05:42:42+00:00",
       "isSeed": false
+    },
+    {
+      "id": 237184,
+      "source": "dc",
+      "externalId": "cmt-11121438",
+      "title": "똥싸고 덜닦아서 묻은게 보인다고 - dc App",
+      "excerpt": "잘들어라 내 경험담이다",
+      "author": "나겔러",
+      "company": "",
+      "ip": "27.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786400&page=3#cmt_11121438",
+      "postedLabel": "12.17 13:48:40",
+      "postedAt": "2026-12-17T13:48:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T05:43:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 237185,
+      "source": "dc",
+      "externalId": "cmt-11121440",
+      "title": "즉흥적인게 꼭 나쁜건 아님 내면 외면중 어디로 향하는지가 중요한거",
+      "excerpt": "영자는 여행보다 즉흥적인 성격이 더 문제같은데?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.114",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786401&page=3#cmt_11121440",
+      "postedLabel": "12.17 13:48:57",
+      "postedAt": "2026-12-17T13:48:57+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T05:43:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 237186,
+      "source": "dc",
+      "externalId": "cmt-11121448",
+      "title": "결혼상대로는 리스크가 있지",
+      "excerpt": "영자는 여행보다 즉흥적인 성격이 더 문제같은데?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "121.130",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786401&page=3#cmt_11121448",
+      "postedLabel": "12.17 13:51:11",
+      "postedAt": "2026-12-17T13:51:11+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T05:43:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 237187,
+      "source": "dc",
+      "externalId": "6786554",
+      "title": "(질문) 나솔에서 5박6일 안에 스킨쉽 한 사례 있냐?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.52",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786554&page=1",
+      "postedLabel": "14:43",
+      "postedAt": "2026-12-17T14:43:08+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T05:43:57+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 237188,
+      "source": "dc",
+      "externalId": "cmt-11121605",
+      "title": "없음",
+      "excerpt": "궁금한게 여기 악플러들 많잖아",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786538&page=1#cmt_11121605",
+      "postedLabel": "12.17 14:43:24",
+      "postedAt": "2026-12-17T14:43:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T05:43:57+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2752233,7 +2752332,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T14:41:15+09:00"
+      "slowAt": "2026-12-17T14:43:45+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2790648,6 +2790747,7 @@
         "6786397",
         "6786398",
         "6786400",
+        "6786401",
         "6786403",
         "6786404",
         "6786405",
@@ -2790681,6 +2790781,7 @@
         "6786528",
         "6786530",
         "6786531",
+        "6786538",
         "6786545"
       ]
     },
