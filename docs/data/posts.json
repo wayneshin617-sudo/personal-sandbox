@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T05:53:49+00:00",
+  "updatedAt": "2026-12-17T05:55:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2752902,6 +2752902,84 @@
       "firstSeenAt": "2026-12-17T05:53:49+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 237228,
+      "source": "dc",
+      "externalId": "6786587",
+      "title": "34영호가 이번기수 나왔어도 간 봤으려나",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786587&page=1",
+      "postedLabel": "14:53",
+      "postedAt": "2026-12-17T14:53:59+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T05:55:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 237229,
+      "source": "dc",
+      "externalId": "cmt-11121655",
+      "title": "회사 다니면서 인플루언서 노린거잖아 ㅋㅋ",
+      "excerpt": "영자 삼전이라고? 도대체 저 얼굴에 삼전인데 아무리 발목 굵어도",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786584&page=1#cmt_11121655",
+      "postedLabel": "12.17 14:54:25",
+      "postedAt": "2026-12-17T14:54:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T05:55:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 237230,
+      "source": "dc",
+      "externalId": "6786588",
+      "title": "영자때문에미침 진짜역대급인듯",
+      "excerpt": "",
+      "author": "기퉁",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786588&page=1",
+      "postedLabel": "14:54",
+      "postedAt": "2026-12-17T14:54:47+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T05:55:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 237231,
+      "source": "dc",
+      "externalId": "cmt-11121659",
+      "title": "응급구조사니깐 다니다보면 멍들고 할듯 ㅠ",
+      "excerpt": "다리 멍은 왜저렇게드러냈을까",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "169.211",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786586&page=1#cmt_11121659",
+      "postedLabel": "12.17 14:54:47",
+      "postedAt": "2026-12-17T14:54:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T05:55:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2753087,7 +2753165,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T14:52:23+09:00"
+      "slowAt": "2026-12-17T14:55:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2791549,7 +2791627,9 @@
         "6786561",
         "6786570",
         "6786579",
-        "6786580"
+        "6786580",
+        "6786584",
+        "6786586"
       ]
     },
     "blind": {
