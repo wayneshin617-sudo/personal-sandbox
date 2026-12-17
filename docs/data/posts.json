@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T07:08:07+00:00",
+  "updatedAt": "2026-12-17T07:09:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2759574,6 +2759574,102 @@
       "firstSeenAt": "2026-12-17T07:08:07+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 237570,
+      "source": "dc",
+      "externalId": "6786803",
+      "title": "여행 다니는걸로 뭐라고 하는게 아니라 여행에 중독되고 미친애들이 대다수라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786803&page=1",
+      "postedLabel": "16:08",
+      "postedAt": "2026-12-17T16:08:23+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-17T07:09:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 237571,
+      "source": "dc",
+      "externalId": "6786804",
+      "title": "확실히 개독도 이제 끝인가보다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786804&page=1",
+      "postedLabel": "16:08",
+      "postedAt": "2026-12-17T16:08:42+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T07:09:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 237572,
+      "source": "dc",
+      "externalId": "cmt-11122012",
+      "title": "네 다음 노괴녀 ㅋㅋ",
+      "excerpt": "여행 다니는걸로 뭐라고 하는게 아니라 여행에 중독되고 미친애들이 대다수라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786803&page=1#cmt_11122012",
+      "postedLabel": "12.17 16:08:51",
+      "postedAt": "2026-12-17T16:08:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T07:09:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 237573,
+      "source": "dc",
+      "externalId": "6786805",
+      "title": "특이한 나라 세계여행 하는 사람들 있잖아",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786805&page=1",
+      "postedLabel": "16:09",
+      "postedAt": "2026-12-17T16:09:04+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T07:09:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 237574,
+      "source": "dc",
+      "externalId": "6786806",
+      "title": "34 영철이 면직 안했다는 사람들은",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.79",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786806&page=1",
+      "postedLabel": "16:09",
+      "postedAt": "2026-12-17T16:09:09+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T07:09:37+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2759759,7 +2759855,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T16:06:26+09:00"
+      "slowAt": "2026-12-17T16:09:22+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2798302,7 +2798398,8 @@
         "6786786",
         "6786790",
         "6786799",
-        "6786800"
+        "6786800",
+        "6786803"
       ]
     },
     "blind": {
