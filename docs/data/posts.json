@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T04:52:33+00:00",
+  "updatedAt": "2026-12-17T04:54:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2747721,6 +2747721,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T04:52:33+00:00",
       "isSeed": false
+    },
+    {
+      "id": 236962,
+      "source": "dc",
+      "externalId": "cmt-11121239",
+      "title": "요즘은 개잘키우는곳은 저런쇠줄말고 와이어로교체함 저정도면 그냥 밥도사람먹는 짬밥줄듯",
+      "excerpt": "영수는 변리사인거 자랑할거면 개집이나 좋은걸로 사줘라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786235&page=4#cmt_11121239",
+      "postedLabel": "12.17 12:56:51",
+      "postedAt": "2026-12-17T12:56:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T04:54:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 236963,
+      "source": "dc",
+      "externalId": "6786421",
+      "title": "영자는 정면이 안예뻐서",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786421&page=1",
+      "postedLabel": "13:52",
+      "postedAt": "2026-12-17T13:52:31+09:00",
+      "views": 45,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T04:54:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 236964,
+      "source": "dc",
+      "externalId": "cmt-11121458",
+      "title": "그 사람도 본인 만의 기준이 있으니까. 아무나랑 만나서 결혼할수 없잖아?",
+      "excerpt": "근데, 나 궁금한 게 있는데,",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786418&page=1#cmt_11121458",
+      "postedLabel": "12.17 13:53:48",
+      "postedAt": "2026-12-17T13:53:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T04:54:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2747906,7 +2747965,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T13:51:07+09:00"
+      "slowAt": "2026-12-17T13:54:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2786304,7 +2786363,9 @@
         "6786403",
         "6786404",
         "6786405",
-        "6786408"
+        "6786408",
+        "6786418",
+        "6786419"
       ]
     },
     "blind": {
