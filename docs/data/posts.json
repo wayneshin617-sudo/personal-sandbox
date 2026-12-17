@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T23:47:45+00:00",
+  "updatedAt": "2026-12-17T23:49:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2840690,6 +2840690,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T23:47:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241788,
+      "source": "dc",
+      "externalId": "6790928",
+      "title": "잘생긴 남자들은 다 정숙이 좋다는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790928&page=1",
+      "postedLabel": "08:47",
+      "postedAt": "2026-12-18T08:47:50+09:00",
+      "views": 34,
+      "recommends": 4,
+      "comments": 1,
+      "firstSeenAt": "2026-12-17T23:49:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 241789,
+      "source": "dc",
+      "externalId": "6790929",
+      "title": "근데 태권재구 훈훈하게생겼음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "119.192",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790929&page=1",
+      "postedLabel": "08:48",
+      "postedAt": "2026-12-18T08:48:00+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T23:49:21+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 241790,
+      "source": "dc",
+      "externalId": "cmt-11124434",
+      "title": "즙짤때도 이쁘더라",
+      "excerpt": "잘생긴 남자들은 다 정숙이 좋다는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790928&page=1#cmt_11124434",
+      "postedLabel": "12.18 08:48:51",
+      "postedAt": "2026-12-18T08:48:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T23:49:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2840875,7 +2840933,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T08:45:56+09:00"
+      "slowAt": "2026-12-18T08:49:06+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2880158,7 +2880216,8 @@
         "6790906",
         "6790911",
         "6790913",
-        "6790921"
+        "6790921",
+        "6790928"
       ]
     },
     "blind": {
