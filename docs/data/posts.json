@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T04:07:14+00:00",
+  "updatedAt": "2026-12-17T04:08:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2744085,6 +2744085,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T04:07:14+00:00",
       "isSeed": false
+    },
+    {
+      "id": 236776,
+      "source": "qoo",
+      "externalId": "cmt-4438153635",
+      "title": "영호 외모는 모르겠지만 남출은 34기가 낫긴함 ㅎㅎ",
+      "excerpt": "34기 영호 그리워....",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4438070559#4438153635",
+      "postedLabel": "",
+      "postedAt": "2026-12-17T12:08:12+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T04:08:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 236777,
+      "source": "dc",
+      "externalId": "6786294",
+      "title": "외모는 여출들이 아깝긔",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.62",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786294&page=1",
+      "postedLabel": "13:07",
+      "postedAt": "2026-12-17T13:07:32+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T04:08:13+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2744270,7 +2744309,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T13:04:34+09:00"
+      "slowAt": "2026-12-17T13:08:03+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2782607,7 +2782646,8 @@
         "6786282",
         "6786284",
         "6786286",
-        "6786288"
+        "6786288",
+        "6786293"
       ]
     },
     "blind": {
