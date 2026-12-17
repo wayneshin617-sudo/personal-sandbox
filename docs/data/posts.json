@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T13:19:04+00:00",
+  "updatedAt": "2026-12-17T13:20:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2782876,6 +2782876,64 @@
       "firstSeenAt": "2026-12-17T13:19:04+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 238772,
+      "source": "dc",
+      "externalId": "6787792",
+      "title": "노윤서보다 이쁜데?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787792&page=1",
+      "postedLabel": "22:19",
+      "postedAt": "2026-12-17T22:19:03+09:00",
+      "views": 45,
+      "recommends": 1,
+      "comments": 2,
+      "firstSeenAt": "2026-12-17T13:20:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 238773,
+      "source": "dc",
+      "externalId": "cmt-11123224",
+      "title": "당장 본문 사진들 비교해도 윗사람이 너무 이쁜디",
+      "excerpt": "노윤서보다 이쁜데?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.254",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787792&page=1#cmt_11123224",
+      "postedLabel": "12.17 22:19:47",
+      "postedAt": "2026-12-17T22:19:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T13:20:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 238774,
+      "source": "dc",
+      "externalId": "6787795",
+      "title": "뭐야 안정환이 저 트롯프로에",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "14.87",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787795&page=1",
+      "postedLabel": "22:20",
+      "postedAt": "2026-12-17T22:20:07+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T13:20:25+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2782988,7 +2783046,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-17T22:17:31+09:00"
+      "slowAt": "2026-12-17T22:20:08+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2821934,7 +2821992,8 @@
         "6787772",
         "6787778",
         "6787785",
-        "6787788"
+        "6787788",
+        "6787792"
       ]
     },
     "blind": {
