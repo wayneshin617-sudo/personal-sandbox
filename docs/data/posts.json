@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T10:56:25+00:00",
+  "updatedAt": "2026-12-17T10:58:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2774053,6 +2774053,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T10:56:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 238317,
+      "source": "dc",
+      "externalId": "cmt-11122577",
+      "title": "이미지 전혀 다른데",
+      "excerpt": "이번 영숙 걔생각남.. 그 진주인가 어디인가 거기 다 쓸었다던",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.29",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787292&page=3#cmt_11122577",
+      "postedLabel": "12.17 19:03:14",
+      "postedAt": "2026-12-17T19:03:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T10:58:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 238318,
+      "source": "dc",
+      "externalId": "cmt-11122776",
+      "title": "나 순까단이긴한데 니가 제일 중립적인 시선이다 ㅋㅋㅋ",
+      "excerpt": "나솔갤 패턴 나만기괴하냐?",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787414&page=1#cmt_11122776",
+      "postedLabel": "12.17 19:56:45",
+      "postedAt": "2026-12-17T19:56:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T10:58:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 238319,
+      "source": "dc",
+      "externalId": "6787425",
+      "title": "첫인상 선택 질문도 영자보다 정숙이 낫구만",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787425&page=1",
+      "postedLabel": "19:56",
+      "postedAt": "2026-12-17T19:56:47+09:00",
+      "views": 20,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T10:58:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 238320,
+      "source": "dc",
+      "externalId": "6787426",
+      "title": "순자 금융자산 2억 5천밖에 없을걸. 하락장이라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787426&page=1",
+      "postedLabel": "19:57",
+      "postedAt": "2026-12-17T19:57:11+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T10:58:13+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2774238,7 +2774316,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T19:54:26+09:00"
+      "slowAt": "2026-12-17T19:58:00+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2812959,6 +2813037,7 @@
         "6787286",
         "6787290",
         "6787291",
+        "6787292",
         "6787297",
         "6787302",
         "6787305",
@@ -2812995,7 +2813074,8 @@
         "6787407",
         "6787410",
         "6787411",
-        "6787414"
+        "6787414",
+        "6787422"
       ]
     },
     "blind": {
