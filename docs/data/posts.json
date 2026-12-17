@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T08:00:05+00:00",
+  "updatedAt": "2026-12-17T08:02:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2762287,6 +2762287,63 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T08:00:05+00:00",
       "isSeed": false
+    },
+    {
+      "id": 237710,
+      "source": "dc",
+      "externalId": "6786921",
+      "title": "정숙이 젤 이쁘던데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786921&page=1",
+      "postedLabel": "17:00",
+      "postedAt": "2026-12-17T17:00:48+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T08:02:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 237711,
+      "source": "dc",
+      "externalId": "6786922",
+      "title": "여자들이 말하는 글래머는 남자가 볼때는 뚱녀임",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786922&page=1",
+      "postedLabel": "17:00",
+      "postedAt": "2026-12-17T17:00:56+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T08:02:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 237712,
+      "source": "dc",
+      "externalId": "6786923",
+      "title": "1년에 해외여행 5~6번이 가능한거냐????",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "119.192",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786923&page=1",
+      "postedLabel": "17:00",
+      "postedAt": "2026-12-17T17:00:57+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T08:02:04+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2762472,7 +2762529,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T16:57:51+09:00"
+      "slowAt": "2026-12-17T17:01:51+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2801055,7 +2801112,8 @@
         "6786907",
         "6786909",
         "6786914",
-        "6786915"
+        "6786915",
+        "6786924"
       ]
     },
     "blind": {
