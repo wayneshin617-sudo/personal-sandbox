@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T09:16:28+00:00",
+  "updatedAt": "2026-12-17T09:18:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2767815,6 +2767815,83 @@
       "firstSeenAt": "2026-12-17T09:16:28+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 237996,
+      "source": "dc",
+      "externalId": "cmt-11122431",
+      "title": "거지면 못한다 - dc App",
+      "excerpt": "여기 새기들은 고시생 수험생활이 돈 많이 드는지 알아",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.56",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787168&page=1#cmt_11122431",
+      "postedLabel": "12.17 18:16:39",
+      "postedAt": "2026-12-17T18:16:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T09:18:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 237997,
+      "source": "dc",
+      "externalId": "6787172",
+      "title": "여출 그냥그런데? 유대균 김영철이 없을뿐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787172&page=1",
+      "postedLabel": "18:16",
+      "postedAt": "2026-12-17T18:16:46+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T09:18:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 237998,
+      "source": "dc",
+      "externalId": "6787174",
+      "title": "근데 뭐가 그리 두려워서 ㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787174&page=1",
+      "postedLabel": "18:17",
+      "postedAt": "2026-12-17T18:17:11+09:00",
+      "views": 19,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T09:18:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 237999,
+      "source": "dc",
+      "externalId": "6787175",
+      "title": "옥순은 대놓고 사자 직업 좋다 하노 ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787175&page=1",
+      "postedLabel": "18:17",
+      "postedAt": "2026-12-17T18:17:31+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T09:18:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2768000,7 +2768077,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T18:14:40+09:00"
+      "slowAt": "2026-12-17T18:17:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2806653,7 +2806730,8 @@
         "6787153",
         "6787159",
         "6787162",
-        "6787168"
+        "6787168",
+        "6787171"
       ]
     },
     "blind": {
