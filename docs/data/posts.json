@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T17:44:15+00:00",
+  "updatedAt": "2026-12-17T17:47:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2835248,6 +2835248,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T17:44:15+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241510,
+      "source": "dc",
+      "externalId": "6790725",
+      "title": "노괴들은 원래 못생기고 늙은 여출들 무시하거나 나이공격하면 지랄함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790725&page=1",
+      "postedLabel": "02:45",
+      "postedAt": "2026-12-18T02:45:50+09:00",
+      "views": 7,
+      "recommends": 4,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T17:47:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 241511,
+      "source": "dc",
+      "externalId": "cmt-11124040",
+      "title": "몸을 좋아한게 아니라 조곤조곤 다정하게 말하는 말투를 좋아해",
+      "excerpt": "1호, 회계사영수, 34영호(맞나?)같은 몸을 여자들이 좋아해?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790723&page=1#cmt_11124040",
+      "postedLabel": "12.18 02:46:04",
+      "postedAt": "2026-12-18T02:46:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T17:47:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 241512,
+      "source": "dc",
+      "externalId": "6790726",
+      "title": "솔직히 이분 사랑하면 개추",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790726&page=1",
+      "postedLabel": "02:46",
+      "postedAt": "2026-12-18T02:46:32+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T17:47:22+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2835433,7 +2835491,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T02:43:59+09:00"
+      "slowAt": "2026-12-18T02:47:08+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2874624,7 +2874682,9 @@
         "6790711",
         "6790715",
         "6790718",
-        "6790719"
+        "6790719",
+        "6790723",
+        "6790724"
       ]
     },
     "blind": {
