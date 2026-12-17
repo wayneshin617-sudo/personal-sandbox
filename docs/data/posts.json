@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T17:35:36+00:00",
+  "updatedAt": "2026-12-17T17:37:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2835112,6 +2835112,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T17:35:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241503,
+      "source": "blind",
+      "externalId": "cmt-465878629",
+      "title": "그시간에 애기 재워야돼요..",
+      "excerpt": "18일 금요일 Aster 라이언 공연 보러갈사람",
+      "author": "v*****",
+      "company": "휴젤",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/18%EC%9D%BC-%EA%B8%88%EC%9A%94%EC%9D%BC-Aster-%EB%9D%BC%EC%9D%B4%EC%96%B8-%EA%B3%B5%EC%97%B0-%EB%B3%B4%EB%9F%AC%EA%B0%88%EC%82%AC%EB%9E%8C-sqzbq6nt#465878629",
+      "postedLabel": "3분",
+      "postedAt": "2026-12-18T02:34:25+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T17:37:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 241504,
+      "source": "dc",
+      "externalId": "6790720",
+      "title": "쭈잉 나솔 나왔다고 오늘 쭈잉개 나오더라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790720&page=1",
+      "postedLabel": "02:35",
+      "postedAt": "2026-12-18T02:35:41+09:00",
+      "views": 20,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T17:37:44+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2835297,7 +2835336,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T02:33:39+09:00"
+      "slowAt": "2026-12-18T02:37:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2874458,6 +2874497,7 @@
         "6790632",
         "6790633",
         "6790637",
+        "6790642",
         "6790644",
         "6790650",
         "6790653",
@@ -2874480,7 +2874520,9 @@
         "6790702",
         "6790704",
         "6790705",
-        "6790711"
+        "6790711",
+        "6790715",
+        "6790719"
       ]
     },
     "blind": {
