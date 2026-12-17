@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T15:58:53+00:00",
+  "updatedAt": "2026-12-17T16:00:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2831389,6 +2831389,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T15:58:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241311,
+      "source": "dc",
+      "externalId": "cmt-11123691",
+      "title": "링컨 차 겁나 별론데",
+      "excerpt": "장미 아빠가 링컨 타니고 다닐정도면 금수저는 맞음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790284&page=5#cmt_11123691",
+      "postedLabel": "12.18 00:06:12",
+      "postedAt": "2026-12-18T00:06:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T16:00:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 241312,
+      "source": "dc",
+      "externalId": "6790521",
+      "title": "흙철이 대가리 왜케 소두냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790521&page=1",
+      "postedLabel": "00:58",
+      "postedAt": "2026-12-18T00:58:43+09:00",
+      "views": 32,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T16:00:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 241313,
+      "source": "dc",
+      "externalId": "cmt-11123834",
+      "title": "방송에서 180 넘는다고 했잖아 ㅂㅅ아",
+      "excerpt": "34 영철 비율 뭐냐…",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "122.45",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790519&page=1#cmt_11123834",
+      "postedLabel": "12.18 00:58:46",
+      "postedAt": "2026-12-18T00:58:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T16:00:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 241314,
+      "source": "dc",
+      "externalId": "6790523",
+      "title": "여자들 키가 너무 작은데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "175.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790523&page=1",
+      "postedLabel": "00:59",
+      "postedAt": "2026-12-18T00:59:20+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T16:00:40+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2831574,7 +2831652,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T00:56:53+09:00"
+      "slowAt": "2026-12-18T01:00:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2870630,6 +2870708,7 @@
         "6790273",
         "6790276",
         "6790284",
+        "6790289",
         "6790290",
         "6790302",
         "6790304",
@@ -2870693,7 +2870772,8 @@
         "6790506",
         "6790510",
         "6790513",
-        "6790518"
+        "6790518",
+        "6790519"
       ]
     },
     "blind": {
