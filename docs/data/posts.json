@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T04:43:59+00:00",
+  "updatedAt": "2026-12-17T04:45:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2747074,6 +2747074,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T04:43:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 236929,
+      "source": "dc",
+      "externalId": "cmt-11121420",
+      "title": "김사랑은 몰라도 영자 만나면 인생 쫑나는거임",
+      "excerpt": "가.능.",
+      "author": "송해나",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786398&page=1#cmt_11121420",
+      "postedLabel": "12.17 13:44:35",
+      "postedAt": "2026-12-17T13:44:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T04:45:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 236930,
+      "source": "dc",
+      "externalId": "cmt-11121422",
+      "title": "오히려 좋은데",
+      "excerpt": "잘들어라 내 경험담이다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786400&page=1#cmt_11121422",
+      "postedLabel": "12.17 13:44:49",
+      "postedAt": "2026-12-17T13:44:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T04:45:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2747259,7 +2747299,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T13:42:32+09:00"
+      "slowAt": "2026-12-17T13:45:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2785641,7 +2785681,8 @@
         "6786388",
         "6786389",
         "6786397",
-        "6786398"
+        "6786398",
+        "6786400"
       ]
     },
     "blind": {
