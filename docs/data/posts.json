@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T17:28:32+00:00",
+  "updatedAt": "2026-12-17T17:30:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2835015,6 +2835015,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T17:28:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241498,
+      "source": "dc",
+      "externalId": "cmt-11123925",
+      "title": "랄랄",
+      "excerpt": "남규홍이 제대로 미칠 때가 있는데 그 때 옥순이 이상해짐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "112.158",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790620&page=2#cmt_11123925",
+      "postedLabel": "12.18 01:40:54",
+      "postedAt": "2026-12-18T01:40:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T17:30:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 241499,
+      "source": "dc",
+      "externalId": "cmt-11124016",
+      "title": "영숙 가능 - dc App",
+      "excerpt": "나솔 나가면 옥순 가능함?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790711&page=1#cmt_11124016",
+      "postedLabel": "12.18 02:28:23",
+      "postedAt": "2026-12-18T02:28:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T17:30:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2835200,7 +2835240,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T02:26:36+09:00"
+      "slowAt": "2026-12-18T02:30:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2874356,6 +2874396,7 @@
         "6790607",
         "6790612",
         "6790615",
+        "6790620",
         "6790630",
         "6790632",
         "6790633",
@@ -2874380,7 +2874421,8 @@
         "6790699",
         "6790702",
         "6790704",
-        "6790705"
+        "6790705",
+        "6790711"
       ]
     },
     "blind": {
