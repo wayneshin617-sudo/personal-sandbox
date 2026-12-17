@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T00:24:12+00:00",
+  "updatedAt": "2026-12-17T00:26:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2728296,6 +2728296,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T00:24:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 235961,
+      "source": "dc",
+      "externalId": "6785662",
+      "title": "원래 초반에는 스펙 비공개 아니냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.219",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785662&page=1",
+      "postedLabel": "09:24",
+      "postedAt": "2026-12-17T09:24:45+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-17T00:26:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235962,
+      "source": "dc",
+      "externalId": "6785663",
+      "title": "정숙이 경도모임에서 여왕벌 했을듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785663&page=1",
+      "postedLabel": "09:25",
+      "postedAt": "2026-12-17T09:25:07+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T00:26:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235963,
+      "source": "dc",
+      "externalId": "cmt-11120544",
+      "title": "일부는 항상 공개함 다까지않을뿐",
+      "excerpt": "원래 초반에는 스펙 비공개 아니냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785662&page=1#cmt_11120544",
+      "postedLabel": "12.17 09:25:40",
+      "postedAt": "2026-12-17T09:25:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T00:26:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2728408,7 +2728466,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-17T09:22:19+09:00"
+      "slowAt": "2026-12-17T09:25:58+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2766625,7 +2766683,8 @@
         "6785641",
         "6785646",
         "6785649",
-        "6785650"
+        "6785650",
+        "6785662"
       ]
     },
     "blind": {
