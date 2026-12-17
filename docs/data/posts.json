@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T02:42:44+00:00",
+  "updatedAt": "2026-12-17T02:44:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2736476,6 +2736476,123 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T02:42:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 236384,
+      "source": "dc",
+      "externalId": "6786005",
+      "title": "내스타일은 영숙이네",
+      "excerpt": "",
+      "author": "기태",
+      "company": "",
+      "ip": "121.150",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786005&page=1",
+      "postedLabel": "11:42",
+      "postedAt": "2026-12-17T11:42:56+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T02:44:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 236385,
+      "source": "dc",
+      "externalId": "6786006",
+      "title": "변리사면 좋은데 9수가 마음에 걸리는구나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786006&page=1",
+      "postedLabel": "11:42",
+      "postedAt": "2026-12-17T11:42:58+09:00",
+      "views": 14,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T02:44:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 236386,
+      "source": "dc",
+      "externalId": "6786007",
+      "title": "데프콘도 해외여행은 바로 거르네 ㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786007&page=1",
+      "postedLabel": "11:43",
+      "postedAt": "2026-12-17T11:43:05+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T02:44:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 236387,
+      "source": "dc",
+      "externalId": "cmt-11120974",
+      "title": "9년동안 팠는데 ㄹㅇ 운이 없긴함 하필 ai시대에 사라질 0순위직장",
+      "excerpt": "변리사 ai한테 2년내로 따잇이잖아",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786004&page=1#cmt_11120974",
+      "postedLabel": "12.17 11:43:11",
+      "postedAt": "2026-12-17T11:43:11+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T02:44:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 236388,
+      "source": "dc",
+      "externalId": "cmt-11120975",
+      "title": "주식도 직업도 사람도 저점매수를 잘해야지 고점에 잘못타면 평생 물리는거야",
+      "excerpt": "변리사 ai한테 2년내로 따잇이잖아",
+      "author": "나갤러",
+      "company": "",
+      "ip": "222.237",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786004&page=1#cmt_11120975",
+      "postedLabel": "12.17 11:43:41",
+      "postedAt": "2026-12-17T11:43:41+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T02:44:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 236389,
+      "source": "dc",
+      "externalId": "cmt-11120977",
+      "title": "안 먹히는 직장이 어딨노 결국 갖고 있는 금융자산이 그 사람을 결정함",
+      "excerpt": "변리사 ai한테 2년내로 따잇이잖아",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786004&page=1#cmt_11120977",
+      "postedLabel": "12.17 11:44:03",
+      "postedAt": "2026-12-17T11:44:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T02:44:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2736661,7 +2736778,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T11:40:54+09:00"
+      "slowAt": "2026-12-17T11:44:01+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2774904,7 +2775021,8 @@
         "6785983",
         "6785984",
         "6785991",
-        "6785993"
+        "6785993",
+        "6786004"
       ]
     },
     "blind": {
