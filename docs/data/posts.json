@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T06:06:44+00:00",
+  "updatedAt": "2026-12-17T06:07:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2753833,6 +2753833,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T06:06:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 237276,
+      "source": "dc",
+      "externalId": "6786626",
+      "title": "영식이 핀트는 개독이 문제가아니라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786626&page=1",
+      "postedLabel": "15:07",
+      "postedAt": "2026-12-17T15:07:16+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T06:07:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 237277,
+      "source": "dc",
+      "externalId": "6786627",
+      "title": "근육아재 직업 뭔데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786627&page=1",
+      "postedLabel": "15:07",
+      "postedAt": "2026-12-17T15:07:27+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-17T06:07:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 237278,
+      "source": "dc",
+      "externalId": "cmt-11121713",
+      "title": "네이버 개발자 - dc App",
+      "excerpt": "근육아재 직업 뭔데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786627&page=1#cmt_11121713",
+      "postedLabel": "12.17 15:07:50",
+      "postedAt": "2026-12-17T15:07:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T06:07:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2754018,7 +2754076,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T15:05:16+09:00"
+      "slowAt": "2026-12-17T15:07:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2792498,7 +2792556,8 @@
         "6786607",
         "6786613",
         "6786621",
-        "6786623"
+        "6786623",
+        "6786627"
       ]
     },
     "blind": {
