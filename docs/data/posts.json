@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T10:01:56+00:00",
+  "updatedAt": "2026-12-17T10:04:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2770942,6 +2770942,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T10:01:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 238157,
+      "source": "dc",
+      "externalId": "6787302",
+      "title": "아니 진짜 억까아니고 진짜 개씨발",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.37",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787302&page=1",
+      "postedLabel": "19:03",
+      "postedAt": "2026-12-17T19:03:53+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-17T10:04:26+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2771127,7 +2771146,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T19:01:41+09:00"
+      "slowAt": "2026-12-17T19:04:13+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2809825,7 +2809844,8 @@
         "6787286",
         "6787290",
         "6787291",
-        "6787297"
+        "6787297",
+        "6787302"
       ]
     },
     "blind": {
