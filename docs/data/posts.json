@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T01:56:47+00:00",
+  "updatedAt": "2026-12-17T01:58:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2733346,6 +2733346,82 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T01:56:47+00:00",
       "isSeed": false
+    },
+    {
+      "id": 236223,
+      "source": "dc",
+      "externalId": "6785903",
+      "title": "영자 왤케 귀엽냐",
+      "excerpt": "",
+      "author": "나솔",
+      "company": "",
+      "ip": "14.35",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785903&page=1",
+      "postedLabel": "10:56",
+      "postedAt": "2026-12-17T10:56:55+09:00",
+      "views": 40,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T01:58:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 236224,
+      "source": "dc",
+      "externalId": "6785904",
+      "title": "연애기간 2개월 6개월 cc2번 이런거 여출만 나온거보면모름",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785904&page=1",
+      "postedLabel": "10:56",
+      "postedAt": "2026-12-17T10:56:56+09:00",
+      "views": 17,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T01:58:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 236225,
+      "source": "dc",
+      "externalId": "6785905",
+      "title": "광수 미안한데 웃는얼굴이 JMS존똑임",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785905&page=1",
+      "postedLabel": "10:57",
+      "postedAt": "2026-12-17T10:57:48+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T01:58:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 236226,
+      "source": "qoo",
+      "externalId": "4438116891",
+      "title": "배우지망생이든 배우 겹업이든 나솔에는 별루다",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4438116891",
+      "postedLabel": "10:58",
+      "postedAt": "2026-12-17T10:58:00+09:00",
+      "views": 3,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T01:58:44+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2733531,7 +2733607,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T10:54:35+09:00"
+      "slowAt": "2026-12-17T10:58:34+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2771731,7 +2771807,8 @@
         "6785871",
         "6785884",
         "6785888",
-        "6785894"
+        "6785894",
+        "6785899"
       ]
     },
     "blind": {
@@ -2796133,7 +2796210,8 @@
         "4438070559",
         "4438074128",
         "4438075350",
-        "4438087657"
+        "4438087657",
+        "4438116891"
       ]
     },
     "keep": "v2",
