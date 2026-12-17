@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T13:20:25+00:00",
+  "updatedAt": "2026-12-17T13:21:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2782934,6 +2782934,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T13:20:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 238775,
+      "source": "dc",
+      "externalId": "cmt-11123010",
+      "title": "아 그거엿노 ㄷㄷㄷ",
+      "excerpt": "왜 끼순이 게이가 나솔에 나온거임????",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "123.215",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787651&page=3#cmt_11123010",
+      "postedLabel": "12.17 21:24:02",
+      "postedAt": "2026-12-17T21:24:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T13:21:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 238776,
+      "source": "qoo",
+      "externalId": "4438547041",
+      "title": "빌런 많을것같아서 설레",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4438547041",
+      "postedLabel": "22:21",
+      "postedAt": "2026-12-17T22:20:59+09:00",
+      "views": 6,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T13:21:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 238777,
+      "source": "dc",
+      "externalId": "6787796",
+      "title": "시골 공무원이 뭐가 아까워",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6787796&page=1",
+      "postedLabel": "22:21",
+      "postedAt": "2026-12-17T22:21:00+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T13:21:41+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2783119,7 +2783177,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T22:18:49+09:00"
+      "slowAt": "2026-12-17T22:21:30+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2821964,6 +2822022,7 @@
         "6787640",
         "6787649",
         "6787650",
+        "6787651",
         "6787657",
         "6787661",
         "6787669",
@@ -2821993,7 +2822052,8 @@
         "6787778",
         "6787785",
         "6787788",
-        "6787792"
+        "6787792",
+        "6787794"
       ]
     },
     "blind": {
@@ -2846566,7 +2846626,9 @@
         "4438471913",
         "4438478225",
         "4438538405",
-        "4438540125"
+        "4438540125",
+        "4438547041",
+        "4438547188"
       ]
     },
     "keep": "v2",
