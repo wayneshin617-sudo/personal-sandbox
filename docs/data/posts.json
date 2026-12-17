@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T03:06:55+00:00",
+  "updatedAt": "2026-12-17T03:08:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2738146,6 +2738146,122 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T03:06:55+00:00",
       "isSeed": false
+    },
+    {
+      "id": 236470,
+      "source": "dc",
+      "externalId": "6786066",
+      "title": "끼순이 보고가라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.245",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786066&page=1",
+      "postedLabel": "12:06",
+      "postedAt": "2026-12-17T12:06:45+09:00",
+      "views": 39,
+      "recommends": 1,
+      "comments": 2,
+      "firstSeenAt": "2026-12-17T03:08:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 236471,
+      "source": "qoo",
+      "externalId": "4438153177",
+      "title": "남출들 괜찮게 생긴편인데 호감상은 없는듯...",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4438153177",
+      "postedLabel": "12:07",
+      "postedAt": "2026-12-17T12:07:00+09:00",
+      "views": 6,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T03:08:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 236472,
+      "source": "dc",
+      "externalId": "cmt-11121062",
+      "title": "그쪽 느낌이네",
+      "excerpt": "끼순이 보고가라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786066&page=1#cmt_11121062",
+      "postedLabel": "12.17 12:07:17",
+      "postedAt": "2026-12-17T12:07:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T03:08:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 236473,
+      "source": "dc",
+      "externalId": "6786067",
+      "title": "영자 다현닮았긴함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786067&page=1",
+      "postedLabel": "12:07",
+      "postedAt": "2026-12-17T12:07:23+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T03:08:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 236474,
+      "source": "dc",
+      "externalId": "6786068",
+      "title": "영자 질문하고 울먹인것도 연기하거네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786068&page=1",
+      "postedLabel": "12:07",
+      "postedAt": "2026-12-17T12:07:25+09:00",
+      "views": 14,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T03:08:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 236475,
+      "source": "dc",
+      "externalId": "cmt-11121065",
+      "title": "너무 조아",
+      "excerpt": "끼순이 보고가라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786066&page=1#cmt_11121065",
+      "postedLabel": "12.17 12:07:34",
+      "postedAt": "2026-12-17T12:07:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T03:08:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2738331,7 +2738447,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T12:05:08+09:00"
+      "slowAt": "2026-12-17T12:08:13+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2776602,7 +2776718,8 @@
         "6786047",
         "6786053",
         "6786061",
-        "6786063"
+        "6786063",
+        "6786066"
       ]
     },
     "blind": {
@@ -2801020,7 +2801137,8 @@
         "4438075350",
         "4438087657",
         "4438116891",
-        "4438119767"
+        "4438119767",
+        "4438153177"
       ]
     },
     "keep": "v2",
