@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T00:00:31+00:00",
+  "updatedAt": "2026-12-17T00:02:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2727287,6 +2727287,83 @@
       "firstSeenAt": "2026-12-17T00:00:31+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 235909,
+      "source": "dc",
+      "externalId": "6785616",
+      "title": "상철이가 뭐가 잘생겼냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.217",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785616&page=1",
+      "postedLabel": "09:01",
+      "postedAt": "2026-12-17T09:01:09+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-17T00:02:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235910,
+      "source": "dc",
+      "externalId": "6785617",
+      "title": "와꾸로는 영자깔 이유가 없음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785617&page=1",
+      "postedLabel": "09:01",
+      "postedAt": "2026-12-17T09:01:18+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T00:02:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235911,
+      "source": "dc",
+      "externalId": "6785618",
+      "title": "대놓고 인플루언서 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.240",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785618&page=1",
+      "postedLabel": "09:01",
+      "postedAt": "2026-12-17T09:01:23+09:00",
+      "views": 18,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T00:02:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 235912,
+      "source": "dc",
+      "externalId": "cmt-11120498",
+      "title": "잘생긴건 팩트지",
+      "excerpt": "상철이가 뭐가 잘생겼냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.172",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6785616&page=1#cmt_11120498",
+      "postedLabel": "12.17 09:01:48",
+      "postedAt": "2026-12-17T09:01:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T00:02:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2727472,7 +2727549,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T08:58:33+09:00"
+      "slowAt": "2026-12-17T09:01:52+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2765587,6 +2765664,7 @@
         "6785492",
         "6785494",
         "6785500",
+        "6785501",
         "6785504",
         "6785505",
         "6785506",
@@ -2765605,7 +2765683,8 @@
         "6785583",
         "6785586",
         "6785594",
-        "6785610"
+        "6785610",
+        "6785616"
       ]
     },
     "blind": {
