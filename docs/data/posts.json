@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T16:49:59+00:00",
+  "updatedAt": "2026-12-17T16:51:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2833827,6 +2833827,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T16:49:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241437,
+      "source": "dc",
+      "externalId": "cmt-11123953",
+      "title": "35기보고와라 임마",
+      "excerpt": "34현숙이 예쁘긴함",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "115.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790668&page=1#cmt_11123953",
+      "postedLabel": "12.18 01:50:43",
+      "postedAt": "2026-12-18T01:50:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T16:51:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 241438,
+      "source": "dc",
+      "externalId": "cmt-11123954",
+      "title": "현실을 사는 사람들은 잘만 하고 잘들 사니까 걱정말아라 너 커뮤말 믿으며 사는 거 아니지?",
+      "excerpt": "진지하게 남자 178cm 9급 공무원 36살이면 연애 결혼 불가임?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "115.143",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790666&page=1#cmt_11123954",
+      "postedLabel": "12.18 01:51:27",
+      "postedAt": "2026-12-18T01:51:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T16:51:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 241439,
+      "source": "dc",
+      "externalId": "cmt-11123955",
+      "title": "가능",
+      "excerpt": "진지하게 남자 178cm 9급 공무원 36살이면 연애 결혼 불가임?",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790666&page=1#cmt_11123955",
+      "postedLabel": "12.18 01:51:35",
+      "postedAt": "2026-12-18T01:51:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T16:51:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2834012,7 +2834072,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T01:48:04+09:00"
+      "slowAt": "2026-12-18T01:51:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2873175,7 +2873235,8 @@
         "6790660",
         "6790663",
         "6790666",
-        "6790667"
+        "6790667",
+        "6790668"
       ]
     },
     "blind": {
