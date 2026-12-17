@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T20:45:58+00:00",
+  "updatedAt": "2026-12-17T20:48:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2837954,6 +2837954,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T20:45:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241648,
+      "source": "dc",
+      "externalId": "6790821",
+      "title": "여자가 인도 가면 생기는 일",
+      "excerpt": "",
+      "author": "wyokvdt",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790821&page=1",
+      "postedLabel": "05:48",
+      "postedAt": "2026-12-18T05:48:13+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T20:48:37+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2838139,7 +2838158,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T05:45:45+09:00"
+      "slowAt": "2026-12-18T05:48:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2877372,7 +2877391,8 @@
         "6790803",
         "6790807",
         "6790815",
-        "6790816"
+        "6790816",
+        "6790818"
       ]
     },
     "blind": {
