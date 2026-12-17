@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T07:50:28+00:00",
+  "updatedAt": "2026-12-17T07:52:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2761918,6 +2761918,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T07:50:28+00:00",
       "isSeed": false
+    },
+    {
+      "id": 237691,
+      "source": "dc",
+      "externalId": "cmt-11122055",
+      "title": "좌빨 새끼들은 세상에서 지워야 한다. 삭제 - dc App",
+      "excerpt": "민생지원금 기다리고잇으면 개추",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786580&page=6#cmt_11122055",
+      "postedLabel": "12.17 16:22:42",
+      "postedAt": "2026-12-17T16:22:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T07:52:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 237692,
+      "source": "dc",
+      "externalId": "6786906",
+      "title": "삼전닉스 남자들한테 고백받는 일티어 여출",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786906&page=1",
+      "postedLabel": "16:50",
+      "postedAt": "2026-12-17T16:50:15+09:00",
+      "views": 25,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T07:52:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 237693,
+      "source": "dc",
+      "externalId": "cmt-11122112",
+      "title": "이제는 아님 ai가 전문직일을 젤잘함",
+      "excerpt": "전문직 전문직 하는 이유는 평생 직장이기때문임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6786904&page=1#cmt_11122112",
+      "postedLabel": "12.17 16:51:00",
+      "postedAt": "2026-12-17T16:51:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T07:52:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2762103,7 +2762162,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-17T16:48:36+09:00"
+      "slowAt": "2026-12-17T16:51:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2800677,7 +2800736,8 @@
         "6786876",
         "6786882",
         "6786893",
-        "6786898"
+        "6786898",
+        "6786904"
       ]
     },
     "blind": {
