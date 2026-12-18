@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T11:26:36+00:00",
+  "updatedAt": "2026-12-18T11:28:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2879084,6 +2879084,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T11:26:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 243758,
+      "source": "dc",
+      "externalId": "cmt-11126439",
+      "title": "저런 사람이랑 한집에서 평생 어케 사노",
+      "excerpt": "난 술마시고 있는데 교통사고 입원중인 친구 전화오길래",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792231&page=7#cmt_11126439",
+      "postedLabel": "12.18 17:29:34",
+      "postedAt": "2026-12-18T17:29:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T11:28:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 243759,
+      "source": "dc",
+      "externalId": "6792610",
+      "title": "여자애들은 내츄럴 헤비 좋아한다",
+      "excerpt": "",
+      "author": "미스미스터",
+      "company": "",
+      "ip": "218.146",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792610&page=1",
+      "postedLabel": "20:26",
+      "postedAt": "2026-12-18T20:26:58+09:00",
+      "views": 18,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T11:28:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243760,
+      "source": "dc",
+      "externalId": "6792613",
+      "title": "나도.. 여기.의 누군가.가 글.을 쓴 거.처럼,",
+      "excerpt": "",
+      "author": "예쁘고1이쁘고2귀엽고3사랑스러워",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792613&page=1",
+      "postedLabel": "20:27",
+      "postedAt": "2026-12-18T20:27:59+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T11:28:43+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2879269,7 +2879327,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T20:24:09+09:00"
+      "slowAt": "2026-12-18T20:28:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2919088,6 +2919146,7 @@
         "6792223",
         "6792224",
         "6792229",
+        "6792231",
         "6792233",
         "6792234",
         "6792235",
@@ -2919209,7 +2919268,8 @@
         "6792590",
         "6792597",
         "6792598",
-        "6792607"
+        "6792607",
+        "6792609"
       ]
     },
     "blind": {
