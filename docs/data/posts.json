@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T02:55:39+00:00",
+  "updatedAt": "2026-12-18T02:56:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2848662,6 +2848662,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T02:55:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 242198,
+      "source": "dc",
+      "externalId": "cmt-11124971",
+      "title": "요즘은 키오스크 활용지도가 대세아님?",
+      "excerpt": "장미 직업이 스마트활용지도사?이런건 아니겠지?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791309&page=1#cmt_11124971",
+      "postedLabel": "12.18 11:56:33",
+      "postedAt": "2026-12-18T11:56:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T02:56:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2848847,7 +2848867,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T11:53:19+09:00"
+      "slowAt": "2026-12-18T11:56:37+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2888236,7 +2888256,8 @@
         "6791287",
         "6791294",
         "6791305",
-        "6791307"
+        "6791307",
+        "6791309"
       ]
     },
     "blind": {
