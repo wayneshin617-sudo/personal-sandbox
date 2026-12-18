@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T12:55:56+00:00",
+  "updatedAt": "2026-12-18T12:57:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2884196,6 +2884196,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T12:55:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 244021,
+      "source": "dc",
+      "externalId": "6792820",
+      "title": "정수기 누나 솔직히 눈깔 삐꾸긴함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792820&page=1",
+      "postedLabel": "21:55",
+      "postedAt": "2026-12-18T21:55:48+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:57:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244022,
+      "source": "dc",
+      "externalId": "6792822",
+      "title": "남자가 잠깐이라도 부모한테 어떻게 대하는지 보면됨",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792822&page=1",
+      "postedLabel": "21:56",
+      "postedAt": "2026-12-18T21:56:11+09:00",
+      "views": 25,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:57:36+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2884381,7 +2884419,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T21:54:03+09:00"
+      "slowAt": "2026-12-18T21:57:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2924406,7 +2924444,9 @@
         "6792805",
         "6792811",
         "6792813",
-        "6792814"
+        "6792814",
+        "6792819",
+        "6792821"
       ]
     },
     "blind": {
