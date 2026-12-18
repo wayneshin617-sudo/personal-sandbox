@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T03:51:32+00:00",
+  "updatedAt": "2026-12-18T03:53:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2852119,6 +2852119,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T03:51:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 242375,
+      "source": "dc",
+      "externalId": "6791474",
+      "title": "아이도 없는데 성급하게 결혼하더라니",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.164",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791474&page=1",
+      "postedLabel": "12:51",
+      "postedAt": "2026-12-18T12:51:27+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:53:08+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 242376,
+      "source": "dc",
+      "externalId": "6791477",
+      "title": "34영철도 그렇고 22옥순도 그렇고 다 똑같네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.227",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791477&page=1",
+      "postedLabel": "12:52",
+      "postedAt": "2026-12-18T12:52:26+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:53:08+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2852304,7 +2852342,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T12:49:42+09:00"
+      "slowAt": "2026-12-18T12:52:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2891719,6 +2891757,7 @@
         "6791288",
         "6791294",
         "6791298",
+        "6791303",
         "6791305",
         "6791307",
         "6791309",
@@ -2891761,7 +2891800,9 @@
         "6791450",
         "6791459",
         "6791469",
-        "6791470"
+        "6791470",
+        "6791471",
+        "6791473"
       ]
     },
     "blind": {
@@ -2916784,7 +2916825,8 @@
         "4438703953",
         "4438738437",
         "4438746610",
-        "4438819315"
+        "4438819315",
+        "4438834402"
       ]
     },
     "keep": "v2",
