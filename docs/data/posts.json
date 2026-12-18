@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T23:28:00+00:00",
+  "updatedAt": "2026-12-18T23:28:56+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2903118,6 +2903118,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T23:28:00+00:00",
       "isSeed": false
+    },
+    {
+      "id": 244990,
+      "source": "dc",
+      "externalId": "cmt-11128253",
+      "title": "쥐우성이 젊을 때 술담배 안 하고 관리만 잘했어도 지금보다 더한 꽃중년이었을 듯 - dc App",
+      "excerpt": "영수 잘생긴건 맞지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793379&page=2#cmt_11128253",
+      "postedLabel": "12.19 07:58:34",
+      "postedAt": "2026-12-19T07:58:34+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T23:28:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244991,
+      "source": "dc",
+      "externalId": "6793460",
+      "title": "순자 월세 낼돈도 빠듯할텐데 갤보고 긁혀서 뿌염했네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793460&page=1",
+      "postedLabel": "08:27",
+      "postedAt": "2026-12-19T08:27:51+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T23:28:56+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244992,
+      "source": "dc",
+      "externalId": "cmt-11128283",
+      "title": "나좀 놔줘 제발.. .",
+      "excerpt": "아..경수 얼굴 근심과 수심이 깊어보여",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.152",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793457&page=1#cmt_11128283",
+      "postedLabel": "12.19 08:28:14",
+      "postedAt": "2026-12-19T08:28:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T23:28:56+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2903303,7 +2903362,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T08:25:17+09:00"
+      "slowAt": "2026-12-19T08:28:45+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2943623,7 +2943682,8 @@
         "6793444",
         "6793447",
         "6793451",
-        "6793455"
+        "6793455",
+        "6793457"
       ]
     },
     "blind": {
