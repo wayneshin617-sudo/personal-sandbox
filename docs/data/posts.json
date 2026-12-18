@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T09:08:57+00:00",
+  "updatedAt": "2026-12-18T09:10:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2872921,6 +2872921,45 @@
       "firstSeenAt": "2026-12-18T09:08:57+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 243441,
+      "source": "dc",
+      "externalId": "6792334",
+      "title": "계리사 랑 변리사 랑 갭이 큰가?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792334&page=1",
+      "postedLabel": "18:08",
+      "postedAt": "2026-12-18T18:08:55+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T09:10:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243442,
+      "source": "dc",
+      "externalId": "cmt-11126555",
+      "title": "아빠아픈데 고기먹은거 올려서 그때 정 오지게 떨어진듯..원래 나란테 못해도 부모님께 잘하면 이혼생각안드는데 나한테 잘해도 부모판테 못하면 난 당장이혼할듯 - dc App",
+      "excerpt": "근데 3일전까지만해도 웃긴영상올리고 괜찮았는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792330&page=1#cmt_11126555",
+      "postedLabel": "12.18 18:09:45",
+      "postedAt": "2026-12-18T18:09:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T09:10:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2912931,6 +2912970,7 @@
         "6792317",
         "6792326",
         "6792328",
+        "6792330",
         "6792331"
       ]
     },
