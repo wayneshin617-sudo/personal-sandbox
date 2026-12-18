@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T23:30:08+00:00",
+  "updatedAt": "2026-12-18T23:35:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2903196,6 +2903196,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T23:30:08+00:00",
       "isSeed": false
+    },
+    {
+      "id": 244994,
+      "source": "dc",
+      "externalId": "cmt-11128062",
+      "title": "폐경아줌마도 오르지못할나무 보자나 내로남불 또시작이야?",
+      "excerpt": "여자라도 삼전과장이면 연봉이 1억 5천이야 ㅄ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793383&page=2#cmt_11128062",
+      "postedLabel": "12.19 04:37:35",
+      "postedAt": "2026-12-19T04:37:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T23:35:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244995,
+      "source": "dc",
+      "externalId": "cmt-11128148",
+      "title": "여기 디시갤에 블라 가입도 못하는 도태백수들 천국인데 삼전 연봉 읆어서 뭐하노 ㅋㅋ",
+      "excerpt": "여자라도 삼전과장이면 연봉이 1억 5천이야 ㅄ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793383&page=2#cmt_11128148",
+      "postedLabel": "12.19 06:19:07",
+      "postedAt": "2026-12-19T06:19:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T23:35:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244996,
+      "source": "dc",
+      "externalId": "6793465",
+      "title": "장미같은 인간이 쎄한점",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.230",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793465&page=1",
+      "postedLabel": "08:34",
+      "postedAt": "2026-12-19T08:34:36+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T23:35:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2903381,7 +2903440,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T08:31:33+09:00"
+      "slowAt": "2026-12-19T08:34:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2943668,6 +2943727,7 @@
         "6793378",
         "6793379",
         "6793381",
+        "6793383",
         "6793384",
         "6793385",
         "6793386",
@@ -2943704,7 +2943764,8 @@
         "6793451",
         "6793455",
         "6793457",
-        "6793463"
+        "6793463",
+        "6793464"
       ]
     },
     "blind": {
