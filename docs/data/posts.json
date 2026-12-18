@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T03:42:16+00:00",
+  "updatedAt": "2026-12-18T03:43:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2851432,6 +2851432,103 @@
       "firstSeenAt": "2026-12-18T03:42:16+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 242340,
+      "source": "dc",
+      "externalId": "cmt-11124923",
+      "title": "개잘어울리네",
+      "excerpt": "맹기상은 34영숙 만나야지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791274&page=4#cmt_11124923",
+      "postedLabel": "12.18 11:45:11",
+      "postedAt": "2026-12-18T11:45:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:43:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 242341,
+      "source": "dc",
+      "externalId": "cmt-11124943",
+      "title": "영숙이는 명품이라도 있지 맹기상은...",
+      "excerpt": "맹기상은 34영숙 만나야지",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791274&page=4#cmt_11124943",
+      "postedLabel": "12.18 11:48:36",
+      "postedAt": "2026-12-18T11:48:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:43:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 242342,
+      "source": "dc",
+      "externalId": "6791452",
+      "title": "개독 평균이 저정도임?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.164",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791452&page=1",
+      "postedLabel": "12:42",
+      "postedAt": "2026-12-18T12:42:16+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:43:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 242343,
+      "source": "dc",
+      "externalId": "6791453",
+      "title": "학벌 보는 건 자윤데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.231",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791453&page=1",
+      "postedLabel": "12:42",
+      "postedAt": "2026-12-18T12:42:30+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:43:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 242344,
+      "source": "dc",
+      "externalId": "6791454",
+      "title": "맹기상 직장은 좋지않았었냐?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.172",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791454&page=1",
+      "postedLabel": "12:42",
+      "postedAt": "2026-12-18T12:42:42+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:43:16+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2851617,7 +2851714,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T12:39:47+09:00"
+      "slowAt": "2026-12-18T12:43:05+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2891020,6 +2891117,7 @@
         "6791259",
         "6791266",
         "6791271",
+        "6791274",
         "6791276",
         "6791280",
         "6791284",
@@ -2891062,7 +2891160,8 @@
         "6791440",
         "6791443",
         "6791445",
-        "6791447"
+        "6791447",
+        "6791448"
       ]
     },
     "blind": {
