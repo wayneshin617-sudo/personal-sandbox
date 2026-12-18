@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T02:05:36+00:00",
+  "updatedAt": "2026-12-18T02:07:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2845966,6 +2845966,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T02:05:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 242059,
+      "source": "dc",
+      "externalId": "cmt-11124637",
+      "title": "근데 영철이는 다시 60점 맞기힘들듯 ㅎㅎ",
+      "excerpt": "공무원 그만두면 다시 공무원 취직 못함??",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791034&page=3#cmt_11124637",
+      "postedLabel": "12.18 10:14:34",
+      "postedAt": "2026-12-18T10:14:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T02:07:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 242060,
+      "source": "dc",
+      "externalId": "6791168",
+      "title": "게이인데 이번 기수 그분보고 너무 혼란스러움",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.214",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791168&page=1",
+      "postedLabel": "11:05",
+      "postedAt": "2026-12-18T11:05:24+09:00",
+      "views": 22,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-18T02:07:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 242061,
+      "source": "dc",
+      "externalId": "cmt-11124792",
+      "title": "게이더 핑글핑글 이지랄 ㅋㅋㅋㅋ",
+      "excerpt": "게이인데 이번 기수 그분보고 너무 혼란스러움",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791168&page=1#cmt_11124792",
+      "postedLabel": "12.18 11:05:56",
+      "postedAt": "2026-12-18T11:05:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T02:07:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 242062,
+      "source": "dc",
+      "externalId": "6791171",
+      "title": "34영자 코 자연이라는 사람들은 뭐임?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791171&page=1",
+      "postedLabel": "11:06",
+      "postedAt": "2026-12-18T11:06:09+09:00",
+      "views": 29,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T02:07:23+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2846151,7 +2846229,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T11:04:02+09:00"
+      "slowAt": "2026-12-18T11:07:12+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2885502,7 +2885580,8 @@
         "6791147",
         "6791151",
         "6791155",
-        "6791161"
+        "6791161",
+        "6791168"
       ]
     },
     "blind": {
