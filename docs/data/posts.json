@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T13:26:58+00:00",
+  "updatedAt": "2026-12-18T13:28:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2886109,6 +2886109,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T13:26:58+00:00",
       "isSeed": false
+    },
+    {
+      "id": 244119,
+      "source": "dc",
+      "externalId": "cmt-11126927",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "존나 웃기네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792614&page=5#cmt_11126927",
+      "postedLabel": "12.18 20:31:31",
+      "postedAt": "2026-12-18T20:31:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T13:28:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244120,
+      "source": "dc",
+      "externalId": "cmt-11127124",
+      "title": "비활인듯",
+      "excerpt": "18 소방관 영시 인스터 탈퇴??",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792744&page=3#cmt_11127124",
+      "postedLabel": "12.18 21:31:48",
+      "postedAt": "2026-12-18T21:31:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T13:28:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244121,
+      "source": "dc",
+      "externalId": "6792903",
+      "title": "이젠 자연임신 안되는 여자들은 출연금지 시켜야됨",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792903&page=1",
+      "postedLabel": "22:27",
+      "postedAt": "2026-12-18T22:27:42+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T13:28:39+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2886294,7 +2886353,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T22:25:09+09:00"
+      "slowAt": "2026-12-18T22:28:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2926263,6 +2926322,7 @@
         "6792605",
         "6792607",
         "6792609",
+        "6792614",
         "6792616",
         "6792617",
         "6792621",
@@ -2926309,6 +2926369,7 @@
         "6792734",
         "6792741",
         "6792742",
+        "6792744",
         "6792752",
         "6792757",
         "6792760",
@@ -2926349,7 +2926410,8 @@
         "6792868",
         "6792871",
         "6792883",
-        "6792893"
+        "6792893",
+        "6792900"
       ]
     },
     "blind": {
