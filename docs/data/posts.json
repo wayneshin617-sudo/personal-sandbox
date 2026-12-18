@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T15:13:31+00:00",
+  "updatedAt": "2026-12-18T15:14:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2891411,6 +2891411,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T15:13:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 244392,
+      "source": "dc",
+      "externalId": "cmt-11127643",
+      "title": "둘다 예쁨",
+      "excerpt": "장미가 영자보다 더 예뻐보이는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.122",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793140&page=1#cmt_11127643",
+      "postedLabel": "12.19 00:13:34",
+      "postedAt": "2026-12-19T00:13:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T15:14:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244393,
+      "source": "dc",
+      "externalId": "6793144",
+      "title": "공대란 어떤 곳일까? ㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "222.99",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793144&page=1",
+      "postedLabel": "00:13",
+      "postedAt": "2026-12-19T00:13:49+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T15:14:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244394,
+      "source": "dc",
+      "externalId": "cmt-11127645",
+      "title": "장미&gt; 정숙&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt; &gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;영자",
+      "excerpt": "장미가 영자보다 더 예뻐보이는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793140&page=1#cmt_11127645",
+      "postedLabel": "12.19 00:14:14",
+      "postedAt": "2026-12-19T00:14:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T15:14:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2891596,7 +2891655,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T00:11:59+09:00"
+      "slowAt": "2026-12-19T00:14:39+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2931735,6 +2931794,7 @@
         "6793129",
         "6793132",
         "6793137",
+        "6793140",
         "6793141"
       ]
     },
