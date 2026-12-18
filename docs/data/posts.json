@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T00:29:31+00:00",
+  "updatedAt": "2026-12-18T00:31:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2841968,6 +2841968,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T00:29:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241854,
+      "source": "dc",
+      "externalId": "6790983",
+      "title": "정숙이 누구때문에 울었을거 같음??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790983&page=1",
+      "postedLabel": "09:30",
+      "postedAt": "2026-12-18T09:30:10+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-18T00:31:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 241855,
+      "source": "dc",
+      "externalId": "cmt-11124527",
+      "title": "변리사",
+      "excerpt": "정숙이 누구때문에 울었을거 같음??",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790983&page=1#cmt_11124527",
+      "postedLabel": "12.18 09:30:37",
+      "postedAt": "2026-12-18T09:30:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T00:31:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 241856,
+      "source": "dc",
+      "externalId": "6790985",
+      "title": "장미 성악순자랑 닮은거같은데?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.172",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790985&page=1",
+      "postedLabel": "09:30",
+      "postedAt": "2026-12-18T09:30:46+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T00:31:03+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 241857,
+      "source": "dc",
+      "externalId": "cmt-11124529",
+      "title": "영수놓치고",
+      "excerpt": "정숙이 누구때문에 울었을거 같음??",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "61.85",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790983&page=1#cmt_11124529",
+      "postedLabel": "12.18 09:30:52",
+      "postedAt": "2026-12-18T09:30:52+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T00:31:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2842153,7 +2842231,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T09:27:42+09:00"
+      "slowAt": "2026-12-18T09:30:50+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2881450,7 +2881528,8 @@
         "6790955",
         "6790973",
         "6790974",
-        "6790977"
+        "6790977",
+        "6790983"
       ]
     },
     "blind": {
