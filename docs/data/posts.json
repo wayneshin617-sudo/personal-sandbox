@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T20:16:59+00:00",
+  "updatedAt": "2026-12-18T20:18:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2901119,6 +2901119,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T20:16:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 244888,
+      "source": "qoo",
+      "externalId": "cmt-4439335237",
+      "title": "@2 @5 응 딱히 뭐라고 한 건 아녀",
+      "excerpt": "내가 소방관영식 봤다고 글 올렸었거든",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4439152107#4439335237",
+      "postedLabel": "",
+      "postedAt": "2026-12-19T04:17:39+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T20:18:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244889,
+      "source": "dc",
+      "externalId": "cmt-11128053",
+      "title": "노화 - dc App",
+      "excerpt": "34현숙 살빠진거라는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.246",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793370&page=1#cmt_11128053",
+      "postedLabel": "12.19 04:24:59",
+      "postedAt": "2026-12-19T04:24:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T20:18:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2901304,7 +2901344,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T05:15:27+09:00"
+      "slowAt": "2026-12-19T05:17:59+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2941581,6 +2941621,7 @@
         "6793366",
         "6793368",
         "6793369",
+        "6793370",
         "6793377",
         "6793378",
         "6793381",
@@ -2941589,7 +2941630,8 @@
         "6793391",
         "6793392",
         "6793395",
-        "6793396"
+        "6793396",
+        "6793401"
       ]
     },
     "blind": {
