@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T14:55:55+00:00",
+  "updatedAt": "2026-12-18T14:57:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2890138,6 +2890138,82 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T14:55:55+00:00",
       "isSeed": false
+    },
+    {
+      "id": 244327,
+      "source": "qoo",
+      "externalId": "4439270713",
+      "title": "다같이 말리는 결혼은 안하는게 맞는듯",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4439270713",
+      "postedLabel": "23:56",
+      "postedAt": "2026-12-18T23:56:00+09:00",
+      "views": 1,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T14:57:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244328,
+      "source": "dc",
+      "externalId": "6793114",
+      "title": "30평 아파트에서 보더콜리 키우더라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793114&page=1",
+      "postedLabel": "23:56",
+      "postedAt": "2026-12-18T23:56:03+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T14:57:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244329,
+      "source": "dc",
+      "externalId": "6793115",
+      "title": "카메라 다 찍히고 영상남는데 나솔에 남사친 차타고 오는건",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "125.130",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793115&page=1",
+      "postedLabel": "23:56",
+      "postedAt": "2026-12-18T23:56:22+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T14:57:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244330,
+      "source": "dc",
+      "externalId": "6793116",
+      "title": "올림픽훼밀리타운 재건축 정비계획안 분석과 투자생각 정리",
+      "excerpt": "",
+      "author": "mart",
+      "company": "",
+      "ip": "39.125",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793116&page=1",
+      "postedLabel": "23:56",
+      "postedAt": "2026-12-18T23:56:29+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T14:57:12+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2890250,7 +2890326,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-18T23:54:23+09:00"
+      "slowAt": "2026-12-18T23:57:03+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2930420,6 +2930496,7 @@
         "6793001",
         "6793004",
         "6793007",
+        "6793008",
         "6793010",
         "6793015",
         "6793021",
@@ -2930440,7 +2930517,8 @@
         "6793092",
         "6793094",
         "6793099",
-        "6793107"
+        "6793107",
+        "6793111"
       ]
     },
     "blind": {
@@ -2955585,7 +2955663,8 @@
         "4439172366",
         "4439177195",
         "4439185745",
-        "4439252881"
+        "4439252881",
+        "4439270713"
       ]
     },
     "keep": "v2",
