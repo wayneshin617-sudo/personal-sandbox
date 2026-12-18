@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T03:45:34+00:00",
+  "updatedAt": "2026-12-18T03:46:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2851667,6 +2851667,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T03:45:34+00:00",
       "isSeed": false
+    },
+    {
+      "id": 242352,
+      "source": "dc",
+      "externalId": "cmt-11124932",
+      "title": "너같은 앰생 거르니까 걱정 ㄴㄴ",
+      "excerpt": "요즘 여자들이 남자 직업 능력 안보는 이유 알려줌",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791281&page=4#cmt_11124932",
+      "postedLabel": "12.18 11:46:44",
+      "postedAt": "2026-12-18T11:46:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:46:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 242353,
+      "source": "dc",
+      "externalId": "cmt-11124939",
+      "title": "300~400에서 웃고가면되냐??",
+      "excerpt": "요즘 여자들이 남자 직업 능력 안보는 이유 알려줌",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791281&page=4#cmt_11124939",
+      "postedLabel": "12.18 11:47:22",
+      "postedAt": "2026-12-18T11:47:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:46:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2851852,7 +2851892,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T12:43:05+09:00"
+      "slowAt": "2026-12-18T12:46:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2891260,6 +2891300,7 @@
         "6791276",
         "6791278",
         "6791280",
+        "6791281",
         "6791284",
         "6791287",
         "6791294",
