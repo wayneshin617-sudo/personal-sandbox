@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T12:40:58+00:00",
+  "updatedAt": "2026-12-18T12:42:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2883338,6 +2883338,45 @@
       "firstSeenAt": "2026-12-18T12:40:58+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 243977,
+      "source": "dc",
+      "externalId": "6792782",
+      "title": "이거 어제 올린거임?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "180.182",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792782&page=1",
+      "postedLabel": "21:40",
+      "postedAt": "2026-12-18T21:40:49+09:00",
+      "views": 28,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:42:40+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243978,
+      "source": "dc",
+      "externalId": "cmt-11127149",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "남자 노래방 겁나 다니게 생김",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792779&page=1#cmt_11127149",
+      "postedLabel": "12.18 21:41:00",
+      "postedAt": "2026-12-18T21:41:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:42:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2883450,7 +2883489,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-18T21:39:11+09:00"
+      "slowAt": "2026-12-18T21:42:26+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2923531,7 +2923570,8 @@
         "6792768",
         "6792773",
         "6792777",
-        "6792778"
+        "6792778",
+        "6792779"
       ]
     },
     "blind": {
