@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T03:41:08+00:00",
+  "updatedAt": "2026-12-18T03:42:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2851373,6 +2851373,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T03:41:08+00:00",
       "isSeed": false
+    },
+    {
+      "id": 242337,
+      "source": "dc",
+      "externalId": "cmt-11124922",
+      "title": "동백인 몰랐자나 애초에",
+      "excerpt": "동백은 누가 봐도 나무인데...",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791266&page=4#cmt_11124922",
+      "postedLabel": "12.18 11:44:45",
+      "postedAt": "2026-12-18T11:44:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:42:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 242338,
+      "source": "dc",
+      "externalId": "6791451",
+      "title": "갓예인들 전국적으로 어그로끌고 관심받으면 얼마나 잼날까ㅠ",
+      "excerpt": "",
+      "author": "갓예인ㅠ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791451&page=1",
+      "postedLabel": "12:41",
+      "postedAt": "2026-12-18T12:41:41+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:42:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 242339,
+      "source": "dc",
+      "externalId": "cmt-11125199",
+      "title": "그래도 외모는 괜찮음 ㅋㅋ",
+      "excerpt": "맹기상 웃질못하네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "169.211",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791447&page=1#cmt_11125199",
+      "postedLabel": "12.18 12:41:54",
+      "postedAt": "2026-12-18T12:41:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:42:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2890959,6 +2891018,7 @@
         "6791252",
         "6791255",
         "6791259",
+        "6791266",
         "6791271",
         "6791276",
         "6791280",
@@ -2891001,7 +2891061,8 @@
         "6791432",
         "6791440",
         "6791443",
-        "6791445"
+        "6791445",
+        "6791447"
       ]
     },
     "blind": {
