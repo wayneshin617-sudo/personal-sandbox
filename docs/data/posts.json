@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T07:24:39+00:00",
+  "updatedAt": "2026-12-18T07:25:54+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2865746,6 +2865746,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T07:24:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 243073,
+      "source": "dc",
+      "externalId": "6792038",
+      "title": "9영숙도 시골 고창군 출신이라 의사잡을려고 울고불고함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792038&page=1",
+      "postedLabel": "16:24",
+      "postedAt": "2026-12-18T16:24:40+09:00",
+      "views": 21,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T07:25:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243074,
+      "source": "dc",
+      "externalId": "6792039",
+      "title": "5정수 욕 못하지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.106",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792039&page=1",
+      "postedLabel": "16:24",
+      "postedAt": "2026-12-18T16:24:59+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T07:25:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243075,
+      "source": "dc",
+      "externalId": "cmt-11126086",
+      "title": "갤 평 - dc App",
+      "excerpt": "장인어른 상태 안 좋은데 고기 10인분 먹으러간게 정상임?",
+      "author": "수붕이",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792032&page=1#cmt_11126086",
+      "postedLabel": "12.18 16:25:28",
+      "postedAt": "2026-12-18T16:25:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T07:25:54+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2865931,7 +2865989,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T16:22:14+09:00"
+      "slowAt": "2026-12-18T16:25:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2905599,6 +2905657,7 @@
         "6791855",
         "6791859",
         "6791860",
+        "6791862",
         "6791863",
         "6791869",
         "6791870",
@@ -2905631,7 +2905690,8 @@
         "6791994",
         "6791997",
         "6792015",
-        "6792020"
+        "6792020",
+        "6792032"
       ]
     },
     "blind": {
