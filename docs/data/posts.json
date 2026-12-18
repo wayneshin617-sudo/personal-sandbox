@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T02:46:52+00:00",
+  "updatedAt": "2026-12-18T02:48:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2848199,6 +2848199,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T02:46:52+00:00",
       "isSeed": false
+    },
+    {
+      "id": 242174,
+      "source": "dc",
+      "externalId": "6791284",
+      "title": "우리 외삼촌 닮음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791284&page=1",
+      "postedLabel": "11:47",
+      "postedAt": "2026-12-18T11:47:07+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-18T02:48:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 242175,
+      "source": "dc",
+      "externalId": "6791286",
+      "title": "진짜 어떻게 광수란 이름은 하나같이",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.137",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791286&page=1",
+      "postedLabel": "11:47",
+      "postedAt": "2026-12-18T11:47:26+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T02:48:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 242176,
+      "source": "dc",
+      "externalId": "cmt-11124940",
+      "title": "미남이시네",
+      "excerpt": "우리 외삼촌 닮음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791284&page=1#cmt_11124940",
+      "postedLabel": "12.18 11:47:30",
+      "postedAt": "2026-12-18T11:47:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T02:48:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2887736,6 +2887794,7 @@
         "6791113",
         "6791117",
         "6791121",
+        "6791125",
         "6791132",
         "6791134",
         "6791136",
@@ -2887763,7 +2887822,8 @@
         "6791259",
         "6791271",
         "6791276",
-        "6791280"
+        "6791280",
+        "6791284"
       ]
     },
     "blind": {
