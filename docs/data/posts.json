@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T13:39:56+00:00",
+  "updatedAt": "2026-12-18T13:41:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2886726,6 +2886726,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T13:39:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 244151,
+      "source": "qoo",
+      "externalId": "cmt-4439180302",
+      "title": "난 옥순",
+      "excerpt": "옥순영자정숙 여자외모취향 누구야?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4439172366#4439180302",
+      "postedLabel": "",
+      "postedAt": "2026-12-18T21:41:20+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T13:41:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244152,
+      "source": "dc",
+      "externalId": "6792947",
+      "title": "속보) 올만에 짝보면서 놀란점 ㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792947&page=1",
+      "postedLabel": "22:39",
+      "postedAt": "2026-12-18T22:39:44+09:00",
+      "views": 35,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-18T13:41:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244153,
+      "source": "dc",
+      "externalId": "cmt-11127337",
+      "title": "ㅇㅈ",
+      "excerpt": "속보) 올만에 짝보면서 놀란점 ㅋㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792947&page=1#cmt_11127337",
+      "postedLabel": "12.18 22:39:55",
+      "postedAt": "2026-12-18T22:39:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T13:41:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244154,
+      "source": "dc",
+      "externalId": "6792952",
+      "title": "장미 얼굴만보면 탑5",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792952&page=1",
+      "postedLabel": "22:41",
+      "postedAt": "2026-12-18T22:41:16+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T13:41:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2886911,7 +2886989,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T22:38:08+09:00"
+      "slowAt": "2026-12-18T22:41:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2926974,7 +2927052,8 @@
         "6792909",
         "6792915",
         "6792931",
-        "6792938"
+        "6792938",
+        "6792947"
       ]
     },
     "blind": {
