@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T06:55:36+00:00",
+  "updatedAt": "2026-12-18T06:57:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2864214,6 +2864214,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T06:55:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 242994,
+      "source": "dc",
+      "externalId": "6791943",
+      "title": "태권재구가 짜장면을 안먹었어?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791943&page=1",
+      "postedLabel": "15:56",
+      "postedAt": "2026-12-18T15:56:09+09:00",
+      "views": 19,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-18T06:57:37+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 242995,
+      "source": "dc",
+      "externalId": "cmt-11125984",
+      "title": "영자가 살려줬지",
+      "excerpt": "태권재구가 짜장면을 안먹었어?",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.65",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791943&page=1#cmt_11125984",
+      "postedLabel": "12.18 15:56:38",
+      "postedAt": "2026-12-18T15:56:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T06:57:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 242996,
+      "source": "dc",
+      "externalId": "cmt-11125988",
+      "title": "영자누나 아니었으면 올짜장아니냐",
+      "excerpt": "태권재구가 짜장면을 안먹었어?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "61.254",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791943&page=1#cmt_11125988",
+      "postedLabel": "12.18 15:57:29",
+      "postedAt": "2026-12-18T15:57:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T06:57:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2864326,7 +2864385,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-18T15:53:25+09:00"
+      "slowAt": "2026-12-18T15:57:26+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2904078,7 +2904137,9 @@
         "6791927",
         "6791928",
         "6791931",
-        "6791932"
+        "6791932",
+        "6791939",
+        "6791943"
       ]
     },
     "blind": {
