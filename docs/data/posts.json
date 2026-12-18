@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T04:22:41+00:00",
+  "updatedAt": "2026-12-18T04:23:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2854220,6 +2854220,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T04:22:41+00:00",
       "isSeed": false
+    },
+    {
+      "id": 242483,
+      "source": "dc",
+      "externalId": "cmt-11125114",
+      "title": "미친거지",
+      "excerpt": "사람들 보는 앞에서 하는 것도 대단",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791402&page=4#cmt_11125114",
+      "postedLabel": "12.18 12:28:27",
+      "postedAt": "2026-12-18T12:28:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T04:23:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 242484,
+      "source": "dc",
+      "externalId": "cmt-11125403",
+      "title": "서구권 출산 평균 나이가 얻엏게 되길래? - dc App",
+      "excerpt": "서구권은 30대에 애 잘만 낳는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791569&page=1#cmt_11125403",
+      "postedLabel": "12.18 13:22:46",
+      "postedAt": "2026-12-18T13:22:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T04:23:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2893863,6 +2893903,7 @@
         "6791395",
         "6791399",
         "6791402",
+        "6791404",
         "6791406",
         "6791408",
         "6791415",
@@ -2893907,7 +2893948,8 @@
         "6791555",
         "6791560",
         "6791566",
-        "6791567"
+        "6791567",
+        "6791569"
       ]
     },
     "blind": {
