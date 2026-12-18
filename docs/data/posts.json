@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T12:15:38+00:00",
+  "updatedAt": "2026-12-18T12:16:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2881786,6 +2881786,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T12:15:38+00:00",
       "isSeed": false
+    },
+    {
+      "id": 243897,
+      "source": "dc",
+      "externalId": "cmt-11126937",
+      "title": "그럼 성형을 왜 했누ㅋㅋㅋ",
+      "excerpt": "성형외과 의사, \"요즘 여자들 태반이 과대망상 정신병\"",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.127",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792593&page=3#cmt_11126937",
+      "postedLabel": "12.18 20:34:20",
+      "postedAt": "2026-12-18T20:34:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:16:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 243898,
+      "source": "dc",
+      "externalId": "cmt-11127061",
+      "title": "근데 정숙도 당연하다듯이 받아들이는것도.. 너무 맞춰주려고 하는게 보였음",
+      "excerpt": "신혼때부터 정숙한테 돼지라 불렀잖아 ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792701&page=1#cmt_11127061",
+      "postedLabel": "12.18 21:16:00",
+      "postedAt": "2026-12-18T21:16:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:16:50+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 243899,
+      "source": "dc",
+      "externalId": "6792705",
+      "title": "9영숙이 솔직하게 모든 여출들 1등임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792705&page=1",
+      "postedLabel": "21:16",
+      "postedAt": "2026-12-18T21:16:02+09:00",
+      "views": 15,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:16:50+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2881971,7 +2882030,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T21:13:15+09:00"
+      "slowAt": "2026-12-18T21:16:38+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2921923,6 +2921982,7 @@
         "6792586",
         "6792588",
         "6792590",
+        "6792593",
         "6792597",
         "6792598",
         "6792607",
@@ -2921946,7 +2922006,8 @@
         "6792687",
         "6792688",
         "6792689",
-        "6792696"
+        "6792696",
+        "6792701"
       ]
     },
     "blind": {
