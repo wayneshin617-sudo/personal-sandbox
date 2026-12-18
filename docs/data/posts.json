@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T03:15:59+00:00",
+  "updatedAt": "2026-12-18T03:17:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2849791,6 +2849791,44 @@
       "firstSeenAt": "2026-12-18T03:15:59+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 242256,
+      "source": "dc",
+      "externalId": "6791376",
+      "title": "샤넬영철 관련 명문 다시보자",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791376&page=1",
+      "postedLabel": "12:16",
+      "postedAt": "2026-12-18T12:16:15+09:00",
+      "views": 13,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:17:02+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 242257,
+      "source": "dc",
+      "externalId": "6791379",
+      "title": "남자 1호는잘생긴 폭렬이다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791379&page=1",
+      "postedLabel": "12:16",
+      "postedAt": "2026-12-18T12:16:31+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:17:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2849976,7 +2850014,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T12:13:31+09:00"
+      "slowAt": "2026-12-18T12:16:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2889354,6 +2889392,7 @@
         "6791185",
         "6791187",
         "6791190",
+        "6791192",
         "6791195",
         "6791203",
         "6791217",
