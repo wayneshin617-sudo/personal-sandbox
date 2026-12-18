@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T04:48:39+00:00",
+  "updatedAt": "2026-12-18T04:49:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2855932,6 +2855932,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T04:48:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 242571,
+      "source": "dc",
+      "externalId": "cmt-11125548",
+      "title": "둘이사귐?",
+      "excerpt": "34 상철 영철 자주 만나네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791653&page=1#cmt_11125548",
+      "postedLabel": "12.18 13:49:04",
+      "postedAt": "2026-12-18T13:49:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T04:49:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2856117,7 +2856137,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T13:46:16+09:00"
+      "slowAt": "2026-12-18T13:49:38+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2895609,6 +2895629,7 @@
         "6791460",
         "6791461",
         "6791463",
+        "6791467",
         "6791469",
         "6791470",
         "6791471",
@@ -2895666,6 +2895687,7 @@
         "6791645",
         "6791647",
         "6791650",
+        "6791652",
         "6791653"
       ]
     },
