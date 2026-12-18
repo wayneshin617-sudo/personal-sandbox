@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T12:42:40+00:00",
+  "updatedAt": "2026-12-18T12:44:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2883377,6 +2883377,44 @@
       "firstSeenAt": "2026-12-18T12:42:40+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 243979,
+      "source": "dc",
+      "externalId": "6792788",
+      "title": "정숙이 난이도 올려서 살겠다는데 왜그럼?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792788&page=1",
+      "postedLabel": "21:43",
+      "postedAt": "2026-12-18T21:43:59+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:44:19+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243980,
+      "source": "dc",
+      "externalId": "6792789",
+      "title": "데프콘이 진국이다 하는 남출만 거르면 됨",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792789&page=1",
+      "postedLabel": "21:44",
+      "postedAt": "2026-12-18T21:44:02+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:44:19+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2883562,7 +2883600,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T21:40:46+09:00"
+      "slowAt": "2026-12-18T21:44:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2923571,7 +2923609,9 @@
         "6792773",
         "6792777",
         "6792778",
-        "6792779"
+        "6792779",
+        "6792784",
+        "6792786"
       ]
     },
     "blind": {
