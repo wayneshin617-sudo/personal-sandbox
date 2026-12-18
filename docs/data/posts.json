@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T09:37:50+00:00",
+  "updatedAt": "2026-12-18T09:38:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2874566,6 +2874566,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T09:37:50+00:00",
       "isSeed": false
+    },
+    {
+      "id": 243525,
+      "source": "dc",
+      "externalId": "6792391",
+      "title": "119.192<<35영식 본인",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792391&page=1",
+      "postedLabel": "18:38",
+      "postedAt": "2026-12-18T18:38:04+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T09:38:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243526,
+      "source": "dc",
+      "externalId": "cmt-11126609",
+      "title": "소설 같은데? 군대에서 있었던 일을 여자가 어떻게 알아? 저딴 얘기를 누가 떠벌떠벌 방송 시작한지 얼마 되지도 않았는데",
+      "excerpt": "구라같기도 하고 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792386&page=1#cmt_11126609",
+      "postedLabel": "12.18 18:38:13",
+      "postedAt": "2026-12-18T18:38:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T09:38:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2914608,7 +2914647,8 @@
         "6792378",
         "6792379",
         "6792382",
-        "6792383"
+        "6792383",
+        "6792386"
       ]
     },
     "blind": {
