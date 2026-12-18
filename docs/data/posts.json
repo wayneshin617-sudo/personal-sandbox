@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T05:47:37+00:00",
+  "updatedAt": "2026-12-18T05:49:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2860257,6 +2860257,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T05:47:37+00:00",
       "isSeed": false
+    },
+    {
+      "id": 242791,
+      "source": "dc",
+      "externalId": "cmt-11125787",
+      "title": "요즘은 쉬운데 - dc App",
+      "excerpt": "이혼이 쉬운줄아냐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791784&page=1#cmt_11125787",
+      "postedLabel": "12.18 14:48:17",
+      "postedAt": "2026-12-18T14:48:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T05:49:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 242792,
+      "source": "dc",
+      "externalId": "6791786",
+      "title": "나솔은 남자는 직업 엄청보고 여자는 안보네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791786&page=1",
+      "postedLabel": "14:48",
+      "postedAt": "2026-12-18T14:48:25+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T05:49:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2860369,7 +2860408,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-18T14:45:53+09:00"
+      "slowAt": "2026-12-18T14:48:59+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2900062,7 +2900101,9 @@
         "6791768",
         "6791775",
         "6791777",
-        "6791782"
+        "6791782",
+        "6791783",
+        "6791784"
       ]
     },
     "blind": {
