@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T11:35:00+00:00",
+  "updatedAt": "2026-12-18T11:37:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2879431,6 +2879431,63 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T11:35:00+00:00",
       "isSeed": false
+    },
+    {
+      "id": 243776,
+      "source": "dc",
+      "externalId": "6792627",
+      "title": "아니진짜 이혼할건가 인스스 조용하네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792627&page=1",
+      "postedLabel": "20:35",
+      "postedAt": "2026-12-18T20:35:06+09:00",
+      "views": 54,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-18T11:37:05+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243777,
+      "source": "dc",
+      "externalId": "6792630",
+      "title": "나솔 막장이네 진짜",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "219.100",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792630&page=1",
+      "postedLabel": "20:36",
+      "postedAt": "2026-12-18T20:36:28+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T11:37:05+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243778,
+      "source": "dc",
+      "externalId": "6792631",
+      "title": "결혼하자마자 주말부부는 에바지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.172",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792631&page=1",
+      "postedLabel": "20:36",
+      "postedAt": "2026-12-18T20:36:38+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T11:37:05+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2879616,7 +2879673,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T20:32:41+09:00"
+      "slowAt": "2026-12-18T20:36:52+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2919562,7 +2919619,8 @@
         "6792607",
         "6792609",
         "6792617",
-        "6792624"
+        "6792624",
+        "6792629"
       ]
     },
     "blind": {
