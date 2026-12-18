@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T10:00:17+00:00",
+  "updatedAt": "2026-12-18T10:01:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2875677,6 +2875677,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T10:00:17+00:00",
       "isSeed": false
+    },
+    {
+      "id": 243582,
+      "source": "dc",
+      "externalId": "cmt-11126655",
+      "title": "질투",
+      "excerpt": "아줌마들은 천우희 장미 왜케 싫어함?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792425&page=1#cmt_11126655",
+      "postedLabel": "12.18 19:01:03",
+      "postedAt": "2026-12-18T19:01:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T10:01:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 243583,
+      "source": "dc",
+      "externalId": "6792429",
+      "title": "나이 30 넘게 처먹어서 저런 말장난이나 하는 능지 봐라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792429&page=1",
+      "postedLabel": "19:01",
+      "postedAt": "2026-12-18T19:01:07+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T10:01:51+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2875789,7 +2875828,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-18T18:58:30+09:00"
+      "slowAt": "2026-12-18T19:01:39+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2915740,7 +2915779,8 @@
         "6792406",
         "6792407",
         "6792416",
-        "6792417"
+        "6792417",
+        "6792425"
       ]
     },
     "blind": {
