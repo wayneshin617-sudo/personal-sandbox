@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T16:51:34+00:00",
+  "updatedAt": "2026-12-18T16:52:35+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2897310,6 +2897310,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T16:51:34+00:00",
       "isSeed": false
+    },
+    {
+      "id": 244693,
+      "source": "dc",
+      "externalId": "6793288",
+      "title": "순자는 순수하게 못생겨서 노괴만 빨앗잖아",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "124.63",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793288&page=1",
+      "postedLabel": "01:51",
+      "postedAt": "2026-12-19T01:51:46+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T16:52:35+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2897495,7 +2897514,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T01:48:58+09:00"
+      "slowAt": "2026-12-19T01:52:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2937717,7 +2937736,8 @@
         "6793273",
         "6793274",
         "6793277",
-        "6793280"
+        "6793280",
+        "6793282"
       ]
     },
     "blind": {
