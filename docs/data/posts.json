@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T03:09:13+00:00",
+  "updatedAt": "2026-12-18T03:10:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2849383,6 +2849383,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T03:09:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 242235,
+      "source": "dc",
+      "externalId": "cmt-11124630",
+      "title": "맞음",
+      "excerpt": "여자는 나이가 엄청 중요하지만 남자는 나이가 크게 중요하지 않음",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791040&page=6#cmt_11124630",
+      "postedLabel": "12.18 10:10:38",
+      "postedAt": "2026-12-18T10:10:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:10:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 242236,
+      "source": "dc",
+      "externalId": "cmt-11124633",
+      "title": "여자는 가임기가 짧은 대신에 고점이 존나 높은데 메타인지 안되는 병신년들은 그 중요한 시기에 도파민 얻으러 여러놈들에게 벌리고 다니다가 가임기 다 낭비하고나서는 괜찮은 남자 없다고 남탓함 ㅋㅋㅋ",
+      "excerpt": "여자는 나이가 엄청 중요하지만 남자는 나이가 크게 중요하지 않음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.250",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791040&page=6#cmt_11124633",
+      "postedLabel": "12.18 10:12:07",
+      "postedAt": "2026-12-18T10:12:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:10:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 242237,
+      "source": "dc",
+      "externalId": "6791348",
+      "title": "나 걸레년이요 자랑하는 냄비네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "98.98",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791348&page=1",
+      "postedLabel": "12:09",
+      "postedAt": "2026-12-18T12:09:09+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:10:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 242238,
+      "source": "dc",
+      "externalId": "6791349",
+      "title": "이건 너무 하네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.106",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791349&page=1",
+      "postedLabel": "12:09",
+      "postedAt": "2026-12-18T12:09:24+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:10:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 242239,
+      "source": "dc",
+      "externalId": "6791351",
+      "title": "혼자 사는 것도 나쁘지 않지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791351&page=1",
+      "postedLabel": "12:09",
+      "postedAt": "2026-12-18T12:09:36+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:10:13+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2849568,7 +2849665,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T12:06:43+09:00"
+      "slowAt": "2026-12-18T12:10:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2888868,6 +2888965,7 @@
         "6790945",
         "6790948",
         "6790949",
+        "6790953",
         "6790954",
         "6790955",
         "6790960",
@@ -2888899,6 +2888997,7 @@
         "6791030",
         "6791034",
         "6791036",
+        "6791040",
         "6791042",
         "6791043",
         "6791045",
@@ -2888968,7 +2889067,8 @@
         "6791330",
         "6791336",
         "6791340",
-        "6791342"
+        "6791342",
+        "6791346"
       ]
     },
     "blind": {
