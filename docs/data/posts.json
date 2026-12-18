@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T22:55:30+00:00",
+  "updatedAt": "2026-12-18T22:56:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2902689,6 +2902689,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T22:55:30+00:00",
       "isSeed": false
+    },
+    {
+      "id": 244968,
+      "source": "dc",
+      "externalId": "cmt-11128247",
+      "title": "어쩌냐ㅜㅜ - dc App",
+      "excerpt": "나도 돈 많이 벌어서 억대연봉 벌고 싶다...ㅠ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793444&page=1#cmt_11128247",
+      "postedLabel": "12.19 07:55:36",
+      "postedAt": "2026-12-19T07:55:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T22:56:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244969,
+      "source": "dc",
+      "externalId": "cmt-11128249",
+      "title": "현실에 만족하고 살아라. 남하고 비교하면 불행밖에 없다",
+      "excerpt": "나도 돈 많이 벌어서 억대연봉 벌고 싶다...ㅠ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793444&page=1#cmt_11128249",
+      "postedLabel": "12.19 07:56:35",
+      "postedAt": "2026-12-19T07:56:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T22:56:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2902801,7 +2902841,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-19T07:53:05+09:00"
+      "slowAt": "2026-12-19T07:56:31+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2943188,7 +2943228,8 @@
         "6793432",
         "6793435",
         "6793439",
-        "6793441"
+        "6793441",
+        "6793444"
       ]
     },
     "blind": {
