@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T07:42:05+00:00",
+  "updatedAt": "2026-12-18T07:43:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2866893,6 +2866893,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T07:42:05+00:00",
       "isSeed": false
+    },
+    {
+      "id": 243132,
+      "source": "qoo",
+      "externalId": "cmt-4438952372",
+      "title": "ㄹㅇ 개노잼",
+      "excerpt": "정수 그만 나와",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4438890192#4438952372",
+      "postedLabel": "",
+      "postedAt": "2026-12-18T15:43:11+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T07:43:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 243133,
+      "source": "dc",
+      "externalId": "6792095",
+      "title": "딴건 몰라도 강아지 처묶어놓는건 용서못함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "193.148",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792095&page=1",
+      "postedLabel": "16:42",
+      "postedAt": "2026-12-18T16:42:28+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T07:43:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243134,
+      "source": "dc",
+      "externalId": "6792096",
+      "title": "태권도남 살은 여전하노",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792096&page=1",
+      "postedLabel": "16:42",
+      "postedAt": "2026-12-18T16:42:35+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T07:43:17+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2906798,7 +2906856,8 @@
         "6792075",
         "6792077",
         "6792080",
-        "6792087"
+        "6792087",
+        "6792093"
       ]
     },
     "blind": {
