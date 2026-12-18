@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T08:49:20+00:00",
+  "updatedAt": "2026-12-18T08:50:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2871611,6 +2871611,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T08:49:20+00:00",
       "isSeed": false
+    },
+    {
+      "id": 243374,
+      "source": "dc",
+      "externalId": "cmt-11126495",
+      "title": "어느 골빈년이 시월드를 부모라 부르노 미친 노친네라 부르지",
+      "excerpt": "시부모도 부모지 싮야",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.236",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792280&page=1#cmt_11126495",
+      "postedLabel": "12.18 17:49:43",
+      "postedAt": "2026-12-18T17:49:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T08:50:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 243375,
+      "source": "dc",
+      "externalId": "6792286",
+      "title": "근데 주말부부랑 병간호랑 무슨 상관임?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792286&page=1",
+      "postedLabel": "17:50",
+      "postedAt": "2026-12-18T17:50:02+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T08:50:20+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2871796,7 +2871835,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T17:46:47+09:00"
+      "slowAt": "2026-12-18T17:50:09+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2911591,7 +2911630,8 @@
         "6792269",
         "6792270",
         "6792274",
-        "6792277"
+        "6792277",
+        "6792280"
       ]
     },
     "blind": {
