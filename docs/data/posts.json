@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T00:12:12+00:00",
+  "updatedAt": "2026-12-18T00:13:47+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2841392,6 +2841392,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T00:12:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241824,
+      "source": "dc",
+      "externalId": "6790955",
+      "title": "1영호 지금 아침마당나온닼ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.80",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790955&page=1",
+      "postedLabel": "09:12",
+      "postedAt": "2026-12-18T09:12:44+09:00",
+      "views": 25,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-18T00:13:47+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 241825,
+      "source": "dc",
+      "externalId": "6790956",
+      "title": "1영호는 도태남특집에서 그나마 괜찮았음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.141",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790956&page=1",
+      "postedLabel": "09:13",
+      "postedAt": "2026-12-18T09:13:20+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T00:13:47+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2841504,7 +2841542,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-18T09:10:12+09:00"
+      "slowAt": "2026-12-18T09:13:33+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2880869,7 +2880907,8 @@
         "6790935",
         "6790938",
         "6790941",
-        "6790949"
+        "6790949",
+        "6790955"
       ]
     },
     "blind": {
