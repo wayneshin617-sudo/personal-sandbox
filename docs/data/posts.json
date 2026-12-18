@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T14:06:03+00:00",
+  "updatedAt": "2026-12-18T14:07:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2888252,6 +2888252,102 @@
       "firstSeenAt": "2026-12-18T14:06:03+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 244230,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%98%81%EC%B2%A0-5wj5r75u",
+      "title": "영철",
+      "excerpt": "내가 젤 싫어하는 관상이네 죄송합니다 제가 뭐라구 방송에서 활약 기대할게요",
+      "author": "1****",
+      "company": "경희대학교의료원",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%98%81%EC%B2%A0-5wj5r75u",
+      "postedLabel": "5분",
+      "postedAt": "2026-12-18T23:02:28+09:00",
+      "views": 17,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-18T14:07:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244231,
+      "source": "dc",
+      "externalId": "6793030",
+      "title": "한국은행, 금감원 이런데 다니면 어느정도 급이야?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793030&page=1",
+      "postedLabel": "23:05",
+      "postedAt": "2026-12-18T23:05:58+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-18T14:07:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244232,
+      "source": "dc",
+      "externalId": "6793032",
+      "title": "천우희 장미가 피해야할 사람 누구냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793032&page=1",
+      "postedLabel": "23:06",
+      "postedAt": "2026-12-18T23:06:23+09:00",
+      "views": 21,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T14:07:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244233,
+      "source": "dc",
+      "externalId": "cmt-11127431",
+      "title": "금감원은 대기업보다 위야",
+      "excerpt": "한국은행, 금감원 이런데 다니면 어느정도 급이야?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793030&page=1#cmt_11127431",
+      "postedLabel": "12.18 23:06:54",
+      "postedAt": "2026-12-18T23:06:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T14:07:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244234,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%86%8D%EC%B4%88-%EC%97%B0%EC%88%98%EC%9B%90-%EB%86%80%EB%9F%AC%EC%98%A4%EC%8B%A4-%EC%9E%AC%EB%B0%8C%EB%8A%94-%EC%82%BC%EC%8B%AD%EB%8C%80-72h11v6j",
+      "title": "속초 연수원 놀러오실 재밌는 삼십대?",
+      "excerpt": "ㅈㄱㄴ",
+      "author": "M*****",
+      "company": "BC카드",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%86%8D%EC%B4%88-%EC%97%B0%EC%88%98%EC%9B%90-%EB%86%80%EB%9F%AC%EC%98%A4%EC%8B%A4-%EC%9E%AC%EB%B0%8C%EB%8A%94-%EC%82%BC%EC%8B%AD%EB%8C%80-72h11v6j",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-18T23:07:28+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-18T14:07:42+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2888437,7 +2888533,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T23:04:13+09:00"
+      "slowAt": "2026-12-18T23:07:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2928519,7 +2928615,8 @@
         "6793010",
         "6793015",
         "6793021",
-        "6793029"
+        "6793029",
+        "6793030"
       ]
     },
     "blind": {
