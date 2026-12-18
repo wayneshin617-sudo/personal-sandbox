@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T00:07:13+00:00",
+  "updatedAt": "2026-12-18T00:08:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2841334,6 +2841334,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T00:07:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241821,
+      "source": "dc",
+      "externalId": "cmt-11124472",
+      "title": "뭔 감전된 사람같네 ㅋㅋㅋ",
+      "excerpt": "장미 리액션 미쳤네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790949&page=1#cmt_11124472",
+      "postedLabel": "12.18 09:07:06",
+      "postedAt": "2026-12-18T09:07:06+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T00:08:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 241822,
+      "source": "blind",
+      "externalId": "/kr/post/5%EC%A0%95%EC%88%98%EB%8A%94-%EB%B8%94%EB%9D%BC-%EC%9E%90%EC%A3%BC-%EB%82%98%ED%83%80%EB%82%98%EB%8A%94%EA%B2%83-%EA%B0%99%EC%9D%80%EB%8D%B0-d5tbqhnh",
+      "title": "5정수는 블라 자주 나타나는것 같은데",
+      "excerpt": "이번에도 본인등판하나?",
+      "author": "1*********",
+      "company": "삼성SDI",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/5%EC%A0%95%EC%88%98%EB%8A%94-%EB%B8%94%EB%9D%BC-%EC%9E%90%EC%A3%BC-%EB%82%98%ED%83%80%EB%82%98%EB%8A%94%EA%B2%83-%EA%B0%99%EC%9D%80%EB%8D%B0-d5tbqhnh",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-18T09:08:35+09:00",
+      "views": 1,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-18T00:08:51+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2841519,7 +2841558,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T09:05:25+09:00"
+      "slowAt": "2026-12-18T09:08:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2880782,6 +2880821,7 @@
         "6790849",
         "6790853",
         "6790854",
+        "6790855",
         "6790857",
         "6790858",
         "6790859",
