@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T16:16:53+00:00",
+  "updatedAt": "2026-12-18T16:18:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2895569,6 +2895569,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T16:16:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 244604,
+      "source": "dc",
+      "externalId": "6793243",
+      "title": "서민커플 백종원의 롤링 파스타 갔나보네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793243&page=1",
+      "postedLabel": "01:16",
+      "postedAt": "2026-12-19T01:16:42+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T16:18:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244605,
+      "source": "dc",
+      "externalId": "cmt-11127793",
+      "title": "아무도 미녀로 생각안함 그래서",
+      "excerpt": "하정우 몇살같아보임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793241&page=1#cmt_11127793",
+      "postedLabel": "12.19 01:16:47",
+      "postedAt": "2026-12-19T01:16:47+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T16:18:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244606,
+      "source": "dc",
+      "externalId": "cmt-11127794",
+      "title": "키크고 엄청 예쁘던데",
+      "excerpt": "하정우 몇살같아보임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.178",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793241&page=1#cmt_11127794",
+      "postedLabel": "12.19 01:17:24",
+      "postedAt": "2026-12-19T01:17:24+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T16:18:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244607,
+      "source": "dc",
+      "externalId": "cmt-11127795",
+      "title": "55 - dc App",
+      "excerpt": "하정우 몇살같아보임?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "72.136",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793241&page=1#cmt_11127795",
+      "postedLabel": "12.19 01:18:04",
+      "postedAt": "2026-12-19T01:18:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T16:18:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2895754,7 +2895833,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T01:14:50+09:00"
+      "slowAt": "2026-12-19T01:18:29+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2935955,7 +2936034,8 @@
         "6793233",
         "6793235",
         "6793236",
-        "6793237"
+        "6793237",
+        "6793241"
       ]
     },
     "blind": {
