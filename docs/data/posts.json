@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T13:41:32+00:00",
+  "updatedAt": "2026-12-18T13:43:09+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2886804,6 +2886804,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T13:41:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 244155,
+      "source": "qoo",
+      "externalId": "cmt-4439181148",
+      "title": "@2 ㄹㅇ",
+      "excerpt": "내가 소방관영식 봤다고 글 올렸었거든",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4439152107#4439181148",
+      "postedLabel": "",
+      "postedAt": "2026-12-18T21:42:37+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T13:43:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244156,
+      "source": "dc",
+      "externalId": "6792955",
+      "title": "조여정 김유식 커플은 진짜 잘 지내나보네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "115.21",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792955&page=1",
+      "postedLabel": "22:42",
+      "postedAt": "2026-12-18T22:42:20+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T13:43:09+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2886916,7 +2886955,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-18T22:39:43+09:00"
+      "slowAt": "2026-12-18T22:42:55+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2927053,7 +2927092,8 @@
         "6792915",
         "6792931",
         "6792938",
-        "6792947"
+        "6792947",
+        "6792950"
       ]
     },
     "blind": {
