@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T05:52:22+00:00",
+  "updatedAt": "2026-12-18T05:53:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2860632,6 +2860632,83 @@
       "firstSeenAt": "2026-12-18T05:52:22+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 242810,
+      "source": "dc",
+      "externalId": "6791794",
+      "title": "영식 vs 광수 누가 더 싫음",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791794&page=1",
+      "postedLabel": "14:52",
+      "postedAt": "2026-12-18T14:52:28+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T05:53:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 242811,
+      "source": "dc",
+      "externalId": "6791795",
+      "title": "이혼율 높다높다하는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791795&page=1",
+      "postedLabel": "14:52",
+      "postedAt": "2026-12-18T14:52:28+09:00",
+      "views": 17,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T05:53:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 242812,
+      "source": "dc",
+      "externalId": "6791796",
+      "title": "우리아파트 외벌이 많은데 다들 억대연봉이라서 외벌이그나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791796&page=1",
+      "postedLabel": "14:52",
+      "postedAt": "2026-12-18T14:52:51+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T05:53:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 242813,
+      "source": "dc",
+      "externalId": "cmt-11125795",
+      "title": "그러니까 그게 나이 속인거임 - dc App",
+      "excerpt": "빠른 91이어도 92일 수 있지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.227",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791791&page=1#cmt_11125795",
+      "postedLabel": "12.18 14:53:43",
+      "postedAt": "2026-12-18T14:53:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T05:53:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2860817,7 +2860894,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T14:50:33+09:00"
+      "slowAt": "2026-12-18T14:53:46+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2900443,7 +2900520,8 @@
         "6791783",
         "6791784",
         "6791786",
-        "6791790"
+        "6791790",
+        "6791791"
       ]
     },
     "blind": {
@@ -2925486,7 +2925564,8 @@
         "4438890192",
         "4438895636",
         "4438910016",
-        "4438910288"
+        "4438910288",
+        "4438918815"
       ]
     },
     "keep": "v2",
