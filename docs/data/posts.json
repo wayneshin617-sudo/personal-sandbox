@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T08:14:24+00:00",
+  "updatedAt": "2026-12-18T08:16:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2869113,6 +2869113,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T08:14:24+00:00",
       "isSeed": false
+    },
+    {
+      "id": 243246,
+      "source": "dc",
+      "externalId": "cmt-11126072",
+      "title": "쌍꺼풀 ㅠ 그 매력 어디갔노",
+      "excerpt": "역시 이분을 이길 사람이 없네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.109",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792001&page=4#cmt_11126072",
+      "postedLabel": "12.18 16:20:17",
+      "postedAt": "2026-12-18T16:20:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T08:16:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 243247,
+      "source": "dc",
+      "externalId": "6792192",
+      "title": "으리 이현이 떽 순자욕하면 안돼요 ㅅ사필귀정",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792192&page=1",
+      "postedLabel": "17:14",
+      "postedAt": "2026-12-18T17:14:49+09:00",
+      "views": 16,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T08:16:05+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243248,
+      "source": "dc",
+      "externalId": "cmt-11126374",
+      "title": "1억 더벌지 주말 마다 넷플 탑쓰리 찍는데",
+      "excerpt": "남규홍 달에 1억 이상은 벌겠지?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "221.168",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792190&page=1#cmt_11126374",
+      "postedLabel": "12.18 17:15:22",
+      "postedAt": "2026-12-18T17:15:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T08:16:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 243249,
+      "source": "dc",
+      "externalId": "6792194",
+      "title": "요즘 나솔에서 쌍도사투리 심한 출연자",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792194&page=1",
+      "postedLabel": "17:15",
+      "postedAt": "2026-12-18T17:15:30+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T08:16:05+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243250,
+      "source": "dc",
+      "externalId": "6792195",
+      "title": "웃기게 생겼으니 개그캐를 추구해야지 치명적인 척하니 개망",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792195&page=1",
+      "postedLabel": "17:15",
+      "postedAt": "2026-12-18T17:15:31+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T08:16:05+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2869298,7 +2869395,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T17:12:28+09:00"
+      "slowAt": "2026-12-18T17:15:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2909020,6 +2909117,7 @@
         "6791993",
         "6791994",
         "6791997",
+        "6792001",
         "6792015",
         "6792020",
         "6792032",
@@ -2909054,7 +2909152,8 @@
         "6792171",
         "6792172",
         "6792186",
-        "6792187"
+        "6792187",
+        "6792190"
       ]
     },
     "blind": {
