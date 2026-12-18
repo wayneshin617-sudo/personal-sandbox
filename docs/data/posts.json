@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T01:31:43+00:00",
+  "updatedAt": "2026-12-18T01:32:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2844403,6 +2844403,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T01:31:43+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241979,
+      "source": "dc",
+      "externalId": "6791087",
+      "title": "34기 외모가 뭐 어때서",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "59.14",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791087&page=1",
+      "postedLabel": "10:31",
+      "postedAt": "2026-12-18T10:31:54+09:00",
+      "views": 20,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-18T01:32:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 241980,
+      "source": "dc",
+      "externalId": "6791088",
+      "title": "34현숙도 사실 35 순자 선에서 정리 아닌가",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791088&page=1",
+      "postedLabel": "10:32",
+      "postedAt": "2026-12-18T10:32:15+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T01:32:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 241981,
+      "source": "dc",
+      "externalId": "cmt-11124692",
+      "title": "정숙누님 고우시다 - dc App",
+      "excerpt": "34기 외모가 뭐 어때서",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791087&page=1#cmt_11124692",
+      "postedLabel": "12.18 10:32:17",
+      "postedAt": "2026-12-18T10:32:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T01:32:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 241982,
+      "source": "dc",
+      "externalId": "6791089",
+      "title": "키작남 특징.jpg",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "59.9",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791089&page=1",
+      "postedLabel": "10:32",
+      "postedAt": "2026-12-18T10:32:24+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T01:32:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2844588,7 +2844665,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T10:30:16+09:00"
+      "slowAt": "2026-12-18T10:32:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2883898,6 +2883975,7 @@
         "6790979",
         "6790983",
         "6790984",
+        "6790988",
         "6790993",
         "6791000",
         "6791004",
@@ -2883916,7 +2883994,8 @@
         "6791057",
         "6791064",
         "6791065",
-        "6791084"
+        "6791084",
+        "6791087"
       ]
     },
     "blind": {
