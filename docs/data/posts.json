@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T07:44:17+00:00",
+  "updatedAt": "2026-12-18T07:45:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2866970,6 +2866970,63 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T07:44:17+00:00",
       "isSeed": false
+    },
+    {
+      "id": 243136,
+      "source": "dc",
+      "externalId": "6792099",
+      "title": "경수야 진지하게 조언한다.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "125.178",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792099&page=1",
+      "postedLabel": "16:44",
+      "postedAt": "2026-12-18T16:44:51+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T07:45:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243137,
+      "source": "dc",
+      "externalId": "6792100",
+      "title": "취두부 전여친도 잠깐 나오네 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792100&page=1",
+      "postedLabel": "16:44",
+      "postedAt": "2026-12-18T16:44:59+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T07:45:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243138,
+      "source": "dc",
+      "externalId": "6792101",
+      "title": "태권재구는 저거 다 근육인거냐? 운동하는 몸인데 96인게",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792101&page=1",
+      "postedLabel": "16:45",
+      "postedAt": "2026-12-18T16:45:16+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T07:45:31+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2867155,7 +2867212,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T16:41:53+09:00"
+      "slowAt": "2026-12-18T16:45:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2906876,7 +2906933,8 @@
         "6792077",
         "6792080",
         "6792087",
-        "6792093"
+        "6792093",
+        "6792098"
       ]
     },
     "blind": {
