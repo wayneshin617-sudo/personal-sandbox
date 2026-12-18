@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T12:33:48+00:00",
+  "updatedAt": "2026-12-18T12:35:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2882852,6 +2882852,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T12:33:48+00:00",
       "isSeed": false
+    },
+    {
+      "id": 243952,
+      "source": "dc",
+      "externalId": "6792763",
+      "title": "천 장미는 방송인같은데 왜",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792763&page=1",
+      "postedLabel": "21:33",
+      "postedAt": "2026-12-18T21:33:54+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:35:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243953,
+      "source": "dc",
+      "externalId": "6792765",
+      "title": "이젠 명품사준다고 자랑한것도 깼음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792765&page=1",
+      "postedLabel": "21:34",
+      "postedAt": "2026-12-18T21:34:06+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:35:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243954,
+      "source": "dc",
+      "externalId": "6792766",
+      "title": "여자가 10키로 쪘다며",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792766&page=1",
+      "postedLabel": "21:34",
+      "postedAt": "2026-12-18T21:34:12+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:35:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243955,
+      "source": "dc",
+      "externalId": "cmt-11127131",
+      "title": "사회적 시선 때문에 결혼하는 사람들도 많음",
+      "excerpt": "주말부부 기러기 이런거 이해안감",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792760&page=1#cmt_11127131",
+      "postedLabel": "12.18 21:34:45",
+      "postedAt": "2026-12-18T21:34:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:35:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2923036,7 +2923113,8 @@
         "6792741",
         "6792742",
         "6792752",
-        "6792757"
+        "6792757",
+        "6792760"
       ]
     },
     "blind": {
