@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T09:42:09+00:00",
+  "updatedAt": "2026-12-18T09:43:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2874741,6 +2874741,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T09:42:09+00:00",
       "isSeed": false
+    },
+    {
+      "id": 243534,
+      "source": "dc",
+      "externalId": "cmt-11126504",
+      "title": "의리 뜻도 모름?",
+      "excerpt": "그래도 31 경수 의리있다. 평지풍파들 다 견뎌내는것 보면",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792266&page=3#cmt_11126504",
+      "postedLabel": "12.18 17:52:52",
+      "postedAt": "2026-12-18T17:52:52+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T09:43:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 243535,
+      "source": "dc",
+      "externalId": "cmt-11126617",
+      "title": "근데 그거아니어도 영식이는 ㅂㅅ같아서",
+      "excerpt": "여시 나오는 영식 게이글을 믿냐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792397&page=1#cmt_11126617",
+      "postedLabel": "12.18 18:42:01",
+      "postedAt": "2026-12-18T18:42:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T09:43:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 243536,
+      "source": "dc",
+      "externalId": "6792399",
+      "title": "영식이 진짜 게이면 10만원도 존나 비싼거다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "27.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792399&page=1",
+      "postedLabel": "18:42",
+      "postedAt": "2026-12-18T18:42:05+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T09:43:07+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2874853,7 +2874912,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-18T18:39:43+09:00"
+      "slowAt": "2026-12-18T18:42:57+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2914751,6 +2914810,8 @@
         "6792260",
         "6792261",
         "6792263",
+        "6792266",
+        "6792267",
         "6792269",
         "6792270",
         "6792274",
@@ -2914788,7 +2914849,8 @@
         "6792382",
         "6792383",
         "6792386",
-        "6792392"
+        "6792392",
+        "6792397"
       ]
     },
     "blind": {
@@ -2939866,7 +2939928,8 @@
         "4438985298",
         "4439020981",
         "4439029596",
-        "4439030425"
+        "4439030425",
+        "4439069272"
       ]
     },
     "keep": "v2",
