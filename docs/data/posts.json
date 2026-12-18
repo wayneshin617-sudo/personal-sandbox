@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T14:50:30+00:00",
+  "updatedAt": "2026-12-18T14:53:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2889982,6 +2889982,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T14:50:30+00:00",
       "isSeed": false
+    },
+    {
+      "id": 244319,
+      "source": "dc",
+      "externalId": "cmt-11127408",
+      "title": "뭐야 라미값 안 토해내고??",
+      "excerpt": "아오이 순자도 상도덕없음",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792994&page=2#cmt_11127408",
+      "postedLabel": "12.18 22:59:57",
+      "postedAt": "2026-12-18T22:59:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T14:53:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244320,
+      "source": "dc",
+      "externalId": "6793102",
+      "title": "영자 얼굴은 길거리 나가면 100명 중 두세명 이상 나옴",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793102&page=1",
+      "postedLabel": "23:50",
+      "postedAt": "2026-12-18T23:50:20+09:00",
+      "views": 18,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T14:53:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244321,
+      "source": "blind",
+      "externalId": "cmt-466015825",
+      "title": "뽀뽀 솔직히 상관 없음. 걍 감정에 충실했다고 생각하면 이해가능. 근데 정숙이한테 훈요10조 같은거 쓰고 강요했어서 성격이 좀..별로인 것 같아.",
+      "excerpt": "뽀뽀남이 과연 기피 요소일까?",
+      "author": "l*********",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%BD%80%EB%BD%80%EB%82%A8%EC%9D%B4-%EA%B3%BC%EC%97%B0-%EA%B8%B0%ED%94%BC-%EC%9A%94%EC%86%8C%EC%9D%BC%EA%B9%8C-bggsfomq#466015825",
+      "postedLabel": "2분",
+      "postedAt": "2026-12-18T23:50:49+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T14:53:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244322,
+      "source": "dc",
+      "externalId": "cmt-11127572",
+      "title": "진짜 조패고싶네",
+      "excerpt": "이새끼 벌써부터 보고싶어 미치겠다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "110.13",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793099&page=1#cmt_11127572",
+      "postedLabel": "12.18 23:52:13",
+      "postedAt": "2026-12-18T23:52:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T14:53:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2890167,7 +2890246,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T23:48:05+09:00"
+      "slowAt": "2026-12-18T23:52:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2930260,6 +2930339,7 @@
         "6792979",
         "6792986",
         "6792990",
+        "6792994",
         "6793004",
         "6793007",
         "6793010",
@@ -2930280,7 +2930360,8 @@
         "6793083",
         "6793085",
         "6793092",
-        "6793094"
+        "6793094",
+        "6793099"
       ]
     },
     "blind": {
