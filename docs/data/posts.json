@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T15:58:50+00:00",
+  "updatedAt": "2026-12-18T16:00:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2894643,6 +2894643,84 @@
       "firstSeenAt": "2026-12-18T15:58:50+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 244557,
+      "source": "dc",
+      "externalId": "cmt-11127635",
+      "title": "이 새끼가 병아리 성별 분류하는 애냐?",
+      "excerpt": "영수는 무슨 혐오범죄뉴스에 나올만한 얼굴이야",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.32",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793122&page=2#cmt_11127635",
+      "postedLabel": "12.19 00:10:18",
+      "postedAt": "2026-12-19T00:10:18+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T16:00:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244558,
+      "source": "dc",
+      "externalId": "6793228",
+      "title": "나는솔로 보는 노괴들이 시궁창 인생에서 못 벗어나는 이유",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793228&page=1",
+      "postedLabel": "00:58",
+      "postedAt": "2026-12-19T00:58:49+09:00",
+      "views": 10,
+      "recommends": 4,
+      "comments": 1,
+      "firstSeenAt": "2026-12-18T16:00:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244559,
+      "source": "dc",
+      "externalId": "cmt-11127749",
+      "title": "명문이다 - dc App",
+      "excerpt": "나는솔로 보는 노괴들이 시궁창 인생에서 못 벗어나는 이유",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "116.41",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793228&page=1#cmt_11127749",
+      "postedLabel": "12.19 00:59:15",
+      "postedAt": "2026-12-19T00:59:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T16:00:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244560,
+      "source": "dc",
+      "externalId": "6793229",
+      "title": "경수는 닥터둠에 관심없을것 같긴함...",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793229&page=1",
+      "postedLabel": "00:59",
+      "postedAt": "2026-12-19T00:59:25+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T16:00:36+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2894828,7 +2894906,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T00:56:49+09:00"
+      "slowAt": "2026-12-19T01:00:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2935020,7 +2935098,8 @@
         "6793216",
         "6793218",
         "6793219",
-        "6793220"
+        "6793220",
+        "6793228"
       ]
     },
     "blind": {
