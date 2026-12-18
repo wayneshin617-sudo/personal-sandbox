@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T17:18:10+00:00",
+  "updatedAt": "2026-12-18T17:22:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2898244,6 +2898244,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T17:18:10+00:00",
       "isSeed": false
+    },
+    {
+      "id": 244741,
+      "source": "dc",
+      "externalId": "cmt-11127842",
+      "title": "얘네가 누군데?!?!",
+      "excerpt": "이거 짤 뭐냨ㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "39.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793057&page=5#cmt_11127842",
+      "postedLabel": "12.19 01:34:31",
+      "postedAt": "2026-12-19T01:34:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T17:22:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2898429,7 +2898449,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T02:19:11+09:00"
+      "slowAt": "2026-12-19T02:21:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2938561,6 +2938581,7 @@
         "6793053",
         "6793055",
         "6793056",
+        "6793057",
         "6793059",
         "6793062",
         "6793066",
