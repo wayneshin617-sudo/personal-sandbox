@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T18:06:55+00:00",
+  "updatedAt": "2026-12-18T18:08:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2899049,6 +2899049,45 @@
       "firstSeenAt": "2026-12-18T18:06:55+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 244782,
+      "source": "dc",
+      "externalId": "6793335",
+      "title": "솔까 국결하면 장인장모50대라 병수발할일없는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793335&page=1",
+      "postedLabel": "03:07",
+      "postedAt": "2026-12-19T03:07:56+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T18:08:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244783,
+      "source": "dc",
+      "externalId": "cmt-11127966",
+      "title": "둘다 이불킥 흑역사지 뭐",
+      "excerpt": "옛날에 맹기상 이때 쫌 웃기지 않았냐!? ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793333&page=1#cmt_11127966",
+      "postedLabel": "12.19 03:07:58",
+      "postedAt": "2026-12-19T03:07:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T18:08:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2899234,7 +2899273,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T03:05:16+09:00"
+      "slowAt": "2026-12-19T03:08:04+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2939482,7 +2939521,8 @@
         "6793318",
         "6793319",
         "6793331",
-        "6793332"
+        "6793332",
+        "6793333"
       ]
     },
     "blind": {
