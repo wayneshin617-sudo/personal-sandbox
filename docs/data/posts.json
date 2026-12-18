@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T03:47:42+00:00",
+  "updatedAt": "2026-12-18T03:48:54+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2851905,6 +2851905,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T03:47:42+00:00",
       "isSeed": false
+    },
+    {
+      "id": 242364,
+      "source": "dc",
+      "externalId": "cmt-11124949",
+      "title": "뽀뽀남임",
+      "excerpt": "맹기상 돌싱남이야?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791288&page=4#cmt_11124949",
+      "postedLabel": "12.18 11:50:12",
+      "postedAt": "2026-12-18T11:50:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:48:54+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 242365,
+      "source": "dc",
+      "externalId": "6791464",
+      "title": "34 영철 빨던 노괴들 노리중절 중 ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791464&page=1",
+      "postedLabel": "12:47",
+      "postedAt": "2026-12-18T12:47:32+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:48:54+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 242366,
+      "source": "dc",
+      "externalId": "6791465",
+      "title": "안박부부 채널영상 진짜 다 내려갔네?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6791465&page=1",
+      "postedLabel": "12:47",
+      "postedAt": "2026-12-18T12:47:33+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T03:48:54+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2891502,6 +2891560,7 @@
         "6791284",
         "6791286",
         "6791287",
+        "6791288",
         "6791294",
         "6791305",
         "6791307",
@@ -2891542,7 +2891601,8 @@
         "6791445",
         "6791447",
         "6791448",
-        "6791450"
+        "6791450",
+        "6791459"
       ]
     },
     "blind": {
