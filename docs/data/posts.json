@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T15:29:32+00:00",
+  "updatedAt": "2026-12-18T15:30:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2892272,6 +2892272,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T15:29:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 244436,
+      "source": "dc",
+      "externalId": "cmt-11127321",
+      "title": "애정결핍인 애들이 많음",
+      "excerpt": "남자보는눈 없는 여자들이 너무 많아",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792911&page=5#cmt_11127321",
+      "postedLabel": "12.18 22:34:28",
+      "postedAt": "2026-12-18T22:34:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T15:30:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244437,
+      "source": "dc",
+      "externalId": "cmt-11127674",
+      "title": "직장인들이 주로 나오니까 번듯한 직장은 공대생들이 많고",
+      "excerpt": "나솔 여출들 중 공대 출신 의외로 많네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793166&page=1#cmt_11127674",
+      "postedLabel": "12.19 00:29:33",
+      "postedAt": "2026-12-19T00:29:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T15:30:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 244438,
+      "source": "dc",
+      "externalId": "6793169",
+      "title": "이짤 누가만들었냐ㅋㅋㅋ개터짐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793169&page=1",
+      "postedLabel": "00:29",
+      "postedAt": "2026-12-19T00:29:47+09:00",
+      "views": 18,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T15:30:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244439,
+      "source": "dc",
+      "externalId": "6793170",
+      "title": "광수 엑셀 뭐냐 다른곳에서도 얘기나오던디",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793170&page=1",
+      "postedLabel": "00:29",
+      "postedAt": "2026-12-19T00:29:50+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T15:30:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244440,
+      "source": "dc",
+      "externalId": "6793171",
+      "title": "애나벨 이혼하는거같던데 태어난애기 불쌍해",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793171&page=1",
+      "postedLabel": "00:30",
+      "postedAt": "2026-12-19T00:30:02+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T15:30:51+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2892457,7 +2892554,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T00:28:00+09:00"
+      "slowAt": "2026-12-19T00:30:40+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2932537,6 +2932634,7 @@
         "6792905",
         "6792908",
         "6792909",
+        "6792911",
         "6792915",
         "6792916",
         "6792926",
@@ -2932610,7 +2932708,8 @@
         "6793153",
         "6793158",
         "6793159",
-        "6793160"
+        "6793160",
+        "6793166"
       ]
     },
     "blind": {
