@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T12:37:11+00:00",
+  "updatedAt": "2026-12-18T12:38:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2883163,6 +2883163,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-18T12:37:11+00:00",
       "isSeed": false
+    },
+    {
+      "id": 243968,
+      "source": "dc",
+      "externalId": "6792775",
+      "title": "정숙의 문제도 있다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792775&page=1",
+      "postedLabel": "21:37",
+      "postedAt": "2026-12-18T21:37:06+09:00",
+      "views": 24,
+      "recommends": 4,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:38:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243969,
+      "source": "dc",
+      "externalId": "cmt-11127140",
+      "title": "169.5야",
+      "excerpt": "여자가 168 70키로래",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792773&page=1#cmt_11127140",
+      "postedLabel": "12.18 21:37:10",
+      "postedAt": "2026-12-18T21:37:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:38:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 243970,
+      "source": "dc",
+      "externalId": "6792776",
+      "title": "소 생갈비 존나 비싼거 처먹네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792776&page=1",
+      "postedLabel": "21:37",
+      "postedAt": "2026-12-18T21:37:11+09:00",
+      "views": 19,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:38:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243971,
+      "source": "dc",
+      "externalId": "6792778",
+      "title": "장미는 웃음소리만 빼면",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792778&page=1",
+      "postedLabel": "21:37",
+      "postedAt": "2026-12-18T21:37:59+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T12:38:23+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2923352,7 +2923429,8 @@
         "6792757",
         "6792760",
         "6792766",
-        "6792768"
+        "6792768",
+        "6792773"
       ]
     },
     "blind": {
