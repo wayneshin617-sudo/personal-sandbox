@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T16:09:39+00:00",
+  "updatedAt": "2026-12-18T16:11:26+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2895218,6 +2895218,45 @@
       "firstSeenAt": "2026-12-18T16:09:39+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 244586,
+      "source": "dc",
+      "externalId": "6793233",
+      "title": "블라는 어디 따로 외계방송 나솔을 보는거냐!?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793233&page=1",
+      "postedLabel": "01:10",
+      "postedAt": "2026-12-19T01:10:09+09:00",
+      "views": 14,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-18T16:11:26+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 244587,
+      "source": "dc",
+      "externalId": "cmt-11127773",
+      "title": "장미는 여자들이 후려치는 스타일이긴함",
+      "excerpt": "블라는 어디 따로 외계방송 나솔을 보는거냐!?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793233&page=1#cmt_11127773",
+      "postedLabel": "12.19 01:10:55",
+      "postedAt": "2026-12-19T01:10:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T16:11:26+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2895403,7 +2895442,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T01:07:37+09:00"
+      "slowAt": "2026-12-19T01:11:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2935599,7 +2935638,8 @@
         "6793220",
         "6793222",
         "6793228",
-        "6793232"
+        "6793232",
+        "6793233"
       ]
     },
     "blind": {
