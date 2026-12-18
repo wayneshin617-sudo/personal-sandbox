@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-18T09:33:33+00:00",
+  "updatedAt": "2026-12-18T09:34:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2874274,6 +2874274,103 @@
       "firstSeenAt": "2026-12-18T09:33:33+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 243510,
+      "source": "dc",
+      "externalId": "cmt-11126471",
+      "title": "이거 구라임.. 이혼은 무슨",
+      "excerpt": "연상연하특집 결혼커플 이혼함?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.236",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792246&page=3#cmt_11126471",
+      "postedLabel": "12.18 17:37:26",
+      "postedAt": "2026-12-18T17:37:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T09:34:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 243511,
+      "source": "dc",
+      "externalId": "6792381",
+      "title": "나이먹고 언팔하고 사진내리고 이런거 짜치긔",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792381&page=1",
+      "postedLabel": "18:33",
+      "postedAt": "2026-12-18T18:33:21+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T09:34:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243512,
+      "source": "dc",
+      "externalId": "6792382",
+      "title": "삼성 다니면서 별풍 회장은 좀 어렵지 않나?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792382&page=1",
+      "postedLabel": "18:33",
+      "postedAt": "2026-12-18T18:33:26+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-18T09:34:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243513,
+      "source": "dc",
+      "externalId": "6792383",
+      "title": "29 예상 시나리오 써본다…",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792383&page=1",
+      "postedLabel": "18:33",
+      "postedAt": "2026-12-18T18:33:43+09:00",
+      "views": 22,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T09:34:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 243514,
+      "source": "dc",
+      "externalId": "cmt-11126599",
+      "title": "집이 금수저겠지",
+      "excerpt": "삼성 다니면서 별풍 회장은 좀 어렵지 않나?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6792382&page=1#cmt_11126599",
+      "postedLabel": "12.18 18:34:11",
+      "postedAt": "2026-12-18T18:34:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-18T09:34:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2874459,7 +2874556,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T18:31:14+09:00"
+      "slowAt": "2026-12-18T18:34:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2914311,7 +2914408,9 @@
         "6792356",
         "6792363",
         "6792366",
-        "6792368"
+        "6792368",
+        "6792379",
+        "6792382"
       ]
     },
     "blind": {
