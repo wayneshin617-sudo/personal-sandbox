@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-17T23:57:38+00:00",
+  "updatedAt": "2026-12-17T23:59:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2841178,6 +2841178,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-17T23:57:38+00:00",
       "isSeed": false
+    },
+    {
+      "id": 241813,
+      "source": "dc",
+      "externalId": "cmt-11124454",
+      "title": "2억6천이나 있냐?",
+      "excerpt": "흙수저 모쏠 39세 스펙 핑까점....",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6790941&page=1#cmt_11124454",
+      "postedLabel": "12.18 08:58:31",
+      "postedAt": "2026-12-18T08:58:31+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-17T23:59:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2841363,7 +2841383,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-18T08:55:46+09:00"
+      "slowAt": "2026-12-18T08:59:00+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2880651,7 +2880671,8 @@
         "6790928",
         "6790930",
         "6790935",
-        "6790938"
+        "6790938",
+        "6790941"
       ]
     },
     "blind": {
