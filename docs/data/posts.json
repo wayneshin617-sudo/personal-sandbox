@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T02:01:45+00:00",
+  "updatedAt": "2026-12-19T02:03:05+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2907755,6 +2907755,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T02:01:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245228,
+      "source": "dc",
+      "externalId": "6793661",
+      "title": "돈 못 모은건 그렇다치고 직업도 구림.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793661&page=1",
+      "postedLabel": "11:01",
+      "postedAt": "2026-12-19T11:01:49+09:00",
+      "views": 13,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T02:03:05+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245229,
+      "source": "dc",
+      "externalId": "cmt-11128633",
+      "title": "넌 병원좀가라 친구도없는거같은데",
+      "excerpt": "난 술담배 아예 안한다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793660&page=1#cmt_11128633",
+      "postedLabel": "12.19 11:02:22",
+      "postedAt": "2026-12-19T11:02:22+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T02:03:05+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2907867,7 +2907906,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-19T10:59:19+09:00"
+      "slowAt": "2026-12-19T11:02:52+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2948333,7 +2948372,8 @@
         "6793640",
         "6793645",
         "6793647",
-        "6793657"
+        "6793657",
+        "6793660"
       ]
     },
     "blind": {
