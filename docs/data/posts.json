@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T11:01:41+00:00",
+  "updatedAt": "2026-12-19T11:03:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2929794,6 +2929794,65 @@
       "firstSeenAt": "2026-12-19T11:01:41+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 246357,
+      "source": "dc",
+      "externalId": "cmt-11129933",
+      "title": "깨어났구나 - dc App",
+      "excerpt": "우리나라 지금 조선족이 너무 많아서 가족관계 증명서 다 떼봐야함",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "183.96",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794347&page=2#cmt_11129933",
+      "postedLabel": "12.19 19:06:02",
+      "postedAt": "2026-12-19T19:06:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T11:03:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246358,
+      "source": "dc",
+      "externalId": "cmt-11129934",
+      "title": "초본이랑 출입국증명서 떼는게 더 나 부모 이름까지 바꾸면 가족관계 증명서로 식별 안됨 본적도 한국에 둘 수 있음",
+      "excerpt": "우리나라 지금 조선족이 너무 많아서 가족관계 증명서 다 떼봐야함",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794347&page=2#cmt_11129934",
+      "postedLabel": "12.19 19:06:07",
+      "postedAt": "2026-12-19T19:06:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T11:03:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246359,
+      "source": "dc",
+      "externalId": "6794433",
+      "title": "의사는 정년이 없어서 경쟁률 점점 높아지는데 왜 연봉은 안낮아지냐?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794433&page=1",
+      "postedLabel": "20:02",
+      "postedAt": "2026-12-19T20:02:16+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T11:03:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2929979,7 +2930038,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T19:59:59+09:00"
+      "slowAt": "2026-12-19T20:03:06+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2970676,6 +2970735,7 @@
         "6794343",
         "6794344",
         "6794345",
+        "6794347",
         "6794350",
         "6794353",
         "6794360",
