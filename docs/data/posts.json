@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T12:24:19+00:00",
+  "updatedAt": "2026-12-19T12:25:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2933589,6 +2933589,64 @@
       "firstSeenAt": "2026-12-19T12:24:19+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 246551,
+      "source": "dc",
+      "externalId": "6794556",
+      "title": "한남때문에 나라가 망한건 맞자나 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.151",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794556&page=1",
+      "postedLabel": "21:24",
+      "postedAt": "2026-12-19T21:24:28+09:00",
+      "views": 6,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T12:25:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246552,
+      "source": "dc",
+      "externalId": "6794557",
+      "title": "형님들..그냥 읽고 가주세요",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794557&page=1",
+      "postedLabel": "21:25",
+      "postedAt": "2026-12-19T21:25:21+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T12:25:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246553,
+      "source": "dc",
+      "externalId": "cmt-11130481",
+      "title": "방송화장 빡세게하면 다저럼 ㅋㅋ",
+      "excerpt": "이번기수 여자들 인터뷰 한거 보면 아예 얼굴이 다르던데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794555&page=1#cmt_11130481",
+      "postedLabel": "12.19 21:25:25",
+      "postedAt": "2026-12-19T21:25:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T12:25:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2933774,7 +2933832,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T21:22:37+09:00"
+      "slowAt": "2026-12-19T21:25:36+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2974544,7 +2974602,8 @@
         "6794545",
         "6794547",
         "6794549",
-        "6794554"
+        "6794554",
+        "6794555"
       ]
     },
     "blind": {
