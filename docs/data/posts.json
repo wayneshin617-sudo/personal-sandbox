@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T01:50:20+00:00",
+  "updatedAt": "2026-12-19T01:51:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2907289,6 +2907289,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T01:50:20+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245204,
+      "source": "dc",
+      "externalId": "6793644",
+      "title": "여자들 평균적으로 제일 예쁜 기수가 뭐냐",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "222.232",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793644&page=1",
+      "postedLabel": "10:51",
+      "postedAt": "2026-12-19T10:51:07+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T01:51:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245205,
+      "source": "dc",
+      "externalId": "6793645",
+      "title": "난 이 정도면 5정수 눈에 충분히 찰만 했을거 같은데..",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.252",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793645&page=1",
+      "postedLabel": "10:51",
+      "postedAt": "2026-12-19T10:51:10+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T01:51:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245206,
+      "source": "dc",
+      "externalId": "cmt-11128607",
+      "title": "나중에는 정숙이가 아빠랑 별로 안닮았다는식으로 말함",
+      "excerpt": "남편 지 아빠처럼 가부장적이라서 좋아한다며",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793640&page=1#cmt_11128607",
+      "postedLabel": "12.19 10:51:23",
+      "postedAt": "2026-12-19T10:51:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T01:51:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245207,
+      "source": "dc",
+      "externalId": "6793647",
+      "title": "크리스마스 케이크 예약햇다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "61.75",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793647&page=1",
+      "postedLabel": "10:51",
+      "postedAt": "2026-12-19T10:51:24+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T01:51:41+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2907474,7 +2907551,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T10:48:54+09:00"
+      "slowAt": "2026-12-19T10:51:29+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2947858,7 +2947935,8 @@
         "6793626",
         "6793630",
         "6793632",
-        "6793634"
+        "6793634",
+        "6793640"
       ]
     },
     "blind": {
