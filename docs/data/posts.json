@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T13:44:54+00:00",
+  "updatedAt": "2026-12-19T13:46:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2936772,6 +2936772,45 @@
       "firstSeenAt": "2026-12-19T13:44:54+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 246713,
+      "source": "dc",
+      "externalId": "cmt-11130100",
+      "title": "골라서 올린게 저 사진이라는거잖아..",
+      "excerpt": "이거 남자들은 무조건 알거임 이 표정은 진짜",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794409&page=4#cmt_11130100",
+      "postedLabel": "12.19 19:46:58",
+      "postedAt": "2026-12-19T19:46:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T13:46:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246714,
+      "source": "dc",
+      "externalId": "6794650",
+      "title": "근데 소림축구",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794650&page=1",
+      "postedLabel": "22:45",
+      "postedAt": "2026-12-19T22:45:11+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T13:46:12+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2936884,7 +2936923,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-19T22:43:23+09:00"
+      "slowAt": "2026-12-19T22:46:00+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2977693,6 +2977732,7 @@
         "6794400",
         "6794402",
         "6794403",
+        "6794409",
         "6794410",
         "6794415",
         "6794417",
@@ -2977773,7 +2977813,8 @@
         "6794636",
         "6794637",
         "6794639",
-        "6794646"
+        "6794646",
+        "6794649"
       ]
     },
     "blind": {
