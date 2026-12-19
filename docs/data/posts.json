@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T06:08:16+00:00",
+  "updatedAt": "2026-12-19T06:09:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2917399,6 +2917399,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T06:08:16+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245724,
+      "source": "dc",
+      "externalId": "cmt-11129206",
+      "title": "너같은 존못년은 나솔에 나가지도 못하니까 왜 부러워? ㅋㅋㅋ",
+      "excerpt": "나솔 여출들 출연이후에 얼굴에 손대는거 웃기네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794052&page=1#cmt_11129206",
+      "postedLabel": "12.19 15:09:35",
+      "postedAt": "2026-12-19T15:09:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T06:09:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2917584,7 +2917604,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T15:06:24+09:00"
+      "slowAt": "2026-12-19T15:09:45+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2958129,7 +2958149,8 @@
         "6794038",
         "6794045",
         "6794048",
-        "6794049"
+        "6794049",
+        "6794052"
       ]
     },
     "blind": {
