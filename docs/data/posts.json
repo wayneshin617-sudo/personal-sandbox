@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T02:54:41+00:00",
+  "updatedAt": "2026-12-19T02:56:27+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2909586,6 +2909586,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T02:54:41+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245323,
+      "source": "dc",
+      "externalId": "6793760",
+      "title": "이상한 놈이랑 결혼하느니 혼자사는게 낫다 생각",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793760&page=1",
+      "postedLabel": "11:54",
+      "postedAt": "2026-12-19T11:54:44+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T02:56:27+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245324,
+      "source": "dc",
+      "externalId": "6793762",
+      "title": "여기서 누가 젤 빡셈?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793762&page=1",
+      "postedLabel": "11:55",
+      "postedAt": "2026-12-19T11:55:12+09:00",
+      "views": 12,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-19T02:56:27+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245325,
+      "source": "dc",
+      "externalId": "cmt-11128781",
+      "title": "얼룩토끼 - dc App",
+      "excerpt": "여기서 누가 젤 빡셈?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793762&page=1#cmt_11128781",
+      "postedLabel": "12.19 11:56:12",
+      "postedAt": "2026-12-19T11:56:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T02:56:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2909771,7 +2909829,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T11:52:36+09:00"
+      "slowAt": "2026-12-19T11:56:13+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2950196,7 +2950254,8 @@
         "6793742",
         "6793744",
         "6793755",
-        "6793756"
+        "6793756",
+        "6793762"
       ]
     },
     "blind": {
@@ -2963481,6 +2963540,7 @@
         "/kr/post/%EC%A7%9D-%EB%95%8C-%EC%97%AC-%EC%B6%9C%EC%97%B0%EC%9E%90%EB%93%A4%EC%9D%80-%EB%8B%A4-%EC%9D%B4%EB%BB%A4%EB%84%A4-y6hix83c",
         "/kr/post/%EC%A7%9D-%ED%8A%B9%EC%A7%91-%EC%97%AC%EC%9E%903%ED%98%B8%EB%9E%91-7%EC%98%81%EC%8B%9D%EC%9D%B4%EB%9E%91-%EC%86%8C%EA%B0%9C%ED%8C%85%ED%96%88%EC%97%88%EB%84%A4-%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B-ev7ydksh",
         "/kr/post/%EC%A7%9D1%EB%82%A8-%EC%A7%84%EC%A7%9C-%EB%AC%B4%EB%A6%8E%EB%8B%B4%EC%9A%94-%EC%8B%9C%EA%B8%89%ED%95%98%EB%8B%A4-o5x5vbsm",
+        "/kr/post/%EC%A7%9D1%ED%98%B8%EB%82%A8%EC%9D%B4%EB%9E%91-%EB%A0%88%EC%8A%AC%EB%9F%AC%EC%98%81%EC%B2%A0-bqw0cyfa",
         "/kr/post/%EC%A7%9D1%ED%98%B8-%EB%82%A8-%EC%A7%84%EC%A7%9C-%EB%AC%B4%EB%A6%8E%EB%8B%B4%EC%9A%94-%EC%8B%9C%EA%B8%89%ED%95%98%EB%8B%A4-o5x5vbsm",
         "/kr/post/%EC%A7%A4%EB%9D%BC%EC%A3%BC%EC%84%B8%EC%9A%94-v52gvke8",
         "/kr/post/%EC%A7%A4%EB%A1%9C%EB%A7%8C%EB%B3%B4%EB%8B%A4-3kt03wdy",
