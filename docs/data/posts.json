@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T04:01:21+00:00",
+  "updatedAt": "2026-12-19T04:03:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2912298,6 +2912298,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T04:01:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245463,
+      "source": "dc",
+      "externalId": "cmt-11128797",
+      "title": "역시 절라도",
+      "excerpt": "내가 쓴 장미 개념글 썰렸농;;",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.245",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793770&page=3#cmt_11128797",
+      "postedLabel": "12.19 12:03:47",
+      "postedAt": "2026-12-19T12:03:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T04:03:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245464,
+      "source": "dc",
+      "externalId": "cmt-11128800",
+      "title": "학교 잘나오고 재능도 넘치셨네 집에 돈도 많을거 같고",
+      "excerpt": "내가 쓴 장미 개념글 썰렸농;;",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793770&page=3#cmt_11128800",
+      "postedLabel": "12.19 12:04:24",
+      "postedAt": "2026-12-19T12:04:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T04:03:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245465,
+      "source": "dc",
+      "externalId": "cmt-11128951",
+      "title": "35기 와도 의자왕일듯 근데 요즘 인스도 안올리고 바쁜가",
+      "excerpt": "34영호 보고싶다 ㅠ",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793499&page=7#cmt_11128951",
+      "postedLabel": "12.19 12:46:54",
+      "postedAt": "2026-12-19T12:46:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T04:03:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245466,
+      "source": "dc",
+      "externalId": "6793892",
+      "title": "안경 표정 왜 영혼이 없냐 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793892&page=1",
+      "postedLabel": "13:01",
+      "postedAt": "2026-12-19T13:01:57+09:00",
+      "views": 9,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T04:03:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2912483,7 +2912562,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T12:59:41+09:00"
+      "slowAt": "2026-12-19T13:03:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2952931,6 +2953010,7 @@
         "6793763",
         "6793765",
         "6793766",
+        "6793770",
         "6793773",
         "6793774",
         "6793784",
