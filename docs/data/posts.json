@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T03:09:39+00:00",
+  "updatedAt": "2026-12-19T03:11:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2910129,6 +2910129,45 @@
       "firstSeenAt": "2026-12-19T03:09:39+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 245351,
+      "source": "dc",
+      "externalId": "cmt-11128663",
+      "title": "본인은 차 빌려타고옴 - dc App",
+      "excerpt": "이런새끼는 애초에 걸렀어야함",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793678&page=3#cmt_11128663",
+      "postedLabel": "12.19 11:15:19",
+      "postedAt": "2026-12-19T11:15:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:11:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245352,
+      "source": "dc",
+      "externalId": "6793791",
+      "title": "남규홍 사회실험 참 좋아해",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793791&page=1",
+      "postedLabel": "12:10",
+      "postedAt": "2026-12-19T12:10:17+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:11:08+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2910241,7 +2910280,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-19T12:07:55+09:00"
+      "slowAt": "2026-12-19T12:10:56+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2950725,6 +2950764,7 @@
         "6793669",
         "6793676",
         "6793677",
+        "6793678",
         "6793686",
         "6793691",
         "6793693",
@@ -2950747,7 +2950787,8 @@
         "6793765",
         "6793773",
         "6793774",
-        "6793784"
+        "6793784",
+        "6793789"
       ]
     },
     "blind": {
