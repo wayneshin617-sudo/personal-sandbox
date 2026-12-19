@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T11:43:29+00:00",
+  "updatedAt": "2026-12-19T11:45:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2932204,6 +2932204,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T11:43:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 246480,
+      "source": "dc",
+      "externalId": "cmt-11130300",
+      "title": "남자는?",
+      "excerpt": "여자애들 영식이 같은 외모 좋아하지",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "114.202",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794499&page=1#cmt_11130300",
+      "postedLabel": "12.19 20:43:20",
+      "postedAt": "2026-12-19T20:43:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T11:45:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246481,
+      "source": "dc",
+      "externalId": "6794502",
+      "title": "10일 뒤면 38살 되는 나솔 여출",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794502&page=1",
+      "postedLabel": "20:43",
+      "postedAt": "2026-12-19T20:43:58+09:00",
+      "views": 23,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T11:45:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2932389,7 +2932428,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T20:41:19+09:00"
+      "slowAt": "2026-12-19T20:45:22+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2973139,7 +2973178,8 @@
         "6794485",
         "6794486",
         "6794494",
-        "6794498"
+        "6794498",
+        "6794499"
       ]
     },
     "blind": {
