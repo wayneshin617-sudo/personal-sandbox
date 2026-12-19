@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T03:37:49+00:00",
+  "updatedAt": "2026-12-19T03:39:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2911373,6 +2911373,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T03:37:49+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245415,
+      "source": "dc",
+      "externalId": "cmt-11128767",
+      "title": "87",
+      "excerpt": "럭키황손지 나발인지 이새끼 몇살임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "49.169",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793732&page=3#cmt_11128767",
+      "postedLabel": "12.19 11:51:05",
+      "postedAt": "2026-12-19T11:51:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:39:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245416,
+      "source": "dc",
+      "externalId": "6793841",
+      "title": "34영철도 인플 되고 싶어할걸??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793841&page=1",
+      "postedLabel": "12:37",
+      "postedAt": "2026-12-19T12:37:41+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:39:18+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245417,
+      "source": "dc",
+      "externalId": "cmt-11128908",
+      "title": "훠훠",
+      "excerpt": "이 시절이 그리우면 개추",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793834&page=1#cmt_11128908",
+      "postedLabel": "12.19 12:37:47",
+      "postedAt": "2026-12-19T12:37:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:39:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245418,
+      "source": "dc",
+      "externalId": "6793844",
+      "title": "고등어는 왜 가져온 거지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793844&page=1",
+      "postedLabel": "12:38",
+      "postedAt": "2026-12-19T12:38:21+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:39:18+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2911558,7 +2911636,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T12:36:09+09:00"
+      "slowAt": "2026-12-19T12:39:04+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2951992,6 +2952070,7 @@
         "6793722",
         "6793728",
         "6793731",
+        "6793732",
         "6793738",
         "6793742",
         "6793744",
@@ -2952016,7 +2952095,8 @@
         "6793825",
         "6793827",
         "6793830",
-        "6793833"
+        "6793833",
+        "6793834"
       ]
     },
     "blind": {
