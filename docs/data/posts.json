@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T09:51:56+00:00",
+  "updatedAt": "2026-12-19T09:53:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2926090,6 +2926090,84 @@
       "firstSeenAt": "2026-12-19T09:51:56+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 246168,
+      "source": "dc",
+      "externalId": "cmt-11129669",
+      "title": "근데 광수 선택못받아서 방송분량 거의 없을수도 - dc App",
+      "excerpt": "이번은 대놓고 광수 실험이네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794225&page=3#cmt_11129669",
+      "postedLabel": "12.19 17:58:48",
+      "postedAt": "2026-12-19T17:58:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T09:53:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246169,
+      "source": "dc",
+      "externalId": "6794332",
+      "title": "운전은 고사하고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.219",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794332&page=1",
+      "postedLabel": "18:51",
+      "postedAt": "2026-12-19T18:51:52+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T09:53:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246170,
+      "source": "dc",
+      "externalId": "6794333",
+      "title": "솔까 순자 조선족 같다 생각했는데 갈색염색하니까",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794333&page=1",
+      "postedLabel": "18:52",
+      "postedAt": "2026-12-19T18:52:02+09:00",
+      "views": 18,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T09:53:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246171,
+      "source": "dc",
+      "externalId": "cmt-11129896",
+      "title": "얼굴을 보더라도 어린나이와 가임력까지 보겠지 성형 화장으로 가면쓴 늙은년을 누가 설거지해주노",
+      "excerpt": "남자가 여자 직업보고 맞벌이 원하면 부자는 아님",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "59.27",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794326&page=1#cmt_11129896",
+      "postedLabel": "12.19 18:52:46",
+      "postedAt": "2026-12-19T18:52:46+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T09:53:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2926275,7 +2926353,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T18:50:22+09:00"
+      "slowAt": "2026-12-19T18:53:04+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2966924,6 +2967002,7 @@
         "6794222",
         "6794223",
         "6794224",
+        "6794225",
         "6794233",
         "6794237",
         "6794243",
