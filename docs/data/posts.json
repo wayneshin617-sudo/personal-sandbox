@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T03:58:25+00:00",
+  "updatedAt": "2026-12-19T03:59:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2912184,6 +2912184,44 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T03:58:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245457,
+      "source": "dc",
+      "externalId": "6793884",
+      "title": "안경수 이새끼도 진짜 지독하다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793884&page=1",
+      "postedLabel": "12:58",
+      "postedAt": "2026-12-19T12:58:47+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:59:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245458,
+      "source": "dc",
+      "externalId": "6793885",
+      "title": "유흥 좋아하는 남자 만나니까 이혼하지 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793885&page=1",
+      "postedLabel": "12:59",
+      "postedAt": "2026-12-19T12:59:23+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:59:52+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2912369,7 +2912407,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T12:56:44+09:00"
+      "slowAt": "2026-12-19T12:59:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2952841,7 +2952879,8 @@
         "6793865",
         "6793868",
         "6793872",
-        "6793879"
+        "6793879",
+        "6793883"
       ]
     },
     "blind": {
