@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T05:22:44+00:00",
+  "updatedAt": "2026-12-19T05:24:50+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2915914,6 +2915914,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T05:22:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245648,
+      "source": "dc",
+      "externalId": "6794002",
+      "title": "남자는 억지로 못 사귀지않음???",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.239",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794002&page=1",
+      "postedLabel": "14:23",
+      "postedAt": "2026-12-19T14:23:47+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-19T05:24:50+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2916099,7 +2916118,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T14:21:30+09:00"
+      "slowAt": "2026-12-19T14:24:37+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2956626,7 +2956645,8 @@
         "6793985",
         "6793988",
         "6793991",
-        "6793996"
+        "6793996",
+        "6794002"
       ]
     },
     "blind": {
