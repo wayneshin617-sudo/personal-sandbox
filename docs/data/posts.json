@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T11:24:07+00:00",
+  "updatedAt": "2026-12-19T11:25:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2930810,6 +2930810,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T11:24:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 246409,
+      "source": "dc",
+      "externalId": "cmt-11130029",
+      "title": "맞음 부모가 공부그만두고 돈벌라고해야 정상임 안봐도뻔함",
+      "excerpt": "이런집에서 9년간 수험생 뒷바라지한거면",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794375&page=2#cmt_11130029",
+      "postedLabel": "12.19 19:26:37",
+      "postedAt": "2026-12-19T19:26:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T11:25:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246410,
+      "source": "dc",
+      "externalId": "cmt-11130049",
+      "title": "다쓰러져가는 본가를 왜 공개 했을까? 요즘 저런집들 시골에서도 드물텐데",
+      "excerpt": "이런집에서 9년간 수험생 뒷바라지한거면",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794375&page=2#cmt_11130049",
+      "postedLabel": "12.19 19:31:08",
+      "postedAt": "2026-12-19T19:31:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T11:25:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246411,
+      "source": "dc",
+      "externalId": "cmt-11130097",
+      "title": "페인트 칠도 안 되어있다 ㅎㄷㄷㄷ 부엌가면 쥐 나온다",
+      "excerpt": "이런집에서 9년간 수험생 뒷바라지한거면",
+      "author": "송해나",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794375&page=2#cmt_11130097",
+      "postedLabel": "12.19 19:46:15",
+      "postedAt": "2026-12-19T19:46:15+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T11:25:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246412,
+      "source": "dc",
+      "externalId": "6794465",
+      "title": "경수가 왜힘듬? 광고모델하고 결혼하면 되는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.164",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794465&page=1",
+      "postedLabel": "20:24",
+      "postedAt": "2026-12-19T20:24:17+09:00",
+      "views": 19,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T11:25:40+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2930995,7 +2931074,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T20:22:12+09:00"
+      "slowAt": "2026-12-19T20:25:31+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2971727,7 +2971806,8 @@
         "6794447",
         "6794450",
         "6794454",
-        "6794461"
+        "6794461",
+        "6794464"
       ]
     },
     "blind": {
