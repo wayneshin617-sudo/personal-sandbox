@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T13:21:23+00:00",
+  "updatedAt": "2026-12-19T13:23:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2936064,6 +2936064,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T13:21:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 246677,
+      "source": "qoo",
+      "externalId": "cmt-4439698347",
+      "title": "34옥순 기도 못 펴겠다 저기선 ㅋㅋ",
+      "excerpt": "이 조합으로 보고싶어",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4439459861#4439698347",
+      "postedLabel": "",
+      "postedAt": "2026-12-19T21:22:19+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T13:23:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246678,
+      "source": "dc",
+      "externalId": "cmt-11130488",
+      "title": "작으면 작은대로 매력있어 요정같고 귀엽고 남친들이 잘하는말 있잖아 주머니속에 넣고 다니고 싶다",
+      "excerpt": "장미는 ses 유진과네 넘 이쁨",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794554&page=2#cmt_11130488",
+      "postedLabel": "12.19 21:26:09",
+      "postedAt": "2026-12-19T21:26:09+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T13:23:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246679,
+      "source": "dc",
+      "externalId": "cmt-11130496",
+      "title": "맹기상을 조심해",
+      "excerpt": "장미는 ses 유진과네 넘 이쁨",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794554&page=2#cmt_11130496",
+      "postedLabel": "12.19 21:28:53",
+      "postedAt": "2026-12-19T21:28:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T13:23:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246680,
+      "source": "dc",
+      "externalId": "6794622",
+      "title": "둘이 결혼하긴 할듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794622&page=1",
+      "postedLabel": "22:22",
+      "postedAt": "2026-12-19T22:22:28+09:00",
+      "views": 15,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T13:23:23+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2936249,7 +2936328,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T22:19:14+09:00"
+      "slowAt": "2026-12-19T22:23:09+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2977055,7 +2977134,8 @@
         "6794605",
         "6794608",
         "6794611",
-        "6794617"
+        "6794617",
+        "6794621"
       ]
     },
     "blind": {
