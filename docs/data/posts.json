@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T11:33:36+00:00",
+  "updatedAt": "2026-12-19T11:35:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2931702,6 +2931702,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T11:33:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 246454,
+      "source": "dc",
+      "externalId": "6794478",
+      "title": "변리사 2년차면 연봉 4천이래",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.164",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794478&page=1",
+      "postedLabel": "20:33",
+      "postedAt": "2026-12-19T20:33:56+09:00",
+      "views": 12,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T11:35:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246455,
+      "source": "dc",
+      "externalId": "6794479",
+      "title": "여자 뱃살 이정도면 티나는거야?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "183.107",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794479&page=1",
+      "postedLabel": "20:34",
+      "postedAt": "2026-12-19T20:34:10+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-19T11:35:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246456,
+      "source": "dc",
+      "externalId": "6794480",
+      "title": "수개월째 너 가만안둬 시전하는 순자",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794480&page=1",
+      "postedLabel": "20:34",
+      "postedAt": "2026-12-19T20:34:54+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T11:35:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246457,
+      "source": "dc",
+      "externalId": "cmt-11130260",
+      "title": "힘빼고 저정도면 귀여운수준",
+      "excerpt": "여자 뱃살 이정도면 티나는거야?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794479&page=1#cmt_11130260",
+      "postedLabel": "12.19 20:35:00",
+      "postedAt": "2026-12-19T20:35:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T11:35:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2931887,7 +2931964,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T20:31:53+09:00"
+      "slowAt": "2026-12-19T20:35:00+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2972628,7 +2972705,8 @@
         "6794464",
         "6794466",
         "6794471",
-        "6794472"
+        "6794472",
+        "6794479"
       ]
     },
     "blind": {
