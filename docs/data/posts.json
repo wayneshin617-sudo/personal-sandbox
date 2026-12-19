@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T03:05:10+00:00",
+  "updatedAt": "2026-12-19T03:06:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2909898,6 +2909898,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T03:05:10+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245339,
+      "source": "dc",
+      "externalId": "cmt-11128711",
+      "title": "30살 넘으면 그냥 하자임 여자는",
+      "excerpt": "30후까지 미혼이면 하자 잇는거 맞는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "59.27",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793667&page=2#cmt_11128711",
+      "postedLabel": "12.19 11:34:37",
+      "postedAt": "2026-12-19T11:34:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:06:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245340,
+      "source": "dc",
+      "externalId": "cmt-11128807",
+      "title": "이번 남출 여출 모두 스펙이 좋아. 여출 2명 빼면 뭐. 평균 값높다 ㅎㄷㄷ",
+      "excerpt": "이번기수 3명이 삼성이네 무슨...",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793774&page=1#cmt_11128807",
+      "postedLabel": "12.19 12:05:44",
+      "postedAt": "2026-12-19T12:05:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:06:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245341,
+      "source": "dc",
+      "externalId": "6793776",
+      "title": "무슨 핼스하는데 스테로이드를 꼽아",
+      "excerpt": "",
+      "author": "미스미스터",
+      "company": "",
+      "ip": "218.146",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793776&page=1",
+      "postedLabel": "12:05",
+      "postedAt": "2026-12-19T12:05:54+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:06:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245342,
+      "source": "dc",
+      "externalId": "6793777",
+      "title": "맞춤법타령하고 지가 틀리는건 진짜 존나짜침ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.240",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793777&page=1",
+      "postedLabel": "12:06",
+      "postedAt": "2026-12-19T12:06:02+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:06:39+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2910083,7 +2910161,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T12:03:27+09:00"
+      "slowAt": "2026-12-19T12:06:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2950490,6 +2950568,7 @@
         "6793660",
         "6793661",
         "6793663",
+        "6793667",
         "6793669",
         "6793676",
         "6793677",
@@ -2950513,7 +2950592,8 @@
         "6793756",
         "6793762",
         "6793765",
-        "6793773"
+        "6793773",
+        "6793774"
       ]
     },
     "blind": {
