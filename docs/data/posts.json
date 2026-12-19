@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T09:11:42+00:00",
+  "updatedAt": "2026-12-19T09:13:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2923762,6 +2923762,25 @@
       "firstSeenAt": "2026-12-19T09:11:42+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 246049,
+      "source": "dc",
+      "externalId": "6794261",
+      "title": "아직도 나솔 최고의 장면은 이거라고 생각함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794261&page=1",
+      "postedLabel": "18:12",
+      "postedAt": "2026-12-19T18:12:39+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T09:13:03+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2923947,7 +2923966,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T18:10:10+09:00"
+      "slowAt": "2026-12-19T18:12:51+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2964587,7 +2964606,8 @@
         "6794243",
         "6794248",
         "6794249",
-        "6794255"
+        "6794255",
+        "6794259"
       ]
     },
     "blind": {
