@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T11:25:40+00:00",
+  "updatedAt": "2026-12-19T11:27:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2930889,6 +2930889,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T11:25:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 246413,
+      "source": "dc",
+      "externalId": "cmt-11129833",
+      "title": "근데 순자 욕먹는 글 올라오면 왜 다 옥팔계라 생각하지? 순수하게 순자 행보때문에 싫은 사람도 있는데",
+      "excerpt": "순자가 뭐 됨?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794293&page=4#cmt_11129833",
+      "postedLabel": "12.19 18:34:37",
+      "postedAt": "2026-12-19T18:34:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T11:27:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246414,
+      "source": "dc",
+      "externalId": "cmt-11130067",
+      "title": "태권재구 묻음",
+      "excerpt": "애가 참 좋았는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794376&page=2#cmt_11130067",
+      "postedLabel": "12.19 19:34:53",
+      "postedAt": "2026-12-19T19:34:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T11:27:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246415,
+      "source": "dc",
+      "externalId": "6794467",
+      "title": "2027 서울 급지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794467&page=1",
+      "postedLabel": "20:25",
+      "postedAt": "2026-12-19T20:25:49+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T11:27:14+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2931001,7 +2931060,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-19T20:23:55+09:00"
+      "slowAt": "2026-12-19T20:27:05+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2971752,6 +2971811,7 @@
         "6794287",
         "6794290",
         "6794291",
+        "6794293",
         "6794294",
         "6794297",
         "6794300",
