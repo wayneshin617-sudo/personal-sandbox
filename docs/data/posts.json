@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T05:07:56+00:00",
+  "updatedAt": "2026-12-19T05:09:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2915329,6 +2915329,105 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T05:07:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245618,
+      "source": "dc",
+      "externalId": "cmt-11128833",
+      "title": "길어도이쁜얼굴있어",
+      "excerpt": "중앙부긴건 진짜 답없구나",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793786&page=3#cmt_11128833",
+      "postedLabel": "12.19 12:12:35",
+      "postedAt": "2026-12-19T12:12:35+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T05:09:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245619,
+      "source": "dc",
+      "externalId": "cmt-11128865",
+      "title": "대체누구요",
+      "excerpt": "중앙부긴건 진짜 답없구나",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.240",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793786&page=3#cmt_11128865",
+      "postedLabel": "12.19 12:24:49",
+      "postedAt": "2026-12-19T12:24:49+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T05:09:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245620,
+      "source": "qoo",
+      "externalId": "cmt-4439454795",
+      "title": "스레드에서 새 글 봤는데 또 아니라는 말 있던데 억측이라고.. 아직 모르는 듯",
+      "excerpt": "다같이 말리는 결혼은 안하는게 맞는듯",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4439270713#4439454795",
+      "postedLabel": "",
+      "postedAt": "2026-12-19T13:08:43+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T05:09:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245621,
+      "source": "dc",
+      "externalId": "6793982",
+      "title": "동네 부자소문은 세명만 섭외해도 만들지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793982&page=1",
+      "postedLabel": "14:07",
+      "postedAt": "2026-12-19T14:07:59+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T05:09:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245622,
+      "source": "dc",
+      "externalId": "cmt-11129086",
+      "title": "니가 제일 지겨움 ㅋㅋ 하루종일 이짓하노?",
+      "excerpt": "안경수는 표정이 항상 우울하내",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793979&page=1#cmt_11129086",
+      "postedLabel": "12.19 14:08:08",
+      "postedAt": "2026-12-19T14:08:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T05:09:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2915514,7 +2915613,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T14:05:29+09:00"
+      "slowAt": "2026-12-19T14:08:48+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2955976,6 +2956075,7 @@
         "6793779",
         "6793783",
         "6793784",
+        "6793786",
         "6793788",
         "6793789",
         "6793790",
@@ -2956030,7 +2956130,8 @@
         "6793970",
         "6793972",
         "6793973",
-        "6793977"
+        "6793977",
+        "6793979"
       ]
     },
     "blind": {
