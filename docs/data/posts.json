@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T03:08:08+00:00",
+  "updatedAt": "2026-12-19T03:09:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2910033,6 +2910033,102 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T03:08:08+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245346,
+      "source": "dc",
+      "externalId": "6793784",
+      "title": "왕과사는 남자 이제서야 보고나서 세조 알아보니",
+      "excerpt": "",
+      "author": "wyokvdt",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793784&page=1",
+      "postedLabel": "12:08",
+      "postedAt": "2026-12-19T12:08:21+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-19T03:09:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245347,
+      "source": "dc",
+      "externalId": "6793785",
+      "title": "해바쏭은 얼른 결혼하길",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793785&page=1",
+      "postedLabel": "12:08",
+      "postedAt": "2026-12-19T12:08:45+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:09:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245348,
+      "source": "dc",
+      "externalId": "6793786",
+      "title": "중앙부긴건 진짜 답없구나",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "1.240",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793786&page=1",
+      "postedLabel": "12:08",
+      "postedAt": "2026-12-19T12:08:48+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:09:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245349,
+      "source": "dc",
+      "externalId": "6793788",
+      "title": "이번기수 결혼커플 현숙 영호 같다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793788&page=1",
+      "postedLabel": "12:08",
+      "postedAt": "2026-12-19T12:08:55+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:09:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245350,
+      "source": "dc",
+      "externalId": "cmt-11128819",
+      "title": "?? 나솔갤 찾아온거 맞아?",
+      "excerpt": "왕과사는 남자 이제서야 보고나서 세조 알아보니",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "125.133",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793784&page=1#cmt_11128819",
+      "postedLabel": "12.19 12:09:18",
+      "postedAt": "2026-12-19T12:09:18+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:09:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2910218,7 +2910314,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T12:06:27+09:00"
+      "slowAt": "2026-12-19T12:09:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2950650,7 +2950746,8 @@
         "6793762",
         "6793765",
         "6793773",
-        "6793774"
+        "6793774",
+        "6793784"
       ]
     },
     "blind": {
