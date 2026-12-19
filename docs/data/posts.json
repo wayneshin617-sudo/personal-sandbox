@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T15:17:01+00:00",
+  "updatedAt": "2026-12-19T15:18:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2940463,6 +2940463,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T15:17:01+00:00",
       "isSeed": false
+    },
+    {
+      "id": 246901,
+      "source": "dc",
+      "externalId": "cmt-11130858",
+      "title": "소시오패스가 나르시시스트가 아니라 내현나르가 소시오패스 성향도 가지고 있는거임",
+      "excerpt": "소시오패스가 제일 싫어하는 사람 유형",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "1.228",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794691&page=1#cmt_11130858",
+      "postedLabel": "12.19 23:59:13",
+      "postedAt": "2026-12-19T23:59:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T15:18:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246902,
+      "source": "dc",
+      "externalId": "cmt-11130885",
+      "title": "그럼 중소기업이냐?",
+      "excerpt": "롯데 두산 이런데 다니면서 대기업거리는 사람 봄",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.172",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794738&page=1#cmt_11130885",
+      "postedLabel": "12.20 00:16:58",
+      "postedAt": "2026-12-20T00:16:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T15:18:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2940648,7 +2940688,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T00:15:12+09:00"
+      "slowAt": "2026-12-20T00:18:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2981503,6 +2981543,7 @@
         "6794683",
         "6794687",
         "6794689",
+        "6794691",
         "6794694",
         "6794695",
         "6794697",
@@ -2981517,7 +2981558,8 @@
         "6794724",
         "6794725",
         "6794726",
-        "6794736"
+        "6794736",
+        "6794738"
       ]
     },
     "blind": {
