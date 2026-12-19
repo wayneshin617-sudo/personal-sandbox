@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T04:20:51+00:00",
+  "updatedAt": "2026-12-19T04:22:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2913234,6 +2913234,64 @@
       "comments": 0,
       "firstSeenAt": "2026-12-19T04:20:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245511,
+      "source": "dc",
+      "externalId": "cmt-11128863",
+      "title": "그 남친들은 남자 아니누 여자였누 니 논리면 대한민국 청년들 ㅆㄹㄱ임",
+      "excerpt": "주변에 장기연애해서 결혼하는 커플들은 다 20대결혼이고",
+      "author": "나갤러",
+      "company": "",
+      "ip": "14.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793812&page=2#cmt_11128863",
+      "postedLabel": "12.19 12:23:51",
+      "postedAt": "2026-12-19T12:23:51+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T04:22:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245512,
+      "source": "qoo",
+      "externalId": "4439459861",
+      "title": "이 조합으로 보고싶어",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4439459861",
+      "postedLabel": "13:21",
+      "postedAt": "2026-12-19T13:21:00+09:00",
+      "views": 12,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T04:22:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245513,
+      "source": "dc",
+      "externalId": "6793925",
+      "title": "아직 결혼못했던이유",
+      "excerpt": "",
+      "author": "tt",
+      "company": "",
+      "ip": "27.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793925&page=1",
+      "postedLabel": "13:22",
+      "postedAt": "2026-12-19T13:22:30+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T04:22:48+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2913419,7 +2913477,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T13:18:39+09:00"
+      "slowAt": "2026-12-19T13:22:38+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2953904,7 +2953962,8 @@
         "6793883",
         "6793893",
         "6793898",
-        "6793918"
+        "6793918",
+        "6793922"
       ]
     },
     "blind": {
@@ -2979103,7 +2979162,8 @@
         "4439300286",
         "4439371220",
         "4439381642",
-        "4439438339"
+        "4439438339",
+        "4439459861"
       ]
     },
     "keep": "v2",
