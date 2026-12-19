@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T14:18:57+00:00",
+  "updatedAt": "2026-12-19T14:20:16+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2938160,6 +2938160,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T14:18:57+00:00",
       "isSeed": false
+    },
+    {
+      "id": 246784,
+      "source": "dc",
+      "externalId": "6794695",
+      "title": "돌싱장미 카페는 지금도 이렇게 사람많아?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794695&page=1",
+      "postedLabel": "23:18",
+      "postedAt": "2026-12-19T23:18:51+09:00",
+      "views": 28,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T14:20:16+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246785,
+      "source": "dc",
+      "externalId": "cmt-11130725",
+      "title": "짭새가 더 |썩음",
+      "excerpt": "굿파트너2에 권해효가 썪은 판사로 연기를 아주 잘 하네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794689&page=1#cmt_11130725",
+      "postedLabel": "12.19 23:19:23",
+      "postedAt": "2026-12-19T23:19:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T14:20:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246786,
+      "source": "dc",
+      "externalId": "cmt-11130729",
+      "title": "8화.9화에서 장나라랑 붙음. 9화 제목. 가면.",
+      "excerpt": "굿파트너2에 권해효가 썪은 판사로 연기를 아주 잘 하네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794689&page=1#cmt_11130729",
+      "postedLabel": "12.19 23:19:58",
+      "postedAt": "2026-12-19T23:19:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T14:20:16+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246787,
+      "source": "dc",
+      "externalId": "6794697",
+      "title": "갤이 전체적으로 존나 음침하다. 잘난 사람들 일단 후려치거보네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.29",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794697&page=1",
+      "postedLabel": "23:20",
+      "postedAt": "2026-12-19T23:20:02+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T14:20:16+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2938272,7 +2938350,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-19T23:17:27+09:00"
+      "slowAt": "2026-12-19T23:20:05+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2979185,7 +2979263,8 @@
         "6794679",
         "6794682",
         "6794683",
-        "6794687"
+        "6794687",
+        "6794689"
       ]
     },
     "blind": {
