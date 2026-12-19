@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T12:51:12+00:00",
+  "updatedAt": "2026-12-19T12:52:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2935128,6 +2935128,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T12:51:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 246629,
+      "source": "dc",
+      "externalId": "6794589",
+      "title": "경수 표정이 뭐 어떻다고??",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794589&page=1",
+      "postedLabel": "21:51",
+      "postedAt": "2026-12-19T21:51:17+09:00",
+      "views": 19,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T12:52:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246630,
+      "source": "dc",
+      "externalId": "cmt-11130559",
+      "title": "머리가 긴데 언제야?",
+      "excerpt": "옥팔계 쿠팡에서 라이브하고 있노 ㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794586&page=1#cmt_11130559",
+      "postedLabel": "12.19 21:52:29",
+      "postedAt": "2026-12-19T21:52:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T12:52:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2935313,7 +2935352,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T21:49:30+09:00"
+      "slowAt": "2026-12-19T21:52:30+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2976100,7 +2976139,8 @@
         "6794570",
         "6794573",
         "6794576",
-        "6794584"
+        "6794584",
+        "6794586"
       ]
     },
     "blind": {
@@ -2990636,6 +2990676,7 @@
         "/kr/post/%ED%98%B9%EC%8B%9C-kb%EC%86%90%EB%B3%B4%EA%B0%80-%EC%83%81%EC%B2%A0-m147rq1x",
         "/kr/post/%ED%98%BC%EB%9E%80%EC%8A%A4%EB%9F%BD%EB%84%A4-%EC%98%A5%EC%88%9C%EC%9D%B4-%EB%AD%98-%EC%9E%98%EB%AA%BB%ED%95%9C%EA%B1%B0%EC%95%BC-ub2elv3e",
         "/kr/post/%ED%98%BC%EC%88%A0%ED%95%98%EB%A9%B4%EC%84%9C-%EB%B3%BC%EA%B1%B0-%EC%B6%94%EC%B2%9C%ED%95%B4%EC%A3%BC%EC%8B%A4%EB%B6%84%5E%5E-5npk474x",
+        "/kr/post/%ED%98%BC%EC%9E%90%EC%84%9C%EB%8A%94-%EB%AD%90-%EB%AA%BB%ED%95%98%EB%8A%94-%EC%82%AC%EB%9E%8C-%EA%BD%A4-%EB%A7%8E%EB%8D%94%EB%9D%BC-ggdakscs",
         "/kr/post/%ED%98%BC%EC%9E%90-%EC%9A%B0%EC%88%98%EC%97%90-%EC%B0%AC-%EB%88%88%EB%B9%9B-%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B-y8yuu6gs",
         "/kr/post/%ED%98%BC%EC%9E%90-%ED%99%8D%EB%8C%80%EC%9D%B8%EB%8D%B0-%EB%84%98-%EC%99%B8%EB%A1%AD%EB%8B%A4-hriu5puj",
         "/kr/post/%ED%98%BC%EC%9E%A3%EB%A7%90-%EC%A0%90%EC%A0%90-%EA%B8%B0%EA%B4%B4%ED%95%98%EB%84%A4-ukwow74c",
