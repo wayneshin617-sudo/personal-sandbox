@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T12:22:50+00:00",
+  "updatedAt": "2026-12-19T12:24:19+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2933512,6 +2933512,83 @@
       "comments": 0,
       "firstSeenAt": "2026-12-19T12:22:50+00:00",
       "isSeed": false
+    },
+    {
+      "id": 246547,
+      "source": "dc",
+      "externalId": "6794553",
+      "title": "순자가 스펙 자체가 너무 구려",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794553&page=1",
+      "postedLabel": "21:23",
+      "postedAt": "2026-12-19T21:23:09+09:00",
+      "views": 11,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T12:24:19+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246548,
+      "source": "dc",
+      "externalId": "6794554",
+      "title": "장미는 ses 유진과네 넘 이쁨",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794554&page=1",
+      "postedLabel": "21:23",
+      "postedAt": "2026-12-19T21:23:11+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-19T12:24:19+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246549,
+      "source": "dc",
+      "externalId": "6794555",
+      "title": "이번기수 여자들 인터뷰 한거 보면 아예 얼굴이 다르던데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794555&page=1",
+      "postedLabel": "21:24",
+      "postedAt": "2026-12-19T21:24:04+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T12:24:19+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246550,
+      "source": "dc",
+      "externalId": "cmt-11130475",
+      "title": "키작은거만빼면 완벽",
+      "excerpt": "장미는 ses 유진과네 넘 이쁨",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794554&page=1#cmt_11130475",
+      "postedLabel": "12.19 21:24:04",
+      "postedAt": "2026-12-19T21:24:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T12:24:19+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2933624,7 +2933701,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-19T21:21:07+09:00"
+      "slowAt": "2026-12-19T21:24:07+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2974466,7 +2974543,8 @@
         "6794540",
         "6794545",
         "6794547",
-        "6794549"
+        "6794549",
+        "6794554"
       ]
     },
     "blind": {
