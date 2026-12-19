@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T01:14:45+00:00",
+  "updatedAt": "2026-12-19T01:16:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2906023,6 +2906023,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T01:14:45+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245139,
+      "source": "dc",
+      "externalId": "cmt-11128453",
+      "title": "보적보 ㅇㅇ",
+      "excerpt": "나 아줌만데 34현숙보고",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.60",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793524&page=2#cmt_11128453",
+      "postedLabel": "12.19 09:32:10",
+      "postedAt": "2026-12-19T09:32:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T01:16:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245140,
+      "source": "dc",
+      "externalId": "cmt-11128479",
+      "title": "젤 잘생남 둘한테 선택받았자나 질투에 미친 노괴들 못말린다",
+      "excerpt": "나 아줌만데 34현숙보고",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "113.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793524&page=2#cmt_11128479",
+      "postedLabel": "12.19 09:44:25",
+      "postedAt": "2026-12-19T09:44:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T01:16:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245141,
+      "source": "dc",
+      "externalId": "6793594",
+      "title": "경수 영숙 선택했으면 상향혼인데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "175.127",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793594&page=1",
+      "postedLabel": "10:15",
+      "postedAt": "2026-12-19T10:15:03+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T01:16:15+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245142,
+      "source": "dc",
+      "externalId": "6793596",
+      "title": "2주뒤면 39살 되는 나솔 여출 ㄷㄷㄷ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793596&page=1",
+      "postedLabel": "10:15",
+      "postedAt": "2026-12-19T10:15:59+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T01:16:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2906208,7 +2906286,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T10:13:02+09:00"
+      "slowAt": "2026-12-19T10:16:04+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2946578,7 +2946656,8 @@
         "6793574",
         "6793579",
         "6793581",
-        "6793585"
+        "6793585",
+        "6793591"
       ]
     },
     "blind": {
