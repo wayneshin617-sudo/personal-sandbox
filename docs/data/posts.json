@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T05:01:29+00:00",
+  "updatedAt": "2026-12-19T05:02:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2915036,6 +2915036,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T05:01:29+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245603,
+      "source": "dc",
+      "externalId": "cmt-11128991",
+      "title": "왜 표정 안좋은지 디시인들 다 알고있음 ㅋㅋㅋㅋㅋ - dc App",
+      "excerpt": "안경 표정 왜 영혼이 없냐 ㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.221",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793892&page=2#cmt_11128991",
+      "postedLabel": "12.19 13:03:30",
+      "postedAt": "2026-12-19T13:03:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T05:02:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245604,
+      "source": "dc",
+      "externalId": "cmt-11129011",
+      "title": "경수가 신호주는거 아닐까",
+      "excerpt": "안경 표정 왜 영혼이 없냐 ㅋㅋㅋ",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "222.96",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793892&page=2#cmt_11129011",
+      "postedLabel": "12.19 13:14:13",
+      "postedAt": "2026-12-19T13:14:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T05:02:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245605,
+      "source": "dc",
+      "externalId": "6793972",
+      "title": "근데 나 모쏠아다라서 몰라서 묻는건데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "218.37",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793972&page=1",
+      "postedLabel": "14:01",
+      "postedAt": "2026-12-19T14:01:19+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-19T05:02:33+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2915221,7 +2915280,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T13:59:11+09:00"
+      "slowAt": "2026-12-19T14:02:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2955675,6 +2955734,7 @@
         "6793763",
         "6793765",
         "6793766",
+        "6793769",
         "6793770",
         "6793773",
         "6793774",
@@ -2955715,6 +2955775,7 @@
         "6793872",
         "6793879",
         "6793883",
+        "6793892",
         "6793893",
         "6793898",
         "6793918",
@@ -2955729,7 +2955790,8 @@
         "6793959",
         "6793964",
         "6793965",
-        "6793970"
+        "6793970",
+        "6793972"
       ]
     },
     "blind": {
