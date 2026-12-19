@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T02:16:12+00:00",
+  "updatedAt": "2026-12-19T02:17:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2908252,6 +2908252,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T02:16:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245254,
+      "source": "dc",
+      "externalId": "cmt-11128664",
+      "title": "텔⠠레⠠B⠠K⠠j⠠9⠠0⠠8 금⠠융권 종사자 성공 궤도 오를 사람 극비 협업 제안 드립니다",
+      "excerpt": "은행 근무자분들 확인 좀 해줘 ㅋㅋ.",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793691&page=1#cmt_11128664",
+      "postedLabel": "12.19 11:16:21",
+      "postedAt": "2026-12-19T11:16:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T02:17:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245255,
+      "source": "blind",
+      "externalId": "/kr/post/%EB%BD%80%EB%BD%80%EB%82%A8-%EB%8C%80%EB%8B%A8%ED%95%98%EB%8B%A4-%EC%97%AC%EA%B8%B8-%EB%98%90-%EB%82%98%EC%98%A4%EB%8B%A4%EB%8B%88-mjfeo4mr",
+      "title": "뽀뽀남 대단하다 여길 또 나오다니",
+      "excerpt": "잊고 있었는데 제작진이 그간 뽀뽀영상 싹 다 모아서 보여준덕에 간만에 보다 소리지름",
+      "author": "(*********",
+      "company": "리멤버앤컴퍼니",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%BD%80%EB%BD%80%EB%82%A8-%EB%8C%80%EB%8B%A8%ED%95%98%EB%8B%A4-%EC%97%AC%EA%B8%B8-%EB%98%90-%EB%82%98%EC%98%A4%EB%8B%A4%EB%8B%88-mjfeo4mr",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-19T11:17:17+09:00",
+      "views": 2,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-19T02:17:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2908437,7 +2908476,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T11:14:43+09:00"
+      "slowAt": "2026-12-19T11:17:17+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2948837,7 +2948876,8 @@
         "6793669",
         "6793676",
         "6793677",
-        "6793686"
+        "6793686",
+        "6793691"
       ]
     },
     "blind": {
