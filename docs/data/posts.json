@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T06:23:31+00:00",
+  "updatedAt": "2026-12-19T06:25:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2917774,6 +2917774,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T06:23:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245743,
+      "source": "dc",
+      "externalId": "6794063",
+      "title": "무섭다 ㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794063&page=1",
+      "postedLabel": "15:24",
+      "postedAt": "2026-12-19T15:24:42+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T06:25:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245744,
+      "source": "dc",
+      "externalId": "cmt-11129245",
+      "title": "그냥 뭔가싸한관상이긴하네",
+      "excerpt": "존나 쎄하게 생겼네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794062&page=1#cmt_11129245",
+      "postedLabel": "12.19 15:24:55",
+      "postedAt": "2026-12-19T15:24:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T06:25:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2917886,7 +2917925,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-19T15:21:39+09:00"
+      "slowAt": "2026-12-19T15:24:59+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2958499,6 +2958538,7 @@
         "6793996",
         "6793999",
         "6794002",
+        "6794003",
         "6794008",
         "6794019",
         "6794022",
@@ -2958511,7 +2958551,8 @@
         "6794051",
         "6794052",
         "6794058",
-        "6794060"
+        "6794060",
+        "6794062"
       ]
     },
     "blind": {
@@ -2974599,6 +2974640,7 @@
         "/kr/post/35%EC%98%81%EC%8B%9D-kps1vf0p",
         "/kr/post/35%EC%98%81%EC%8B%9D-u263q8ji",
         "/kr/post/35%EC%98%81%EC%9E%90-%EB%AF%B8%EC%B9%9C-%EC%A1%B4%EB%82%98-%EC%9D%B4%EB%BB%90-kg1ksviu",
+        "/kr/post/35%EC%98%81%EC%9E%90-%EC%97%AD%EB%8C%80%EA%B8%89-%EB%82%B4%EC%8A%A4%ED%83%88-rymhzljo",
         "/kr/post/35%EC%A0%95%EC%88%99-%EC%97%AD%EB%8C%80%EA%B8%89-%EB%82%B4%EC%8A%A4%ED%83%88-rymhzljo",
         "/kr/post/35%EC%A0%95%EC%88%99-%EC%98%A5%EC%88%9C-ya1bedup",
         "/kr/post/35%ED%9A%8C%EA%B0%80-%EB%84%98%EC%96%B4%EA%B0%80%EB%8A%94%EB%8D%B0-%EC%95%84%EC%A7%81%EB%8F%84-11%EA%B8%B0-%EC%98%81%EC%B2%A0%ED%83%80%EB%A0%B9%EC%9D%B4%EB%84%A4-soq5fw13",
