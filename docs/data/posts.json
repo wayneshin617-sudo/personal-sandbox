@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T13:57:54+00:00",
+  "updatedAt": "2026-12-19T13:59:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2937357,6 +2937357,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T13:57:54+00:00",
       "isSeed": false
+    },
+    {
+      "id": 246743,
+      "source": "dc",
+      "externalId": "6794671",
+      "title": "1월1일을 신정 이러는건 아무리 젊어도 60대는 됐다는 소린데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794671&page=1",
+      "postedLabel": "22:57",
+      "postedAt": "2026-12-19T22:57:56+09:00",
+      "views": 10,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T13:59:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246744,
+      "source": "dc",
+      "externalId": "cmt-11130665",
+      "title": "음.. 회랑 초밥 좀 많이 좋아해야함 돈값하는데는 좀 많이주면 누구나 맛있음 인당 30정도 주면 진짜 누구나 맛있게먹을수있음",
+      "excerpt": "근데 오마카세가 맛있냐???",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.146",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794670&page=1#cmt_11130665",
+      "postedLabel": "12.19 22:58:55",
+      "postedAt": "2026-12-19T22:58:55+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T13:59:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246745,
+      "source": "dc",
+      "externalId": "6794672",
+      "title": "방송을 타고 결혼해도 이혼을 이렇게 많이 하는데",
+      "excerpt": "",
+      "author": "미스미스터",
+      "company": "",
+      "ip": "218.146",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794672&page=1",
+      "postedLabel": "22:58",
+      "postedAt": "2026-12-19T22:58:59+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T13:59:11+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2937469,7 +2937527,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-19T22:56:25+09:00"
+      "slowAt": "2026-12-19T22:58:59+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2978369,7 +2978427,8 @@
         "6794654",
         "6794655",
         "6794656",
-        "6794661"
+        "6794661",
+        "6794670"
       ]
     },
     "blind": {
