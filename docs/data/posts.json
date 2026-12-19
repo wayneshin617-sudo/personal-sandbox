@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T09:23:49+00:00",
+  "updatedAt": "2026-12-19T09:26:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2924381,6 +2924381,63 @@
       "firstSeenAt": "2026-12-19T09:23:49+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 246081,
+      "source": "dc",
+      "externalId": "6794288",
+      "title": "광수가ㅜ제일 별론데.....",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.119",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794288&page=1",
+      "postedLabel": "18:24",
+      "postedAt": "2026-12-19T18:24:59+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T09:26:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246082,
+      "source": "dc",
+      "externalId": "6794289",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794289&page=1",
+      "postedLabel": "18:25",
+      "postedAt": "2026-12-19T18:25:09+09:00",
+      "views": 21,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T09:26:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246083,
+      "source": "dc",
+      "externalId": "6794291",
+      "title": "나도 운전 못함 아니 하면 안됨",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794291&page=1",
+      "postedLabel": "18:26",
+      "postedAt": "2026-12-19T18:26:05+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T09:26:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2924566,7 +2924623,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T18:23:36+09:00"
+      "slowAt": "2026-12-19T18:26:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2965218,7 +2965275,8 @@
         "6794269",
         "6794272",
         "6794279",
-        "6794287"
+        "6794287",
+        "6794290"
       ]
     },
     "blind": {
