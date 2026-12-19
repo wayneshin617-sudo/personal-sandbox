@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T09:26:32+00:00",
+  "updatedAt": "2026-12-19T09:27:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2924438,6 +2924438,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T09:26:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 246084,
+      "source": "dc",
+      "externalId": "6794292",
+      "title": "영식이 잘생겻던데",
+      "excerpt": "",
+      "author": "미스미스터",
+      "company": "",
+      "ip": "218.146",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794292&page=1",
+      "postedLabel": "18:26",
+      "postedAt": "2026-12-19T18:26:39+09:00",
+      "views": 12,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T09:27:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246085,
+      "source": "dc",
+      "externalId": "6794293",
+      "title": "순자가 뭐 됨?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794293&page=1",
+      "postedLabel": "18:27",
+      "postedAt": "2026-12-19T18:27:00+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T09:27:52+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246086,
+      "source": "dc",
+      "externalId": "cmt-11129794",
+      "title": "짭새들도 운전하면 안되겠네",
+      "excerpt": "나도 운전 못함 아니 하면 안됨",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794291&page=1#cmt_11129794",
+      "postedLabel": "12.19 18:27:28",
+      "postedAt": "2026-12-19T18:27:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T09:27:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246087,
+      "source": "dc",
+      "externalId": "6794294",
+      "title": "아줌마들끼리 로이더니 뭐니 왜싸움???",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794294&page=1",
+      "postedLabel": "18:27",
+      "postedAt": "2026-12-19T18:27:39+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T09:27:52+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2924550,7 +2924627,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-19T18:24:56+09:00"
+      "slowAt": "2026-12-19T18:27:40+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2965276,7 +2965353,8 @@
         "6794272",
         "6794279",
         "6794287",
-        "6794290"
+        "6794290",
+        "6794291"
       ]
     },
     "blind": {
