@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T05:42:13+00:00",
+  "updatedAt": "2026-12-19T05:43:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2916576,6 +2916576,64 @@
       "firstSeenAt": "2026-12-19T05:42:13+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 245682,
+      "source": "dc",
+      "externalId": "6794032",
+      "title": "나솔 나오고 직업 그만두는 사람들은 무슨 생각인거임?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794032&page=1",
+      "postedLabel": "14:42",
+      "postedAt": "2026-12-19T14:42:08+09:00",
+      "views": 15,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-19T05:43:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245683,
+      "source": "dc",
+      "externalId": "6794033",
+      "title": "순자누나 경수 꽉잡아",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794033&page=1",
+      "postedLabel": "14:42",
+      "postedAt": "2026-12-19T14:42:34+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T05:43:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245684,
+      "source": "dc",
+      "externalId": "cmt-11129130",
+      "title": "그게 아니라 저격 먹고 같이 일하기 힘든거지. 옥팔계 봐라. 항공업계 전현직 직장동료들 다 나와서 폭로하던거. 그러면 어케 같이 일하겠냐 ㅋㅋ",
+      "excerpt": "나솔 나오고 직업 그만두는 사람들은 무슨 생각인거임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794032&page=1#cmt_11129130",
+      "postedLabel": "12.19 14:43:05",
+      "postedAt": "2026-12-19T14:43:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T05:43:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2916761,7 +2916819,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T14:40:29+09:00"
+      "slowAt": "2026-12-19T14:43:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2957299,7 +2957357,8 @@
         "6794008",
         "6794019",
         "6794022",
-        "6794029"
+        "6794029",
+        "6794032"
       ]
     },
     "blind": {
