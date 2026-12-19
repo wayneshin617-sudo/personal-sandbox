@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T02:26:08+00:00",
+  "updatedAt": "2026-12-19T02:27:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2908562,6 +2908562,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T02:26:08+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245270,
+      "source": "dc",
+      "externalId": "cmt-11128622",
+      "title": "며칠 - dc App",
+      "excerpt": "크리스마스 이브가 몇일 앞이다.",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.29",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793616&page=2#cmt_11128622",
+      "postedLabel": "12.19 10:56:41",
+      "postedAt": "2026-12-19T10:56:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T02:27:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245271,
+      "source": "dc",
+      "externalId": "6793705",
+      "title": "애가 안생긴게 천운이지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.187",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793705&page=1",
+      "postedLabel": "11:26",
+      "postedAt": "2026-12-19T11:26:29+09:00",
+      "views": 13,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T02:27:25+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2908674,7 +2908713,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-19T11:24:39+09:00"
+      "slowAt": "2026-12-19T11:27:13+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2949135,6 +2949174,7 @@
         "6793601",
         "6793607",
         "6793612",
+        "6793616",
         "6793626",
         "6793630",
         "6793632",
