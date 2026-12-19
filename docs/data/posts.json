@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T01:59:31+00:00",
+  "updatedAt": "2026-12-19T02:00:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2907639,6 +2907639,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T01:59:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245222,
+      "source": "blind",
+      "externalId": "cmt-466060186",
+      "title": "1",
+      "excerpt": "투표글 누가 더 나음 얼굴 투표",
+      "author": "i******",
+      "company": "한국수자원공사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%88%84%EA%B0%80-%EB%8D%94-%EB%82%98%EC%9D%8C-%EC%96%BC%EA%B5%B4-5yzbzmvd#466060186",
+      "postedLabel": "8분",
+      "postedAt": "2026-12-19T10:52:32+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T02:00:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245223,
+      "source": "blind",
+      "externalId": "cmt-466060310",
+      "title": "2는 그냥 반에서 공부만 할 것 같은 착한 친구상",
+      "excerpt": "투표글 누가 더 나음 얼굴 투표",
+      "author": "2*****",
+      "company": "스타트업",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EB%88%84%EA%B0%80-%EB%8D%94-%EB%82%98%EC%9D%8C-%EC%96%BC%EA%B5%B4-5yzbzmvd#466060310",
+      "postedLabel": "7분",
+      "postedAt": "2026-12-19T10:53:32+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T02:00:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245224,
+      "source": "dc",
+      "externalId": "6793657",
+      "title": "29부부 애가 안생기는건 절대 언급안하네 여기는ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "59.27",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793657&page=1",
+      "postedLabel": "10:59",
+      "postedAt": "2026-12-19T10:59:23+09:00",
+      "views": 34,
+      "recommends": 5,
+      "comments": 1,
+      "firstSeenAt": "2026-12-19T02:00:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245225,
+      "source": "dc",
+      "externalId": "6793658",
+      "title": "샤넬영철 뜻대로해요 할때 로맨틱했는데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.88",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793658&page=1",
+      "postedLabel": "11:00",
+      "postedAt": "2026-12-19T11:00:04+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T02:00:48+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2948215,7 +2948293,8 @@
         "6793634",
         "6793640",
         "6793645",
-        "6793647"
+        "6793647",
+        "6793657"
       ]
     },
     "blind": {
