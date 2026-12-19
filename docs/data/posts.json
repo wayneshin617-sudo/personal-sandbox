@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T14:20:16+00:00",
+  "updatedAt": "2026-12-19T14:21:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2938238,6 +2938238,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T14:20:16+00:00",
       "isSeed": false
+    },
+    {
+      "id": 246788,
+      "source": "dc",
+      "externalId": "cmt-11130344",
+      "title": "애미를 원망해라...",
+      "excerpt": "흙수저 한정선 처음 먹어봄",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794459&page=4#cmt_11130344",
+      "postedLabel": "12.19 20:58:21",
+      "postedAt": "2026-12-19T20:58:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T14:21:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246789,
+      "source": "dc",
+      "externalId": "cmt-11130732",
+      "title": "여긴 부산인듯",
+      "excerpt": "돌싱장미 카페는 지금도 이렇게 사람많아?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794695&page=1#cmt_11130732",
+      "postedLabel": "12.19 23:20:21",
+      "postedAt": "2026-12-19T23:20:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T14:21:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246790,
+      "source": "dc",
+      "externalId": "cmt-11130733",
+      "title": "딱 봐도 본인이던데",
+      "excerpt": "방금 출연자 직장동료하면서 글 올린 놈 사기꾼이다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "222.96",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794694&page=1#cmt_11130733",
+      "postedLabel": "12.19 23:20:35",
+      "postedAt": "2026-12-19T23:20:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T14:21:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246791,
+      "source": "dc",
+      "externalId": "6794698",
+      "title": "효정누나 연예인 닮음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794698&page=1",
+      "postedLabel": "23:21",
+      "postedAt": "2026-12-19T23:21:10+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T14:21:36+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2938423,7 +2938502,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T23:18:46+09:00"
+      "slowAt": "2026-12-19T23:21:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2979149,6 +2979228,7 @@
         "6794366",
         "6794368",
         "6794371",
+        "6794372",
         "6794373",
         "6794374",
         "6794375",
@@ -2979185,6 +2979265,7 @@
         "6794450",
         "6794451",
         "6794454",
+        "6794459",
         "6794461",
         "6794464",
         "6794466",
@@ -2979264,7 +2979345,9 @@
         "6794682",
         "6794683",
         "6794687",
-        "6794689"
+        "6794689",
+        "6794694",
+        "6794695"
       ]
     },
     "blind": {
