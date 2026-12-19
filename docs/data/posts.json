@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T03:55:28+00:00",
+  "updatedAt": "2026-12-19T03:56:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2912107,6 +2912107,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T03:55:28+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245453,
+      "source": "dc",
+      "externalId": "6793879",
+      "title": "10일뒤 39살 되는 여출",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793879&page=1",
+      "postedLabel": "12:55",
+      "postedAt": "2026-12-19T12:55:29+09:00",
+      "views": 26,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-19T03:56:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245454,
+      "source": "dc",
+      "externalId": "cmt-11128974",
+      "title": "옥장군님 ♡",
+      "excerpt": "10일뒤 39살 되는 여출",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.214",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6793879&page=1#cmt_11128974",
+      "postedLabel": "12.19 12:56:23",
+      "postedAt": "2026-12-19T12:56:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T03:56:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2912292,7 +2912331,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T12:53:47+09:00"
+      "slowAt": "2026-12-19T12:56:44+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2952762,7 +2952801,8 @@
         "6793855",
         "6793865",
         "6793868",
-        "6793872"
+        "6793872",
+        "6793879"
       ]
     },
     "blind": {
