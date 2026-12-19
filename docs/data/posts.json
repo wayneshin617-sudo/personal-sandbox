@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T21:27:22+00:00",
+  "updatedAt": "2026-12-19T21:31:20+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2945755,6 +2945755,45 @@
       "firstSeenAt": "2026-12-19T21:27:22+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 247170,
+      "source": "dc",
+      "externalId": "6794868",
+      "title": "근데 결혼하면 부모가 2명더생기는거고 심하면 할배할매까지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794868&page=1",
+      "postedLabel": "06:29",
+      "postedAt": "2026-12-20T06:29:56+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": 2,
+      "firstSeenAt": "2026-12-19T21:31:20+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247171,
+      "source": "dc",
+      "externalId": "cmt-11131175",
+      "title": "그럼 하지말던가 시발련아",
+      "excerpt": "근데 결혼하면 부모가 2명더생기는거고 심하면 할배할매까지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "61.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794868&page=1#cmt_11131175",
+      "postedLabel": "12.20 06:30:31",
+      "postedAt": "2026-12-20T06:30:31+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T21:31:20+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2945940,7 +2945979,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T06:28:28+09:00"
+      "slowAt": "2026-12-20T06:31:07+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2986863,6 +2986902,7 @@
         "6794799",
         "6794809",
         "6794812",
+        "6794814",
         "6794819",
         "6794820",
         "6794822",
@@ -2986876,7 +2986916,8 @@
         "6794848",
         "6794851",
         "6794866",
-        "6794867"
+        "6794867",
+        "6794868"
       ]
     },
     "blind": {
