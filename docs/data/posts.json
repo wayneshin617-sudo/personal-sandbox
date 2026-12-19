@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T13:42:17+00:00",
+  "updatedAt": "2026-12-19T13:43:35+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2936672,6 +2936672,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T13:42:17+00:00",
       "isSeed": false
+    },
+    {
+      "id": 246708,
+      "source": "qoo",
+      "externalId": "cmt-4439711332",
+      "title": "@16 @17 누구 말하는 거지",
+      "excerpt": "이 조합으로 보고싶어",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4439459861#4439711332",
+      "postedLabel": "",
+      "postedAt": "2026-12-19T21:43:12+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T13:43:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246709,
+      "source": "dc",
+      "externalId": "cmt-11130632",
+      "title": "아오이 유우가 따로 없네",
+      "excerpt": "치명적이다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794646&page=1#cmt_11130632",
+      "postedLabel": "12.19 22:42:18",
+      "postedAt": "2026-12-19T22:42:18+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T13:43:35+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2936784,7 +2936824,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-19T22:40:48+09:00"
+      "slowAt": "2026-12-19T22:43:23+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2977671,7 +2977711,8 @@
         "6794625",
         "6794636",
         "6794637",
-        "6794639"
+        "6794639",
+        "6794646"
       ]
     },
     "blind": {
