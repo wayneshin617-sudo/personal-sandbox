@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T19:45:20+00:00",
+  "updatedAt": "2026-12-19T19:48:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2944686,6 +2944686,45 @@
       "firstSeenAt": "2026-12-19T19:45:20+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 247116,
+      "source": "dc",
+      "externalId": "6794851",
+      "title": "지금 커뮤 난리난 쌀먹 이벤트",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794851&page=1",
+      "postedLabel": "04:48",
+      "postedAt": "2026-12-20T04:48:10+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-19T19:48:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247117,
+      "source": "dc",
+      "externalId": "cmt-11131121",
+      "title": "https://HY.ma/w7taQS < 틱 톡 지금 가입하면 4만원 모든사람한테줘서 네이버 페이로 받고 현금 출금 가능함 배민 먹음",
+      "excerpt": "지금 커뮤 난리난 쌀먹 이벤트",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.232",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794851&page=1#cmt_11131121",
+      "postedLabel": "12.20 04:48:24",
+      "postedAt": "2026-12-20T04:48:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T19:48:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2944871,7 +2944910,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T04:45:07+09:00"
+      "slowAt": "2026-12-20T04:48:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2985800,7 +2985839,8 @@
         "6794840",
         "6794841",
         "6794847",
-        "6794848"
+        "6794848",
+        "6794851"
       ]
     },
     "blind": {
