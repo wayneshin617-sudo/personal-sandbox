@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T07:25:35+00:00",
+  "updatedAt": "2026-12-19T07:27:15+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2919854,6 +2919854,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T07:25:35+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245849,
+      "source": "dc",
+      "externalId": "cmt-11129325",
+      "title": "외모는 틀렸다. 여자들이랑 얘기해보면 상위 20퍼 얼굴쯤을 괜찮은 정도라고 생각하더라 ㅋㅋㅋ 여자들 눈에 7할은 걍 못생긴 남자임 ㅋㅋㅋ",
+      "excerpt": "수차례 얘기하지만 남자 중에 정상인 걸릴 확률 희박하다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.126",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794065&page=2#cmt_11129325",
+      "postedLabel": "12.19 15:48:42",
+      "postedAt": "2026-12-19T15:48:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T07:27:15+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245850,
+      "source": "dc",
+      "externalId": "6794122",
+      "title": "경수야 기어이 크리스마스까지 일주일도 안남았다 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794122&page=1",
+      "postedLabel": "16:26",
+      "postedAt": "2026-12-19T16:26:00+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T07:27:15+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2920039,7 +2920078,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T16:23:42+09:00"
+      "slowAt": "2026-12-19T16:27:04+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2960619,7 +2960658,8 @@
         "6794104",
         "6794107",
         "6794113",
-        "6794114"
+        "6794114",
+        "6794121"
       ]
     },
     "blind": {
