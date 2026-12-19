@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T15:48:51+00:00",
+  "updatedAt": "2026-12-19T15:50:29+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2941403,6 +2941403,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T15:48:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 246949,
+      "source": "dc",
+      "externalId": "cmt-11130923",
+      "title": "그걸믿냐 등신임??",
+      "excerpt": "타커뮤보니 변리사영수 개부자라는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794765&page=1#cmt_11130923",
+      "postedLabel": "12.20 00:49:26",
+      "postedAt": "2026-12-20T00:49:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T15:50:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2941588,7 +2941608,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T00:47:03+09:00"
+      "slowAt": "2026-12-20T00:50:13+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2982470,7 +2982490,8 @@
         "6794745",
         "6794749",
         "6794752",
-        "6794759"
+        "6794759",
+        "6794765"
       ]
     },
     "blind": {
