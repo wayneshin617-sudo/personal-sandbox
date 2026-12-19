@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T09:14:25+00:00",
+  "updatedAt": "2026-12-19T09:15:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2923839,6 +2923839,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T09:14:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 246053,
+      "source": "dc",
+      "externalId": "6794264",
+      "title": "34영호 피드올렸다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794264&page=1",
+      "postedLabel": "18:14",
+      "postedAt": "2026-12-19T18:14:24+09:00",
+      "views": 23,
+      "recommends": 1,
+      "comments": 2,
+      "firstSeenAt": "2026-12-19T09:15:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246054,
+      "source": "dc",
+      "externalId": "6794265",
+      "title": "영철 인스타 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.221",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794265&page=1",
+      "postedLabel": "18:14",
+      "postedAt": "2026-12-19T18:14:54+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T09:15:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246055,
+      "source": "dc",
+      "externalId": "6794266",
+      "title": "34 순자 요리 이렇게 가르쳐주면됨",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794266&page=1",
+      "postedLabel": "18:15",
+      "postedAt": "2026-12-19T18:15:22+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T09:15:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 246056,
+      "source": "dc",
+      "externalId": "cmt-11129736",
+      "title": "영호가 멋있긴해",
+      "excerpt": "34영호 피드올렸다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.198",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794264&page=1#cmt_11129736",
+      "postedLabel": "12.19 18:15:26",
+      "postedAt": "2026-12-19T18:15:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T09:15:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 246057,
+      "source": "dc",
+      "externalId": "cmt-11129737",
+      "title": "머리 내려야돼 올리니 이상하더라",
+      "excerpt": "34영호 피드올렸다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794264&page=1#cmt_11129737",
+      "postedLabel": "12.19 18:15:30",
+      "postedAt": "2026-12-19T18:15:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T09:15:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2924024,7 +2924121,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T18:12:51+09:00"
+      "slowAt": "2026-12-19T18:15:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2964619,6 +2964716,7 @@
         "6794100",
         "6794102",
         "6794104",
+        "6794106",
         "6794107",
         "6794113",
         "6794114",
@@ -2964667,7 +2964765,8 @@
         "6794249",
         "6794255",
         "6794259",
-        "6794261"
+        "6794261",
+        "6794264"
       ]
     },
     "blind": {
