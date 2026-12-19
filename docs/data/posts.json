@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T08:32:39+00:00",
+  "updatedAt": "2026-12-19T08:34:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2921922,6 +2921922,105 @@
       "comments": null,
       "firstSeenAt": "2026-12-19T08:32:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 245955,
+      "source": "qoo",
+      "externalId": "cmt-4439541124",
+      "title": "나도 안 볼 듯 넘 스트레스",
+      "excerpt": "이 조합으로 보고싶어",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4439459861#4439541124",
+      "postedLabel": "",
+      "postedAt": "2026-12-19T16:33:38+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T08:34:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245956,
+      "source": "dc",
+      "externalId": "cmt-11129445",
+      "title": "100번 낫지 - dc App",
+      "excerpt": "장미액션 약간과하긴해도",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794128&page=2#cmt_11129445",
+      "postedLabel": "12.19 16:40:18",
+      "postedAt": "2026-12-19T16:40:18+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T08:34:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245957,
+      "source": "dc",
+      "externalId": "cmt-11129451",
+      "title": "오버하는 거 역겨움 너무 과해 저런 얘들 특징이 저점 이었을 때 우울감도 장난 아님 - dc App",
+      "excerpt": "장미액션 약간과하긴해도",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794128&page=2#cmt_11129451",
+      "postedLabel": "12.19 16:42:43",
+      "postedAt": "2026-12-19T16:42:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T08:34:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245958,
+      "source": "dc",
+      "externalId": "cmt-11129576",
+      "title": "변리사면 저정도 따질 수 있지. 금수저집안 바라는 것도 아니고",
+      "excerpt": "요즘 며느리 합격 기준 근황",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "114.202",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794199&page=1#cmt_11129576",
+      "postedLabel": "12.19 17:33:09",
+      "postedAt": "2026-12-19T17:33:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T08:34:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 245959,
+      "source": "dc",
+      "externalId": "6794201",
+      "title": "이갤에서 며느리 될년들이 있을리가 없잖아",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794201&page=1",
+      "postedLabel": "17:33",
+      "postedAt": "2026-12-19T17:33:10+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T08:34:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2922034,7 +2922133,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-19T17:31:05+09:00"
+      "slowAt": "2026-12-19T17:33:50+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2962707,6 +2962806,7 @@
         "6794123",
         "6794125",
         "6794126",
+        "6794128",
         "6794130",
         "6794136",
         "6794145",
@@ -2962723,7 +2962823,8 @@
         "6794189",
         "6794192",
         "6794193",
-        "6794197"
+        "6794197",
+        "6794199"
       ]
     },
     "blind": {
