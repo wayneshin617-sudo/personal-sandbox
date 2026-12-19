@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-19T07:56:25+00:00",
+  "updatedAt": "2026-12-19T07:57:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2920832,6 +2920832,45 @@
       "firstSeenAt": "2026-12-19T07:56:25+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 245899,
+      "source": "dc",
+      "externalId": "6794152",
+      "title": "벙식이 서울 카페서 봅",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794152&page=1",
+      "postedLabel": "16:56",
+      "postedAt": "2026-12-19T16:56:34+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-19T07:57:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 245900,
+      "source": "dc",
+      "externalId": "cmt-11129481",
+      "title": "여친아니고 그냥 유튭게스트아니야?",
+      "excerpt": "벙식이 서울 카페서 봅",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794152&page=1#cmt_11129481",
+      "postedLabel": "12.19 16:57:27",
+      "postedAt": "2026-12-19T16:57:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-19T07:57:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2921017,7 +2921056,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-19T16:54:45+09:00"
+      "slowAt": "2026-12-19T16:57:40+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2961576,6 +2961615,7 @@
         "6794040",
         "6794041",
         "6794045",
+        "6794046",
         "6794048",
         "6794049",
         "6794051",
@@ -2961614,7 +2961654,8 @@
         "6794130",
         "6794136",
         "6794145",
-        "6794150"
+        "6794150",
+        "6794152"
       ]
     },
     "blind": {
