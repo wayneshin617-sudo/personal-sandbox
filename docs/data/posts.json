@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T09:05:51+00:00",
+  "updatedAt": "2026-12-20T09:07:29+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2969109,6 +2969109,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T09:05:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 248367,
+      "source": "dc",
+      "externalId": "cmt-11132817",
+      "title": "전라도 - dc App",
+      "excerpt": "나솔에 벗방한 여자도 나오지 않았었냐?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "121.151",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795608&page=3#cmt_11132817",
+      "postedLabel": "12.20 17:36:38",
+      "postedAt": "2026-12-20T17:36:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T09:07:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248368,
+      "source": "dc",
+      "externalId": "6795764",
+      "title": "아니 근데 이 여자가 어떻게 40대냐?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "117.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795764&page=1",
+      "postedLabel": "18:06",
+      "postedAt": "2026-12-20T18:06:14+09:00",
+      "views": 20,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-20T09:07:29+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248369,
+      "source": "dc",
+      "externalId": "cmt-11132885",
+      "title": "20후? 미쳣냐 나는 열여덟 현역 여고생으로 보인다",
+      "excerpt": "아니 근데 이 여자가 어떻게 40대냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "61.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795764&page=1#cmt_11132885",
+      "postedLabel": "12.20 18:07:04",
+      "postedAt": "2026-12-20T18:07:04+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T09:07:29+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2969294,7 +2969353,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T18:04:02+09:00"
+      "slowAt": "2026-12-20T18:07:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3010595,7 +3010654,9 @@
         "6795731",
         "6795735",
         "6795744",
-        "6795748"
+        "6795748",
+        "6795760",
+        "6795764"
       ]
     },
     "blind": {
@@ -3017255,6 +3017316,7 @@
         "/kr/post/%EC%97%AC%EA%B8%B4-%ED%99%95%EC%8B%A4%ED%9E%88-zmrmvmfr",
         "/kr/post/%EC%97%AC%EB%8F%99%EC%83%9D%EC%9E%88%EC%97%88%EC%9C%BC%EB%A9%B4-%EC%86%8C%EA%B0%9C%EC%8B%9C%EC%BC%9C%EC%A4%AC%EC%9D%84%EA%B2%83%EA%B0%99%EC%9D%80-%EC%9D%B4%EB%B2%88%EA%B8%B0%EC%88%98-%EB%82%A8%EC%9E%90%EC%B6%9C%EC%97%B0%EC%9E%90-nwj8qvxr",
         "/kr/post/%EC%97%AC%EB%8F%99%EC%83%9D-%EB%91%94-%EB%B8%94%EB%9D%BC%EC%98%A4%EB%B9%A0%EB%93%A4%EC%9D%80-34%EA%B8%B0-%EB%82%A8%EC%9E%90-%EB%88%84%EA%B0%80-%EC%A0%A4-%EB%A7%98%EC%97%90-%EB%93%A4%EC%96%B4-yjn2q56a",
+        "/kr/post/%EC%97%AC%EB%9F%AC%EB%B6%84-%EC%9D%B4%EB%B2%88%EA%B8%B0%EC%88%98-%EB%B9%8C%EB%9F%B0%EC%9D%80-%EC%98%81%EC%8B%9D%EC%9D%B4-%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4-%E3%85%8B%E3%85%8B-f6pb2t34",
         "/kr/post/%EC%97%AC%EB%A1%A0%EC%9D%B4-%EC%96%B4%EC%A8%8C%EB%93%A0-%EC%98%81%ED%98%B8%EB%8A%94-%EB%AC%B8%EC%8B%A0-%EC%96%98%EA%B8%B0-%EB%93%A3%EA%B3%A0-%EC%88%9C%EC%9E%90-%EA%B1%B0%EB%A6%84-delc7v57",
         "/kr/post/%EC%97%AC%EB%AF%B8%EC%83%88-%EC%9B%90%ED%83%91-%EC%8A%B9%EB%A6%AC%EB%8F%84-lwa83itu",
         "/kr/post/%EC%97%AC%EC%82%AC%EC%B9%9C-%EB%82%A8%EC%82%AC%EC%B9%9C%EC%9D%80-%EC%98%88%EB%B9%84-%EC%95%A0%EC%9D%B8%EC%9D%B8%EA%B1%B0%EB%84%A4-8p25w5zh",
