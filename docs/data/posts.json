@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T11:01:50+00:00",
+  "updatedAt": "2026-12-20T11:03:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2975795,6 +2975795,102 @@
       "firstSeenAt": "2026-12-20T11:01:50+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 248711,
+      "source": "dc",
+      "externalId": "6796025",
+      "title": "엑셀남 시계 정확하게 정리해봄ㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796025&page=1",
+      "postedLabel": "20:02",
+      "postedAt": "2026-12-20T20:02:01+09:00",
+      "views": 28,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T11:03:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248712,
+      "source": "dc",
+      "externalId": "6796026",
+      "title": "회사서 광수어떤취급받을지 안봐도 훤함",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796026&page=1",
+      "postedLabel": "20:02",
+      "postedAt": "2026-12-20T20:02:07+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T11:03:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248713,
+      "source": "dc",
+      "externalId": "cmt-11133231",
+      "title": "ㅇㅇ 지가 후원하던 ㅇㅇㅂ 채팅방에서 많이 언급함",
+      "excerpt": "광수 학벌이랑 직장 엑셀 방송에서도 직접 분 거냐",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796022&page=1#cmt_11133231",
+      "postedLabel": "12.20 20:02:08",
+      "postedAt": "2026-12-20T20:02:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T11:03:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248714,
+      "source": "dc",
+      "externalId": "6796027",
+      "title": "같은 얼굴. 같은 바지. 같은 시계",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "175.212",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796027&page=1",
+      "postedLabel": "20:02",
+      "postedAt": "2026-12-20T20:02:17+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T11:03:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248715,
+      "source": "dc",
+      "externalId": "6796028",
+      "title": "나솔나와서 아는척 꺼드럭 존나 하더만",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.217",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796028&page=1",
+      "postedLabel": "20:02",
+      "postedAt": "2026-12-20T20:02:31+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T11:03:01+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2975980,7 +2976076,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T20:00:16+09:00"
+      "slowAt": "2026-12-20T20:02:52+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3017357,7 +3017453,8 @@
         "6796006",
         "6796008",
         "6796015",
-        "6796020"
+        "6796020",
+        "6796022"
       ]
     },
     "blind": {
@@ -3042676,7 +3042773,8 @@
         "4440167011",
         "4440175997",
         "4440176776",
-        "4440242141"
+        "4440242141",
+        "4440248071"
       ]
     },
     "keep": "v2",
