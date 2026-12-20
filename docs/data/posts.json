@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T13:19:05+00:00",
+  "updatedAt": "2026-12-20T13:20:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2984549,6 +2984549,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T13:19:05+00:00",
       "isSeed": false
+    },
+    {
+      "id": 249162,
+      "source": "dc",
+      "externalId": "6796362",
+      "title": "광수는 개인 취미일뿐인데?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.226",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796362&page=1",
+      "postedLabel": "22:19",
+      "postedAt": "2026-12-20T22:19:07+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:20:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 249163,
+      "source": "dc",
+      "externalId": "6796363",
+      "title": "좀글터라 영철",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796363&page=1",
+      "postedLabel": "22:19",
+      "postedAt": "2026-12-20T22:19:24+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:20:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 249164,
+      "source": "dc",
+      "externalId": "cmt-11133694",
+      "title": "엑셀방송에나와서 똑같이 저지랄했다면 충격적여서 바이럴되는건 마찬가지일듯",
+      "excerpt": "남녀 바껴서 여출이 남자엑셀 큰손이면 어떻게 됨?",
+      "author": "나블라",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796360&page=1#cmt_11133694",
+      "postedLabel": "12.20 22:20:10",
+      "postedAt": "2026-12-20T22:20:10+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:20:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2984734,7 +2984792,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T22:17:31+09:00"
+      "slowAt": "2026-12-20T22:20:13+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3026224,7 +3026282,8 @@
         "6796333",
         "6796340",
         "6796348",
-        "6796359"
+        "6796359",
+        "6796360"
       ]
     },
     "blind": {
