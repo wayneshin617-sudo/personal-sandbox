@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T08:30:31+00:00",
+  "updatedAt": "2026-12-20T08:31:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2966510,6 +2966510,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T08:30:31+00:00",
       "isSeed": false
+    },
+    {
+      "id": 248233,
+      "source": "dc",
+      "externalId": "cmt-11132645",
+      "title": "비싼거먹네",
+      "excerpt": "쿨피스와 무파마를 좋아한 그녀",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795535&page=3#cmt_11132645",
+      "postedLabel": "12.20 16:38:50",
+      "postedAt": "2026-12-20T16:38:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T08:31:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248234,
+      "source": "dc",
+      "externalId": "6795658",
+      "title": "영자 무물 요약",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795658&page=1",
+      "postedLabel": "17:30",
+      "postedAt": "2026-12-20T17:30:38+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T08:31:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248235,
+      "source": "dc",
+      "externalId": "6795660",
+      "title": "반도체 성과급 수조원이 지하경제로들어가는구나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795660&page=1",
+      "postedLabel": "17:31",
+      "postedAt": "2026-12-20T17:31:17+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T08:31:31+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2966695,7 +2966753,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T17:27:59+09:00"
+      "slowAt": "2026-12-20T17:31:19+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3007937,6 +3007995,7 @@
         "6795530",
         "6795532",
         "6795533",
+        "6795535",
         "6795541",
         "6795548",
         "6795550",
