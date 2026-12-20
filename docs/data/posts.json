@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T23:32:17+00:00",
+  "updatedAt": "2026-12-20T23:35:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3003068,6 +3003068,45 @@
       "firstSeenAt": "2026-12-20T23:32:17+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 250113,
+      "source": "dc",
+      "externalId": "cmt-11134571",
+      "title": "뒷돈이나 스폰제안 거절했나보지 ㅋㅋ",
+      "excerpt": "탁형보세요",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796950&page=1#cmt_11134571",
+      "postedLabel": "12.21 08:35:16",
+      "postedAt": "2026-12-21T08:35:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T23:35:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250114,
+      "source": "dc",
+      "externalId": "6796953",
+      "title": "예고 보니깐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796953&page=1",
+      "postedLabel": "08:35",
+      "postedAt": "2026-12-21T08:35:32+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T23:35:49+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3003253,7 +3003292,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T08:33:04+09:00"
+      "slowAt": "2026-12-21T08:35:38+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3044978,7 +3045017,8 @@
         "6796926",
         "6796932",
         "6796937",
-        "6796947"
+        "6796947",
+        "6796950"
       ]
     },
     "blind": {
