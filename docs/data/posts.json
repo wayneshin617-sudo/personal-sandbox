@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T13:41:22+00:00",
+  "updatedAt": "2026-12-20T13:43:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2986033,6 +2986033,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T13:41:22+00:00",
       "isSeed": false
+    },
+    {
+      "id": 249239,
+      "source": "dc",
+      "externalId": "cmt-11133431",
+      "title": "어허 식데도 모르냐",
+      "excerpt": "안마방 가는 새끼들은 떡이라도 치지 이새낀 대체",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796146&page=5#cmt_11133431",
+      "postedLabel": "12.20 21:04:22",
+      "postedAt": "2026-12-20T21:04:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:43:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 249240,
+      "source": "dc",
+      "externalId": "cmt-11133543",
+      "title": "단아하다는데 어떤 이미지인지 알것 같은데 얌전하게 생긴얼굴 존예한테는 존예라고 하고 - dc App",
+      "excerpt": "나솔 보고 단아하다는말이 딱히 칭찬아닌거알게됨",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796264&page=3#cmt_11133543",
+      "postedLabel": "12.20 21:43:57",
+      "postedAt": "2026-12-20T21:43:57+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:43:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 249241,
+      "source": "dc",
+      "externalId": "6796423",
+      "title": "쭈잉 낼 출근가능함????",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.245",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796423&page=1",
+      "postedLabel": "22:42",
+      "postedAt": "2026-12-20T22:42:26+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:43:11+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2986145,7 +2986204,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-20T22:39:20+09:00"
+      "slowAt": "2026-12-20T22:42:59+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3027666,6 +3027725,7 @@
         "6796142",
         "6796143",
         "6796145",
+        "6796146",
         "6796148",
         "6796151",
         "6796152",
@@ -3027699,6 +3027759,7 @@
         "6796244",
         "6796246",
         "6796259",
+        "6796264",
         "6796266",
         "6796272",
         "6796277",
