@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T04:26:46+00:00",
+  "updatedAt": "2026-12-20T04:28:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2954048,6 +2954048,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T04:26:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247594,
+      "source": "dc",
+      "externalId": "cmt-11131756",
+      "title": "이제 소속사애들 연프 안나오면 바보임",
+      "excerpt": "나는솔로는 원래 찌질한 맛에 보는건데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795056&page=2#cmt_11131756",
+      "postedLabel": "12.20 12:31:34",
+      "postedAt": "2026-12-20T12:31:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:28:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247595,
+      "source": "dc",
+      "externalId": "6795154",
+      "title": "35여출들",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795154&page=1",
+      "postedLabel": "13:27",
+      "postedAt": "2026-12-20T13:27:43+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:28:36+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2954233,7 +2954272,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T13:24:47+09:00"
+      "slowAt": "2026-12-20T13:28:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2995290,7 +2995329,8 @@
         "6795127",
         "6795136",
         "6795140",
-        "6795146"
+        "6795146",
+        "6795153"
       ]
     },
     "blind": {
