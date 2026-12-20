@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T07:26:32+00:00",
+  "updatedAt": "2026-12-20T07:28:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2963080,6 +2963080,65 @@
       "firstSeenAt": "2026-12-20T07:26:32+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 248057,
+      "source": "dc",
+      "externalId": "6795526",
+      "title": "비웃냐?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.217",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795526&page=1",
+      "postedLabel": "16:27",
+      "postedAt": "2026-12-20T16:27:13+09:00",
+      "views": 15,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T07:28:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248058,
+      "source": "dc",
+      "externalId": "cmt-11132614",
+      "title": "입소문나면 1000이상은 가져감",
+      "excerpt": "미용사 시다바리가 가난한거고 짬차면 최소 500아님?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795524&page=1#cmt_11132614",
+      "postedLabel": "12.20 16:27:29",
+      "postedAt": "2026-12-20T16:27:29+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T07:28:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248059,
+      "source": "dc",
+      "externalId": "cmt-11132616",
+      "title": "ㅅㅂ",
+      "excerpt": "미용사 시다바리가 가난한거고 짬차면 최소 500아님?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795524&page=1#cmt_11132616",
+      "postedLabel": "12.20 16:28:01",
+      "postedAt": "2026-12-20T16:28:01+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T07:28:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2963192,7 +2963251,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-20T16:24:44+09:00"
+      "slowAt": "2026-12-20T16:27:59+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3004487,7 +3004546,8 @@
         "6795515",
         "6795516",
         "6795520",
-        "6795522"
+        "6795522",
+        "6795524"
       ]
     },
     "blind": {
