@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T09:18:36+00:00",
+  "updatedAt": "2026-12-20T09:20:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2969668,6 +2969668,122 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T09:18:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 248396,
+      "source": "dc",
+      "externalId": "6795788",
+      "title": "근데 서울대 물리면 공부엄청잘한거야??",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.142",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795788&page=1",
+      "postedLabel": "18:18",
+      "postedAt": "2026-12-20T18:18:55+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T09:20:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248397,
+      "source": "dc",
+      "externalId": "6795789",
+      "title": "엑셀방송에 쭈잉계(?) 이런것도 잇데ㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795789&page=1",
+      "postedLabel": "18:19",
+      "postedAt": "2026-12-20T18:19:00+09:00",
+      "views": 24,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T09:20:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248398,
+      "source": "dc",
+      "externalId": "6795790",
+      "title": "34영자가 성형후 사진 새로 올림 (외모가 많이 좋아짐)",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795790&page=1",
+      "postedLabel": "18:19",
+      "postedAt": "2026-12-20T18:19:04+09:00",
+      "views": 35,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T09:20:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248399,
+      "source": "dc",
+      "externalId": "cmt-11132910",
+      "title": "사진과 영상을 주세요",
+      "excerpt": "YM 오래된 시청자로써 팩트들 꾹국담아 글 써줄게",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795786&page=1#cmt_11132910",
+      "postedLabel": "12.20 18:19:19",
+      "postedAt": "2026-12-20T18:19:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T09:20:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248400,
+      "source": "dc",
+      "externalId": "cmt-11132911",
+      "title": "뭔소린지 하나도 몰겟다",
+      "excerpt": "YM 오래된 시청자로써 팩트들 꾹국담아 글 써줄게",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795786&page=1#cmt_11132911",
+      "postedLabel": "12.20 18:19:22",
+      "postedAt": "2026-12-20T18:19:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T09:20:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248401,
+      "source": "dc",
+      "externalId": "6795791",
+      "title": "광수 글 몇번 보니 비아로자 광고 뜸",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795791&page=1",
+      "postedLabel": "18:19",
+      "postedAt": "2026-12-20T18:19:28+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T09:20:13+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2969853,7 +2969969,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T18:16:47+09:00"
+      "slowAt": "2026-12-20T18:19:59+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3011162,7 +3011278,9 @@
         "6795771",
         "6795774",
         "6795779",
-        "6795780"
+        "6795780",
+        "6795785",
+        "6795786"
       ]
     },
     "blind": {
