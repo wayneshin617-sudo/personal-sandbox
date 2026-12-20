@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T13:39:33+00:00",
+  "updatedAt": "2026-12-20T13:41:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2985917,6 +2985917,122 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T13:39:33+00:00",
       "isSeed": false
+    },
+    {
+      "id": 249233,
+      "source": "dc",
+      "externalId": "cmt-11133539",
+      "title": "꼭보고싶음 - dc App",
+      "excerpt": "쭈잉형 방송 끝까지 보고싶우면 개추♡",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796259&page=3#cmt_11133539",
+      "postedLabel": "12.20 21:43:25",
+      "postedAt": "2026-12-20T21:43:25+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:41:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 249234,
+      "source": "dc",
+      "externalId": "cmt-11133546",
+      "title": "업업!!",
+      "excerpt": "쭈잉형 방송 끝까지 보고싶우면 개추♡",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796259&page=3#cmt_11133546",
+      "postedLabel": "12.20 21:44:28",
+      "postedAt": "2026-12-20T21:44:28+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:41:22+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 249235,
+      "source": "qoo",
+      "externalId": "4440369563",
+      "title": "액셀방송 캡쳐 인스타에서 봤는데",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4440369563",
+      "postedLabel": "22:39",
+      "postedAt": "2026-12-20T22:39:00+09:00",
+      "views": 12,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:41:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 249236,
+      "source": "dc",
+      "externalId": "6796420",
+      "title": "어차피 본방하면 볼거 그냥 조용히 보면 안되겠니 엑셀인지 파워포인트인지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.29",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796420&page=1",
+      "postedLabel": "22:40",
+      "postedAt": "2026-12-20T22:40:34+09:00",
+      "views": 10,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:41:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 249237,
+      "source": "dc",
+      "externalId": "6796421",
+      "title": "이것도 식대때 여캠들이 해줬던 말이었을 거 같다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796421&page=1",
+      "postedLabel": "22:40",
+      "postedAt": "2026-12-20T22:40:39+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:41:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 249238,
+      "source": "dc",
+      "externalId": "6796422",
+      "title": "광수 간만에 이름값 제대로 했네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796422&page=1",
+      "postedLabel": "22:40",
+      "postedAt": "2026-12-20T22:40:52+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:41:22+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2986102,7 +2986218,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T22:37:31+09:00"
+      "slowAt": "2026-12-20T22:41:10+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3027582,6 +3027698,7 @@
         "6796235",
         "6796244",
         "6796246",
+        "6796259",
         "6796266",
         "6796272",
         "6796277",
@@ -3027608,7 +3027725,8 @@
         "6796403",
         "6796404",
         "6796410",
-        "6796415"
+        "6796415",
+        "6796419"
       ]
     },
     "blind": {
@@ -3028711,6 +3028829,7 @@
         "/kr/post/%EA%B4%91%EC%88%98-%ED%8F%AC%ED%95%A8-%ED%94%BC%EC%9D%98-%EC%89%B4%EB%93%9C-%EC%8B%A0%ED%83%81%EC%82%AC-%EC%A7%80%EC%9D%B8%EB%93%A4-la4su2ga",
         "/kr/post/%EA%B4%91%EC%88%98-%ED%94%84%EB%A1%9C%ED%8F%AC%EC%A6%88%ED%95%98%EB%8B%A4%EA%B0%80-%EC%9A%B0%EB%8A%94%EA%B1%B0-%EA%B0%9C%EC%9B%83%EA%B9%80-53148qni",
         "/kr/post/%EA%B4%91%EC%88%98-%ED%94%BC%EB%B6%80%EB%8F%84-%EB%93%9C%EB%9F%AC%EC%9B%8C-azjrsnox",
+        "/kr/post/%EA%B4%91%EC%88%98-%ED%95%98%EB%A0%98-%ED%95%98%EB%A0%98-%EA%B1%B0%EB%A6%B4%EB%95%8C%EB%B6%80%ED%84%B0-%EC%95%8C%EC%95%84%EB%B4%84-%E3%85%8B%E3%85%8B%E3%85%8B-xxv53id1",
         "/kr/post/%EA%B4%91%EC%88%98-%ED%98%95-rykdypb7",
         "/kr/post/%EA%B4%91%EC%88%98-%ED%9A%8C%EC%82%AC-%ED%8F%89%ED%8C%90-%EC%96%B4%EB%95%8C-tzj46wzh",
         "/kr/post/%EA%B4%91%EC%88%98-%ED%9D%94%ED%95%9C-%EA%B7%B8-%EB%82%98%EC%9D%B4%EB%8C%80-%EC%99%B8%EB%AA%A8%EC%9D%B8%EA%B2%83%EA%B0%99%EC%9D%80%EB%8D%B0-%EC%99%9C-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EB%AA%BB%EB%82%98%EB%B3%B4%EC%9D%B4%EC%A7%80-0yl3bj2l",
@@ -3052941,7 +3053060,8 @@
         "4440242141",
         "4440248071",
         "4440272523",
-        "4440311071"
+        "4440311071",
+        "4440369563"
       ]
     },
     "keep": "v2",
