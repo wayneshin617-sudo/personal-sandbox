@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T09:12:10+00:00",
+  "updatedAt": "2026-12-20T09:13:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2969400,6 +2969400,84 @@
       "firstSeenAt": "2026-12-20T09:12:10+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 248382,
+      "source": "dc",
+      "externalId": "cmt-11132772",
+      "title": "평균여자면 원숭이수준으로 보이지",
+      "excerpt": "별풍 큰손이 일반인 여자랑 연애결혼 가능하냐?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.205",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795620&page=3#cmt_11132772",
+      "postedLabel": "12.20 17:22:16",
+      "postedAt": "2026-12-20T17:22:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T09:13:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248383,
+      "source": "dc",
+      "externalId": "6795774",
+      "title": "옥수니 친구집은 식탁에 거실까지 다 사진찍어 올리드만",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795774&page=1",
+      "postedLabel": "18:12",
+      "postedAt": "2026-12-20T18:12:13+09:00",
+      "views": 21,
+      "recommends": 5,
+      "comments": 2,
+      "firstSeenAt": "2026-12-20T09:13:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248384,
+      "source": "dc",
+      "externalId": "6795775",
+      "title": "영수는 변리사인데 왜 변호사처럼 굴어?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795775&page=1",
+      "postedLabel": "18:13",
+      "postedAt": "2026-12-20T18:13:02+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T09:13:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248385,
+      "source": "dc",
+      "externalId": "cmt-11132895",
+      "title": "썩빌 탈출할때까지 구석에서 조용히 - dc App",
+      "excerpt": "옥수니 친구집은 식탁에 거실까지 다 사진찍어 올리드만",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795774&page=1#cmt_11132895",
+      "postedLabel": "12.20 18:13:16",
+      "postedAt": "2026-12-20T18:13:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T09:13:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2969585,7 +2969663,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T18:10:25+09:00"
+      "slowAt": "2026-12-20T18:13:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3010859,6 +3010937,7 @@
         "6795608",
         "6795610",
         "6795615",
+        "6795620",
         "6795621",
         "6795622",
         "6795625",
@@ -3010889,7 +3010968,8 @@
         "6795748",
         "6795760",
         "6795764",
-        "6795771"
+        "6795771",
+        "6795774"
       ]
     },
     "blind": {
