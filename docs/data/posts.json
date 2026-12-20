@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T11:55:27+00:00",
+  "updatedAt": "2026-12-20T11:56:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2979564,6 +2979564,105 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T11:55:27+00:00",
       "isSeed": false
+    },
+    {
+      "id": 248905,
+      "source": "dc",
+      "externalId": "cmt-11133044",
+      "title": "ㅇㅇ 조던 4 맞는데 왜?",
+      "excerpt": "여캠 광수맞나보네 시발 신발 조던4네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795877&page=6#cmt_11133044",
+      "postedLabel": "12.20 18:58:40",
+      "postedAt": "2026-12-20T18:58:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T11:56:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248906,
+      "source": "dc",
+      "externalId": "cmt-11133046",
+      "title": "https://m.dcinside.com/board/iamsolo/6795886",
+      "excerpt": "여캠 광수맞나보네 시발 신발 조던4네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795877&page=6#cmt_11133046",
+      "postedLabel": "12.20 18:59:05",
+      "postedAt": "2026-12-20T18:59:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T11:56:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248907,
+      "source": "dc",
+      "externalId": "6796169",
+      "title": "이거 사실로 밝혀지면 하닉 감사팀에",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "219.254",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796169&page=1",
+      "postedLabel": "20:55",
+      "postedAt": "2026-12-20T20:55:18+09:00",
+      "views": 33,
+      "recommends": 4,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T11:56:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248908,
+      "source": "dc",
+      "externalId": "cmt-11133413",
+      "title": "살기싫다 인생 재미없어",
+      "excerpt": "여자 외모만 너무 따지지 말아라",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796167&page=1#cmt_11133413",
+      "postedLabel": "12.20 20:55:21",
+      "postedAt": "2026-12-20T20:55:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T11:56:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248909,
+      "source": "dc",
+      "externalId": "cmt-11133414",
+      "title": "나 이 사태 실시간 봄 ㅋㅋ 추억이야!",
+      "excerpt": "다들 잊었냐 나솔에 오피녀 출연했었다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796165&page=1#cmt_11133414",
+      "postedLabel": "12.20 20:55:26",
+      "postedAt": "2026-12-20T20:55:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T11:56:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2979749,7 +2979848,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T20:53:03+09:00"
+      "slowAt": "2026-12-20T20:56:29+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3021104,6 +3021203,7 @@
         "6795873",
         "6795874",
         "6795875",
+        "6795877",
         "6795881",
         "6795886",
         "6795889",
@@ -3021184,7 +3021284,9 @@
         "6796151",
         "6796152",
         "6796155",
-        "6796158"
+        "6796158",
+        "6796165",
+        "6796167"
       ]
     },
     "blind": {
