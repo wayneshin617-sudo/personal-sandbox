@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T04:02:14+00:00",
+  "updatedAt": "2026-12-20T04:04:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2953349,6 +2953349,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T04:02:14+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247558,
+      "source": "dc",
+      "externalId": "6795108",
+      "title": "한의사 3영수도 연극배우 하는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795108&page=1",
+      "postedLabel": "13:03",
+      "postedAt": "2026-12-20T13:03:31+09:00",
+      "views": 11,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-20T04:04:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247559,
+      "source": "dc",
+      "externalId": "cmt-11131857",
+      "title": "그런애들은 돈이 아니라 배우 하고 싶어서 하는 그런 애들이잖아 ㅋㅋ",
+      "excerpt": "한의사 3영수도 연극배우 하는데",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795108&page=1#cmt_11131857",
+      "postedLabel": "12.20 13:04:29",
+      "postedAt": "2026-12-20T13:04:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:04:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247560,
+      "source": "dc",
+      "externalId": "6795109",
+      "title": "왕따였으면 모임 안 불러주지 모임 다 나가서 좋다고 사진 찍어놓고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795109&page=1",
+      "postedLabel": "13:04",
+      "postedAt": "2026-12-20T13:04:33+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:04:51+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2953461,7 +2953519,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-20T13:02:00+09:00"
+      "slowAt": "2026-12-20T13:04:40+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2994574,7 +2994632,8 @@
         "6795081",
         "6795086",
         "6795088",
-        "6795099"
+        "6795099",
+        "6795108"
       ]
     },
     "blind": {
