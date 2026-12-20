@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T03:00:19+00:00",
+  "updatedAt": "2026-12-20T03:02:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2951220,6 +2951220,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T03:00:19+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247449,
+      "source": "dc",
+      "externalId": "cmt-11131576",
+      "title": "ㅋ",
+      "excerpt": "LG트윈스 특집",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "122.44",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794966&page=2#cmt_11131576",
+      "postedLabel": "12.20 11:02:46",
+      "postedAt": "2026-12-20T11:02:46+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T03:02:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247450,
+      "source": "dc",
+      "externalId": "cmt-11131579",
+      "title": "ㅋㅋㅋㅋㅋㅋㅋ닮았네",
+      "excerpt": "LG트윈스 특집",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "1.159",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794966&page=2#cmt_11131579",
+      "postedLabel": "12.20 11:04:50",
+      "postedAt": "2026-12-20T11:04:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T03:02:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247451,
+      "source": "dc",
+      "externalId": "cmt-11131676",
+      "title": "맞말이네",
+      "excerpt": "남pd 저격",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.221",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795016&page=1#cmt_11131676",
+      "postedLabel": "12.20 12:00:11",
+      "postedAt": "2026-12-20T12:00:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T03:02:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2951405,7 +2951465,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T11:58:10+09:00"
+      "slowAt": "2026-12-20T12:02:03+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2992398,6 +2992458,7 @@
         "6794960",
         "6794962",
         "6794964",
+        "6794966",
         "6794967",
         "6794968",
         "6794969",
