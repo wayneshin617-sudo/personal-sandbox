@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T07:40:41+00:00",
+  "updatedAt": "2026-12-20T07:42:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2963994,6 +2963994,65 @@
       "firstSeenAt": "2026-12-20T07:40:41+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 248104,
+      "source": "dc",
+      "externalId": "cmt-11132577",
+      "title": "응???? 리사랑 로제???",
+      "excerpt": "블핑 나솔 버전...imsolo",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "220.76",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795444&page=3#cmt_11132577",
+      "postedLabel": "12.20 16:14:30",
+      "postedAt": "2026-12-20T16:14:30+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T07:42:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248105,
+      "source": "dc",
+      "externalId": "6795559",
+      "title": "쭈잉광수의 일탈",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795559&page=1",
+      "postedLabel": "16:41",
+      "postedAt": "2026-12-20T16:41:41+09:00",
+      "views": 19,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-20T07:42:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248106,
+      "source": "dc",
+      "externalId": "cmt-11132657",
+      "title": "노는건 걸레들이 좋당게",
+      "excerpt": "쭈잉광수의 일탈",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795559&page=1#cmt_11132657",
+      "postedLabel": "12.20 16:42:21",
+      "postedAt": "2026-12-20T16:42:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T07:42:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2964179,7 +2964238,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T16:38:23+09:00"
+      "slowAt": "2026-12-20T16:42:35+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3005373,6 +3005432,8 @@
         "6795440",
         "6795442",
         "6795443",
+        "6795444",
+        "6795447",
         "6795449",
         "6795450",
         "6795452",
@@ -3005411,7 +3005472,9 @@
         "6795533",
         "6795541",
         "6795548",
-        "6795550"
+        "6795550",
+        "6795554",
+        "6795559"
       ]
     },
     "blind": {
