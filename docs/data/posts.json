@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T18:09:12+00:00",
+  "updatedAt": "2026-12-20T18:13:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2998953,6 +2998953,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T18:09:12+00:00",
       "isSeed": false
+    },
+    {
+      "id": 249902,
+      "source": "dc",
+      "externalId": "cmt-11134356",
+      "title": "좌빨 관상 - dc App",
+      "excerpt": "(좀 더) 젊은 날의 규홍이 사진들",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "110.12",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796774&page=1#cmt_11134356",
+      "postedLabel": "12.21 02:22:03",
+      "postedAt": "2026-12-21T02:22:03+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T18:13:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 249903,
+      "source": "dc",
+      "externalId": "cmt-11134378",
+      "title": "이분 고소 엄청하시니까 나솔갤러들은 조심해라 그냥 그런가보다 하고 넘기셈",
+      "excerpt": "한 엑셀방송 여캠의 과거",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "115.138",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796807&page=1#cmt_11134378",
+      "postedLabel": "12.21 03:11:25",
+      "postedAt": "2026-12-21T03:11:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T18:13:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2999065,7 +2999105,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T03:08:59+09:00"
+      "slowAt": "2026-12-21T03:12:50+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3040826,7 +3040866,8 @@
         "6796788",
         "6796791",
         "6796793",
-        "6796796"
+        "6796796",
+        "6796807"
       ]
     },
     "blind": {
