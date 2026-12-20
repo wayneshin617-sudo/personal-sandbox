@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T02:11:26+00:00",
+  "updatedAt": "2026-12-20T02:14:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2949695,6 +2949695,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T02:11:26+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247371,
+      "source": "dc",
+      "externalId": "cmt-11131534",
+      "title": "강은비",
+      "excerpt": "나도 은장미 엄청 빨지만",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "218.156",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794911&page=2#cmt_11131534",
+      "postedLabel": "12.20 10:31:02",
+      "postedAt": "2026-12-20T10:31:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T02:14:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247372,
+      "source": "dc",
+      "externalId": "6794974",
+      "title": "경수는 이제 방송 단물 다 빠져서 순자에게 거리 둘걸",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794974&page=1",
+      "postedLabel": "11:12",
+      "postedAt": "2026-12-20T11:12:43+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-20T02:14:25+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247373,
+      "source": "dc",
+      "externalId": "cmt-11131599",
+      "title": "순자가 안경 팔라고 시킨것도 아니고 자업자득임",
+      "excerpt": "경수는 이제 방송 단물 다 빠져서 순자에게 거리 둘걸",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794974&page=1#cmt_11131599",
+      "postedLabel": "12.20 11:13:33",
+      "postedAt": "2026-12-20T11:13:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T02:14:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2949880,7 +2949939,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T11:11:13+09:00"
+      "slowAt": "2026-12-20T11:14:11+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2990867,7 +2990926,8 @@
         "6794959",
         "6794967",
         "6794968",
-        "6794969"
+        "6794969",
+        "6794974"
       ]
     },
     "blind": {
