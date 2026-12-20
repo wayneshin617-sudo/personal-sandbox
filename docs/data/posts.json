@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T12:46:54+00:00",
+  "updatedAt": "2026-12-20T12:48:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2982416,6 +2982416,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T12:46:54+00:00",
       "isSeed": false
+    },
+    {
+      "id": 249052,
+      "source": "dc",
+      "externalId": "cmt-11133557",
+      "title": "예민남?? 누가 당해도 그런 반응 나올텐데 ㅋㅋ",
+      "excerpt": "이 두명도 은근 신경전 장난아님",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796277&page=1#cmt_11133557",
+      "postedLabel": "12.20 21:47:33",
+      "postedAt": "2026-12-20T21:47:33+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T12:48:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 249053,
+      "source": "dc",
+      "externalId": "6796279",
+      "title": "사회실험 타령 듣더니 사회문제도 끌고 오네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796279&page=1",
+      "postedLabel": "21:47",
+      "postedAt": "2026-12-20T21:47:47+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T12:48:13+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2982601,7 +2982640,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T21:45:19+09:00"
+      "slowAt": "2026-12-20T21:48:00+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3024072,7 +3024111,8 @@
         "6796235",
         "6796244",
         "6796266",
-        "6796272"
+        "6796272",
+        "6796277"
       ]
     },
     "blind": {
