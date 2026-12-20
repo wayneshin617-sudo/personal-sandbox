@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T18:14:53+00:00",
+  "updatedAt": "2026-12-20T18:16:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2999012,6 +2999012,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T18:14:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 249905,
+      "source": "dc",
+      "externalId": "cmt-11134380",
+      "title": "이번 기수는 대체로 육각형들인데 저 나이까지 못간 이유 보여주려는듯",
+      "excerpt": "35기 역대급으로 쎄하네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "39.121",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796823&page=1#cmt_11134380",
+      "postedLabel": "12.21 03:15:38",
+      "postedAt": "2026-12-21T03:15:38+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T18:16:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2999124,7 +2999144,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T03:12:50+09:00"
+      "slowAt": "2026-12-21T03:16:31+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3040886,7 +3040906,8 @@
         "6796791",
         "6796793",
         "6796796",
-        "6796807"
+        "6796807",
+        "6796823"
       ]
     },
     "blind": {
