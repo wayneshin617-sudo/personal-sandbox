@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T05:03:18+00:00",
+  "updatedAt": "2026-12-20T05:04:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2955849,6 +2955849,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T05:03:18+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247687,
+      "source": "dc",
+      "externalId": "cmt-11131887",
+      "title": "뭔 부업이야 그냥 취미로 하는거지 전문 무명 연극배우들도 돈 못버는데",
+      "excerpt": "한의사 3영수도 연극배우 하는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795108&page=3#cmt_11131887",
+      "postedLabel": "12.20 13:10:02",
+      "postedAt": "2026-12-20T13:10:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T05:04:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247688,
+      "source": "dc",
+      "externalId": "6795248",
+      "title": "경제 문맹에게 부자가 강남에 사는 이유를 알려쥼",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795248&page=1",
+      "postedLabel": "14:03",
+      "postedAt": "2026-12-20T14:03:46+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T05:04:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247689,
+      "source": "dc",
+      "externalId": "cmt-11132082",
+      "title": "그냥 아줌마들 보기에 잘나고 예쁜 출연자 보니까 질투하는거야 ㅋㅋㅋ 연프 국룰임",
+      "excerpt": "영자 배우는 부업인거지",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795246&page=1#cmt_11132082",
+      "postedLabel": "12.20 14:03:47",
+      "postedAt": "2026-12-20T14:03:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T05:04:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2956034,7 +2956093,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T14:01:43+09:00"
+      "slowAt": "2026-12-20T14:04:26+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2997113,7 +2997172,8 @@
         "6795228",
         "6795234",
         "6795237",
-        "6795242"
+        "6795242",
+        "6795246"
       ]
     },
     "blind": {
