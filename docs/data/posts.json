@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T22:31:48+00:00",
+  "updatedAt": "2026-12-20T22:35:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3002149,6 +3002149,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T22:31:48+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250066,
+      "source": "dc",
+      "externalId": "cmt-11134523",
+      "title": "저게 문제가 안되면 나중에 너 자식도 이런남자 만나도 오케이해라",
+      "excerpt": "쭈잉광수는 솔까 문제 안된다고 생각함",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796924&page=1#cmt_11134523",
+      "postedLabel": "12.21 07:34:12",
+      "postedAt": "2026-12-21T07:34:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T22:35:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250067,
+      "source": "dc",
+      "externalId": "6796926",
+      "title": "애초에 여캠이랑 결혼하지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "14.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796926&page=1",
+      "postedLabel": "07:34",
+      "postedAt": "2026-12-21T07:34:30+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T22:35:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3002261,7 +3002300,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T07:31:35+09:00"
+      "slowAt": "2026-12-21T07:34:49+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3044052,7 +3044091,8 @@
         "6796900",
         "6796906",
         "6796920",
-        "6796923"
+        "6796923",
+        "6796924"
       ]
     },
     "blind": {
