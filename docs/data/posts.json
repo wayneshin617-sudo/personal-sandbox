@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T09:35:12+00:00",
+  "updatedAt": "2026-12-20T09:36:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2970677,6 +2970677,45 @@
       "firstSeenAt": "2026-12-20T09:35:12+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 248448,
+      "source": "dc",
+      "externalId": "cmt-11132958",
+      "title": "아니 차라리 룸을 가지 저게 뭔ㅈㄹ인지 내 상식으로는 이해가 안가노",
+      "excerpt": "엑셀방송=사이버 룸살롱이라고",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.198",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795825&page=1#cmt_11132958",
+      "postedLabel": "12.20 18:35:49",
+      "postedAt": "2026-12-20T18:35:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T09:36:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248449,
+      "source": "dc",
+      "externalId": "6795826",
+      "title": "얼굴이 얼마나 철판이면..ㄷㄷㄷ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795826&page=1",
+      "postedLabel": "18:36",
+      "postedAt": "2026-12-20T18:36:27+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T09:36:49+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2970862,7 +2970901,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T18:33:22+09:00"
+      "slowAt": "2026-12-20T18:36:36+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3012155,6 +3012194,7 @@
         "6795658",
         "6795659",
         "6795667",
+        "6795676",
         "6795684",
         "6795693",
         "6795701",
@@ -3012185,7 +3012225,8 @@
         "6795808",
         "6795810",
         "6795816",
-        "6795819"
+        "6795819",
+        "6795825"
       ]
     },
     "blind": {
