@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T07:07:24+00:00",
+  "updatedAt": "2026-12-20T07:08:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2962094,6 +2962094,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T07:07:24+00:00",
       "isSeed": false
+    },
+    {
+      "id": 248007,
+      "source": "dc",
+      "externalId": "cmt-11132166",
+      "title": "티비나오고싶나보지. 그리고 나솔나오면 dm많이 받으니까 그거노리는걸수도있고",
+      "excerpt": "35여출들 다 괜찮은데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "221.140",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795254&page=5#cmt_11132166",
+      "postedLabel": "12.20 14:27:29",
+      "postedAt": "2026-12-20T14:27:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T07:08:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248008,
+      "source": "dc",
+      "externalId": "6795498",
+      "title": "근데 원래 남사친이 이렇게 손을 흔듬?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "59.11",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795498&page=1",
+      "postedLabel": "16:07",
+      "postedAt": "2026-12-20T16:07:27+09:00",
+      "views": 19,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T07:08:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248009,
+      "source": "dc",
+      "externalId": "cmt-11132552",
+      "title": "그런 직업군 애초에 다른 연프에서도 나온적 없어.",
+      "excerpt": "나솔이 방송, 언론 종사자들은 출연 안시키는듯",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795496&page=1#cmt_11132552",
+      "postedLabel": "12.20 16:07:44",
+      "postedAt": "2026-12-20T16:07:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T07:08:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2962206,7 +2962265,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-20T16:05:35+09:00"
+      "slowAt": "2026-12-20T16:08:47+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3003395,6 +3003454,7 @@
         "6795246",
         "6795251",
         "6795253",
+        "6795254",
         "6795257",
         "6795260",
         "6795263",
@@ -3003481,7 +3003541,9 @@
         "6795487",
         "6795490",
         "6795491",
-        "6795493"
+        "6795493",
+        "6795496",
+        "6795499"
       ]
     },
     "blind": {
