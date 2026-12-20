@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T08:17:08+00:00",
+  "updatedAt": "2026-12-20T08:18:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2965849,6 +2965849,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T08:17:08+00:00",
       "isSeed": false
+    },
+    {
+      "id": 248199,
+      "source": "dc",
+      "externalId": "6795625",
+      "title": "엑셀방송 전에 그알에 나오던데",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795625&page=1",
+      "postedLabel": "17:16",
+      "postedAt": "2026-12-20T17:16:56+09:00",
+      "views": 13,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T08:18:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248200,
+      "source": "dc",
+      "externalId": "cmt-11132755",
+      "title": "쭈잉업 - dc App",
+      "excerpt": "인방 큰손 광수 덕분에 꿀잼일듯 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "182.216",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795621&page=1#cmt_11132755",
+      "postedLabel": "12.20 17:17:28",
+      "postedAt": "2026-12-20T17:17:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T08:18:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2966034,7 +2966073,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T17:14:39+09:00"
+      "slowAt": "2026-12-20T17:17:53+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3007293,7 +3007332,9 @@
         "6795605",
         "6795608",
         "6795610",
-        "6795615"
+        "6795615",
+        "6795621",
+        "6795622"
       ]
     },
     "blind": {
