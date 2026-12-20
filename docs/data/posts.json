@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T02:32:25+00:00",
+  "updatedAt": "2026-12-20T02:34:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2950085,6 +2950085,25 @@
       "firstSeenAt": "2026-12-20T02:32:25+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 247391,
+      "source": "dc",
+      "externalId": "6794991",
+      "title": "오늘자 블라인드 사태 (뉴스 보도됨)",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794991&page=1",
+      "postedLabel": "11:33",
+      "postedAt": "2026-12-20T11:33:01+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T02:34:03+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2950197,7 +2950216,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-20T11:30:42+09:00"
+      "slowAt": "2026-12-20T11:33:50+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2991263,7 +2991282,8 @@
         "6794974",
         "6794975",
         "6794980",
-        "6794985"
+        "6794985",
+        "6794989"
       ]
     },
     "blind": {
