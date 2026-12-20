@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T02:27:56+00:00",
+  "updatedAt": "2026-12-20T02:29:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2949987,6 +2949987,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T02:27:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247386,
+      "source": "dc",
+      "externalId": "6794987",
+      "title": "정숙 밤에 홀로앉아 우는거보면 잘 안대는듯",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794987&page=1",
+      "postedLabel": "11:28",
+      "postedAt": "2026-12-20T11:28:49+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T02:29:25+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2950172,7 +2950191,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T11:26:10+09:00"
+      "slowAt": "2026-12-20T11:29:12+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2991163,7 +2991182,8 @@
         "6794968",
         "6794969",
         "6794974",
-        "6794975"
+        "6794975",
+        "6794980"
       ]
     },
     "blind": {
