@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T01:45:06+00:00",
+  "updatedAt": "2026-12-20T01:47:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2949228,6 +2949228,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T01:45:06+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247347,
+      "source": "dc",
+      "externalId": "cmt-11131505",
+      "title": "ㅋㅋㅋㅋ이게 지문이네 - dc App",
+      "excerpt": "팸코 댓글 이거 영수 본인이잖아",
+      "author": "HungryGhost",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794930&page=1#cmt_11131505",
+      "postedLabel": "12.20 10:09:17",
+      "postedAt": "2026-12-20T10:09:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T01:47:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247348,
+      "source": "dc",
+      "externalId": "6794959",
+      "title": "34순자 줌 붙은거 웃기농",
+      "excerpt": "",
+      "author": "ㅇㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794959&page=1",
+      "postedLabel": "10:46",
+      "postedAt": "2026-12-20T10:46:08+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T01:47:06+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2949413,7 +2949452,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T10:42:55+09:00"
+      "slowAt": "2026-12-20T10:46:54+09:00"
     },
     "dc": {
       "doneIds": [
