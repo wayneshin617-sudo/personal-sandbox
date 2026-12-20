@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T18:16:46+00:00",
+  "updatedAt": "2026-12-20T18:18:36+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2999032,6 +2999032,45 @@
       "firstSeenAt": "2026-12-20T18:16:46+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 249906,
+      "source": "dc",
+      "externalId": "6796825",
+      "title": "갤러들아 이번에 요기요에서 4만원까지 주는거 이거 했어?",
+      "excerpt": "",
+      "author": "연애남매",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796825&page=1",
+      "postedLabel": "03:17",
+      "postedAt": "2026-12-21T03:17:49+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-20T18:18:36+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 249907,
+      "source": "dc",
+      "externalId": "cmt-11134383",
+      "title": "오 뭐냐 이거 ㄱㅅ",
+      "excerpt": "갤러들아 이번에 요기요에서 4만원까지 주는거 이거 했어?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "1.241",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796825&page=1#cmt_11134383",
+      "postedLabel": "12.21 03:18:19",
+      "postedAt": "2026-12-21T03:18:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T18:18:36+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2999217,7 +2999256,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T03:14:41+09:00"
+      "slowAt": "2026-12-21T03:18:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3040907,7 +3040946,8 @@
         "6796793",
         "6796796",
         "6796807",
-        "6796823"
+        "6796823",
+        "6796825"
       ]
     },
     "blind": {
