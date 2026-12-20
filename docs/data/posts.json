@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T03:30:56+00:00",
+  "updatedAt": "2026-12-20T03:32:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2952411,6 +2952411,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T03:30:56+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247510,
+      "source": "dc",
+      "externalId": "cmt-11131671",
+      "title": "잇몸 트라우마",
+      "excerpt": "34기 잊혀지는 속도 너무 빠른거 아니냐 ㅋㅋㅋㅋㅋ",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "106.247",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794920&page=3#cmt_11131671",
+      "postedLabel": "12.20 11:57:34",
+      "postedAt": "2026-12-20T11:57:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T03:32:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247511,
+      "source": "dc",
+      "externalId": "cmt-11131754",
+      "title": "싸패 - dc App",
+      "excerpt": "진짜 다시봐도 라방 a4용지 저격은 레전드다",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "112.149",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795059&page=1#cmt_11131754",
+      "postedLabel": "12.20 12:30:53",
+      "postedAt": "2026-12-20T12:30:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T03:32:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247512,
+      "source": "dc",
+      "externalId": "6795062",
+      "title": "싸우면 누가이길까 박하얀 vs 한마유지로",
+      "excerpt": "",
+      "author": "디바",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795062&page=1",
+      "postedLabel": "12:31",
+      "postedAt": "2026-12-20T12:31:49+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T03:32:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247513,
+      "source": "dc",
+      "externalId": "6795064",
+      "title": "요즘 사람들 이거 진짜냐?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795064&page=1",
+      "postedLabel": "12:31",
+      "postedAt": "2026-12-20T12:31:58+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T03:32:14+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2952596,7 +2952674,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T12:29:25+09:00"
+      "slowAt": "2026-12-20T12:32:03+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2993613,7 +2993691,8 @@
         "6795039",
         "6795040",
         "6795051",
-        "6795056"
+        "6795056",
+        "6795059"
       ]
     },
     "blind": {
