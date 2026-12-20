@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T02:38:31+00:00",
+  "updatedAt": "2026-12-20T02:39:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2950339,6 +2950339,45 @@
       "firstSeenAt": "2026-12-20T02:38:31+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 247404,
+      "source": "dc",
+      "externalId": "cmt-11131634",
+      "title": "소속사에서 악플 관리해주고 개이득이지뭐 ㅋㅋ",
+      "excerpt": "소속사 들어가는 관종들 왜이렇게 많음?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794997&page=1#cmt_11131634",
+      "postedLabel": "12.20 11:39:00",
+      "postedAt": "2026-12-20T11:39:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T02:39:59+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247405,
+      "source": "dc",
+      "externalId": "6794998",
+      "title": "9수인지 10수인지 해서 합격만 하면 다가 아님",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794998&page=1",
+      "postedLabel": "11:39",
+      "postedAt": "2026-12-20T11:39:28+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T02:39:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2950451,7 +2950490,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-20T11:36:49+09:00"
+      "slowAt": "2026-12-20T11:39:47+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2991521,7 +2991560,8 @@
         "6794985",
         "6794989",
         "6794990",
-        "6794995"
+        "6794995",
+        "6794997"
       ]
     },
     "blind": {
