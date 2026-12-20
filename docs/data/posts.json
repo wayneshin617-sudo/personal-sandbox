@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T04:21:20+00:00",
+  "updatedAt": "2026-12-20T04:24:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2953972,6 +2953972,44 @@
       "firstSeenAt": "2026-12-20T04:21:20+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 247590,
+      "source": "dc",
+      "externalId": "6795145",
+      "title": "근데 배우했으면 나솔나가면안됨?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "123.111",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795145&page=1",
+      "postedLabel": "13:23",
+      "postedAt": "2026-12-20T13:23:23+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-20T04:24:59+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247591,
+      "source": "dc",
+      "externalId": "6795147",
+      "title": "문신 = 창녀",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.133",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795147&page=1",
+      "postedLabel": "13:24",
+      "postedAt": "2026-12-20T13:24:02+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:24:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2954157,7 +2954195,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T13:21:09+09:00"
+      "slowAt": "2026-12-20T13:24:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2995193,6 +2995231,7 @@
         "6795045",
         "6795047",
         "6795051",
+        "6795054",
         "6795056",
         "6795059",
         "6795063",
@@ -2995212,7 +2995251,8 @@
         "6795126",
         "6795127",
         "6795136",
-        "6795140"
+        "6795140",
+        "6795146"
       ]
     },
     "blind": {
