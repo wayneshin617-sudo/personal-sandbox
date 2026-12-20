@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T11:50:39+00:00",
+  "updatedAt": "2026-12-20T11:52:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2979292,6 +2979292,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T11:50:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 248891,
+      "source": "dc",
+      "externalId": "cmt-11133408",
+      "title": "어차피 3짜장각이라 없어도 그만이긴해",
+      "excerpt": "그만좀 하라구, 편집 들어간다구",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796155&page=1#cmt_11133408",
+      "postedLabel": "12.20 20:51:01",
+      "postedAt": "2026-12-20T20:51:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T11:52:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2979404,7 +2979424,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-20T20:48:11+09:00"
+      "slowAt": "2026-12-20T20:51:50+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3020908,6 +3020928,7 @@
         "6796148",
         "6796151",
         "6796152",
+        "6796155",
         "6796158"
       ]
     },
