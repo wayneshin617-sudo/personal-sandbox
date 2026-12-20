@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T02:39:59+00:00",
+  "updatedAt": "2026-12-20T02:41:28+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2950378,6 +2950378,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T02:39:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247406,
+      "source": "dc",
+      "externalId": "cmt-11131574",
+      "title": "4정수 저 표정은 어디서 나온거냐",
+      "excerpt": "나솔 4대 키링남.imsolo",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "222.119",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794957&page=1#cmt_11131574",
+      "postedLabel": "12.20 11:01:45",
+      "postedAt": "2026-12-20T11:01:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T02:41:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247407,
+      "source": "dc",
+      "externalId": "6794999",
+      "title": "의외로 소속사 없는 여출 GOAT",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794999&page=1",
+      "postedLabel": "11:39",
+      "postedAt": "2026-12-20T11:39:57+09:00",
+      "views": 15,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-20T02:41:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247408,
+      "source": "dc",
+      "externalId": "cmt-11131638",
+      "title": "뭐하는거냐이거??",
+      "excerpt": "의외로 소속사 없는 여출 GOAT",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794999&page=1#cmt_11131638",
+      "postedLabel": "12.20 11:40:20",
+      "postedAt": "2026-12-20T11:40:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T02:41:28+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247409,
+      "source": "dc",
+      "externalId": "6795000",
+      "title": "51억있는데 강남을 왜사냐고 ㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795000&page=1",
+      "postedLabel": "11:40",
+      "postedAt": "2026-12-20T11:40:45+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T02:41:28+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247410,
+      "source": "dc",
+      "externalId": "6795001",
+      "title": "34 현숙 닮은꼴 이거 얘기가 왜없지",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795001&page=1",
+      "postedLabel": "11:41",
+      "postedAt": "2026-12-20T11:41:11+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T02:41:28+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2950563,7 +2950660,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T11:38:17+09:00"
+      "slowAt": "2026-12-20T11:41:16+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2991539,6 +2991636,7 @@
         "6794920",
         "6794922",
         "6794923",
+        "6794926",
         "6794929",
         "6794930",
         "6794932",
@@ -2991561,7 +2991659,8 @@
         "6794989",
         "6794990",
         "6794995",
-        "6794997"
+        "6794997",
+        "6794999"
       ]
     },
     "blind": {
