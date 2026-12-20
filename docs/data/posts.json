@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T15:45:22+00:00",
+  "updatedAt": "2026-12-20T15:46:18+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2995081,6 +2995081,45 @@
       "firstSeenAt": "2026-12-20T15:45:22+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 249705,
+      "source": "dc",
+      "externalId": "cmt-11134184",
+      "title": "생산직이긴한데 하이닉스는 맞긴함.",
+      "excerpt": "하이닉스 애들은 꺼드럭이 몸에 베인듯",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796736&page=1#cmt_11134184",
+      "postedLabel": "12.21 00:45:34",
+      "postedAt": "2026-12-21T00:45:34+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T15:46:18+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 249706,
+      "source": "dc",
+      "externalId": "6796738",
+      "title": "근데 이거 퍼트린거 광수 본인인거 아니냐? 누가 남자큰손을",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796738&page=1",
+      "postedLabel": "00:46",
+      "postedAt": "2026-12-21T00:46:06+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T15:46:18+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2995266,7 +2995305,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T00:42:48+09:00"
+      "slowAt": "2026-12-21T00:46:06+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3036762,6 +3036801,7 @@
         "6796266",
         "6796271",
         "6796272",
+        "6796275",
         "6796277",
         "6796280",
         "6796282",
