@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T11:58:55+00:00",
+  "updatedAt": "2026-12-20T12:00:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2979740,6 +2979740,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T11:58:55+00:00",
       "isSeed": false
+    },
+    {
+      "id": 248914,
+      "source": "dc",
+      "externalId": "cmt-11133419",
+      "title": "아 뭐야 전번입력해야되네 . 누가하냐 이런걸",
+      "excerpt": "출연자 나이랑 직업 정리하다가 헷갈려서",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796171&page=1#cmt_11133419",
+      "postedLabel": "12.20 20:59:08",
+      "postedAt": "2026-12-20T20:59:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T12:00:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248915,
+      "source": "dc",
+      "externalId": "6796173",
+      "title": "광수가 옥순이 첫인상으로 선택한것고 웃겼음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796173&page=1",
+      "postedLabel": "20:59",
+      "postedAt": "2026-12-20T20:59:16+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T12:00:08+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248916,
+      "source": "dc",
+      "externalId": "cmt-11133420",
+      "title": "걍 나솔기수 검색하면 구글이 다알려주는데",
+      "excerpt": "출연자 나이랑 직업 정리하다가 헷갈려서",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "58.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796171&page=1#cmt_11133420",
+      "postedLabel": "12.20 20:59:27",
+      "postedAt": "2026-12-20T20:59:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T12:00:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2979925,7 +2979984,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T20:56:29+09:00"
+      "slowAt": "2026-12-20T20:59:56+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3021364,7 +3021423,8 @@
         "6796155",
         "6796158",
         "6796165",
-        "6796167"
+        "6796167",
+        "6796171"
       ]
     },
     "blind": {
