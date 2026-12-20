@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T02:34:03+00:00",
+  "updatedAt": "2026-12-20T02:35:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2950104,6 +2950104,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T02:34:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247392,
+      "source": "dc",
+      "externalId": "cmt-11131553",
+      "title": "올가미에 단단히 걸렸어",
+      "excerpt": "경수 인생 놨네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "218.152",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794952&page=1#cmt_11131553",
+      "postedLabel": "12.20 10:43:29",
+      "postedAt": "2026-12-20T10:43:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T02:35:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247393,
+      "source": "dc",
+      "externalId": "cmt-11131555",
+      "title": "이번생은 망했어..",
+      "excerpt": "경수 인생 놨네",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "148.113",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794952&page=1#cmt_11131555",
+      "postedLabel": "12.20 10:47:09",
+      "postedAt": "2026-12-20T10:47:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T02:35:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247394,
+      "source": "dc",
+      "externalId": "6794992",
+      "title": "친구사이 질문",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "121.174",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794992&page=1",
+      "postedLabel": "11:34",
+      "postedAt": "2026-12-20T11:34:22+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T02:35:33+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2950289,7 +2950348,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T11:32:11+09:00"
+      "slowAt": "2026-12-20T11:35:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2991283,7 +2991342,8 @@
         "6794975",
         "6794980",
         "6794985",
-        "6794989"
+        "6794989",
+        "6794990"
       ]
     },
     "blind": {
