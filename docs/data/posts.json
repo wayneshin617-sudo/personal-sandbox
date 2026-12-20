@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T05:41:15+00:00",
+  "updatedAt": "2026-12-20T05:42:34+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2957256,6 +2957256,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T05:41:15+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247759,
+      "source": "qoo",
+      "externalId": "cmt-4440048312",
+      "title": "안물어보면 어쩔뻔했나 싶게 0.1초만에 대답한게 제일터짐ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "소고기뭇국 뻘하게 웃기네",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4440047745#4440048312",
+      "postedLabel": "",
+      "postedAt": "2026-12-20T13:41:37+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T05:42:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247760,
+      "source": "dc",
+      "externalId": "6795308",
+      "title": "순천지들 양심없는거봐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795308&page=1",
+      "postedLabel": "14:41",
+      "postedAt": "2026-12-20T14:41:20+09:00",
+      "views": 4,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-20T05:42:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247761,
+      "source": "dc",
+      "externalId": "6795309",
+      "title": "관종 약빨 떨어져가니까 재탕하러 촬영지 가는 건 모르쇠하고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795309&page=1",
+      "postedLabel": "14:41",
+      "postedAt": "2026-12-20T14:41:39+09:00",
+      "views": 7,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T05:42:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247762,
+      "source": "dc",
+      "externalId": "6795310",
+      "title": "한국 여자들 들창코가 많은 이유",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "175.201",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795310&page=1",
+      "postedLabel": "14:41",
+      "postedAt": "2026-12-20T14:41:59+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T05:42:34+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247763,
+      "source": "dc",
+      "externalId": "cmt-11132240",
+      "title": "순로남불미침",
+      "excerpt": "순천지들 양심없는거봐",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795308&page=1#cmt_11132240",
+      "postedLabel": "12.20 14:42:21",
+      "postedAt": "2026-12-20T14:42:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T05:42:34+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2957441,7 +2957538,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T14:39:41+09:00"
+      "slowAt": "2026-12-20T14:42:23+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2998492,6 +2998589,7 @@
         "6795067",
         "6795068",
         "6795071",
+        "6795075",
         "6795076",
         "6795080",
         "6795081",
@@ -2998558,7 +2998656,8 @@
         "6795289",
         "6795291",
         "6795296",
-        "6795301"
+        "6795301",
+        "6795308"
       ]
     },
     "blind": {
