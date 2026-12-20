@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T12:06:09+00:00",
+  "updatedAt": "2026-12-20T12:07:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2980031,6 +2980031,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T12:06:09+00:00",
       "isSeed": false
+    },
+    {
+      "id": 248929,
+      "source": "dc",
+      "externalId": "cmt-11133281",
+      "title": "장난해..?",
+      "excerpt": "34광수 고우림 닮음",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "49.163",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796042&page=3#cmt_11133281",
+      "postedLabel": "12.20 20:19:34",
+      "postedAt": "2026-12-20T20:19:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T12:07:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248930,
+      "source": "dc",
+      "externalId": "6796184",
+      "title": "장미는 그냥 보기만해도 피곤하다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796184&page=1",
+      "postedLabel": "21:06",
+      "postedAt": "2026-12-20T21:06:27+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-20T12:07:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 248931,
+      "source": "dc",
+      "externalId": "6796185",
+      "title": "ym상사 보니깐 이쁜사람들 많네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796185&page=1",
+      "postedLabel": "21:07",
+      "postedAt": "2026-12-20T21:07:15+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T12:07:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2980143,7 +2980201,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-20T21:04:45+09:00"
+      "slowAt": "2026-12-20T21:07:20+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3021660,7 +3021718,8 @@
         "6796167",
         "6796171",
         "6796175",
-        "6796178"
+        "6796178",
+        "6796184"
       ]
     },
     "blind": {
