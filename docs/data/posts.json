@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T03:25:45+00:00",
+  "updatedAt": "2026-12-20T03:27:02+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2952236,6 +2952236,45 @@
       "firstSeenAt": "2026-12-20T03:25:45+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 247501,
+      "source": "dc",
+      "externalId": "cmt-11131731",
+      "title": "옥순이 이해안가는데 옥순은 하나도안궁금함",
+      "excerpt": "34기 이해가 안가는게 옥순은 이해하는데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "119.64",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795051&page=1#cmt_11131731",
+      "postedLabel": "12.20 12:25:52",
+      "postedAt": "2026-12-20T12:25:52+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T03:27:02+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247502,
+      "source": "dc",
+      "externalId": "6795055",
+      "title": "영자 묘하게 미달이 김성은 닮았음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795055&page=1",
+      "postedLabel": "12:26",
+      "postedAt": "2026-12-20T12:26:45+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T03:27:02+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2952421,7 +2952460,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T12:24:15+09:00"
+      "slowAt": "2026-12-20T12:26:51+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2993422,6 +2993461,7 @@
         "6794974",
         "6794975",
         "6794980",
+        "6794984",
         "6794985",
         "6794989",
         "6794990",
