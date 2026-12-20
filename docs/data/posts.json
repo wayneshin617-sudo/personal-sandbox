@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T04:04:51+00:00",
+  "updatedAt": "2026-12-20T04:06:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2953407,6 +2953407,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T04:04:51+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247561,
+      "source": "dc",
+      "externalId": "cmt-11131702",
+      "title": "텔⁽레⁽B⁽K⁽j⁽9⁽0⁽8 여기로 오셔서 인생역전 함께하시죠 시중은⁽행 상담직",
+      "excerpt": "은행 근무자분들 답변 가능한 사람?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.192",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795031&page=2#cmt_11131702",
+      "postedLabel": "12.20 12:09:16",
+      "postedAt": "2026-12-20T12:09:16+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:06:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247562,
+      "source": "dc",
+      "externalId": "6795110",
+      "title": "남규홍도 진심 미쳐버린듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795110&page=1",
+      "postedLabel": "13:04",
+      "postedAt": "2026-12-20T13:04:42+09:00",
+      "views": 26,
+      "recommends": 0,
+      "comments": 3,
+      "firstSeenAt": "2026-12-20T04:06:08+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247563,
+      "source": "dc",
+      "externalId": "cmt-11131858",
+      "title": "처음 아니잖아",
+      "excerpt": "남규홍도 진심 미쳐버린듯",
+      "author": "윤슬",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795110&page=1#cmt_11131858",
+      "postedLabel": "12.20 13:05:01",
+      "postedAt": "2026-12-20T13:05:01+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:06:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247564,
+      "source": "dc",
+      "externalId": "cmt-11131865",
+      "title": "저런건 본인이 언급 안하면 확인할수가 없어 ㅋㅋ 배우가 아니라 그냥 관종인 수준의 경력인데 ㅋㅋ",
+      "excerpt": "남규홍도 진심 미쳐버린듯",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795110&page=1#cmt_11131865",
+      "postedLabel": "12.20 13:05:56",
+      "postedAt": "2026-12-20T13:05:56+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:06:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2953592,7 +2953671,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T13:03:22+09:00"
+      "slowAt": "2026-12-20T13:05:57+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2994618,6 +2994697,7 @@
         "6795023",
         "6795024",
         "6795026",
+        "6795031",
         "6795032",
         "6795039",
         "6795040",
@@ -2994633,7 +2994713,8 @@
         "6795086",
         "6795088",
         "6795099",
-        "6795108"
+        "6795108",
+        "6795110"
       ]
     },
     "blind": {
