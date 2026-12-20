@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T04:45:00+00:00",
+  "updatedAt": "2026-12-20T04:46:48+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2954969,6 +2954969,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T04:45:00+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247642,
+      "source": "dc",
+      "externalId": "6795213",
+      "title": "망도 거지새기가 사는 양평동 원룸 월세 60만원 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795213&page=1",
+      "postedLabel": "13:45",
+      "postedAt": "2026-12-20T13:45:30+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:46:48+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247643,
+      "source": "dc",
+      "externalId": "cmt-11132038",
+      "title": "34기 애들이 하겠지. 여자는 34영숙, 남자는 34영수 나오지 않을까 싶다.",
+      "excerpt": "35기 선참 설마 29기 영수.영자가 하는거 아니겟지 ㅋㅋ",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795212&page=1#cmt_11132038",
+      "postedLabel": "12.20 13:45:42",
+      "postedAt": "2026-12-20T13:45:42+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:46:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247644,
+      "source": "dc",
+      "externalId": "cmt-11132039",
+      "title": "아니면 34영숙하고 순자",
+      "excerpt": "35기 선참 설마 29기 영수.영자가 하는거 아니겟지 ㅋㅋ",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795212&page=1#cmt_11132039",
+      "postedLabel": "12.20 13:45:53",
+      "postedAt": "2026-12-20T13:45:53+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:46:48+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2955154,7 +2955213,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T13:42:59+09:00"
+      "slowAt": "2026-12-20T13:46:37+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2996220,7 +2996279,8 @@
         "6795170",
         "6795188",
         "6795203",
-        "6795208"
+        "6795208",
+        "6795212"
       ]
     },
     "blind": {
