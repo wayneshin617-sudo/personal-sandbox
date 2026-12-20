@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T14:17:15+00:00",
+  "updatedAt": "2026-12-20T14:18:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2988611,6 +2988611,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T14:17:15+00:00",
       "isSeed": false
+    },
+    {
+      "id": 249372,
+      "source": "qoo",
+      "externalId": "cmt-4440352027",
+      "title": "@5 22 글도 쓸것같음",
+      "excerpt": "촌장엔터 커뮤 반응 모니터링같은것도 할까?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4440079433#4440352027",
+      "postedLabel": "",
+      "postedAt": "2026-12-20T22:18:39+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T14:18:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 249373,
+      "source": "dc",
+      "externalId": "6796519",
+      "title": "하닉 그만둔게 이거때문임??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796519&page=1",
+      "postedLabel": "23:17",
+      "postedAt": "2026-12-20T23:17:31+09:00",
+      "views": 47,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T14:18:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 249374,
+      "source": "dc",
+      "externalId": "6796520",
+      "title": "하닉성과금때문에 부동산하락안한다더니 ㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796520&page=1",
+      "postedLabel": "23:17",
+      "postedAt": "2026-12-20T23:17:53+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T14:18:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 249375,
+      "source": "dc",
+      "externalId": "cmt-11133906",
+      "title": "ㅇㅇ여기 취준생많음 ㅋㅋㅋ",
+      "excerpt": "거지들인가.. 스테이크를먹든 일본여행을가든",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796518&page=1#cmt_11133906",
+      "postedLabel": "12.20 23:17:57",
+      "postedAt": "2026-12-20T23:17:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T14:18:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 249376,
+      "source": "blind",
+      "externalId": "/kr/post/%EC%9D%B4%EB%B2%88-%EA%B8%B0%EC%88%98%EB%8A%94-1%ED%99%94%EB%A7%8C-%EB%B4%A4%EB%8A%94%EB%8D%B0-688uevvw",
+      "title": "이번 기수는 1화만 봤는데",
+      "excerpt": "정이 안가네 전체적 비호감 느낌",
+      "author": "j*********",
+      "company": "ex-삼정KPMG",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EC%9D%B4%EB%B2%88-%EA%B8%B0%EC%88%98%EB%8A%94-1%ED%99%94%EB%A7%8C-%EB%B4%A4%EB%8A%94%EB%8D%B0-688uevvw",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-20T23:18:41+09:00",
+      "views": 0,
+      "recommends": null,
+      "comments": 0,
+      "firstSeenAt": "2026-12-20T14:18:55+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2988723,7 +2988820,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-20T23:15:26+09:00"
+      "slowAt": "2026-12-20T23:18:41+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3030342,7 +3030439,9 @@
         "6796500",
         "6796507",
         "6796509",
-        "6796516"
+        "6796516",
+        "6796517",
+        "6796518"
       ]
     },
     "blind": {
