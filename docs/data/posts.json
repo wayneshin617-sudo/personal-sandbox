@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T04:52:18+00:00",
+  "updatedAt": "2026-12-20T04:53:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2955360,6 +2955360,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T04:52:18+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247662,
+      "source": "dc",
+      "externalId": "cmt-11131824",
+      "title": "난 현숙 좋아해쓰 - dc App",
+      "excerpt": "34영식옵 35기 왔으면 옥순이랑 순자가 골랐을듯",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795086&page=3#cmt_11131824",
+      "postedLabel": "12.20 12:55:31",
+      "postedAt": "2026-12-20T12:55:31+09:00",
+      "views": null,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:53:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247663,
+      "source": "dc",
+      "externalId": "cmt-11131829",
+      "title": "34기 퀸 ㅋ",
+      "excerpt": "34영식옵 35기 왔으면 옥순이랑 순자가 골랐을듯",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "182.208",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795086&page=3#cmt_11131829",
+      "postedLabel": "12.20 12:56:30",
+      "postedAt": "2026-12-20T12:56:30+09:00",
+      "views": null,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:53:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247664,
+      "source": "dc",
+      "externalId": "6795231",
+      "title": "대배우 민솜님 차기작 떴다...minsom",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795231&page=1",
+      "postedLabel": "13:52",
+      "postedAt": "2026-12-20T13:52:49+09:00",
+      "views": 17,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:53:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247665,
+      "source": "dc",
+      "externalId": "cmt-11132059",
+      "title": "전직 지잡순경이더니 인성이 저렇구나",
+      "excerpt": "망도 거지새끼가 나솔갤에서 니들 배움이 없다고 씀",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795228&page=1#cmt_11132059",
+      "postedLabel": "12.20 13:53:22",
+      "postedAt": "2026-12-20T13:53:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:53:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2955545,7 +2955624,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T13:50:38+09:00"
+      "slowAt": "2026-12-20T13:53:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2996616,7 +2996695,8 @@
         "6795208",
         "6795212",
         "6795216",
-        "6795221"
+        "6795221",
+        "6795228"
       ]
     },
     "blind": {
