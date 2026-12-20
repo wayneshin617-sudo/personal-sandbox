@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T12:54:54+00:00",
+  "updatedAt": "2026-12-20T12:56:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2982863,6 +2982863,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T12:54:54+00:00",
       "isSeed": false
+    },
+    {
+      "id": 249075,
+      "source": "dc",
+      "externalId": "cmt-11133434",
+      "title": "올짜장이겟지",
+      "excerpt": "광수 저랬는데 현커면 존나 웃기겠네 ㄹㅇ",
+      "author": "ㅇㅇㅇㅇ",
+      "company": "",
+      "ip": "211.107",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796002&page=6#cmt_11133434",
+      "postedLabel": "12.20 21:06:14",
+      "postedAt": "2026-12-20T21:06:14+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T12:56:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 249076,
+      "source": "dc",
+      "externalId": "6796293",
+      "title": "쭈잉햄 첫인상 누구였냐?? ㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796293&page=1",
+      "postedLabel": "21:54",
+      "postedAt": "2026-12-20T21:54:42+09:00",
+      "views": 19,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-20T12:56:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 249077,
+      "source": "dc",
+      "externalId": "6796294",
+      "title": "쭈잉 왠지 ㅁㅇ도 할거같다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796294&page=1",
+      "postedLabel": "21:54",
+      "postedAt": "2026-12-20T21:54:54+09:00",
+      "views": 23,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T12:56:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 249078,
+      "source": "dc",
+      "externalId": "cmt-11133589",
+      "title": "옥순",
+      "excerpt": "쭈잉햄 첫인상 누구였냐?? ㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796293&page=1#cmt_11133589",
+      "postedLabel": "12.20 21:55:01",
+      "postedAt": "2026-12-20T21:55:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T12:56:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 249079,
+      "source": "dc",
+      "externalId": "6796296",
+      "title": "외모는 평타이상인데 다 구린 사람 모으기도 어려운데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796296&page=1",
+      "postedLabel": "21:55",
+      "postedAt": "2026-12-20T21:55:50+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T12:56:14+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2983048,7 +2983145,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T21:53:22+09:00"
+      "slowAt": "2026-12-20T21:56:01+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3024523,7 +3024620,8 @@
         "6796272",
         "6796277",
         "6796282",
-        "6796288"
+        "6796288",
+        "6796293"
       ]
     },
     "blind": {
