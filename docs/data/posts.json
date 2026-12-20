@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T22:13:02+00:00",
+  "updatedAt": "2026-12-20T22:14:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3001935,6 +3001935,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T22:13:02+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250055,
+      "source": "dc",
+      "externalId": "cmt-11134500",
+      "title": "문신은 왜 머라해??",
+      "excerpt": "애초에 엑셀방송이 불법도 아니고 요즘 활성화 됐는데",
+      "author": "ㅁㅁ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796875&page=1#cmt_11134500",
+      "postedLabel": "12.21 06:53:20",
+      "postedAt": "2026-12-21T06:53:20+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T22:14:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250056,
+      "source": "dc",
+      "externalId": "cmt-11134509",
+      "title": "광수?",
+      "excerpt": "애초에 엑셀방송이 불법도 아니고 요즘 활성화 됐는데",
+      "author": "ㅇㅇㅇㅇ",
+      "company": "",
+      "ip": "211.107",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796875&page=1#cmt_11134509",
+      "postedLabel": "12.21 07:06:47",
+      "postedAt": "2026-12-21T07:06:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T22:14:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3002120,7 +3002160,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T07:11:27+09:00"
+      "slowAt": "2026-12-21T07:14:10+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3043830,6 +3043870,7 @@
         "6796856",
         "6796862",
         "6796864",
+        "6796875",
         "6796879",
         "6796895",
         "6796900",
