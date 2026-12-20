@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T04:15:54+00:00",
+  "updatedAt": "2026-12-20T04:17:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2953874,6 +2953874,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T04:15:54+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247585,
+      "source": "dc",
+      "externalId": "cmt-11131759",
+      "title": "조건 좋으면 따질꺼 따지고 만나는게 국룰임 ㅋㅋ",
+      "excerpt": "나이40살에 엄마가 따지는 며느리감 ㅋㅋ",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795045&page=2#cmt_11131759",
+      "postedLabel": "12.20 12:31:59",
+      "postedAt": "2026-12-20T12:31:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:17:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247586,
+      "source": "dc",
+      "externalId": "cmt-11131805",
+      "title": "따지는건 자유 따져서 못만나는것도 자유",
+      "excerpt": "나이40살에 엄마가 따지는 며느리감 ㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "222.237",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795045&page=2#cmt_11131805",
+      "postedLabel": "12.20 12:50:25",
+      "postedAt": "2026-12-20T12:50:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:17:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2954059,7 +2954099,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T13:13:56+09:00"
+      "slowAt": "2026-12-20T13:17:31+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2995092,6 +2995132,7 @@
         "6795037",
         "6795039",
         "6795040",
+        "6795045",
         "6795051",
         "6795056",
         "6795059",
