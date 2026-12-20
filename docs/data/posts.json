@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T03:38:43+00:00",
+  "updatedAt": "2026-12-20T03:40:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2952686,6 +2952686,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T03:38:43+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247524,
+      "source": "dc",
+      "externalId": "cmt-11131649",
+      "title": "그래서 니 직업이?",
+      "excerpt": "9수인지 10수인지 해서 합격만 하면 다가 아님",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "122.43",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794998&page=2#cmt_11131649",
+      "postedLabel": "12.20 11:46:52",
+      "postedAt": "2026-12-20T11:46:52+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T03:40:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247525,
+      "source": "dc",
+      "externalId": "cmt-11131651",
+      "title": "너보다는 나을둣",
+      "excerpt": "9수인지 10수인지 해서 합격만 하면 다가 아님",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794998&page=2#cmt_11131651",
+      "postedLabel": "12.20 11:47:38",
+      "postedAt": "2026-12-20T11:47:38+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T03:40:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2952871,7 +2952911,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T12:37:14+09:00"
+      "slowAt": "2026-12-20T12:39:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2993881,6 +2993921,7 @@
         "6794995",
         "6794996",
         "6794997",
+        "6794998",
         "6794999",
         "6795000",
         "6795011",
