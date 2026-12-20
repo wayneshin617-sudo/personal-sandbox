@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T15:58:14+00:00",
+  "updatedAt": "2026-12-20T15:59:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2995587,6 +2995587,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T15:58:14+00:00",
       "isSeed": false
+    },
+    {
+      "id": 249731,
+      "source": "dc",
+      "externalId": "cmt-11134211",
+      "title": "아니 같은사람 맞음?",
+      "excerpt": "솔직히 쭈잉이 더 아까움",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796759&page=1#cmt_11134211",
+      "postedLabel": "12.21 00:58:17",
+      "postedAt": "2026-12-21T00:58:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T15:59:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2995772,7 +2995792,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T00:55:47+09:00"
+      "slowAt": "2026-12-21T00:59:02+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3037334,6 +3037354,7 @@
         "6796464",
         "6796466",
         "6796469",
+        "6796471",
         "6796472",
         "6796473",
         "6796474",
@@ -3037409,7 +3037430,8 @@
         "6796742",
         "6796748",
         "6796753",
-        "6796755"
+        "6796755",
+        "6796759"
       ]
     },
     "blind": {
