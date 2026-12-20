@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T06:49:50+00:00",
+  "updatedAt": "2026-12-20T06:51:25+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2961193,6 +2961193,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T06:49:50+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247961,
+      "source": "dc",
+      "externalId": "cmt-11132309",
+      "title": "세상이 판단해서 폐강 당했자나",
+      "excerpt": "순자가 미우면 그건 세상이판단하는거지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795340&page=3#cmt_11132309",
+      "postedLabel": "12.20 14:56:07",
+      "postedAt": "2026-12-20T14:56:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T06:51:25+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247962,
+      "source": "dc",
+      "externalId": "6795464",
+      "title": "경수 오늘 자유시간 보내서 편하겠넹^^",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "125.132",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795464&page=1",
+      "postedLabel": "15:50",
+      "postedAt": "2026-12-20T15:50:56+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T06:51:25+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2961378,7 +2961417,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T15:48:01+09:00"
+      "slowAt": "2026-12-20T15:51:14+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3002525,6 +3002564,7 @@
         "6795327",
         "6795336",
         "6795337",
+        "6795340",
         "6795348",
         "6795353",
         "6795358",
@@ -3002557,7 +3002597,9 @@
         "6795449",
         "6795450",
         "6795452",
-        "6795453"
+        "6795453",
+        "6795460",
+        "6795463"
       ]
     },
     "blind": {
