@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T01:19:38+00:00",
+  "updatedAt": "2026-12-20T01:21:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2948608,6 +2948608,102 @@
       "comments": 2,
       "firstSeenAt": "2026-12-20T01:19:38+00:00",
       "isSeed": false
+    },
+    {
+      "id": 247315,
+      "source": "qoo",
+      "externalId": "4439947525",
+      "title": "지금 이 장면 꼭 방송에 나올거 같다 mc들이 이렇게 말할거같다 이런식의 방송 의식하는 멘트 치면 먼가 식음....",
+      "excerpt": "",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "잡담",
+      "url": "https://theqoo.net/iamsolo/4439947525",
+      "postedLabel": "10:20",
+      "postedAt": "2026-12-20T10:20:00+09:00",
+      "views": 5,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T01:21:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247316,
+      "source": "dc",
+      "externalId": "6794940",
+      "title": "사랑하면 닮아간다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794940&page=1",
+      "postedLabel": "10:20",
+      "postedAt": "2026-12-20T10:20:36+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T01:21:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247317,
+      "source": "dc",
+      "externalId": "cmt-11131518",
+      "title": "어쩐지 닉이 수망구더라",
+      "excerpt": "옥팔계 쿠팡 라방은 나솔 출연 전임 ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794939&page=1#cmt_11131518",
+      "postedLabel": "12.20 10:21:00",
+      "postedAt": "2026-12-20T10:21:00+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T01:21:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247318,
+      "source": "dc",
+      "externalId": "6794941",
+      "title": "34 영호 게시물에 순자 좋아요 안누르네 ㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794941&page=1",
+      "postedLabel": "10:21",
+      "postedAt": "2026-12-20T10:21:09+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T01:21:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247319,
+      "source": "dc",
+      "externalId": "6794942",
+      "title": "대 개 관 종",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6794942&page=1",
+      "postedLabel": "10:21",
+      "postedAt": "2026-12-20T10:21:19+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T01:21:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2948720,7 +2948816,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-20T10:17:53+09:00"
+      "slowAt": "2026-12-20T10:21:22+09:00"
     },
     "ig": {
       "doneIds": [
@@ -2989768,7 +2989864,8 @@
         "6794920",
         "6794922",
         "6794930",
-        "6794932"
+        "6794932",
+        "6794939"
       ]
     },
     "blind": {
@@ -3015035,7 +3015132,8 @@
         "4439490182",
         "4439512388",
         "4439789427",
-        "4439840958"
+        "4439840958",
+        "4439947525"
       ]
     },
     "keep": "v2",
