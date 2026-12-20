@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T16:08:58+00:00",
+  "updatedAt": "2026-12-20T16:10:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2996100,6 +2996100,65 @@
       "firstSeenAt": "2026-12-20T16:08:58+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 249757,
+      "source": "dc",
+      "externalId": "6796770",
+      "title": "갤러들아 이번에 요기에서 4만원까지 주는거 이거 했어?",
+      "excerpt": "",
+      "author": "연애남매",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796770&page=1",
+      "postedLabel": "01:09",
+      "postedAt": "2026-12-21T01:09:18+09:00",
+      "views": 4,
+      "recommends": 1,
+      "comments": 2,
+      "firstSeenAt": "2026-12-20T16:10:07+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 249758,
+      "source": "dc",
+      "externalId": "cmt-11134229",
+      "title": "오 뭐고 ㄱㅅ",
+      "excerpt": "갤러들아 이번에 요기에서 4만원까지 주는거 이거 했어?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "1.241",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796770&page=1#cmt_11134229",
+      "postedLabel": "12.21 01:09:44",
+      "postedAt": "2026-12-21T01:09:44+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T16:10:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 249759,
+      "source": "dc",
+      "externalId": "cmt-11134230",
+      "title": "몰라 ㅋㅋ배민 잡을라나봄 ㄹㅇ",
+      "excerpt": "갤러들아 이번에 요기에서 4만원까지 주는거 이거 했어?",
+      "author": "연애남매",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796770&page=1#cmt_11134230",
+      "postedLabel": "12.21 01:09:51",
+      "postedAt": "2026-12-21T01:09:51+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T16:10:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -2996212,7 +2996271,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T01:06:37+09:00"
+      "slowAt": "2026-12-21T01:09:54+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3037935,7 +3037994,8 @@
         "6796759",
         "6796761",
         "6796763",
-        "6796767"
+        "6796767",
+        "6796770"
       ]
     },
     "blind": {
