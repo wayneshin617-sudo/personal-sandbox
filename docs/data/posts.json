@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T12:17:02+00:00",
+  "updatedAt": "2026-12-20T12:18:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2980419,6 +2980419,105 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T12:17:02+00:00",
       "isSeed": false
+    },
+    {
+      "id": 248949,
+      "source": "dc",
+      "externalId": "cmt-11133111",
+      "title": "훈남이다",
+      "excerpt": "34영철의 이상형 무물답변",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795924&page=5#cmt_11133111",
+      "postedLabel": "12.20 19:20:02",
+      "postedAt": "2026-12-20T19:20:02+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T12:18:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248950,
+      "source": "dc",
+      "externalId": "cmt-11133123",
+      "title": "저거 영자잖아 왜 구라침",
+      "excerpt": "34영철의 이상형 무물답변",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.127",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795924&page=5#cmt_11133123",
+      "postedLabel": "12.20 19:23:50",
+      "postedAt": "2026-12-20T19:23:50+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T12:18:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248951,
+      "source": "dc",
+      "externalId": "cmt-11133134",
+      "title": "근데 왜 영자 거부함ㅋㅋㅋ - dc App",
+      "excerpt": "34영철의 이상형 무물답변",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795924&page=5#cmt_11133134",
+      "postedLabel": "12.20 19:26:21",
+      "postedAt": "2026-12-20T19:26:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T12:18:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248952,
+      "source": "dc",
+      "externalId": "cmt-11133184",
+      "title": "영자가 밝은지 모르겠던데 평상시 우울해보여 말투도 축축 늘어지고 - dc App",
+      "excerpt": "34영철의 이상형 무물답변",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "220.79",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795924&page=5#cmt_11133184",
+      "postedLabel": "12.20 19:41:12",
+      "postedAt": "2026-12-20T19:41:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T12:18:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248953,
+      "source": "dc",
+      "externalId": "6796200",
+      "title": "그 털보는 나솔 여자 출연자들 인스타가서 죄다 좋아요 눌러놓네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796200&page=1",
+      "postedLabel": "21:16",
+      "postedAt": "2026-12-20T21:16:57+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T12:18:45+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2980604,7 +2980703,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T21:14:36+09:00"
+      "slowAt": "2026-12-20T21:18:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3021976,6 +3022075,7 @@
         "6795917",
         "6795918",
         "6795920",
+        "6795924",
         "6795925",
         "6795927",
         "6795931",
@@ -3022057,7 +3022157,8 @@
         "6796184",
         "6796188",
         "6796190",
-        "6796194"
+        "6796194",
+        "6796201"
       ]
     },
     "blind": {
