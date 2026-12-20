@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T03:41:20+00:00",
+  "updatedAt": "2026-12-20T03:42:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2952766,6 +2952766,64 @@
       "firstSeenAt": "2026-12-20T03:41:20+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 247528,
+      "source": "dc",
+      "externalId": "cmt-11131768",
+      "title": "말 안나왔겠니 니가 뒷북",
+      "excerpt": "34 현숙 닮은꼴 이거 얘기가 왜없지",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "175.124",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795001&page=2#cmt_11131768",
+      "postedLabel": "12.20 12:34:42",
+      "postedAt": "2026-12-20T12:34:42+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T03:42:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 247529,
+      "source": "dc",
+      "externalId": "6795073",
+      "title": "삼전은 휴가 저만큼 쓰는거 가능하냐?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795073&page=1",
+      "postedLabel": "12:41",
+      "postedAt": "2026-12-20T12:41:16+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T03:42:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247530,
+      "source": "dc",
+      "externalId": "6795074",
+      "title": "순자 뭔일 있음? 뭔데 알려줘",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.108",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795074&page=1",
+      "postedLabel": "12:41",
+      "postedAt": "2026-12-20T12:41:47+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T03:42:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2952951,7 +2953009,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T12:39:49+09:00"
+      "slowAt": "2026-12-20T12:42:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2993964,6 +2994022,7 @@
         "6794998",
         "6794999",
         "6795000",
+        "6795001",
         "6795011",
         "6795013",
         "6795016",
