@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T13:24:52+00:00",
+  "updatedAt": "2026-12-20T13:26:42+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2984895,6 +2984895,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T13:24:52+00:00",
       "isSeed": false
+    },
+    {
+      "id": 249180,
+      "source": "dc",
+      "externalId": "cmt-11133501",
+      "title": "헐 - dc App",
+      "excerpt": "이 엑셀언냐 빡친거같은데",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796216&page=3#cmt_11133501",
+      "postedLabel": "12.20 21:30:32",
+      "postedAt": "2026-12-20T21:30:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:26:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 249181,
+      "source": "dc",
+      "externalId": "cmt-11133537",
+      "title": "리파 남자 중손임 ㅋㅋㅋ",
+      "excerpt": "이 엑셀언냐 빡친거같은데",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796216&page=3#cmt_11133537",
+      "postedLabel": "12.20 21:42:22",
+      "postedAt": "2026-12-20T21:42:22+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:26:42+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 249182,
+      "source": "dc",
+      "externalId": "6796377",
+      "title": "나솔 찍고 나서 엑셀 나간거임?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "180.80",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796377&page=1",
+      "postedLabel": "22:24",
+      "postedAt": "2026-12-20T22:24:52+09:00",
+      "views": 28,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:26:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 249183,
+      "source": "dc",
+      "externalId": "6796378",
+      "title": "좋은하이닉 들어가서 엑셀로 퍼주노",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796378&page=1",
+      "postedLabel": "22:25",
+      "postedAt": "2026-12-20T22:25:26+09:00",
+      "views": 29,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:26:42+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 249184,
+      "source": "dc",
+      "externalId": "6796379",
+      "title": "광수 서울대물리 졸업해서 직업 뭐임?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "210.218",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796379&page=1",
+      "postedLabel": "22:26",
+      "postedAt": "2026-12-20T22:26:18+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T13:26:42+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2985080,7 +2985177,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T22:22:53+09:00"
+      "slowAt": "2026-12-20T22:26:29+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3026552,6 +3026649,7 @@
         "6796211",
         "6796212",
         "6796215",
+        "6796216",
         "6796225",
         "6796227",
         "6796231",
