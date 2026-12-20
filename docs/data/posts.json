@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T14:38:54+00:00",
+  "updatedAt": "2026-12-20T14:40:32+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2990169,6 +2990169,122 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T14:38:54+00:00",
       "isSeed": false
+    },
+    {
+      "id": 249452,
+      "source": "qoo",
+      "externalId": "cmt-4440369130",
+      "title": "맞아 그리고 보통 다 별로라고 하는 남자는 별로가 맞음",
+      "excerpt": "나솔 보면 모욕센서를 정말 잘 켜고 지켜야겠다는 생각만 듦..",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4440175997#4440369130",
+      "postedLabel": "",
+      "postedAt": "2026-12-20T22:39:13+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T14:40:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 249453,
+      "source": "dc",
+      "externalId": "6796573",
+      "title": "하닉 동료얘기 안나오는거보니 그만둔거아님??",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796573&page=1",
+      "postedLabel": "23:39",
+      "postedAt": "2026-12-20T23:39:17+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T14:40:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 249454,
+      "source": "dc",
+      "externalId": "6796574",
+      "title": "외질혜 슬픈소식ㅜ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796574&page=1",
+      "postedLabel": "23:39",
+      "postedAt": "2026-12-20T23:39:33+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T14:40:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 249455,
+      "source": "dc",
+      "externalId": "6796575",
+      "title": "끝이보이네 !!",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "180.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796575&page=1",
+      "postedLabel": "23:39",
+      "postedAt": "2026-12-20T23:39:39+09:00",
+      "views": 17,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T14:40:32+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 249456,
+      "source": "dc",
+      "externalId": "cmt-11133965",
+      "title": "임시완도 그 키면 노답임",
+      "excerpt": "키작남은 임시완처럼 안생기면",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796570&page=1#cmt_11133965",
+      "postedLabel": "12.20 23:39:48",
+      "postedAt": "2026-12-20T23:39:48+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T14:40:32+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 249457,
+      "source": "dc",
+      "externalId": "6796576",
+      "title": "쭈잉을 본 대부분 반응",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "222.239",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796576&page=1",
+      "postedLabel": "23:40",
+      "postedAt": "2026-12-20T23:40:06+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T14:40:32+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2990354,7 +2990470,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T23:37:03+09:00"
+      "slowAt": "2026-12-20T23:40:20+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3031921,7 +3032037,8 @@
         "6796544",
         "6796554",
         "6796562",
-        "6796567"
+        "6796567",
+        "6796570"
       ]
     },
     "blind": {
