@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T04:10:04+00:00",
+  "updatedAt": "2026-12-20T04:11:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2953703,6 +2953703,44 @@
       "firstSeenAt": "2026-12-20T04:10:04+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 247576,
+      "source": "dc",
+      "externalId": "6795120",
+      "title": "소속사라 흠 먼가 거래가 있었나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.164",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795120&page=1",
+      "postedLabel": "13:10",
+      "postedAt": "2026-12-20T13:10:24+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:11:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 247577,
+      "source": "dc",
+      "externalId": "6795122",
+      "title": "로이더 논쟁. 팩트로 짧게 남김",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.215",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795122&page=1",
+      "postedLabel": "13:10",
+      "postedAt": "2026-12-20T13:10:46+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T04:11:22+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2953888,7 +2953926,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T13:08:34+09:00"
+      "slowAt": "2026-12-20T13:11:10+09:00"
     },
     "dc": {
       "doneIds": [
@@ -2994918,6 +2994956,7 @@
         "6795032",
         "6795034",
         "6795036",
+        "6795037",
         "6795039",
         "6795040",
         "6795051",
@@ -2994935,7 +2994974,8 @@
         "6795108",
         "6795110",
         "6795111",
-        "6795115"
+        "6795115",
+        "6795119"
       ]
     },
     "blind": {
