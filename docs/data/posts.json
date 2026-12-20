@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T08:00:39+00:00",
+  "updatedAt": "2026-12-20T08:01:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -2965128,6 +2965128,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T08:00:39+00:00",
       "isSeed": false
+    },
+    {
+      "id": 248162,
+      "source": "dc",
+      "externalId": "cmt-11132540",
+      "title": "당연 팝스타 아니노 - dc App",
+      "excerpt": "팝스타 가수들중 원탑 vs 스포츠 스타 연봉 1위",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795485&page=3#cmt_11132540",
+      "postedLabel": "12.20 16:05:32",
+      "postedAt": "2026-12-20T16:05:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T08:01:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 248163,
+      "source": "dc",
+      "externalId": "6795604",
+      "title": "요즘 별풍말고 식데 비용 얼마임?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6795604&page=1",
+      "postedLabel": "17:00",
+      "postedAt": "2026-12-20T17:00:54+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-20T08:01:38+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -2965313,7 +2965352,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-20T16:58:12+09:00"
+      "slowAt": "2026-12-20T17:01:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3006529,6 +3006568,7 @@
         "6795480",
         "6795482",
         "6795483",
+        "6795485",
         "6795487",
         "6795490",
         "6795491",
