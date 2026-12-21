@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T08:51:27+00:00",
+  "updatedAt": "2026-12-21T08:52:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3028103,6 +3028103,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T08:51:27+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251397,
+      "source": "dc",
+      "externalId": "6797811",
+      "title": "이딴거 다 영자앞에서 한말임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797811&page=1",
+      "postedLabel": "17:51",
+      "postedAt": "2026-12-21T17:51:44+09:00",
+      "views": 14,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T08:52:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251398,
+      "source": "dc",
+      "externalId": "cmt-11136296",
+      "title": "주변에 베단다 없냐? 거기 뛰어 내리면 됨.",
+      "excerpt": "인생 재미없어",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797808&page=1#cmt_11136296",
+      "postedLabel": "12.21 17:51:45",
+      "postedAt": "2026-12-21T17:51:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T08:52:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251399,
+      "source": "dc",
+      "externalId": "6797812",
+      "title": "대학교수 영수는 현실 인정으로 봐야 되나",
+      "excerpt": "",
+      "author": "ㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797812&page=1",
+      "postedLabel": "17:51",
+      "postedAt": "2026-12-21T17:51:54+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T08:52:44+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3028215,7 +3028273,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T17:49:56+09:00"
+      "slowAt": "2026-12-21T17:52:32+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3070345,7 +3070403,8 @@
         "6797794",
         "6797796",
         "6797799",
-        "6797805"
+        "6797805",
+        "6797808"
       ]
     },
     "blind": {
