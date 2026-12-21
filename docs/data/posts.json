@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T03:44:50+00:00",
+  "updatedAt": "2026-12-21T03:46:13+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3012826,6 +3012826,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T03:44:50+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250615,
+      "source": "dc",
+      "externalId": "6797299",
+      "title": "여기 혹시 전직 문끌오소리들도 있냐?",
+      "excerpt": "",
+      "author": "안철수덕후",
+      "company": "",
+      "ip": "58.233",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797299&page=1",
+      "postedLabel": "12:44",
+      "postedAt": "2026-12-21T12:44:39+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T03:46:13+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250616,
+      "source": "dc",
+      "externalId": "cmt-11135177",
+      "title": "놓고내린거 없나 보는거",
+      "excerpt": "여자들 질문",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "59.15",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797294&page=1#cmt_11135177",
+      "postedLabel": "12.21 12:45:43",
+      "postedAt": "2026-12-21T12:45:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T03:46:13+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250617,
+      "source": "dc",
+      "externalId": "6797300",
+      "title": "9광수 근황 ㄷㄷㄷ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797300&page=1",
+      "postedLabel": "12:45",
+      "postedAt": "2026-12-21T12:45:56+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T03:46:13+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3012938,7 +3012996,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T12:43:15+09:00"
+      "slowAt": "2026-12-21T12:46:02+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3054856,7 +3054914,8 @@
         "6797277",
         "6797280",
         "6797290",
-        "6797291"
+        "6797291",
+        "6797294"
       ]
     },
     "blind": {
