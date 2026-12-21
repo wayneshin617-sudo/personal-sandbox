@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T03:01:44+00:00",
+  "updatedAt": "2026-12-21T03:03:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3011235,6 +3011235,122 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T03:01:44+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250533,
+      "source": "dc",
+      "externalId": "cmt-11134969",
+      "title": "하닉인데 출근을 안하겠냐 ㅋㅋ",
+      "excerpt": "쭈잉 출근했니????",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797182&page=2#cmt_11134969",
+      "postedLabel": "12.21 11:11:58",
+      "postedAt": "2026-12-21T11:11:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T03:03:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250534,
+      "source": "dc",
+      "externalId": "6797240",
+      "title": "망도 거지새끼 렉카질 못하니까 갤에서 발악을 하는구나",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "27.177",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797240&page=1",
+      "postedLabel": "12:02",
+      "postedAt": "2026-12-21T12:02:23+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T03:03:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250535,
+      "source": "dc",
+      "externalId": "6797241",
+      "title": "나솔계의 카리나",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.29",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797241&page=1",
+      "postedLabel": "12:02",
+      "postedAt": "2026-12-21T12:02:49+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T03:03:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250536,
+      "source": "dc",
+      "externalId": "cmt-11135065",
+      "title": "쭈수업!",
+      "excerpt": "쭈잉이 같은 보물이 제발로 와주네ㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797238&page=1#cmt_11135065",
+      "postedLabel": "12.21 12:02:51",
+      "postedAt": "2026-12-21T12:02:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T03:03:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250537,
+      "source": "dc",
+      "externalId": "6797242",
+      "title": "쭈쭈에 잉잉",
+      "excerpt": "",
+      "author": "스탈린",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797242&page=1",
+      "postedLabel": "12:02",
+      "postedAt": "2026-12-21T12:02:57+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T03:03:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250538,
+      "source": "dc",
+      "externalId": "6797243",
+      "title": "편집탓 시동걸던 옥순이 살았나 디졌나 영상 공개시키라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797243&page=1",
+      "postedLabel": "12:03",
+      "postedAt": "2026-12-21T12:03:09+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T03:03:23+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3011420,7 +3011536,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T11:59:51+09:00"
+      "slowAt": "2026-12-21T12:03:11+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3053233,6 +3053349,7 @@
         "6797177",
         "6797178",
         "6797179",
+        "6797182",
         "6797186",
         "6797188",
         "6797191",
@@ -3053244,7 +3053361,8 @@
         "6797216",
         "6797222",
         "6797224",
-        "6797232"
+        "6797232",
+        "6797238"
       ]
     },
     "blind": {
