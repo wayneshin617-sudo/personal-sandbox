@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T09:24:03+00:00",
+  "updatedAt": "2026-12-21T09:25:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3029583,6 +3029583,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T09:24:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251473,
+      "source": "dc",
+      "externalId": "cmt-11136390",
+      "title": "아니면 헤어질각 재고있거나",
+      "excerpt": "경수 친구들한테도 순자 숨긴게 너무 ㅠㅠ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797863&page=1#cmt_11136390",
+      "postedLabel": "12.21 18:23:57",
+      "postedAt": "2026-12-21T18:23:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T09:25:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251474,
+      "source": "dc",
+      "externalId": "6797864",
+      "title": "순자 소속사 재계약 불발",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797864&page=1",
+      "postedLabel": "18:24",
+      "postedAt": "2026-12-21T18:24:26+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T09:25:49+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3029768,7 +3029807,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T18:22:04+09:00"
+      "slowAt": "2026-12-21T18:25:36+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3071855,7 +3071894,8 @@
         "6797851",
         "6797852",
         "6797861",
-        "6797862"
+        "6797862",
+        "6797863"
       ]
     },
     "blind": {
