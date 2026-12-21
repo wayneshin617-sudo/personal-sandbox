@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T00:44:18+00:00",
+  "updatedAt": "2026-12-21T00:45:55+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3005829,6 +3005829,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T00:44:18+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250256,
+      "source": "dc",
+      "externalId": "6797074",
+      "title": "영자가 마지막남은 이틀정도는 너무 힘들어서",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797074&page=1",
+      "postedLabel": "09:44",
+      "postedAt": "2026-12-21T09:44:15+09:00",
+      "views": 26,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T00:45:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250257,
+      "source": "dc",
+      "externalId": "6797075",
+      "title": "나솔 나와서 과거털리는 새끼들이 존나 웃김",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797075&page=1",
+      "postedLabel": "09:44",
+      "postedAt": "2026-12-21T09:44:24+09:00",
+      "views": 15,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T00:45:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250258,
+      "source": "dc",
+      "externalId": "6797076",
+      "title": "쭈잉이 VVIP블랙다이아 후원 이건 또 뭐냐???",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797076&page=1",
+      "postedLabel": "09:45",
+      "postedAt": "2026-12-21T09:45:10+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T00:45:55+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250259,
+      "source": "dc",
+      "externalId": "cmt-11134726",
+      "title": "윤옥에인",
+      "excerpt": "문재앙시절 마스크강제 백신강제 vs 점재명 새벽배송폐지",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "112.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796897&page=4#cmt_11134726",
+      "postedLabel": "12.21 09:45:27",
+      "postedAt": "2026-12-21T09:45:27+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T00:45:55+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3006014,7 +3006091,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T09:42:28+09:00"
+      "slowAt": "2026-12-21T09:45:42+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3047730,6 +3047807,7 @@
         "6796891",
         "6796892",
         "6796895",
+        "6796897",
         "6796900",
         "6796906",
         "6796914",
