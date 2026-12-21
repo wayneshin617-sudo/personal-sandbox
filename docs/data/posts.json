@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T04:00:15+00:00",
+  "updatedAt": "2026-12-21T04:01:38+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3013568,6 +3013568,64 @@
       "firstSeenAt": "2026-12-21T04:00:15+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 250653,
+      "source": "dc",
+      "externalId": "6797317",
+      "title": "9시간 뒤면, 이분 벗은 몸 또 볼 수 있는거임?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.252",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797317&page=1",
+      "postedLabel": "13:00",
+      "postedAt": "2026-12-21T13:00:19+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T04:01:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250654,
+      "source": "dc",
+      "externalId": "6797319",
+      "title": "디씨에서 왜 지들 입맛에 맞는 글만 올리래?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797319&page=1",
+      "postedLabel": "13:00",
+      "postedAt": "2026-12-21T13:00:55+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-21T04:01:38+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250655,
+      "source": "dc",
+      "externalId": "cmt-11135217",
+      "title": "틱순자 까이는거 보기 싫다는 뜻임",
+      "excerpt": "디씨에서 왜 지들 입맛에 맞는 글만 올리래?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "180.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797319&page=1#cmt_11135217",
+      "postedLabel": "12.21 13:01:15",
+      "postedAt": "2026-12-21T13:01:15+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T04:01:38+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3013753,7 +3013811,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T12:58:38+09:00"
+      "slowAt": "2026-12-21T13:01:27+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3055610,7 +3055668,8 @@
         "6797303",
         "6797311",
         "6797312",
-        "6797314"
+        "6797314",
+        "6797319"
       ]
     },
     "blind": {
