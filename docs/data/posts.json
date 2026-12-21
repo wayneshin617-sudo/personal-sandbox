@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T11:55:15+00:00",
+  "updatedAt": "2026-12-21T11:57:04+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3038268,6 +3038268,84 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T11:55:15+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251918,
+      "source": "dc",
+      "externalId": "cmt-11136863",
+      "title": "뱀파이어 같은데",
+      "excerpt": "오늘자 34현숙 ㄷㄷㄷ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "112.160",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798134&page=1#cmt_11136863",
+      "postedLabel": "12.21 20:55:13",
+      "postedAt": "2026-12-21T20:55:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T11:57:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251919,
+      "source": "dc",
+      "externalId": "6798137",
+      "title": "400원만 구해주실분ㅠㅠ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798137&page=1",
+      "postedLabel": "20:55",
+      "postedAt": "2026-12-21T20:55:30+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T11:57:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251920,
+      "source": "dc",
+      "externalId": "6798139",
+      "title": "폐강 이유 안전상의 문제래",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.231",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798139&page=1",
+      "postedLabel": "20:56",
+      "postedAt": "2026-12-21T20:56:01+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T11:57:04+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251921,
+      "source": "dc",
+      "externalId": "cmt-11136866",
+      "title": "별로다",
+      "excerpt": "오늘자 34현숙 ㄷㄷㄷ",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798134&page=1#cmt_11136866",
+      "postedLabel": "12.21 20:56:19",
+      "postedAt": "2026-12-21T20:56:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T11:57:04+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3038453,7 +3038531,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T20:53:23+09:00"
+      "slowAt": "2026-12-21T20:56:49+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3080631,6 +3080709,7 @@
         "6798020",
         "6798030",
         "6798032",
+        "6798036",
         "6798037",
         "6798038",
         "6798042",
@@ -3080651,7 +3080730,8 @@
         "6798114",
         "6798119",
         "6798124",
-        "6798128"
+        "6798128",
+        "6798134"
       ]
     },
     "blind": {
