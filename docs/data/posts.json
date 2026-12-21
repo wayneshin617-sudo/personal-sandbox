@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T07:15:34+00:00",
+  "updatedAt": "2026-12-21T07:17:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3023124,6 +3023124,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T07:15:34+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251143,
+      "source": "dc",
+      "externalId": "cmt-11135822",
+      "title": "가정교육의 중요성",
+      "excerpt": "순자네가족도 순자랑 비슷한거같아",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797339&page=5#cmt_11135822",
+      "postedLabel": "12.21 15:49:26",
+      "postedAt": "2026-12-21T15:49:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:17:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251144,
+      "source": "dc",
+      "externalId": "6797635",
+      "title": "남자가 안끼구했는데 뭔 임신공격이라냐",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797635&page=1",
+      "postedLabel": "16:15",
+      "postedAt": "2026-12-21T16:15:53+09:00",
+      "views": 9,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:17:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3023309,7 +3023348,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T16:13:56+09:00"
+      "slowAt": "2026-12-21T16:16:44+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3065196,6 +3065235,7 @@
         "6797334",
         "6797335",
         "6797336",
+        "6797339",
         "6797341",
         "6797344",
         "6797347",
