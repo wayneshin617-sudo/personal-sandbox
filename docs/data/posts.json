@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T01:10:23+00:00",
+  "updatedAt": "2026-12-21T01:12:00+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3007124,6 +3007124,124 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T01:10:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250323,
+      "source": "qoo",
+      "externalId": "cmt-4440541480",
+      "title": "과즙세연보다 아랫길 아냐?",
+      "excerpt": "엑셀방송이 벗방?하는거임?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4440539380#4440541480",
+      "postedLabel": "",
+      "postedAt": "2026-12-21T09:11:54+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T01:12:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250324,
+      "source": "dc",
+      "externalId": "cmt-11134659",
+      "title": "존예존잘이노",
+      "excerpt": "커플 사진을 써도 이런걸쓰냐 ;;",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797008&page=3#cmt_11134659",
+      "postedLabel": "12.21 09:15:34",
+      "postedAt": "2026-12-21T09:15:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T01:12:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250325,
+      "source": "dc",
+      "externalId": "cmt-11134683",
+      "title": "둘이 닮았네 결혼했느면 - dc App",
+      "excerpt": "커플 사진을 써도 이런걸쓰냐 ;;",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797008&page=3#cmt_11134683",
+      "postedLabel": "12.21 09:22:35",
+      "postedAt": "2026-12-21T09:22:35+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T01:12:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250326,
+      "source": "dc",
+      "externalId": "6797126",
+      "title": "순자는 응급실다녀오구 동기나 제작진한테",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797126&page=1",
+      "postedLabel": "10:10",
+      "postedAt": "2026-12-21T10:10:23+09:00",
+      "views": 14,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-21T01:12:00+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250327,
+      "source": "dc",
+      "externalId": "cmt-11134812",
+      "title": "나르는 미안함을 생각하지 못함",
+      "excerpt": "순자는 응급실다녀오구 동기나 제작진한테",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "180.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797126&page=1#cmt_11134812",
+      "postedLabel": "12.21 10:11:09",
+      "postedAt": "2026-12-21T10:11:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T01:12:00+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250328,
+      "source": "dc",
+      "externalId": "6797127",
+      "title": "옥팔계 산후조리원에서 라방한거냐? 탈모도 있고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797127&page=1",
+      "postedLabel": "10:11",
+      "postedAt": "2026-12-21T10:11:11+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T01:12:00+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3007309,7 +3007427,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T10:08:33+09:00"
+      "slowAt": "2026-12-21T10:11:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3049080,7 +3049198,8 @@
         "6797095",
         "6797100",
         "6797104",
-        "6797110"
+        "6797110",
+        "6797126"
       ]
     },
     "blind": {
