@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T05:56:21+00:00",
+  "updatedAt": "2026-12-21T05:57:40+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3019149,6 +3019149,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T05:56:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250940,
+      "source": "dc",
+      "externalId": "cmt-11135213",
+      "title": "어여와",
+      "excerpt": "펨코에서봤는데 광수뭐임??",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797313&page=4#cmt_11135213",
+      "postedLabel": "12.21 12:59:26",
+      "postedAt": "2026-12-21T12:59:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T05:57:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250941,
+      "source": "dc",
+      "externalId": "cmt-11135380",
+      "title": "얼굴이랑 찰떡인데 뭐라하지 말자",
+      "excerpt": "손톱은 또 왜이래?",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797234&page=5#cmt_11135380",
+      "postedLabel": "12.21 14:03:43",
+      "postedAt": "2026-12-21T14:03:43+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T05:57:40+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250942,
+      "source": "dc",
+      "externalId": "6797528",
+      "title": "인생에서 걸러야 하는 순위 2위는 아프리카 티비 보는 사람",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "116.33",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797528&page=1",
+      "postedLabel": "14:56",
+      "postedAt": "2026-12-21T14:56:29+09:00",
+      "views": 13,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T05:57:40+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3019334,7 +3019393,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T14:54:46+09:00"
+      "slowAt": "2026-12-21T14:57:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3061211,6 +3061270,7 @@
         "6797305",
         "6797311",
         "6797312",
+        "6797313",
         "6797314",
         "6797319",
         "6797321",
@@ -3061259,7 +3061319,8 @@
         "6797514",
         "6797515",
         "6797517",
-        "6797520"
+        "6797520",
+        "6797525"
       ]
     },
     "blind": {
