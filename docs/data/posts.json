@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T06:15:23+00:00",
+  "updatedAt": "2026-12-21T06:17:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3019892,6 +3019892,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T06:15:23+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250978,
+      "source": "dc",
+      "externalId": "6797553",
+      "title": "영숙이는 고개숙여 걸었다고 마치 살인범이나",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797553&page=1",
+      "postedLabel": "15:15",
+      "postedAt": "2026-12-21T15:15:15+09:00",
+      "views": 14,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T06:17:17+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3020077,7 +3020096,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T15:13:16+09:00"
+      "slowAt": "2026-12-21T15:17:04+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3061992,6 +3062011,7 @@
         "6797430",
         "6797435",
         "6797438",
+        "6797439",
         "6797444",
         "6797447",
         "6797453",
