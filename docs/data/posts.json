@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T11:28:17+00:00",
+  "updatedAt": "2026-12-21T11:29:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3036220,6 +3036220,66 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T11:28:17+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251814,
+      "source": "dc",
+      "externalId": "cmt-11136639",
+      "title": "윤",
+      "excerpt": "솔직히 존예면 개추",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.119",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797994&page=2#cmt_11136639",
+      "postedLabel": "12.21 19:40:44",
+      "postedAt": "2026-12-21T19:40:44+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T11:29:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251815,
+      "source": "dc",
+      "externalId": "cmt-11136643",
+      "title": "어게인",
+      "excerpt": "솔직히 존예면 개추",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "175.119",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797994&page=2#cmt_11136643",
+      "postedLabel": "12.21 19:41:14",
+      "postedAt": "2026-12-21T19:41:14+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T11:29:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251816,
+      "source": "dc",
+      "externalId": "cmt-11136787",
+      "title": "공구하는 넘들하고 동급",
+      "excerpt": "디씨하는 놈들이나 엑셀 건빵들이나 똑같늠 ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798087&page=1#cmt_11136787",
+      "postedLabel": "12.21 20:29:11",
+      "postedAt": "2026-12-21T20:29:11+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T11:29:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3036405,7 +3036465,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T20:26:24+09:00"
+      "slowAt": "2026-12-21T20:29:43+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3078562,6 +3078622,7 @@
         "6797988",
         "6797990",
         "6797992",
+        "6797994",
         "6797998",
         "6798001",
         "6798004",
@@ -3078584,7 +3078645,8 @@
         "6798071",
         "6798074",
         "6798078",
-        "6798084"
+        "6798084",
+        "6798087"
       ]
     },
     "blind": {
