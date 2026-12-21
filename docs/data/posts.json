@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T10:40:07+00:00",
+  "updatedAt": "2026-12-21T10:41:44+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3033197,6 +3033197,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T10:40:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251659,
+      "source": "dc",
+      "externalId": "6798004",
+      "title": "나솔 출연 = 관종러들",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798004&page=1",
+      "postedLabel": "19:40",
+      "postedAt": "2026-12-21T19:40:02+09:00",
+      "views": 16,
+      "recommends": 2,
+      "comments": 3,
+      "firstSeenAt": "2026-12-21T10:41:44+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251660,
+      "source": "dc",
+      "externalId": "cmt-11136634",
+      "title": "광수햄 존멋ㅋㅋ",
+      "excerpt": "나솔 출연 = 관종러들",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798004&page=1#cmt_11136634",
+      "postedLabel": "12.21 19:40:19",
+      "postedAt": "2026-12-21T19:40:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T10:41:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251661,
+      "source": "dc",
+      "externalId": "cmt-11136637",
+      "title": "서울대 물리니까 나간거지 ㅋㅋ 너처럼 스펙 떨어지면 못나가고 ㅋㅋ",
+      "excerpt": "나솔 출연 = 관종러들",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798004&page=1#cmt_11136637",
+      "postedLabel": "12.21 19:40:40",
+      "postedAt": "2026-12-21T19:40:40+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T10:41:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251662,
+      "source": "dc",
+      "externalId": "cmt-11136642",
+      "title": "이 소추새끼 학력 컴플렉스있으니 이해해라ㅋㅋ",
+      "excerpt": "나솔 출연 = 관종러들",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798004&page=1#cmt_11136642",
+      "postedLabel": "12.21 19:41:13",
+      "postedAt": "2026-12-21T19:41:13+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T10:41:44+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3033309,7 +3033388,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T19:38:14+09:00"
+      "slowAt": "2026-12-21T19:41:31+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3075521,7 +3075600,8 @@
         "6797986",
         "6797992",
         "6797998",
-        "6798001"
+        "6798001",
+        "6798004"
       ]
     },
     "blind": {
