@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T10:33:32+00:00",
+  "updatedAt": "2026-12-21T10:35:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3032963,6 +3032963,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T10:33:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251647,
+      "source": "dc",
+      "externalId": "6797999",
+      "title": "이런 댓글들이 이해가 감?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797999&page=1",
+      "postedLabel": "19:34",
+      "postedAt": "2026-12-21T19:34:21+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T10:35:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251648,
+      "source": "dc",
+      "externalId": "cmt-11136619",
+      "title": "예쁘니까 봐줘라",
+      "excerpt": "순자는 광고할때도 제품보다 자기가 돋보이고",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797998&page=1#cmt_11136619",
+      "postedLabel": "12.21 19:34:24",
+      "postedAt": "2026-12-21T19:34:24+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T10:35:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251649,
+      "source": "dc",
+      "externalId": "cmt-11136624",
+      "title": "안이쁘니가 더 문제 그니까 짤리지",
+      "excerpt": "순자는 광고할때도 제품보다 자기가 돋보이고",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797998&page=1#cmt_11136624",
+      "postedLabel": "12.21 19:34:57",
+      "postedAt": "2026-12-21T19:34:57+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T10:35:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3033075,7 +3033134,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T19:31:39+09:00"
+      "slowAt": "2026-12-21T19:34:57+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3075285,7 +3075344,8 @@
         "6797979",
         "6797983",
         "6797986",
-        "6797992"
+        "6797992",
+        "6797998"
       ]
     },
     "blind": {
