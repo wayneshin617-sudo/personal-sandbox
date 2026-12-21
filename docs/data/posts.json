@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T09:13:19+00:00",
+  "updatedAt": "2026-12-21T09:15:08+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3028996,6 +3028996,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T09:13:19+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251443,
+      "source": "dc",
+      "externalId": "cmt-11136177",
+      "title": "순자 빠는글 적지도 않았는데 왜 순천지 됨? 순자까는 글이 99% 갤에 순천지가 어딨음? ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "남자 순천지=망도 리섭 114.199 정신병자 병신들",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797741&page=2#cmt_11136177",
+      "postedLabel": "12.21 17:17:08",
+      "postedAt": "2026-12-21T17:17:08+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T09:15:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251444,
+      "source": "dc",
+      "externalId": "cmt-11136363",
+      "title": "220.94 맨날 욕하면서 상주하더라",
+      "excerpt": "제일 ㅂㅅ은 여기 ㅂㅅ갤이라고 욕하면서",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797851&page=1#cmt_11136363",
+      "postedLabel": "12.21 18:13:54",
+      "postedAt": "2026-12-21T18:13:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T09:15:08+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3029181,7 +3029221,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T18:11:17+09:00"
+      "slowAt": "2026-12-21T18:14:55+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3071230,6 +3071270,7 @@
         "6797734",
         "6797736",
         "6797738",
+        "6797741",
         "6797747",
         "6797752",
         "6797754",
@@ -3071259,7 +3071300,8 @@
         "6797835",
         "6797840",
         "6797844",
-        "6797846"
+        "6797846",
+        "6797851"
       ]
     },
     "blind": {
