@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-20T23:58:53+00:00",
+  "updatedAt": "2026-12-21T00:00:06+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3003863,6 +3003863,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-20T23:58:53+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250154,
+      "source": "dc",
+      "externalId": "cmt-11134626",
+      "title": "전한길 선생님은 애국자다 모르면서 함부로 말 하지마라 - dc App",
+      "excerpt": "확신의 꼴통상",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796983&page=1#cmt_11134626",
+      "postedLabel": "12.21 08:58:41",
+      "postedAt": "2026-12-21T08:58:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T00:00:06+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250155,
+      "source": "dc",
+      "externalId": "6796990",
+      "title": "VVIP 쭈잉 \"한 잔 해~~~~~~~\"",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796990&page=1",
+      "postedLabel": "08:59",
+      "postedAt": "2026-12-21T08:59:07+09:00",
+      "views": 12,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T00:00:06+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250156,
+      "source": "dc",
+      "externalId": "6796991",
+      "title": "순자는 하루만 사는 애인듯",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6796991&page=1",
+      "postedLabel": "08:59",
+      "postedAt": "2026-12-21T08:59:41+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T00:00:06+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3045784,7 +3045842,8 @@
         "6796963",
         "6796975",
         "6796976",
-        "6796982"
+        "6796982",
+        "6796983"
       ]
     },
     "blind": {
