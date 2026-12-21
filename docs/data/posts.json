@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T07:01:36+00:00",
+  "updatedAt": "2026-12-21T07:02:59+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3022559,6 +3022559,25 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T07:01:36+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251114,
+      "source": "dc",
+      "externalId": "6797616",
+      "title": "걍 팔자거니 하고 결혼하면됨",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "121.164",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797616&page=1",
+      "postedLabel": "16:01",
+      "postedAt": "2026-12-21T16:01:40+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:02:59+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3022744,7 +3022763,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T15:59:57+09:00"
+      "slowAt": "2026-12-21T16:02:47+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3064715,7 +3064734,8 @@
         "6797598",
         "6797603",
         "6797604",
-        "6797606"
+        "6797606",
+        "6797618"
       ]
     },
     "blind": {
