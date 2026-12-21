@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T02:45:07+00:00",
+  "updatedAt": "2026-12-21T02:46:45+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3010510,6 +3010510,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T02:45:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250496,
+      "source": "dc",
+      "externalId": "6797223",
+      "title": "220.94망도 거지새끼 지 애미 욕하는글은 다 신고삭했네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797223&page=1",
+      "postedLabel": "11:45",
+      "postedAt": "2026-12-21T11:45:40+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T02:46:45+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250497,
+      "source": "dc",
+      "externalId": "cmt-11135027",
+      "title": "나솔에 출연도 못하는 와꾸와 스펙인데 뭐 ㅋㅋ",
+      "excerpt": "저딴 13살연하 11살연하면 부럽지도 않음",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797222&page=1#cmt_11135027",
+      "postedLabel": "12.21 11:45:44",
+      "postedAt": "2026-12-21T11:45:44+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T02:46:45+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3010695,7 +3010734,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T11:43:16+09:00"
+      "slowAt": "2026-12-21T11:46:34+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3052512,7 +3052551,8 @@
         "6797212",
         "6797213",
         "6797214",
-        "6797216"
+        "6797216",
+        "6797222"
       ]
     },
     "blind": {
