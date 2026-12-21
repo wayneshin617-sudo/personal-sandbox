@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T04:31:03+00:00",
+  "updatedAt": "2026-12-21T04:32:31+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3015251,6 +3015251,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T04:31:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250739,
+      "source": "dc",
+      "externalId": "6797359",
+      "title": "여자는 연하보다 20살 연상을 선호함",
+      "excerpt": "",
+      "author": "ㅎㅎ",
+      "company": "",
+      "ip": "118.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797359&page=1",
+      "postedLabel": "13:31",
+      "postedAt": "2026-12-21T13:31:10+09:00",
+      "views": 11,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T04:32:31+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250740,
+      "source": "dc",
+      "externalId": "cmt-11135297",
+      "title": "쩝 놀러왔더니ㅋㅋㅋ 근데 예전이랑 아이피는 똑같네 ㅋㅋ - dc App",
+      "excerpt": "와 지금 보이는 화면만 캡쳐한거",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797356&page=1#cmt_11135297",
+      "postedLabel": "12.21 13:31:46",
+      "postedAt": "2026-12-21T13:31:46+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T04:32:31+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3015436,7 +3015475,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T13:29:27+09:00"
+      "slowAt": "2026-12-21T13:32:17+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3057248,6 +3057287,7 @@
         "6797154",
         "6797156",
         "6797158",
+        "6797159",
         "6797160",
         "6797163",
         "6797165",
