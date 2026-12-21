@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T11:45:01+00:00",
+  "updatedAt": "2026-12-21T11:46:43+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3037702,6 +3037702,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T11:45:01+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251889,
+      "source": "dc",
+      "externalId": "6798115",
+      "title": "팔계야 현생좀 살아라 불쌍한 팔계 정신차리라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798115&page=1",
+      "postedLabel": "20:44",
+      "postedAt": "2026-12-21T20:44:57+09:00",
+      "views": 13,
+      "recommends": 4,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T11:46:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251890,
+      "source": "dc",
+      "externalId": "6798116",
+      "title": "중대 시국선언 개멋있다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798116&page=1",
+      "postedLabel": "20:44",
+      "postedAt": "2026-12-21T20:44:58+09:00",
+      "views": 10,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T11:46:43+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251891,
+      "source": "dc",
+      "externalId": "cmt-11136839",
+      "title": "아저씨 즐겜 하고 가시겟네",
+      "excerpt": "34광수가 자주 말한 \"하렘\"도 엑셀방송 용어네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.223",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798114&page=1#cmt_11136839",
+      "postedLabel": "12.21 20:45:13",
+      "postedAt": "2026-12-21T20:45:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T11:46:43+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3037887,7 +3037945,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T20:43:08+09:00"
+      "slowAt": "2026-12-21T20:46:29+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3080078,7 +3080136,8 @@
         "6798092",
         "6798094",
         "6798096",
-        "6798103"
+        "6798103",
+        "6798114"
       ]
     },
     "blind": {
