@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T06:32:25+00:00",
+  "updatedAt": "2026-12-21T06:34:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3020870,6 +3020870,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T06:32:25+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251028,
+      "source": "dc",
+      "externalId": "cmt-11135509",
+      "title": "ㅠㅠ이번에는 진짜 큰 거 올 것 같단 말야ㅠㅠ - dc App",
+      "excerpt": "일본 가고싶은데 지진 무서워서",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.42",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797481&page=2#cmt_11135509",
+      "postedLabel": "12.21 14:36:00",
+      "postedAt": "2026-12-21T14:36:00+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T06:34:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251029,
+      "source": "dc",
+      "externalId": "cmt-11135754",
+      "title": "220.94가 망도인데 망도가 순자빠더라 - dc App",
+      "excerpt": "아직까지 순자단 아줌마하고 있는건 왜 그러는거임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797576&page=1#cmt_11135754",
+      "postedLabel": "12.21 15:32:25",
+      "postedAt": "2026-12-21T15:32:25+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T06:34:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251030,
+      "source": "dc",
+      "externalId": "6797578",
+      "title": "경수 그래도 꾸준히 순자사진 올려주는데 왜그래",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797578&page=1",
+      "postedLabel": "15:32",
+      "postedAt": "2026-12-21T15:32:41+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T06:34:17+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251031,
+      "source": "dc",
+      "externalId": "cmt-11135761",
+      "title": "디시에 대고 순자단 이지랄 ㅋㅋ 옥팔계 조이현 씨발년이나 물고 빨아 ㅋㅋ",
+      "excerpt": "아직까지 순자단 아줌마하고 있는건 왜 그러는거임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797576&page=1#cmt_11135761",
+      "postedLabel": "12.21 15:33:59",
+      "postedAt": "2026-12-21T15:33:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T06:34:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3020982,7 +3021061,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T15:30:19+09:00"
+      "slowAt": "2026-12-21T15:34:04+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3063005,7 +3063084,8 @@
         "6797562",
         "6797565",
         "6797568",
-        "6797571"
+        "6797571",
+        "6797576"
       ]
     },
     "blind": {
