@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T08:30:52+00:00",
+  "updatedAt": "2026-12-21T08:32:09+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3027142,6 +3027142,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T08:30:52+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251348,
+      "source": "dc",
+      "externalId": "cmt-11136012",
+      "title": "4년사겼는데 뭘",
+      "excerpt": "계획된 거 맞는 듯 ㅋㅋㅋㅋㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.245",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797652&page=3#cmt_11136012",
+      "postedLabel": "12.21 16:38:13",
+      "postedAt": "2026-12-21T16:38:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T08:32:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251349,
+      "source": "dc",
+      "externalId": "cmt-11136213",
+      "title": "굿",
+      "excerpt": "그런데 경수님은 순자님이랑 결혼해줄 것 같은 분위기임",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797779&page=1#cmt_11136213",
+      "postedLabel": "12.21 17:30:51",
+      "postedAt": "2026-12-21T17:30:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T08:32:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251350,
+      "source": "dc",
+      "externalId": "6797780",
+      "title": "근데 10만 기뇸뇸 파티가 뭐임?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "112.167",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797780&page=1",
+      "postedLabel": "17:31",
+      "postedAt": "2026-12-21T17:31:26+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T08:32:09+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251351,
+      "source": "dc",
+      "externalId": "cmt-11136215",
+      "title": "잘생긴거 맞나?",
+      "excerpt": "그런데 경수님은 순자님이랑 결혼해줄 것 같은 분위기임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797779&page=1#cmt_11136215",
+      "postedLabel": "12.21 17:31:37",
+      "postedAt": "2026-12-21T17:31:37+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T08:32:09+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3027254,7 +3027333,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T17:29:22+09:00"
+      "slowAt": "2026-12-21T17:31:56+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3069365,7 +3069444,8 @@
         "6797757",
         "6797758",
         "6797764",
-        "6797765"
+        "6797765",
+        "6797779"
       ]
     },
     "blind": {
