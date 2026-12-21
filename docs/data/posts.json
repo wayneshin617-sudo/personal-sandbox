@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T10:26:54+00:00",
+  "updatedAt": "2026-12-21T10:28:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3032548,6 +3032548,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T10:26:54+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251626,
+      "source": "dc",
+      "externalId": "6797992",
+      "title": "이쁘긴 이쁘면 개추",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797992&page=1",
+      "postedLabel": "19:27",
+      "postedAt": "2026-12-21T19:27:00+09:00",
+      "views": 29,
+      "recommends": 4,
+      "comments": 3,
+      "firstSeenAt": "2026-12-21T10:28:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251627,
+      "source": "dc",
+      "externalId": "cmt-11136596",
+      "title": "그만 올려라. 여기 노괴녀들 보짓구멍 벌렁거리면서 열폭하러 달려온다 ㅋㅋ",
+      "excerpt": "이쁘긴 이쁘면 개추",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797992&page=1#cmt_11136596",
+      "postedLabel": "12.21 19:27:33",
+      "postedAt": "2026-12-21T19:27:33+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T10:28:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251628,
+      "source": "dc",
+      "externalId": "cmt-11136599",
+      "title": "ㅋㅋ 긁으려고 올림",
+      "excerpt": "이쁘긴 이쁘면 개추",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797992&page=1#cmt_11136599",
+      "postedLabel": "12.21 19:28:02",
+      "postedAt": "2026-12-21T19:28:02+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T10:28:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251629,
+      "source": "dc",
+      "externalId": "cmt-11136600",
+      "title": "소추발작하노",
+      "excerpt": "이쁘긴 이쁘면 개추",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797992&page=1#cmt_11136600",
+      "postedLabel": "12.21 19:28:03",
+      "postedAt": "2026-12-21T19:28:03+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T10:28:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251630,
+      "source": "dc",
+      "externalId": "6797994",
+      "title": "솔직히 존예면 개추",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.220",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797994&page=1",
+      "postedLabel": "19:28",
+      "postedAt": "2026-12-21T19:28:21+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T10:28:33+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3032660,7 +3032758,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T19:24:59+09:00"
+      "slowAt": "2026-12-21T19:28:20+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3074867,7 +3074965,8 @@
         "6797975",
         "6797979",
         "6797983",
-        "6797986"
+        "6797986",
+        "6797992"
       ]
     },
     "blind": {
