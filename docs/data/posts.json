@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T01:26:46+00:00",
+  "updatedAt": "2026-12-21T01:28:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3007925,6 +3007925,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T01:26:46+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250364,
+      "source": "dc",
+      "externalId": "6797148",
+      "title": "10일뒤면 38살 되는 나솔 여출",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797148&page=1",
+      "postedLabel": "10:26",
+      "postedAt": "2026-12-21T10:26:40+09:00",
+      "views": 18,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T01:28:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250365,
+      "source": "dc",
+      "externalId": "cmt-11134857",
+      "title": "누구",
+      "excerpt": "법 개정 무서운줄 모르면 계속 나대세요",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797146&page=1#cmt_11134857",
+      "postedLabel": "12.21 10:27:09",
+      "postedAt": "2026-12-21T10:27:09+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T01:28:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3008110,7 +3008149,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T10:24:53+09:00"
+      "slowAt": "2026-12-21T10:28:10+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3049891,7 +3049930,8 @@
         "6797127",
         "6797132",
         "6797140",
-        "6797143"
+        "6797143",
+        "6797146"
       ]
     },
     "blind": {
