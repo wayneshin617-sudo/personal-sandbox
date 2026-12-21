@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T05:03:04+00:00",
+  "updatedAt": "2026-12-21T05:04:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3016550,6 +3016550,64 @@
       "firstSeenAt": "2026-12-21T05:03:04+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 250806,
+      "source": "dc",
+      "externalId": "6797411",
+      "title": "미저리 vs 간잽이 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797411&page=1",
+      "postedLabel": "14:03",
+      "postedAt": "2026-12-21T14:03:53+09:00",
+      "views": 10,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T05:04:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250807,
+      "source": "dc",
+      "externalId": "6797412",
+      "title": "광수 엑셀방송 나간거 진짜임?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "182.230",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797412&page=1",
+      "postedLabel": "14:03",
+      "postedAt": "2026-12-21T14:03:54+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-21T05:04:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250808,
+      "source": "dc",
+      "externalId": "cmt-11135384",
+      "title": "품위유지 그런거있노?",
+      "excerpt": "광수 엑셀방송 나간거 진짜임?",
+      "author": "호이미",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797412&page=1#cmt_11135384",
+      "postedLabel": "12.21 14:04:24",
+      "postedAt": "2026-12-21T14:04:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T05:04:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3016662,7 +3016720,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T14:00:55+09:00"
+      "slowAt": "2026-12-21T14:04:47+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3058627,7 +3058685,8 @@
         "6797383",
         "6797396",
         "6797403",
-        "6797405"
+        "6797405",
+        "6797412"
       ]
     },
     "blind": {
