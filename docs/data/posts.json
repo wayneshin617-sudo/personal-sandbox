@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T01:54:47+00:00",
+  "updatedAt": "2026-12-21T01:56:52+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3008764,6 +3008764,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T01:54:47+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250407,
+      "source": "dc",
+      "externalId": "cmt-11134926",
+      "title": "역시 나솔갤줌 고맙다...",
+      "excerpt": "속보! 나솔갤러들아 네이버페이 2천원 준대 24일까지래",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "1.241",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797172&page=1#cmt_11134926",
+      "postedLabel": "12.21 10:54:55",
+      "postedAt": "2026-12-21T10:54:55+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T01:56:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250408,
+      "source": "dc",
+      "externalId": "cmt-11134927",
+      "title": "ㅋㅋㅋㅋ줌마 아님..",
+      "excerpt": "속보! 나솔갤러들아 네이버페이 2천원 준대 24일까지래",
+      "author": "연애남매",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797172&page=1#cmt_11134927",
+      "postedLabel": "12.21 10:55:02",
+      "postedAt": "2026-12-21T10:55:02+09:00",
+      "views": null,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T01:56:52+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250409,
+      "source": "dc",
+      "externalId": "6797174",
+      "title": "엑셀방송 총 후원금액",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.220",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797174&page=1",
+      "postedLabel": "10:56",
+      "postedAt": "2026-12-21T10:56:02+09:00",
+      "views": 9,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T01:56:52+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3008949,7 +3009008,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T10:52:26+09:00"
+      "slowAt": "2026-12-21T10:56:40+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3050744,7 +3050803,8 @@
         "6797163",
         "6797165",
         "6797168",
-        "6797170"
+        "6797170",
+        "6797172"
       ]
     },
     "blind": {
