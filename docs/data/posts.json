@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T10:41:44+00:00",
+  "updatedAt": "2026-12-21T10:43:22+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3033276,6 +3033276,82 @@
       "firstSeenAt": "2026-12-21T10:41:44+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 251663,
+      "source": "dc",
+      "externalId": "6798006",
+      "title": "유튜브 엑셀이 요즘 팬더 숲보다 이쁨 ㅋㅋ헤헤",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.254",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798006&page=1",
+      "postedLabel": "19:42",
+      "postedAt": "2026-12-21T19:42:03+09:00",
+      "views": 12,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T10:43:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251664,
+      "source": "dc",
+      "externalId": "6798007",
+      "title": "경수, 안경 단어 차단했다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "112.164",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798007&page=1",
+      "postedLabel": "19:42",
+      "postedAt": "2026-12-21T19:42:26+09:00",
+      "views": 16,
+      "recommends": 4,
+      "comments": 1,
+      "firstSeenAt": "2026-12-21T10:43:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251665,
+      "source": "dc",
+      "externalId": "6798008",
+      "title": "영자 인스스글 관련 게시물의 댓글 좋아요수 보면서 느낀 점",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798008&page=1",
+      "postedLabel": "19:42",
+      "postedAt": "2026-12-21T19:42:58+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T10:43:22+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251666,
+      "source": "dc",
+      "externalId": "6798009",
+      "title": "순자 경수 차지한걸 뭔 노벨상 받은거마냥",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798009&page=1",
+      "postedLabel": "19:43",
+      "postedAt": "2026-12-21T19:43:02+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T10:43:22+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3033461,7 +3033537,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T19:39:54+09:00"
+      "slowAt": "2026-12-21T19:43:10+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3075601,7 +3075677,8 @@
         "6797992",
         "6797998",
         "6798001",
-        "6798004"
+        "6798004",
+        "6798007"
       ]
     },
     "blind": {
