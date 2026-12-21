@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T02:23:23+00:00",
+  "updatedAt": "2026-12-21T02:25:14+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3009610,6 +3009610,84 @@
       "firstSeenAt": "2026-12-21T02:23:23+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 250450,
+      "source": "blind",
+      "externalId": "cmt-466343896",
+      "title": "31 34",
+      "excerpt": "25기부터 안봤는데 몇기가 제일꿀잼임?",
+      "author": "o***",
+      "company": "새회사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/25%EA%B8%B0%EB%B6%80%ED%84%B0-%EC%95%88%EB%B4%A4%EB%8A%94%EB%8D%B0-%EB%AA%87%EA%B8%B0%EA%B0%80-%EC%A0%9C%EC%9D%BC%EA%BF%80%EC%9E%BC%EC%9E%84-snwynrf6#466343896",
+      "postedLabel": "3분",
+      "postedAt": "2026-12-21T11:21:58+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T02:25:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250451,
+      "source": "dc",
+      "externalId": "6797198",
+      "title": "하다하다 이제 남창도 출연자로 나오노",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "180.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797198&page=1",
+      "postedLabel": "11:23",
+      "postedAt": "2026-12-21T11:23:27+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T02:25:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250452,
+      "source": "dc",
+      "externalId": "6797199",
+      "title": "대체 20만원짜리 북클럽은 왜 하려고 한거냐 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.118",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797199&page=1",
+      "postedLabel": "11:23",
+      "postedAt": "2026-12-21T11:23:29+09:00",
+      "views": 25,
+      "recommends": 4,
+      "comments": 1,
+      "firstSeenAt": "2026-12-21T02:25:14+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250453,
+      "source": "dc",
+      "externalId": "cmt-11134986",
+      "title": "돈 땡기려고 한거지 뭐긴뭐야",
+      "excerpt": "대체 20만원짜리 북클럽은 왜 하려고 한거냐 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797199&page=1#cmt_11134986",
+      "postedLabel": "12.21 11:24:26",
+      "postedAt": "2026-12-21T11:24:26+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T02:25:14+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3009722,7 +3009800,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T11:21:32+09:00"
+      "slowAt": "2026-12-21T11:24:58+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3051601,7 +3051679,8 @@
         "6797179",
         "6797186",
         "6797188",
-        "6797191"
+        "6797191",
+        "6797199"
       ]
     },
     "blind": {
