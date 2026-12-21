@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T01:31:38+00:00",
+  "updatedAt": "2026-12-21T01:33:17+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3008136,6 +3008136,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T01:31:38+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250375,
+      "source": "dc",
+      "externalId": "cmt-11134868",
+      "title": "광수 하나보고 일반화하는 개 ㅈ소녀 보소 ㅋㅋ",
+      "excerpt": "대기업 남자들 정떨어지노",
+      "author": "나갤러",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797158&page=1#cmt_11134868",
+      "postedLabel": "12.21 10:31:45",
+      "postedAt": "2026-12-21T10:31:45+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T01:33:17+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250376,
+      "source": "dc",
+      "externalId": "6797159",
+      "title": "엑셀방송 큰손, 출연 <- 이것보다 망신인 출연자 흑역사 있음?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797159&page=1",
+      "postedLabel": "10:31",
+      "postedAt": "2026-12-21T10:31:47+09:00",
+      "views": 10,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T01:33:17+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3008248,7 +3008287,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T10:29:47+09:00"
+      "slowAt": "2026-12-21T10:33:02+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3050105,7 +3050144,8 @@
         "6797140",
         "6797143",
         "6797146",
-        "6797156"
+        "6797156",
+        "6797158"
       ]
     },
     "blind": {
