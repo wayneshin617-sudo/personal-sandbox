@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T01:36:30+00:00",
+  "updatedAt": "2026-12-21T01:38:07+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3008233,6 +3008233,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T01:36:30+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250380,
+      "source": "dc",
+      "externalId": "cmt-11134730",
+      "title": "솔직히 일대일데이트도 아닌데 저런행동 배려없는거지 나 너무 순수해 나 너무 감성적이도 감정에 솔직해 이런거 드러내는거잖어 솔직히 자연스럽지않고 딱봐도 티내는행동",
+      "excerpt": "바다보자마자 미친년처럼 야 바다다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797062&page=2#cmt_11134730",
+      "postedLabel": "12.21 09:45:59",
+      "postedAt": "2026-12-21T09:45:59+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T01:38:07+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250381,
+      "source": "dc",
+      "externalId": "6797163",
+      "title": "은행 고객센터 일하는 분들 질문점.",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "119.192",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797163&page=1",
+      "postedLabel": "10:37",
+      "postedAt": "2026-12-21T10:37:11+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T01:38:07+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3008418,7 +3008457,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T10:34:40+09:00"
+      "slowAt": "2026-12-21T10:37:54+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3050187,6 +3050226,7 @@
         "6797053",
         "6797058",
         "6797060",
+        "6797062",
         "6797064",
         "6797066",
         "6797074",
