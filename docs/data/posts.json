@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T06:07:54+00:00",
+  "updatedAt": "2026-12-21T06:09:47+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3019658,6 +3019658,65 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T06:07:54+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250966,
+      "source": "dc",
+      "externalId": "cmt-11135102",
+      "title": "다음네이버카페에서 고인물들이 완장질 하는걸 디씨에서도ㅠ봐야된다니",
+      "excerpt": "순자단년들이나 순자년이나 똑같아 그러니까 빨겠지만",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797251&page=6#cmt_11135102",
+      "postedLabel": "12.21 12:20:12",
+      "postedAt": "2026-12-21T12:20:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T06:09:47+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250967,
+      "source": "dc",
+      "externalId": "cmt-11135104",
+      "title": "그거때문에.카페들이 망하는건데",
+      "excerpt": "순자단년들이나 순자년이나 똑같아 그러니까 빨겠지만",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797251&page=6#cmt_11135104",
+      "postedLabel": "12.21 12:20:29",
+      "postedAt": "2026-12-21T12:20:29+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T06:09:47+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250968,
+      "source": "dc",
+      "externalId": "6797544",
+      "title": "나솔 역대 최고 미녀는 이분이지",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797544&page=1",
+      "postedLabel": "15:08",
+      "postedAt": "2026-12-21T15:08:42+09:00",
+      "views": 16,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T06:09:47+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3019843,7 +3019902,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T15:05:52+09:00"
+      "slowAt": "2026-12-21T15:09:34+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3061692,6 +3061751,7 @@
         "6797238",
         "6797241",
         "6797249",
+        "6797251",
         "6797254",
         "6797256",
         "6797258",
