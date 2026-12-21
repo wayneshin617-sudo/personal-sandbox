@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T12:57:14+00:00",
+  "updatedAt": "2026-12-21T12:58:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3043034,6 +3043034,122 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T12:57:14+00:00",
       "isSeed": false
+    },
+    {
+      "id": 252164,
+      "source": "qoo",
+      "externalId": "cmt-4441016048",
+      "title": "편집은 아니지만 좋게 포장은 없었으면",
+      "excerpt": "잉 근데 만약 밑에 글 사실이면 이제 편집됨..?",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4440436980#4441016048",
+      "postedLabel": "",
+      "postedAt": "2026-12-21T20:57:59+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T12:58:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 252165,
+      "source": "dc",
+      "externalId": "6798327",
+      "title": "남자는 무조건 눈물 흘릴 영상",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798327&page=1",
+      "postedLabel": "21:57",
+      "postedAt": "2026-12-21T21:57:10+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T12:58:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 252166,
+      "source": "dc",
+      "externalId": "6798329",
+      "title": "순자 왜 성격도 막 바꿔? 언제 본인이 표현못해?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798329&page=1",
+      "postedLabel": "21:57",
+      "postedAt": "2026-12-21T21:57:50+09:00",
+      "views": 9,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T12:58:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 252167,
+      "source": "dc",
+      "externalId": "6798330",
+      "title": "순천지들은 둘이 뭐하냨ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "210.96",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798330&page=1",
+      "postedLabel": "21:58",
+      "postedAt": "2026-12-21T21:58:09+09:00",
+      "views": 2,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T12:58:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 252168,
+      "source": "dc",
+      "externalId": "6798331",
+      "title": "8평 원룸서 월세 60만원 내고 사는 220.94망도 거지새끼",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798331&page=1",
+      "postedLabel": "21:58",
+      "postedAt": "2026-12-21T21:58:16+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T12:58:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 252169,
+      "source": "dc",
+      "externalId": "cmt-11137113",
+      "title": "갤주 쭈잉 맞고 31정병 한마리가 하루종일 아이피 바꿔서 올리는중",
+      "excerpt": "갤주 쭈잉 아니었음???",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "114.199",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798325&page=1#cmt_11137113",
+      "postedLabel": "12.21 21:58:23",
+      "postedAt": "2026-12-21T21:58:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T12:58:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3043219,7 +3043335,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T21:55:26+09:00"
+      "slowAt": "2026-12-21T21:58:33+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3085464,7 +3085580,8 @@
         "6798311",
         "6798317",
         "6798318",
-        "6798321"
+        "6798321",
+        "6798325"
       ]
     },
     "blind": {
