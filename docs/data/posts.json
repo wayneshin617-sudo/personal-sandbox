@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T09:31:07+00:00",
+  "updatedAt": "2026-12-21T09:32:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3029837,6 +3029837,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T09:31:07+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251486,
+      "source": "dc",
+      "externalId": "cmt-11136323",
+      "title": "그정도는 아니야",
+      "excerpt": "옥팔계랑 망도랑 잘어울림",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797782&page=2#cmt_11136323",
+      "postedLabel": "12.21 18:00:41",
+      "postedAt": "2026-12-21T18:00:41+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T09:32:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251487,
+      "source": "dc",
+      "externalId": "6797873",
+      "title": "안보현 보급형 인정해주자",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797873&page=1",
+      "postedLabel": "18:30",
+      "postedAt": "2026-12-21T18:30:58+09:00",
+      "views": 21,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-21T09:32:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251488,
+      "source": "dc",
+      "externalId": "6797874",
+      "title": "경수가 순자를 친구들한테 소개 안 시켜준다고 하는넘 봐라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797874&page=1",
+      "postedLabel": "18:31",
+      "postedAt": "2026-12-21T18:31:04+09:00",
+      "views": 44,
+      "recommends": 7,
+      "comments": 2,
+      "firstSeenAt": "2026-12-21T09:32:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251489,
+      "source": "dc",
+      "externalId": "cmt-11136405",
+      "title": "경수님 진정하세요",
+      "excerpt": "경수가 순자를 친구들한테 소개 안 시켜준다고 하는넘 봐라",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "116.123",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797874&page=1#cmt_11136405",
+      "postedLabel": "12.21 18:32:17",
+      "postedAt": "2026-12-21T18:32:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T09:32:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251490,
+      "source": "dc",
+      "externalId": "cmt-11136406",
+      "title": "예쁘기만하구만",
+      "excerpt": "경수가 순자를 친구들한테 소개 안 시켜준다고 하는넘 봐라",
+      "author": "나갤러2",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797874&page=1#cmt_11136406",
+      "postedLabel": "12.21 18:32:21",
+      "postedAt": "2026-12-21T18:32:21+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T09:32:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3030022,7 +3030120,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T18:29:07+09:00"
+      "slowAt": "2026-12-21T18:32:39+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3072089,6 +3072187,7 @@
         "6797771",
         "6797779",
         "6797781",
+        "6797782",
         "6797785",
         "6797788",
         "6797790",
@@ -3072116,7 +3072215,8 @@
         "6797862",
         "6797863",
         "6797865",
-        "6797870"
+        "6797870",
+        "6797874"
       ]
     },
     "blind": {
