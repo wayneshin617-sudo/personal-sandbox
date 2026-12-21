@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T09:34:37+00:00",
+  "updatedAt": "2026-12-21T09:36:21+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3029992,6 +3029992,26 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T09:34:37+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251494,
+      "source": "dc",
+      "externalId": "cmt-11136431",
+      "title": "잇몸어케했노",
+      "excerpt": "이정도면 눈에그냥 선만있는거임",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.39",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797881&page=1#cmt_11136431",
+      "postedLabel": "12.21 18:35:23",
+      "postedAt": "2026-12-21T18:35:23+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T09:36:21+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3030177,7 +3030197,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T18:32:39+09:00"
+      "slowAt": "2026-12-21T18:36:08+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3072275,7 +3072295,8 @@
         "6797865",
         "6797870",
         "6797874",
-        "6797879"
+        "6797879",
+        "6797881"
       ]
     },
     "blind": {
