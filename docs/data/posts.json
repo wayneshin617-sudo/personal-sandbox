@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T09:38:04+00:00",
+  "updatedAt": "2026-12-21T09:39:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3030130,6 +3030130,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T09:38:04+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251501,
+      "source": "dc",
+      "externalId": "6797885",
+      "title": "늙은 끼순이 보고가라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "1.245",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797885&page=1",
+      "postedLabel": "18:37",
+      "postedAt": "2026-12-21T18:37:53+09:00",
+      "views": 13,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T09:39:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251502,
+      "source": "dc",
+      "externalId": "6797886",
+      "title": "다시봐도 레전드네",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.217",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797886&page=1",
+      "postedLabel": "18:37",
+      "postedAt": "2026-12-21T18:37:56+09:00",
+      "views": 35,
+      "recommends": 3,
+      "comments": 4,
+      "firstSeenAt": "2026-12-21T09:39:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251503,
+      "source": "dc",
+      "externalId": "6797887",
+      "title": "경수는 매일 매일이 꿈이었으면 싶을꺼다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797887&page=1",
+      "postedLabel": "18:37",
+      "postedAt": "2026-12-21T18:37:58+09:00",
+      "views": 31,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T09:39:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251504,
+      "source": "dc",
+      "externalId": "cmt-11136448",
+      "title": "영호 부럽노",
+      "excerpt": "다시봐도 레전드네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797886&page=1#cmt_11136448",
+      "postedLabel": "12.21 18:38:39",
+      "postedAt": "2026-12-21T18:38:39+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T09:39:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251505,
+      "source": "dc",
+      "externalId": "cmt-11136453",
+      "title": "은율이한테 열폭하지마 노괴야..ㅋㅋ",
+      "excerpt": "다시봐도 레전드네",
+      "author": "나갤러3",
+      "company": "",
+      "ip": "45.58",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797886&page=1#cmt_11136453",
+      "postedLabel": "12.21 18:39:28",
+      "postedAt": "2026-12-21T18:39:28+09:00",
+      "views": null,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T09:39:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3030315,7 +3030412,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T18:36:08+09:00"
+      "slowAt": "2026-12-21T18:39:37+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3072415,7 +3072512,8 @@
         "6797874",
         "6797879",
         "6797881",
-        "6797882"
+        "6797882",
+        "6797886"
       ]
     },
     "blind": {
