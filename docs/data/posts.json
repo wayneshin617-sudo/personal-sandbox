@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T08:21:49+00:00",
+  "updatedAt": "2026-12-21T08:23:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3026599,6 +3026599,64 @@
       "firstSeenAt": "2026-12-21T08:21:49+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 251320,
+      "source": "dc",
+      "externalId": "cmt-11136191",
+      "title": "나이 먹고 쟤네들처럼 직업도 별로면 저렴하게 팔려가는듯 - dc App",
+      "excerpt": "한녀 ㄹㅇ 똥값이네 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797757&page=1#cmt_11136191",
+      "postedLabel": "12.21 17:21:54",
+      "postedAt": "2026-12-21T17:21:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T08:23:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251321,
+      "source": "dc",
+      "externalId": "6797758",
+      "title": "경수는 순자랑 헤어지면 나락갈 각오해",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "140.248",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797758&page=1",
+      "postedLabel": "17:22",
+      "postedAt": "2026-12-21T17:22:47+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T08:23:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251322,
+      "source": "dc",
+      "externalId": "6797759",
+      "title": "잼정부, 삼전닉스 레버리지 상폐검토 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797759&page=1",
+      "postedLabel": "17:22",
+      "postedAt": "2026-12-21T17:22:48+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T08:23:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3026784,7 +3026842,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T17:20:19+09:00"
+      "slowAt": "2026-12-21T17:22:58+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3068814,7 +3068872,8 @@
         "6797738",
         "6797747",
         "6797752",
-        "6797754"
+        "6797754",
+        "6797757"
       ]
     },
     "blind": {
