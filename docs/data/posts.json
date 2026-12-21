@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T03:54:40+00:00",
+  "updatedAt": "2026-12-21T03:56:03+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3013353,6 +3013353,46 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T03:54:40+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250642,
+      "source": "dc",
+      "externalId": "cmt-11135180",
+      "title": "저 손톱을 길러서 네일 하니까 드라큐라 손톱같지",
+      "excerpt": "손톱은 또 왜이래?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797234&page=2#cmt_11135180",
+      "postedLabel": "12.21 12:46:53",
+      "postedAt": "2026-12-21T12:46:53+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T03:56:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250643,
+      "source": "dc",
+      "externalId": "cmt-11135194",
+      "title": "손가락이랑 얼굴 찰떡 매칭",
+      "excerpt": "손톱은 또 왜이래?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "180.81",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797234&page=2#cmt_11135194",
+      "postedLabel": "12.21 12:51:51",
+      "postedAt": "2026-12-21T12:51:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T03:56:03+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3013538,7 +3013578,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T12:53:03+09:00"
+      "slowAt": "2026-12-21T12:55:51+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3055374,6 +3055414,7 @@
         "6797228",
         "6797229",
         "6797232",
+        "6797234",
         "6797238",
         "6797241",
         "6797249",
