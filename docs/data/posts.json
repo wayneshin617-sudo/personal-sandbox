@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T04:01:38+00:00",
+  "updatedAt": "2026-12-21T04:03:01+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3013626,6 +3013626,64 @@
       "firstSeenAt": "2026-12-21T04:01:38+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 250656,
+      "source": "dc",
+      "externalId": "6797321",
+      "title": "이 얼굴로 이쁜 척 하면 불법아니야?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797321&page=1",
+      "postedLabel": "13:01",
+      "postedAt": "2026-12-21T13:01:37+09:00",
+      "views": 26,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-21T04:03:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250657,
+      "source": "dc",
+      "externalId": "6797322",
+      "title": "쭈잉이 펨코 포텐 보내드리자 ㅋㅋㅋ 링크임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797322&page=1",
+      "postedLabel": "13:01",
+      "postedAt": "2026-12-21T13:01:41+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T04:03:01+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250658,
+      "source": "dc",
+      "externalId": "cmt-11135222",
+      "title": "많이 이뻐졋네",
+      "excerpt": "이 얼굴로 이쁜 척 하면 불법아니야?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "210.95",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797321&page=1#cmt_11135222",
+      "postedLabel": "12.21 13:02:47",
+      "postedAt": "2026-12-21T13:02:47+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T04:03:01+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3013738,7 +3013796,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T13:00:03+09:00"
+      "slowAt": "2026-12-21T13:02:49+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3055631,6 +3055689,7 @@
         "6797177",
         "6797178",
         "6797179",
+        "6797180",
         "6797182",
         "6797186",
         "6797188",
@@ -3055669,7 +3055728,8 @@
         "6797311",
         "6797312",
         "6797314",
-        "6797319"
+        "6797319",
+        "6797321"
       ]
     },
     "blind": {
