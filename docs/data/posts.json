@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T07:18:26+00:00",
+  "updatedAt": "2026-12-21T07:19:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3023242,6 +3023242,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T07:18:26+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251149,
+      "source": "dc",
+      "externalId": "cmt-11135690",
+      "title": "이분 작년에 나 승진 맞히셔서.. 좀 얼떨떨하고 신기했음",
+      "excerpt": "쯔양,김선호 사주 맞춘곳에 올라온 리센느 원이 사주",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "187.15",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797555&page=2#cmt_11135690",
+      "postedLabel": "12.21 15:21:49",
+      "postedAt": "2026-12-21T15:21:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:19:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251150,
+      "source": "dc",
+      "externalId": "cmt-11135868",
+      "title": "나 공짜로 봐줘",
+      "excerpt": "쯔양,김선호 사주 맞춘곳에 올라온 리센느 원이 사주",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "58.120",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797555&page=2#cmt_11135868",
+      "postedLabel": "12.21 16:00:52",
+      "postedAt": "2026-12-21T16:00:52+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:19:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251151,
+      "source": "dc",
+      "externalId": "6797638",
+      "title": "역대급 미녀 출연자",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.217",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797638&page=1",
+      "postedLabel": "16:18",
+      "postedAt": "2026-12-21T16:18:44+09:00",
+      "views": 25,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-21T07:19:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251152,
+      "source": "dc",
+      "externalId": "cmt-11135925",
+      "title": "일본 장모님 같이 생깄는데",
+      "excerpt": "역대급 미녀 출연자",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "59.27",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797638&page=1#cmt_11135925",
+      "postedLabel": "12.21 16:19:05",
+      "postedAt": "2026-12-21T16:19:05+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:19:51+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3023427,7 +3023506,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T16:16:44+09:00"
+      "slowAt": "2026-12-21T16:19:38+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3065386,6 +3065465,7 @@
         "6797548",
         "6797551",
         "6797554",
+        "6797555",
         "6797558",
         "6797562",
         "6797565",
@@ -3065407,7 +3065487,8 @@
         "6797619",
         "6797622",
         "6797624",
-        "6797633"
+        "6797633",
+        "6797638"
       ]
     },
     "blind": {
