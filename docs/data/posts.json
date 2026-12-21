@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T05:40:04+00:00",
+  "updatedAt": "2026-12-21T05:41:24+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3018431,6 +3018431,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T05:40:04+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250903,
+      "source": "dc",
+      "externalId": "cmt-11135336",
+      "title": "볼트론 존멋",
+      "excerpt": "<속보> 안녕하세요 29커플입니다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797372&page=3#cmt_11135336",
+      "postedLabel": "12.21 13:50:01",
+      "postedAt": "2026-12-21T13:50:01+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T05:41:24+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250904,
+      "source": "dc",
+      "externalId": "6797494",
+      "title": "한 엑셀방송 여캠의 과거",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "119.59",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797494&page=1",
+      "postedLabel": "14:40",
+      "postedAt": "2026-12-21T14:40:21+09:00",
+      "views": 19,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T05:41:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250905,
+      "source": "dc",
+      "externalId": "6797495",
+      "title": "미국처럼 발전없고 성과없으면 짜를 수 있으면 취업난 줄어듬",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "180.229",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797495&page=1",
+      "postedLabel": "14:40",
+      "postedAt": "2026-12-21T14:40:32+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T05:41:24+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250906,
+      "source": "dc",
+      "externalId": "6797497",
+      "title": "35영수 35정숙은 34영호 34현숙 루트탈듯 ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.85",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797497&page=1",
+      "postedLabel": "14:40",
+      "postedAt": "2026-12-21T14:40:51+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T05:41:24+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3018616,7 +3018693,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T14:38:28+09:00"
+      "slowAt": "2026-12-21T14:41:12+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3060510,6 +3060587,7 @@
         "6797358",
         "6797361",
         "6797362",
+        "6797372",
         "6797380",
         "6797383",
         "6797396",
