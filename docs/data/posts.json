@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T05:45:33+00:00",
+  "updatedAt": "2026-12-21T05:46:51+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3018703,6 +3018703,44 @@
       "comments": 0,
       "firstSeenAt": "2026-12-21T05:45:33+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250917,
+      "source": "dc",
+      "externalId": "6797507",
+      "title": "허경환도 요저 20살차이런건가",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797507&page=1",
+      "postedLabel": "14:45",
+      "postedAt": "2026-12-21T14:45:20+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-21T05:46:51+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250918,
+      "source": "dc",
+      "externalId": "6797508",
+      "title": "난 이번기수 미숙이 좋더라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797508&page=1",
+      "postedLabel": "14:45",
+      "postedAt": "2026-12-21T14:45:31+09:00",
+      "views": 6,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T05:46:51+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3018888,7 +3018926,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T14:43:56+09:00"
+      "slowAt": "2026-12-21T14:46:41+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3086205,7 +3086243,8 @@
         "4440443467",
         "4440539380",
         "4440543648",
-        "4440701067"
+        "4440701067",
+        "4440755191"
       ]
     },
     "keep": "v2",
