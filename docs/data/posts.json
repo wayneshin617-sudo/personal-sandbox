@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T10:59:59+00:00",
+  "updatedAt": "2026-12-21T11:02:11+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3034684,6 +3034684,83 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T10:59:59+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251735,
+      "source": "dc",
+      "externalId": "6798042",
+      "title": "35영수가 34기 갓으면 여출 누가 관심 가졋을까?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.85",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798042&page=1",
+      "postedLabel": "20:00",
+      "postedAt": "2026-12-21T20:00:23+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": 1,
+      "firstSeenAt": "2026-12-21T11:02:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251736,
+      "source": "dc",
+      "externalId": "cmt-11136704",
+      "title": "영철이한테 차인 영자",
+      "excerpt": "35영수가 34기 갓으면 여출 누가 관심 가졋을까?",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798042&page=1#cmt_11136704",
+      "postedLabel": "12.21 20:00:58",
+      "postedAt": "2026-12-21T20:00:58+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T11:02:11+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251737,
+      "source": "dc",
+      "externalId": "6798043",
+      "title": "광고 찍으면 뭐함",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "88.166",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798043&page=1",
+      "postedLabel": "20:01",
+      "postedAt": "2026-12-21T20:01:08+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T11:02:11+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251738,
+      "source": "dc",
+      "externalId": "6798044",
+      "title": "우린 팔다리 하나 없는 사람을 장애아라 부르죠",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798044&page=1",
+      "postedLabel": "20:01",
+      "postedAt": "2026-12-21T20:01:34+09:00",
+      "views": 5,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T11:02:11+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3034869,7 +3034946,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T19:57:39+09:00"
+      "slowAt": "2026-12-21T20:01:56+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3077005,6 +3077082,7 @@
         "6797933",
         "6797936",
         "6797938",
+        "6797942",
         "6797943",
         "6797949",
         "6797954",
@@ -3077029,7 +3077107,8 @@
         "6798020",
         "6798032",
         "6798037",
-        "6798038"
+        "6798038",
+        "6798042"
       ]
     },
     "blind": {
