@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T05:26:20+00:00",
+  "updatedAt": "2026-12-21T05:27:41+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3017695,6 +3017695,64 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T05:26:20+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250865,
+      "source": "dc",
+      "externalId": "6797461",
+      "title": "20번 연애한 영철이나 보고싶다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "58.231",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797461&page=1",
+      "postedLabel": "14:26",
+      "postedAt": "2026-12-21T14:26:43+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T05:27:41+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250866,
+      "source": "dc",
+      "externalId": "cmt-11135468",
+      "title": "과즙세연 필리핀 치몀 양지로 나온다고 욕하는 사람들 이해가 감 - dc App",
+      "excerpt": "엑셀 방송 출연이 뭐 어때서 지랄임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797460&page=1#cmt_11135468",
+      "postedLabel": "12.21 14:26:51",
+      "postedAt": "2026-12-21T14:26:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T05:27:41+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250867,
+      "source": "dc",
+      "externalId": "6797462",
+      "title": "순천지년들 경수랑 헤어지고 딴놈 만나라는말 한번 안하냐ㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797462&page=1",
+      "postedLabel": "14:27",
+      "postedAt": "2026-12-21T14:27:17+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T05:27:41+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3017880,7 +3017938,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T14:24:38+09:00"
+      "slowAt": "2026-12-21T14:27:28+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3059786,7 +3059844,8 @@
         "6797444",
         "6797447",
         "6797453",
-        "6797456"
+        "6797456",
+        "6797460"
       ]
     },
     "blind": {
