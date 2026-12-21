@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T06:17:17+00:00",
+  "updatedAt": "2026-12-21T06:19:12+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3019911,6 +3019911,85 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T06:17:17+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250979,
+      "source": "dc",
+      "externalId": "cmt-11135447",
+      "title": "그십시골깡촌ㅈ너나살아 - dc App",
+      "excerpt": "수원도 호매실은 아파트 안비싸 진짜 맘만 있음 결혼한다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797442&page=3#cmt_11135447",
+      "postedLabel": "12.21 14:19:57",
+      "postedAt": "2026-12-21T14:19:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T06:19:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250980,
+      "source": "dc",
+      "externalId": "6797554",
+      "title": "근데 영수 변리사 언제 딴거임?",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.252",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797554&page=1",
+      "postedLabel": "15:17",
+      "postedAt": "2026-12-21T15:17:25+09:00",
+      "views": 23,
+      "recommends": 2,
+      "comments": 2,
+      "firstSeenAt": "2026-12-21T06:19:12+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250981,
+      "source": "dc",
+      "externalId": "cmt-11135675",
+      "title": "2년전에",
+      "excerpt": "근데 영수 변리사 언제 딴거임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797554&page=1#cmt_11135675",
+      "postedLabel": "12.21 15:18:12",
+      "postedAt": "2026-12-21T15:18:12+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T06:19:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250982,
+      "source": "dc",
+      "externalId": "cmt-11135676",
+      "title": "2년전 - dc App",
+      "excerpt": "근데 영수 변리사 언제 딴거임?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.234",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797554&page=1#cmt_11135676",
+      "postedLabel": "12.21 15:18:13",
+      "postedAt": "2026-12-21T15:18:13+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T06:19:12+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3020023,7 +3020102,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T15:15:10+09:00"
+      "slowAt": "2026-12-21T15:18:57+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3062012,6 +3062091,7 @@
         "6797435",
         "6797438",
         "6797439",
+        "6797442",
         "6797444",
         "6797447",
         "6797453",
@@ -3062037,7 +3062117,8 @@
         "6797537",
         "6797542",
         "6797545",
-        "6797551"
+        "6797551",
+        "6797554"
       ]
     },
     "blind": {
