@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T03:23:00+00:00",
+  "updatedAt": "2026-12-21T03:25:23+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3012067,6 +3012067,103 @@
       "firstSeenAt": "2026-12-21T03:23:00+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 250576,
+      "source": "dc",
+      "externalId": "cmt-11135047",
+      "title": "주제파악못함",
+      "excerpt": "대체 20만원짜리 북클럽은 왜 하려고 한거냐 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797199&page=2#cmt_11135047",
+      "postedLabel": "12.21 11:55:19",
+      "postedAt": "2026-12-21T11:55:19+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T03:25:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250577,
+      "source": "dc",
+      "externalId": "6797275",
+      "title": "서울대 물리학과 나와서 엑셀 ㅅㅂㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797275&page=1",
+      "postedLabel": "12:23",
+      "postedAt": "2026-12-21T12:23:40+09:00",
+      "views": 21,
+      "recommends": 4,
+      "comments": 1,
+      "firstSeenAt": "2026-12-21T03:25:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250578,
+      "source": "dc",
+      "externalId": "6797276",
+      "title": "소속사 민솜 대배우님 춤실력 보구가라",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797276&page=1",
+      "postedLabel": "12:24",
+      "postedAt": "2026-12-21T12:24:22+09:00",
+      "views": 16,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T03:25:23+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250579,
+      "source": "dc",
+      "externalId": "cmt-11135119",
+      "title": "4정업&#x2661;",
+      "excerpt": "서울대 물리학과 나와서 엑셀 ㅅㅂㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797275&page=1#cmt_11135119",
+      "postedLabel": "12.21 12:24:49",
+      "postedAt": "2026-12-21T12:24:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T03:25:23+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250580,
+      "source": "blind",
+      "externalId": "/kr/post/%EA%B4%91%EC%88%98-%EC%97%91%EC%85%80%EB%B0%A9%EC%86%A1-%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B-hzznsaa8",
+      "title": "광수 엑셀방송 ㅋㅋㅋㅋㅋㅋ",
+      "excerpt": "ㅋㅋㅋㅋㅋㅋ ㅇㅏ ㅋㅋㅋ 같은 학교라는게 부끄럽다",
+      "author": "P****",
+      "company": "의사",
+      "ip": "",
+      "badge": "",
+      "url": "https://www.teamblind.com/kr/post/%EA%B4%91%EC%88%98-%EC%97%91%EC%85%80%EB%B0%A9%EC%86%A1-%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B-hzznsaa8",
+      "postedLabel": "방금",
+      "postedAt": "2026-12-21T12:25:08+09:00",
+      "views": 3,
+      "recommends": 1,
+      "comments": 0,
+      "firstSeenAt": "2026-12-21T03:25:23+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3012252,7 +3012349,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T12:20:34+09:00"
+      "slowAt": "2026-12-21T12:25:08+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3054091,7 +3054188,8 @@
         "6797256",
         "6797258",
         "6797265",
-        "6797271"
+        "6797271",
+        "6797275"
       ]
     },
     "blind": {
