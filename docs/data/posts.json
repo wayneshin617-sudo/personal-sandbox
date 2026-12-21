@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T07:36:01+00:00",
+  "updatedAt": "2026-12-21T07:38:58+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3024390,6 +3024390,85 @@
       "firstSeenAt": "2026-12-21T07:36:01+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 251207,
+      "source": "dc",
+      "externalId": "cmt-11135791",
+      "title": "유명인이 ㅈ ㅣ하철이라니 힘들겠구만",
+      "excerpt": "금요일 주마다 순자는 하철이나 버스타고 한시간 수원 가는거야?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797584&page=2#cmt_11135791",
+      "postedLabel": "12.21 15:40:54",
+      "postedAt": "2026-12-21T15:40:54+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:38:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251208,
+      "source": "dc",
+      "externalId": "cmt-11135793",
+      "title": "호매실까지 2시간임",
+      "excerpt": "금요일 주마다 순자는 하철이나 버스타고 한시간 수원 가는거야?",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "39.7",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797584&page=2#cmt_11135793",
+      "postedLabel": "12.21 15:41:36",
+      "postedAt": "2026-12-21T15:41:36+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:38:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251209,
+      "source": "dc",
+      "externalId": "6797656",
+      "title": "이규한 솔비 결혼 오우 전혀 안부럽",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.99",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797656&page=1",
+      "postedLabel": "16:37",
+      "postedAt": "2026-12-21T16:37:51+09:00",
+      "views": 8,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-21T07:38:58+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251210,
+      "source": "dc",
+      "externalId": "cmt-11136015",
+      "title": "노괴녀 남의 결혼 보고 정신승리하는거 개웃기네 ㅋㅋㅋ",
+      "excerpt": "이규한 솔비 결혼 오우 전혀 안부럽",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797656&page=1#cmt_11136015",
+      "postedLabel": "12.21 16:38:34",
+      "postedAt": "2026-12-21T16:38:34+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:38:58+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3024502,7 +3024581,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T16:35:48+09:00"
+      "slowAt": "2026-12-21T16:38:45+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3066549,6 +3066628,7 @@
         "6797580",
         "6797581",
         "6797583",
+        "6797584",
         "6797589",
         "6797591",
         "6797592",
@@ -3066571,7 +3066651,8 @@
         "6797647",
         "6797649",
         "6797652",
-        "6797655"
+        "6797655",
+        "6797656"
       ]
     },
     "blind": {
