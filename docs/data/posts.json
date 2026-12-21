@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T07:44:32+00:00",
+  "updatedAt": "2026-12-21T07:46:33+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3024626,6 +3024626,121 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T07:44:32+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251219,
+      "source": "dc",
+      "externalId": "6797672",
+      "title": "어우 시발 확대하면 피부 개 멍배같음",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797672&page=1",
+      "postedLabel": "16:44",
+      "postedAt": "2026-12-21T16:44:43+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:46:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251220,
+      "source": "dc",
+      "externalId": "6797675",
+      "title": "40대 늙녀 특집에선 까인게 축복이다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "168.126",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797675&page=1",
+      "postedLabel": "16:44",
+      "postedAt": "2026-12-21T16:44:59+09:00",
+      "views": 13,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:46:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251221,
+      "source": "dc",
+      "externalId": "6797676",
+      "title": "우와 옆모습도 지린다",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "182.217",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797676&page=1",
+      "postedLabel": "16:45",
+      "postedAt": "2026-12-21T16:45:01+09:00",
+      "views": 38,
+      "recommends": 2,
+      "comments": 1,
+      "firstSeenAt": "2026-12-21T07:46:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251222,
+      "source": "dc",
+      "externalId": "cmt-11136053",
+      "title": "존멋 - dc App",
+      "excerpt": "우와 옆모습도 지린다",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797676&page=1#cmt_11136053",
+      "postedLabel": "12.21 16:45:28",
+      "postedAt": "2026-12-21T16:45:28+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:46:33+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251223,
+      "source": "dc",
+      "externalId": "6797677",
+      "title": "안경수는 비위가 좋네",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797677&page=1",
+      "postedLabel": "16:45",
+      "postedAt": "2026-12-21T16:45:30+09:00",
+      "views": 11,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:46:33+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251224,
+      "source": "dc",
+      "externalId": "6797680",
+      "title": "영자 못생겨진거 나이 때문임?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.225",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797680&page=1",
+      "postedLabel": "16:45",
+      "postedAt": "2026-12-21T16:45:53+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:46:33+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3024738,7 +3024853,7 @@
         "DeiRNuamSJL",
         "DfEwLWjk6B5"
       ],
-      "slowAt": "2026-12-21T16:42:21+09:00"
+      "slowAt": "2026-12-21T16:46:18+09:00"
     },
     "ig": {
       "doneIds": [
@@ -3066815,7 +3066930,8 @@
         "6797656",
         "6797659",
         "6797662",
-        "6797667"
+        "6797667",
+        "6797676"
       ]
     },
     "blind": {
