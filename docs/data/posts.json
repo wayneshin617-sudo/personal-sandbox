@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T09:03:30+00:00",
+  "updatedAt": "2026-12-21T09:04:49+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3028628,6 +3028628,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T09:03:30+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251424,
+      "source": "dc",
+      "externalId": "cmt-11136145",
+      "title": "용건할배는 되던데 쟤들은 왜 안되노",
+      "excerpt": "여기 키작남 도태새키들의 곧미래",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797719&page=2#cmt_11136145",
+      "postedLabel": "12.21 17:06:17",
+      "postedAt": "2026-12-21T17:06:17+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T09:04:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251425,
+      "source": "dc",
+      "externalId": "cmt-11136165",
+      "title": "장훈이는 키큰데",
+      "excerpt": "여기 키작남 도태새키들의 곧미래",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797719&page=2#cmt_11136165",
+      "postedLabel": "12.21 17:12:40",
+      "postedAt": "2026-12-21T17:12:40+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T09:04:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251426,
+      "source": "dc",
+      "externalId": "6797832",
+      "title": "남자는 얼굴 재산보다 키가 중요한 이유",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797832&page=1",
+      "postedLabel": "18:03",
+      "postedAt": "2026-12-21T18:03:23+09:00",
+      "views": 14,
+      "recommends": 1,
+      "comments": 1,
+      "firstSeenAt": "2026-12-21T09:04:49+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251427,
+      "source": "dc",
+      "externalId": "cmt-11136332",
+      "title": "쟤네들은 뭐든지 까는 새끼들인데 뭔 개소리하노 ㅋㅋ",
+      "excerpt": "남자는 얼굴 재산보다 키가 중요한 이유",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "220.94",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797832&page=1#cmt_11136332",
+      "postedLabel": "12.21 18:03:49",
+      "postedAt": "2026-12-21T18:03:49+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T09:04:49+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251428,
+      "source": "dc",
+      "externalId": "6797834",
+      "title": "순자 이제 예전으로 못돌아간다며ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "223.38",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797834&page=1",
+      "postedLabel": "18:03",
+      "postedAt": "2026-12-21T18:03:55+09:00",
+      "views": 4,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T09:04:49+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3028813,7 +3028911,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T18:01:57+09:00"
+      "slowAt": "2026-12-21T18:04:36+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3070852,6 +3070950,7 @@
         "6797710",
         "6797713",
         "6797714",
+        "6797719",
         "6797724",
         "6797727",
         "6797731",
@@ -3070881,7 +3070980,8 @@
         "6797817",
         "6797818",
         "6797822",
-        "6797826"
+        "6797826",
+        "6797832"
       ]
     },
     "blind": {
