@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T04:17:03+00:00",
+  "updatedAt": "2026-12-21T04:18:27+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3014267,6 +3014267,103 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T04:17:03+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250689,
+      "source": "dc",
+      "externalId": "cmt-11135111",
+      "title": "훈훈하지 ㅋㅋㅋㅋㅋ",
+      "excerpt": "34기가 존나 클린기수였네",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797267&page=2#cmt_11135111",
+      "postedLabel": "12.21 12:22:24",
+      "postedAt": "2026-12-21T12:22:24+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T04:18:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250690,
+      "source": "dc",
+      "externalId": "cmt-11135244",
+      "title": "1도 타격 없으실듯 ㅋㅋ",
+      "excerpt": "나솔 단톡방에 광수 있을까? ㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797335&page=1#cmt_11135244",
+      "postedLabel": "12.21 13:16:57",
+      "postedAt": "2026-12-21T13:16:57+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T04:18:27+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 250691,
+      "source": "dc",
+      "externalId": "6797341",
+      "title": "순자가 지 머리커보이는거 경수가 사진 잘못찍어서 글타고",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797341&page=1",
+      "postedLabel": "13:17",
+      "postedAt": "2026-12-21T13:17:21+09:00",
+      "views": 8,
+      "recommends": 3,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T04:18:27+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250692,
+      "source": "dc",
+      "externalId": "6797342",
+      "title": "27세 173 중소 나도 가능하더라",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.78",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797342&page=1",
+      "postedLabel": "13:18",
+      "postedAt": "2026-12-21T13:18:02+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T04:18:27+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250693,
+      "source": "dc",
+      "externalId": "6797343",
+      "title": "경수는 매번 죽상이냐?",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.33",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797343&page=1",
+      "postedLabel": "13:18",
+      "postedAt": "2026-12-21T13:18:05+09:00",
+      "views": 0,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T04:18:27+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3014452,7 +3014549,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T13:15:25+09:00"
+      "slowAt": "2026-12-21T13:18:15+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3056302,6 +3056399,7 @@
         "6797260",
         "6797263",
         "6797265",
+        "6797267",
         "6797271",
         "6797275",
         "6797277",
@@ -3056317,7 +3056415,8 @@
         "6797314",
         "6797319",
         "6797321",
-        "6797323"
+        "6797323",
+        "6797335"
       ]
     },
     "blind": {
