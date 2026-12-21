@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T13:22:02+00:00",
+  "updatedAt": "2026-12-21T13:23:37+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3045618,6 +3045618,45 @@
       "firstSeenAt": "2026-12-21T13:22:02+00:00",
       "isSeed": false,
       "kind": "reply"
+    },
+    {
+      "id": 252296,
+      "source": "dc",
+      "externalId": "cmt-11137200",
+      "title": "끼잉끼잉 왈왈",
+      "excerpt": "저딴 해명 믿는 게 또 순천지 지능에 맞지 ㅋㅋㅋ",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798383&page=1#cmt_11137200",
+      "postedLabel": "12.21 22:22:07",
+      "postedAt": "2026-12-21T22:22:07+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T13:23:37+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 252297,
+      "source": "dc",
+      "externalId": "6798390",
+      "title": "진짜 순자랑 엮이면 좃되는거구나 ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798390&page=1",
+      "postedLabel": "22:23",
+      "postedAt": "2026-12-21T22:23:08+09:00",
+      "views": 5,
+      "recommends": 1,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T13:23:37+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3045803,7 +3045842,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T22:20:14+09:00"
+      "slowAt": "2026-12-21T22:23:24+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3088047,6 +3088086,7 @@
         "6798212",
         "6798217",
         "6798220",
+        "6798223",
         "6798231",
         "6798241",
         "6798247",
@@ -3088074,6 +3088114,7 @@
         "6798372",
         "6798375",
         "6798377",
+        "6798383",
         "6798385"
       ]
     },
