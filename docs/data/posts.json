@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T03:46:13+00:00",
+  "updatedAt": "2026-12-21T03:47:39+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3012884,6 +3012884,45 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T03:46:13+00:00",
       "isSeed": false
+    },
+    {
+      "id": 250618,
+      "source": "dc",
+      "externalId": "6797301",
+      "title": "[싱글벙글] 싱글벙글 노무냥이 출현",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "124.5",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797301&page=1",
+      "postedLabel": "12:46",
+      "postedAt": "2026-12-21T12:46:05+09:00",
+      "views": 7,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T03:47:39+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 250619,
+      "source": "dc",
+      "externalId": "cmt-11135179",
+      "title": "쮸쮸!",
+      "excerpt": "천재의 발걸음을 범부들이 알겠냐 이말이야. 대 쭈 잉!",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797296&page=1#cmt_11135179",
+      "postedLabel": "12.21 12:46:51",
+      "postedAt": "2026-12-21T12:46:51+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T03:47:39+00:00",
+      "isSeed": false,
+      "kind": "reply"
     }
   ],
   "socialCrawl": {
@@ -3013069,7 +3013108,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T12:44:38+09:00"
+      "slowAt": "2026-12-21T12:47:25+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3054915,7 +3054954,8 @@
         "6797280",
         "6797290",
         "6797291",
-        "6797294"
+        "6797294",
+        "6797296"
       ]
     },
     "blind": {
