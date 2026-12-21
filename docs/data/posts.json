@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T07:04:21+00:00",
+  "updatedAt": "2026-12-21T07:05:46+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3022637,6 +3022637,104 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T07:04:21+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251118,
+      "source": "dc",
+      "externalId": "cmt-11135430",
+      "title": "경수 이넘은 팝콘도 안들어주노",
+      "excerpt": "한손으로 핸드폰키고 사진찍는다고 애쓴다ㅋㅋ",
+      "author": "나갤러1",
+      "company": "",
+      "ip": "118.235",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797413&page=4#cmt_11135430",
+      "postedLabel": "12.21 14:15:32",
+      "postedAt": "2026-12-21T14:15:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:05:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251119,
+      "source": "qoo",
+      "externalId": "cmt-4440773548",
+      "title": "거기서 커플이라도 있거나하면 진짜 최최악 일단 몰입이안된다 보는내내 화날꺼같아",
+      "excerpt": "우리야 방송 다 찍고 논란될때 알고 보기라도 하지 출연진들은 모르잖아",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4440772090#4440773548",
+      "postedLabel": "",
+      "postedAt": "2026-12-21T15:05:14+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:05:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251120,
+      "source": "dc",
+      "externalId": "cmt-11135884",
+      "title": "그냥 안끼구해서 그런거아니야?",
+      "excerpt": "뭐야 여자가 임신공격한건가",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797619&page=1#cmt_11135884",
+      "postedLabel": "12.21 16:04:32",
+      "postedAt": "2026-12-21T16:04:32+09:00",
+      "views": null,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:05:46+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251121,
+      "source": "dc",
+      "externalId": "6797620",
+      "title": "근데 반지하에서 살수있다는말은 왜하는거임",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "125.128",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797620&page=1",
+      "postedLabel": "16:05",
+      "postedAt": "2026-12-21T16:05:04+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:05:46+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251122,
+      "source": "dc",
+      "externalId": "6797621",
+      "title": "영자 방송때 이쁘다 소리나왓는데",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "211.225",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6797621&page=1",
+      "postedLabel": "16:05",
+      "postedAt": "2026-12-21T16:05:29+09:00",
+      "views": 1,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T07:05:46+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3022822,7 +3022920,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T16:02:47+09:00"
+      "slowAt": "2026-12-21T16:05:32+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3064733,6 +3064831,7 @@
         "6797405",
         "6797409",
         "6797412",
+        "6797413",
         "6797414",
         "6797418",
         "6797423",
@@ -3064795,7 +3064894,8 @@
         "6797603",
         "6797604",
         "6797606",
-        "6797618"
+        "6797618",
+        "6797619"
       ]
     },
     "blind": {
