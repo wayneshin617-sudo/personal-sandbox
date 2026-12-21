@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-11-01T00:00:00+09:00",
-  "updatedAt": "2026-12-21T12:05:28+00:00",
+  "updatedAt": "2026-12-21T12:07:10+00:00",
   "posts": [
     {
       "id": 95749,
@@ -3038793,6 +3038793,121 @@
       "comments": null,
       "firstSeenAt": "2026-12-21T12:05:28+00:00",
       "isSeed": false
+    },
+    {
+      "id": 251945,
+      "source": "qoo",
+      "externalId": "cmt-4440979796",
+      "title": "누구인생 망치려고",
+      "excerpt": "우리야 방송 다 찍고 논란될때 알고 보기라도 하지 출연진들은 모르잖아",
+      "author": "무명의 더쿠",
+      "company": "",
+      "ip": "",
+      "badge": "",
+      "url": "https://theqoo.net/iamsolo/4440772090#4440979796",
+      "postedLabel": "",
+      "postedAt": "2026-12-21T20:07:05+09:00",
+      "views": null,
+      "recommends": null,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T12:07:10+00:00",
+      "isSeed": false,
+      "kind": "reply"
+    },
+    {
+      "id": 251946,
+      "source": "dc",
+      "externalId": "6798157",
+      "title": "역시 서울대를 나와서 그런가 닉넴도 다르구만",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.54",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798157&page=1",
+      "postedLabel": "21:05",
+      "postedAt": "2026-12-21T21:05:17+09:00",
+      "views": 14,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T12:07:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251947,
+      "source": "dc",
+      "externalId": "6798158",
+      "title": "집도절도 없는게 뭔 기부냐ㅋㅋ패션기부냐?ㅋㅋㅋ",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "61.254",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798158&page=1",
+      "postedLabel": "21:05",
+      "postedAt": "2026-12-21T21:05:36+09:00",
+      "views": 10,
+      "recommends": 2,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T12:07:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251948,
+      "source": "dc",
+      "externalId": "6798159",
+      "title": "중앙대 21시00 분 개의 정족수 2,384명 완료",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "59.18",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798159&page=1",
+      "postedLabel": "21:05",
+      "postedAt": "2026-12-21T21:05:38+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T12:07:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251949,
+      "source": "dc",
+      "externalId": "6798160",
+      "title": "쩝 어쩔 수가 없다",
+      "excerpt": "",
+      "author": "ㅇㅇ",
+      "company": "",
+      "ip": "106.101",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798160&page=1",
+      "postedLabel": "21:05",
+      "postedAt": "2026-12-21T21:05:39+09:00",
+      "views": 3,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T12:07:10+00:00",
+      "isSeed": false
+    },
+    {
+      "id": 251950,
+      "source": "dc",
+      "externalId": "6798163",
+      "title": "난 치과의사랑 결혼하면 쪽팔릴거같음.",
+      "excerpt": "",
+      "author": "나갤러",
+      "company": "",
+      "ip": "211.36",
+      "badge": "",
+      "url": "https://gall.dcinside.com/board/view/?id=iamsolo&no=6798163&page=1",
+      "postedLabel": "21:06",
+      "postedAt": "2026-12-21T21:06:23+09:00",
+      "views": 8,
+      "recommends": 0,
+      "comments": null,
+      "firstSeenAt": "2026-12-21T12:07:10+00:00",
+      "isSeed": false
     }
   ],
   "socialCrawl": {
@@ -3038978,7 +3039093,7 @@
         "DfYVRN5E9jw",
         "DfYiZLiH9uW"
       ],
-      "slowAt": "2026-12-21T21:03:38+09:00"
+      "slowAt": "2026-12-21T21:06:55+09:00"
     },
     "dc": {
       "doneIds": [
@@ -3081185,7 +3081300,8 @@
         "6798134",
         "6798141",
         "6798144",
-        "6798147"
+        "6798147",
+        "6798162"
       ]
     },
     "blind": {
