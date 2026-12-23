@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>고지서 관리</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">고지서 관리</div>
+  <label class="month-pick">
+    <span class="sr">청구월</span>
+    <select id="monthSelect" aria-label="청구월"></select>
+  </label>
+  <div class="top-actions">
+    <button class="btn ghost" id="btnImport" type="button">엑셀 가져오기</button>
+    <button class="btn ghost" id="btnNext" type="button">다음 달 시작</button>
+  </div>
+  <div class="spacer"></div>
+  <span class="sync" id="syncState" aria-live="polite"></span>
+  <button class="btn primary" id="btnSave" type="button" title="Ctrl+S">저장하고 엑셀 만들기</button>
+</header>
+
+<main id="main">
+  <section class="empty" id="emptyState" hidden>
+    <h1>지금 쓰는 고지서 엑셀부터 가져와 주세요</h1>
+    <p>관리비·납부내역·수도검침·고지서 탭이 있는 파일이면 됩니다. 세대 목록, 고정 관리비, 전월 청구금, 검침값을 그대로 읽어옵니다.
+       수도검침 탭이 아직 지난달 상태여도, 다음달 탭을 이번 달 검침으로 알아서 가져옵니다.</p>
+    <button class="btn primary big" id="btnImportEmpty" type="button">엑셀 파일 고르기</button>
+    <p class="or">또는 예전 달 파일들을 <b>전월 자료</b> 폴더에 넣고 "다시 읽기"를 누르세요. 파일 이름의 'OO년 O월'로 달을 알아봅니다.</p>
+    <div class="row-actions center">
+      <button class="btn ghost" type="button" data-folder="prev">전월 자료 폴더 열기</button>
+      <button class="btn ghost" type="button" data-scan>전월 자료 다시 읽기</button>
+    </div>
+  </section>
+
+  <section id="monthView" hidden>
+    <div class="notes" id="notes"></div>
+
+    <div class="cards" id="cards"></div>
+
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="pay" aria-selected="true"><b>1</b> 전월 청구금 · 납부</button>
+      <button role="tab" data-tab="meter"><b>2</b> 수도 검침</button>
+      <button role="tab" data-tab="bill"><b>3</b> 고지서 확인</button>
+      <button role="tab" data-tab="files"><b>4</b> 저장 파일 · 기간 조회</button>
+    </nav>
+
+    <div class="toolbar" id="tableTools">
+      <input type="search" id="search" placeholder="호수·이름 찾기 (예: 302, 김)" aria-label="세대 찾기">
+      <div class="seg" role="group" aria-label="동">
+        <button data-dong="" class="on">전체</button>
+        <button data-dong="가">가동</button>
+        <button data-dong="나">나동</button>
+      </div>
+      <label class="chk"><input type="checkbox" id="onlyTodo"> <span id="onlyTodoLabel">미입력·확인 필요만</span></label>
+      <div class="spacer"></div>
+      <span class="hint" id="tabHint"></span>
+    </div>
+
+    <div class="panel" data-panel="pay">
+      <table class="grid" id="payTable">
+        <thead><tr>
+          <th>동</th><th>호</th><th class="l">이름 · 입금자명</th>
+          <th class="r">전월 청구금</th><th class="r">계좌이체</th><th></th><th class="r">현금</th>
+          <th class="r">납부 합계</th><th class="r">미수(+) / 과납(−)</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="panel" data-panel="meter" hidden>
+      <table class="grid" id="meterTable">
+        <thead><tr>
+          <th>동</th><th>호</th><th class="l">이름</th>
+          <th class="r" id="thPrevMeter">전월 검침</th><th class="r" id="thCurMeter">금월 검침</th>
+          <th class="r">사용량</th><th class="r">전월 사용량</th><th class="r">수도요금</th>
+          <th class="r" title="계량기 교체 등으로 검침 차이가 사용량이 아닐 때만">사용량 직접</th><th class="l">확인</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="panel" data-panel="bill" hidden>
+      <div class="due">
+        <label>납부 기한 <input type="date" id="dueDate"></label>
+        <span class="hint">고지서의 '납부 기한'과 '년도'에 들어갑니다. 원본 파일처럼 오늘 날짜로 바뀌지 않고, 이 값으로 고정됩니다.</span>
+      </div>
+      <div class="scroll-x">
+      <table class="grid compact" id="billTable">
+        <thead><tr>
+          <th>동</th><th>호</th><th class="l">이름</th>
+          <th class="r">관리비</th><th class="r">적립금</th><th class="r">계단</th><th class="r">수도</th>
+          <th class="r">공동전기</th><th class="r">정화조</th><th class="r">방역</th><th class="r">음식물</th>
+          <th class="r">연체</th><th class="r">상수도수혜</th><th class="r">주민회의</th><th class="r">미수금</th>
+          <th class="r strong">금월 청구금</th>
+        </tr></thead>
+        <tbody></tbody>
+        <tfoot></tfoot>
+      </table>
+      </div>
+    </div>
+
+    <div class="panel" data-panel="files" hidden>
+      <div class="twocol">
+        <section class="box">
+          <h2>이번 달 저장 기록</h2>
+          <p class="hint">저장할 때마다 새 파일이 따로 남습니다. 맨 위가 최신입니다.</p>
+          <ul class="saves" id="saveList"></ul>
+          <h2 class="gap">자료 폴더</h2>
+          <p class="hint"><b>전월 자료</b>: 예전 달 엑셀을 넣어 두면 프로그램을 켤 때 그 달로 가져옵니다.<br>
+            <b>월별 고지서</b>: 저장한 고지서 파일이 달별 폴더로 쌓입니다.</p>
+          <div class="row-actions">
+            <button class="btn ghost small" type="button" data-folder="prev">전월 자료 폴더 열기</button>
+            <button class="btn ghost small" type="button" data-folder="out">월별 고지서 폴더 열기</button>
+            <button class="btn ghost small" type="button" data-scan>전월 자료 다시 읽기</button>
+          </div>
+          <p class="hint mono" id="dataDir"></p>
+        </section>
+        <section class="box">
+          <h2>기간 조회</h2>
+          <div class="range">
+            <label>시작 <input type="date" id="rangeStart"></label>
+            <label>끝 <input type="date" id="rangeEnd"></label>
+          </div>
+          <div class="seg" role="group" aria-label="기준" id="basisSeg">
+            <button data-basis="saved" class="on">저장일 기준</button>
+            <button data-basis="month">청구월 기준</button>
+          </div>
+          <label class="chk"><input type="checkbox" id="allVersions"> 같은 달의 이전 저장본도 모두 포함</label>
+          <div class="row-actions">
+            <button class="btn ghost" id="btnArchive" type="button">조회</button>
+            <a class="btn ghost" id="lnkArchiveXlsx">전체 목록 엑셀</a>
+            <a class="btn ghost" id="lnkArchiveZip">고지서 파일 묶음(zip)</a>
+          </div>
+          <table class="grid compact" id="archiveTable">
+            <thead><tr><th class="l">청구월</th><th class="l">저장일시</th><th class="r">금월 청구 합계</th><th class="r">미수 세대</th><th></th></tr></thead>
+            <tbody><tr><td colspan="5" class="muted">기간을 고르고 조회를 눌러 주세요.</td></tr></tbody>
+          </table>
+        </section>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog id="importDialog">
+  <form method="dialog" id="importForm">
+    <h2>엑셀 가져오기</h2>
+    <p class="hint">고른 파일이 그 달의 기준 파일이 됩니다. 이미 있는 달이면 입력값을 파일 내용으로 바꿉니다.</p>
+    <label class="field">파일 <input type="file" id="importFile" accept=".xlsx" required></label>
+    <label class="field">청구월 <input type="month" id="importMonth" required></label>
+    <p class="error" id="importError"></p>
+    <div class="row-actions end">
+      <button class="btn ghost" value="cancel" formnovalidate type="submit">취소</button>
+      <button class="btn primary" id="importGo" type="button">가져오기</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="nextDialog">
+  <form method="dialog">
+    <h2 id="nextTitle">다음 달 시작</h2>
+    <ul class="checklist" id="nextList"></ul>
+    <p class="error" id="nextError"></p>
+    <div class="row-actions end">
+      <button class="btn ghost" value="cancel" type="submit">취소</button>
+      <button class="btn primary" id="nextGo" type="button">시작하기</button>
+    </div>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>
