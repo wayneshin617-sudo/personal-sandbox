@@ -1,0 +1,46 @@
+{
+ "slug": "eth-ladder-pipeline-test",
+ "out_dir": "finished/eth-ladder-pipeline-test",
+ "no_tts": true,
+ "title": ["사다리를 오르는", "휴머노이드"],
+ "title_hl": 1,
+ "hl_color": "#5CE1E6",
+ "sub_size": 66,
+ "sub_chars": 20,
+ "sfx_max": 2,
+ "checked_date": "2026-12-16 Asia/Seoul",
+ "credit_line": "영상: ETH Zürich ACP 프로젝트 페이지 · 렌더 시험용 (업로드 금지)",
+ "lines": [
+  {"text": "휴머노이드가 사다리 앞에 섰다", "kw": "사다리", "dur": 2, "sfx": "whoosh@start"},
+  {"text": "두 손으로 가로대를 잡고", "kw": "가로대", "dur": 2},
+  {"text": "한 칸씩 발을 올린다", "kw": "발", "dur": 2},
+  {"text": "균형을 잡으며 계속 위로", "kw": "균형", "dur": 2},
+  {"text": "다른 각도에서 다시 보면", "kw": "다른 각도", "dur": 2},
+  {"text": "몸을 사다리에 붙이고", "kw": "몸", "dur": 2},
+  {"text": "팔과 다리를 번갈아 쓴다", "kw": "번갈아", "dur": 2},
+  {"text": "꼭대기에서 상자 위로", "kw": "상자 위", "dur": 2, "sfx": "pop@start"},
+  {"text": "같은 동작을 여러 번 반복", "kw": "반복", "dur": 2},
+  {"text": "계단 오르기도 한다", "kw": "계단", "dur": 2},
+  {"text": "렌더 시험 영상입니다", "kw": "시험", "dur": 2}
+ ],
+ "shots": [
+  {"src": "work/src/eth_ladder.mp4", "start": 0, "dur": 2, "zoom": "none", "crop": [0.0, 0.05, 0.6, 0.9], "x": 0.3},
+  {"src": "work/src/eth_ladder.mp4", "start": 5, "dur": 2, "zoom": "none", "crop": [0.15, 0.05, 0.5, 0.85]},
+  {"src": "work/src/eth_ladder.mp4", "start": 7, "dur": 2, "zoom": "none", "crop": [0.15, 0.05, 0.5, 0.85]},
+  {"src": "work/src/eth_ladder.mp4", "start": 10, "dur": 2, "zoom": "none", "crop": [0.2, 0.0, 0.5, 0.8]},
+  {"src": "work/src/eth_repeat-ladder.mp4", "start": 10, "dur": 2, "zoom": "none", "crop": [0.0, 0.0, 0.5, 0.5]},
+  {"src": "work/src/eth_repeat-ladder.mp4", "start": 12, "dur": 2, "zoom": "none", "crop": [0.0, 0.0, 0.5, 0.5]},
+  {"src": "work/src/eth_repeat-ladder.mp4", "start": 14, "dur": 2, "zoom": "none", "crop": [0.0, 0.0, 0.5, 0.5]},
+  {"src": "work/src/eth_repeat-ladder.mp4", "start": 17, "dur": 2, "zoom": "none", "crop": [0.0, 0.0, 0.5, 0.5]},
+  {"src": "work/src/eth_repeat-ladder.mp4", "start": 0, "dur": 2, "zoom": "none", "fit": true},
+  {"src": "work/src/eth_stairs.mp4", "start": 2, "dur": 2, "zoom": "none", "crop": [0.15, 0.0, 0.6, 0.9]},
+  {"src": "work/src/eth_stairs.mp4", "start": 5, "dur": 2, "zoom": "none", "crop": [0.3, 0.0, 0.6, 0.9]}
+ ],
+ "sources": [
+  {"name": "ETH Zürich ACP — skills/ladder, repeat-ladder, stairs", "url": "https://leggedrobotics.github.io/ACP/skills.html",
+   "license": "연구기관 공식 프로젝트 페이지 영상", "usage": "11컷", "risk": "시험용 — 업로드하지 않음"}
+ ],
+ "facts": [],
+ "notes": ["렌더 파이프라인 시험용 설정입니다. 자막은 화면에 보이는 동작만 적었고 배경 팩트는 넣지 않았습니다. 업로드하지 않습니다."],
+ "upload": {"titles": ["사다리를 오르는 휴머노이드"], "description": "", "hashtags": ["#휴머노이드", "#로봇", "#shorts"]}
+}

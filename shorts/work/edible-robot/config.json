@@ -1,0 +1,231 @@
+{
+ "slug": "edible-robot",
+ "out_dir": "finished/edible-robot",
+ "no_tts": true,
+ "title": [
+  "임무 끝나면 먹어도 되는",
+  "과자 로봇"
+ ],
+ "title_hl": 1,
+ "hl_color": "#5CE1E6",
+ "sub_size": 66,
+ "sub_chars": 20,
+ "sfx_max": 3,
+ "checked_date": "2026-12-16 Asia/Seoul",
+ "credit_line": "영상: Yu et al., Nature Communications (2026) 보충 영상 S1~S4 · CC BY-NC-ND 4.0 · 효과음: 자체 제작",
+ "lines": [
+  {
+   "text": "과자 막대에 젤라틴 막을 씌운 로봇",
+   "kw": "과자",
+   "dur": 3.4,
+   "sfx": "pop@start"
+  },
+  {
+   "text": "모터도 전자 부품도 없는데",
+   "kw": "전자 부품",
+   "dur": 2.4
+  },
+  {
+   "text": "구연산과 베이킹소다로 가스를 만들어",
+   "kw": "가스",
+   "dur": 3.6
+  },
+  {
+   "text": "막이 부풀면 무게중심이 옮겨가며 굴러간다",
+   "kw": "굴러간다",
+   "dur": 4.0,
+   "sfx": "whoosh@start"
+  },
+  {
+   "text": "꾹 눌러도 다시 버티고",
+   "kw": "버티고",
+   "dur": 2.4
+  },
+  {
+   "text": "축구공처럼 뻥 차도 멀쩡",
+   "kw": "축구공",
+   "dur": 2.4
+  },
+  {
+   "text": "따뜻한 물에 넣으면 녹는다",
+   "kw": "녹는다",
+   "dur": 3.0
+  },
+  {
+   "text": "쥐 실험으로 안전성까지 확인",
+   "kw": "쥐",
+   "dur": 3.6
+  },
+  {
+   "text": "목표는 재난 현장의 비상식량",
+   "kw": "비상식량",
+   "dur": 3.4,
+   "sfx": "ding@start"
+  }
+ ],
+ "shots": [
+  {
+   "src": "work/src/nat_edible_S1.mp4",
+   "start": 47,
+   "dur": 3.4,
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.82
+   ],
+   "x": 0.55
+  },
+  {
+   "src": "work/src/nat_edible_S4.mp4",
+   "start": 14.6,
+   "dur": 2.4,
+   "crop": [
+    0.2,
+    0.1,
+    0.75,
+    0.9
+   ]
+  },
+  {
+   "src": "work/src/nat_edible_S4.mp4",
+   "start": 3.0,
+   "dur": 3.6,
+   "crop": [
+    0.0,
+    0.25,
+    0.75,
+    0.7
+   ],
+   "x": 0.3
+  },
+  {
+   "src": "work/src/nat_edible_S4.mp4",
+   "start": 17.0,
+   "dur": 4.0,
+   "crop": [
+    0.0,
+    0.1,
+    1.0,
+    0.9
+   ],
+   "fit": true
+  },
+  {
+   "src": "work/src/nat_edible_S2.mp4",
+   "start": 3.7,
+   "dur": 2.4,
+   "crop": [
+    0.1,
+    0.0,
+    0.8,
+    0.55
+   ]
+  },
+  {
+   "src": "work/src/nat_edible_S2.mp4",
+   "start": 11.2,
+   "dur": 2.4,
+   "crop": [
+    0.0,
+    0.1,
+    0.6,
+    0.6
+   ],
+   "x": 0.0
+  },
+  {
+   "src": "work/src/nat_edible_S3.mp4",
+   "start": 5.0,
+   "dur": 3.0,
+   "crop": [
+    0.15,
+    0.18,
+    0.7,
+    0.82
+   ]
+  },
+  {
+   "src": "work/src/nat_edible_S3.mp4",
+   "start": 43.0,
+   "dur": 3.6,
+   "crop": [
+    0.2,
+    0.0,
+    0.8,
+    1.0
+   ],
+   "x": 0.55
+  },
+  {
+   "src": "work/src/nat_edible_S1.mp4",
+   "start": 84,
+   "dur": 3.4,
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.82
+   ],
+   "x": 0.6
+  }
+ ],
+ "sources": [
+  {
+   "name": "Yu et al., \"Edible self-powered membrane-driven tensegrity robot\", Nature Communications, 2026-12-02 — Supplementary Video S1~S4",
+   "url": "https://www.nature.com/articles/s41467-026-79994-5",
+   "license": "CC BY-NC-ND 4.0 (비상업·변경 금지)",
+   "usage": "9컷, 원본 소리 없음(무음 트랙)",
+   "risk": "높음 — 편집 영상은 '변경'에 해당하고 수익 채널은 상업 이용이라, 업로드 전 저자 허락 필요"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "과자(쿠키) 막대와 젤라틴 막으로 만든 텐세그리티 로봇",
+   "source": "논문 초록: food-grade cookies as compressive members and gelatin-based membranes"
+  },
+  {
+   "claim": "전자 부품 없이 움직인다",
+   "source": "논문 초록: electronics-free terrestrial locomotion"
+  },
+  {
+   "claim": "구연산과 탄산수소나트륨(베이킹소다) 반응으로 이산화탄소 가스를 만든다",
+   "source": "논문 초록: citric acid and sodium bicarbonate to generate carbon dioxide gas"
+  },
+  {
+   "claim": "막이 부풀며 무게중심이 이동해 굴러간다",
+   "source": "논문 초록: expansion shifts the robot's center of mass to induce a controllable rolling gait"
+  },
+  {
+   "claim": "살아 있는 쥐 실험으로 안전성 평가",
+   "source": "논문 초록: in vivo trials with live mice"
+  },
+  {
+   "claim": "용도: 재난 비상식량, 야생동물 백신 전달",
+   "source": "논문 초록: wildlife vaccination and emergency sustenance"
+  },
+  {
+   "claim": "누르기 시험, 풀밭에서 축구공처럼 차기, 50°C 물에 녹이기",
+   "source": "보충 영상 S2(1·3번 항목), S3(1번 항목) 화면 자막"
+  }
+ ],
+ "notes": [
+  "원본 보충 영상은 소리 트랙이 무음(-70 LUFS)이라 현장음 없이 효과음만 넣었습니다.",
+  "후보 단계에 적었던 '방향 조절 불가'는 초록(controllable rolling gait)과 달라 뺐습니다. 1,075kcal·1.6m 낙하 수치는 초록에서 확인되지 않아 넣지 않았습니다.",
+  "라이선스가 CC BY-NC-ND라 검토용 렌더입니다. 업로드 전 교신저자 허락이 필요합니다."
+ ],
+ "upload": {
+  "titles": [
+   "임무 끝나면 먹어도 되는 과자 로봇",
+   "모터 없이 굴러가는 젤라틴 로봇",
+   "재난 현장 비상식량이 되는 로봇"
+  ],
+  "description": "과자 막대와 젤라틴 막으로 만든 로봇이 구연산과 베이킹소다 가스로 굴러갑니다.\n출처: Yu et al., Nature Communications (2026), CC BY-NC-ND 4.0",
+  "hashtags": [
+   "#로봇",
+   "#먹는로봇",
+   "#신기한로봇",
+   "#shorts"
+  ]
+ }
+}
