@@ -1,0 +1,54 @@
+{
+ "slug": "telepath",
+ "out_dir": "finished/telepath",
+ "no_tts": true,
+ "title": ["입만 움직이면", "글자가 입력된다"],
+ "title_hl": 1,
+ "hl_color": "#5CE1E6",
+ "sub_size": 66,
+ "sub_chars": 20,
+ "sfx_max": 2,
+ "checked_date": "2026-12-16 Asia/Seoul",
+ "credit_line": "영상: Telepath 론치 영상 (X @Ayush__kmr) · 효과음: 자체 제작",
+ "lines": [
+  {"text": "이게 텔레패스다", "kw": "텔레패스", "dur": 2.0, "sfx": "pop@start"},
+  {"text": "사람 앞에선 다시 타이핑한다", "kw": "타이핑", "dur": 3.6},
+  {"text": "사무실에서도 소리 없이 말한다", "kw": "소리 없이", "dur": 3.2},
+  {"text": "사자 앞에서도 입을 움직인다", "kw": "입을", "dur": 4.4},
+  {"text": "쓰던 안경에 그대로 붙는다", "kw": "안경", "dur": 4.0},
+  {"text": "노트북에서 폰으로 바로 이어지고", "kw": "폰", "dur": 3.6},
+  {"text": "맞은편 친구에게만 전달된다", "kw": "친구", "dur": 4.0}
+ ],
+ "shots": [
+  {"src": "work/src/x_telepath_voice.mp4", "start": 0.2, "dur": 2.0, "cut_bottom": 0.14, "audio": 0, "x": 0.5},
+  {"src": "work/src/x_telepath_voice.mp4", "start": 10.2, "dur": 3.6, "cut_bottom": 0.14, "audio": 0},
+  {"src": "work/src/x_telepath_voice.mp4", "start": 15.2, "dur": 3.2, "cut_bottom": 0.14, "audio": 0},
+  {"src": "work/src/x_telepath_voice.mp4", "start": 19.1, "dur": 4.4, "cut_bottom": 0.12, "audio": 0, "crop": [0.05, 0.05, 0.9, 0.8]},
+  {"src": "work/src/x_telepath_voice.mp4", "start": 24.2, "dur": 4.0, "cut_bottom": 0.14, "audio": 0, "fit": true},
+  {"src": "work/src/x_telepath_voice.mp4", "start": 29.8, "dur": 3.6, "cut_bottom": 0.14, "audio": 0},
+  {"src": "work/src/x_telepath_voice.mp4", "start": 34.6, "dur": 4.0, "cut_bottom": 0.14, "audio": 0}
+ ],
+ "sources": [
+  {"name": "Telepath launch film, posted by founder Ayush Kumar on X",
+   "url": "https://x.com/Ayush__kmr/status/2131071944472608815",
+   "license": "창업자 공개 론치 영상 (재사용 허락 표기 없음)",
+   "usage": "말소리만 남기고 배경음악 제거. 원본 58초 중 약 25초",
+   "risk": "중간 — 허락 표기 없음. 영어 화면 자막은 cut_bottom으로 잘랐음"}
+ ],
+ "facts": [
+  {"claim": "입을 움직이면 글자가 입력된다(무음 타이핑)", "source": "론치 영상 내레이션 및 화면 시연"},
+  {"claim": "쓰던 안경에 붙는 형태", "source": "영상 24~29초 They fit the glasses I already wear"},
+  {"claim": "노트북과 폰을 오가며 쓴다", "source": "영상 30~34초 I can easily switch from my laptop right to my phone"},
+  {"claim": "가격은 확인되지 않아 넣지 않음", "source": "공개 페이지에서 확정 판매가 미확인"}
+ ],
+ "notes": [
+  "원본 배경음악은 demucs로 빼고 말소리만 넣었습니다.",
+  "AI 나레이션·TTS 없음. 원본 영어 말소리 + 한국어 자막.",
+  "원본 사용률은 50% 미만이어야 합니다(58초 기준 29초 미만)."
+ ],
+ "upload": {
+  "titles": ["입만 움직이면 글자가 입력된다", "소리 없이 말하는 안경, 텔레패스", "사람 앞에서도 목소리 입력"],
+  "description": "입을 움직이면 글자가 입력되는 Telepath.\n출처: Telepath 론치 영상 (창업자 X 게시)",
+  "hashtags": ["#텔레패스", "#신기한기기", "#shorts"]
+ }
+}
